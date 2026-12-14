@@ -1,0 +1,233 @@
+{
+  "p-2023sierpienpoprawkowapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy czynnik spod pierwiastka: $\\sqrt{45}=3\\sqrt{5}$, $\\sqrt{20}=2\\sqrt{5}$, więc $9\\sqrt{5}-2\\sqrt{5}=7\\sqrt{5}$.\nZ $\\sqrt{a}=a^{\\frac{1}{2}}$: $7\\sqrt{5}=7\\cdot 5^{\\frac{1}{2}}$. (Pułapka: A to $\\sqrt{35}$ – siódemka nie stoi pod pierwiastkiem.)\nOdpowiedź D.",
+    "question": "Liczba $3\\sqrt{45}-\\sqrt{20}$ jest równa",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Z definicji logarytmu $\\log _{a}b=c \\iff a^{c}=b$: $\\log _{25}1=0$, $\\log _{25}5=\\frac{1}{2}$ (bo $25^{\\frac{1}{2}}=5$).\n$0-\\frac{1}{2}\\cdot \\frac{1}{2}=-\\frac{1}{4}$.\nOdpowiedź A.",
+    "question": "Liczba $\\log _{25}1-\\frac{1}{2}\\log _{25}5$ jest równa",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-5": {
+    "difficulty": "średnie",
+    "solution": "Z $a^{-n}=\\frac{1}{a^{n}}$: $3^{-1}=\\frac{1}{3}$, $\\left(-\\frac{1}{9}\\right)^{-2}=(-9)^{2}=81$ (parzysta potęga – wynik dodatni).\n$\\frac{1/3}{81}\\cdot 81=\\frac{1}{3}$.\nOdpowiedź A.",
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "$(\\sqrt{3}-2)^{2}=(-(2-\\sqrt{3}))^{2}=(2-\\sqrt{3})^{2}$ – liczby przeciwne mają równe kwadraty (wzór $(a-b)^{2}=(b-a)^{2}$).\nRóżnica jest równa 0.\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Sprowadzamy do wspólnego mianownika $2x$: $\\frac{1}{2x}-\\frac{2x^{2}}{2x}=\\frac{1-2x^{2}}{2x}$.\nOdpowiedź C.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Dziedzina: $x^{2}-25\\ne 0$, czyli $x\\ne \\pm 5$.\nLicznik: $x(x-3)(x^{2}+1)=0 \\iff x=0$ lub $x=3$ (bo $x^{2}+1>0$). Oba należą do dziedziny.\nDwa rozwiązania. (Pułapki: $x^{2}+1=0$ nie ma rozwiązań; $\\pm 5$ zerują mianownik.)\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-10": {
+    "difficulty": "średnie",
+    "solution": "Punkt przecięcia prostych to rozwiązanie układu ich równań – sprawdzamy, czy $(-8,6)$ spełnia oba równania.\nA: $-(-8)+6=14\\ne -14$; B: $2\\cdot (-8)+6=-10\\ne 10$; C: $-8-12=-20\\ne 4$.\nD: $-8-6=-14$ oraz $16+6=22$ – oba spełnione.\nOdpowiedź D.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-11": {
+    "difficulty": "łatwe",
+    "solution": "Prosta przechodzi przez $(1,0)$ i $(-1,4)$: $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}=\\frac{4-0}{-1-1}=-2$.\nRównanie prostej przez punkt: $y=a(x-x_{0})+y_{0}=-2(x-1)=-2x+2$.\nOdpowiedź C.",
+    "question": "Miejscem zerowym funkcji liniowej $f$ jest liczba 1. Wykres tej funkcji przechodzi przez punkt $(-1,4)$.\nWzór funkcji $f$ ma postać",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-12": {
+    "difficulty": "łatwe",
+    "solution": "Podstawiamy $x=1$: $f(1)=\\frac{1-k}{2}=2$, więc $1-k=4$ i $k=-3$.\nOdpowiedź A."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-13": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna $f(x)=(x-p)^{2}+q$: wierzchołek ma $p=13$, a miejsca zerowe są symetryczne względem prostej $x=13$ (bo $p=\\frac{x_{1}+x_{2}}{2}$).\n$x_{2}=2\\cdot 13-(-3)=29$. (Sprawdzenie: $(x-13)^{2}=256 \\iff x-13=\\pm 16$.)\nOdpowiedź D."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-14.1": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja jest rosnąca tam, gdzie wykres wznosi się przy wzroście $x$.\nNa $[-7,-1]$ funkcja jest stała (wartość 4), na $[-1,4]$ maleje od 4 do $-1$, a na $[5,7]$ rośnie od 1 do 6.\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "$a_{3}=(-1)^{3}\\cdot \\frac{3+1}{2}=-1\\cdot 2=-2$.\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-19": {
+    "difficulty": "łatwe",
+    "solution": "Jedynka trygonometryczna: $\\sin ^{2}\\alpha =1-\\cos ^{2}\\alpha =1-\\frac{24}{49}=\\frac{25}{49}$.\nKąt ostry, więc $\\sin \\alpha >0$: $\\sin \\alpha =\\frac{5}{7}$. (Pułapka: $\\frac{25}{49}$ to $\\sin ^{2}\\alpha$.)\nOdpowiedź B.",
+    "question": "Kąt $\\alpha$ jest ostry i $\\cos \\alpha =\\frac{2\\sqrt{6}}{7}$.\nSinus kąta $\\alpha$ jest równy",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-20": {
+    "difficulty": "trudne",
+    "solution": "Stosunek pól figur podobnych to kwadrat skali: $k^{2}=\\frac{13}{52}=\\frac{1}{4}$, więc $k=\\frac{1}{2}$.\nStosunek obwodów jest równy skali: $O_{2}=\\frac{1}{2}\\cdot 36=18$. (Pułapka: $\\frac{1}{4}\\cdot 36=9$.)\nOdpowiedź A.",
+    "topic": "Podobieństwo i twierdzenia"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Długość łuku wycinka o kącie $\\alpha$: $l=\\frac{\\alpha }{360^{\\circ}}\\cdot 2\\pi r=\\frac{30}{360}\\cdot 6\\pi =\\frac{1}{2}\\pi$.\nObwód wycinka = łuk + dwa promienie: $\\frac{1}{2}\\pi +6$. (Pułapka: B to sam łuk.)\nOdpowiedź D.",
+    "question": "Koło ma promień równy 3.\nObwód wycinka tego koła o kącie środkowym $30^{\\circ}$ jest równy",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-22": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku, $\\beta =2\\alpha$.\n$2\\alpha =\\alpha +40^{\\circ}$, więc $\\alpha =40^{\\circ}$ i $\\beta =80^{\\circ}$. (Pułapka: A to miara $\\alpha$.)\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-23": {
+    "difficulty": "łatwe",
+    "solution": "Twierdzenie o dwusiecznej kąta: dwusieczna dzieli przeciwległy bok w stosunku boków przyległych, $\\frac{|AD|}{|DB|}=\\frac{|AC|}{|BC|}=\\frac{3}{4}$.\nOdpowiedź C."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-25": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe: $a_{1}=a_{2}$, więc $a=\\frac{3}{4}$. Równanie prostej przez punkt $P$: $y=\\frac{3}{4}(x-12)-1=\\frac{3}{4}x-10$.\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-26": {
+    "difficulty": "łatwe",
+    "solution": "Równanie okręgu o środku $S=(a,b)$ i promieniu $r$: $(x-a)^{2}+(y-b)^{2}=r^{2}$.\n$(x+1)^{2}+(y-2)^{2}=9$. (Pułapki: znaki w nawiasach; po prawej $r^{2}$, nie $r$.)\nOdpowiedź C.",
+    "topic": "Okręgi"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Środek symetrii równoległoboku to punkt przecięcia przekątnych, które dzielą się na połowy – $S$ jest środkiem $AC$.\nDługość odcinka: $|AS|=\\sqrt{3^{2}+6^{2}}=\\sqrt{45}=3\\sqrt{5}$, więc $|AC|=6\\sqrt{5}$.\nOdpowiedź D."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-29.1": {
+    "difficulty": "trudne",
+    "solution": "Podstawa – sześciokąt foremny o boku 6, czyli 6 trójkątów równobocznych: $P_{p}=6\\cdot \\frac{a^{2}\\sqrt{3}}{4}=6\\cdot 9\\sqrt{3}=54\\sqrt{3}$; dwie podstawy: $108\\sqrt{3}$.\nŚciany boczne – 6 kwadratów $6\\times 6$: $216$.\nPole powierzchni całkowitej: $P_{c}=2P_{p}+P_{b}=216+108\\sqrt{3}$.\nOdpowiedź D."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-30": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia (wariacje bez powtórzeń z warunkiem): pierwsza cyfra $\\ne 0$ – 9 możliwości; druga – dowolna z pozostałych 9 (teraz wolno 0); trzecia – 8; czwarta – 7.\n$9\\cdot 9\\cdot 8\\cdot 7$. (Pułapka: $10\\cdot 9\\cdot 8\\cdot 7$ liczy też ciągi zaczynające się od 0.)\nOdpowiedź D."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-32": {
+    "difficulty": "średnie",
+    "solution": "Z diagramu: 4800 zł – 10 osób, 5100 – 36, 5500 – 5, 5900 – 25, 6400 – 18, 7500 – 4, 8600 – 2 (razem 100).\nŚrednia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}=\\frac{48\\,000+183\\,600+27\\,500+147\\,500+115\\,200+30\\,000+17\\,200}{100}=5690$ zł.\nOdpowiedź A."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Z $a^{-r}=\\left(\\frac{1}{a}\\right)^{r}$ i $a^{\\frac{1}{2}}=\\sqrt{a}$: $\\left(\\frac{4}{25}\\right)^{-0{,}5}=\\left(\\frac{25}{4}\\right)^{\\frac{1}{2}}=\\frac{5}{2}=2{,}5$.\n(Pułapka: 0,4 to $\\left(\\frac{4}{25}\\right)^{0{,}5}$ – bez minusa.)\nOdpowiedź C.",
+    "options": {
+      "A": "0,04",
+      "B": "0,8",
+      "C": "2,5",
+      "D": "0,4"
+    }
+  },
+  "p-2024sierpienpoprawkowapodstawowa-5": {
+    "difficulty": "łatwe",
+    "solution": "Mnożymy przez 17: $18-3x\\le 51$, czyli $-3x\\le 33$.\nDzielimy przez $-3$ – zmiana zwrotu: $x\\ge -11$, czyli $[-11,+\\infty )$.\nOdpowiedź D.",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $\\frac{3(6-x)}{17}\\le 3$ jest przedział"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-6": {
+    "difficulty": "średnie",
+    "solution": "Dziedzina: $2x+4\\ne 0$, czyli $x\\ne -2$.\nLicznik: $x(x+5)(2-x)=0 \\iff x\\in \\{0,-5,2\\}$ – wszystkie należą do dziedziny. Trzy rozwiązania.\n(Pułapka: $-2$ zeruje mianownik, więc nie jest rozwiązaniem.)\nOdpowiedź C.",
+    "options": {
+      "A": "dwa rozwiązania: $(-5)$ oraz 2.",
+      "B": "dwa rozwiązania: $(-5)$ oraz 0.",
+      "C": "trzy rozwiązania: $(-5)$, 0 oraz 2.",
+      "D": "cztery rozwiązania: $(-5)$, $(-2)$, 0 oraz 2."
+    },
+    "_note": "poprawiona brakująca spacja w wariancie C"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-8": {
+    "difficulty": "łatwe",
+    "solution": "Prosta $y=ax+b$ przecina oś $Oy$ w $(0,b)$, a $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}$.\nProsta przez $(0,2)$ i $(2,0)$: $y=-x+2$; prosta przez $(0,-3)$ i $(1,-1)$: $y=2x-3$.\nOdpowiedź B.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-11.2": {
+    "difficulty": "łatwe",
+    "solution": "$f(x)=1{,}03x+6{,}5$ to funkcja liniowa rosnąca ($a>0$), więc największą wartość w $[0,10]$ przyjmuje dla $x=10$.\n$f(10)=10{,}3+6{,}5=16{,}8$.\nOdpowiedź A.",
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-11.3": {
+    "difficulty": "łatwe",
+    "solution": "Masa = masa pustej bańki + masa mleka: $f(x)=6{,}5+1{,}03x$ – funkcja liniowa $f(x)=ax+b$ z $a=1{,}03$ (masa 1 litra), $b=6{,}5$.\nOdpowiedź D.",
+    "options": {
+      "A": "$f(x)=6{,}5x+1{,}03$",
+      "B": "$f(x)=1{,}03x+10$",
+      "C": "$f(x)=10x+1{,}03$",
+      "D": "$f(x)=1{,}03x+6{,}5$"
+    },
+    "topic": "Funkcja liniowa",
+    "_note": "przecinki dziesiętne w LaTeX jako {,}"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-12.1": {
+    "difficulty": "łatwe",
+    "solution": "Zbiór wartości funkcji kwadratowej z $a>0$: $[q,+\\infty )$, gdzie $q$ – druga współrzędna wierzchołka.\nZ wykresu $W=(1,-2)$, ramiona w górę: $[-2,+\\infty )$.\nOdpowiedź D."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-12.2": {
+    "difficulty": "łatwe",
+    "solution": "Osią symetrii paraboli jest prosta $x=p$, gdzie $W=(p,q)$. Tu $W=(1,-2)$, więc $x=1$ (w połowie między miejscami zerowymi $-1$ i 3).\nOdpowiedź A."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-12.3": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna: $f(x)=a(x-p)^{2}+q$ z $W=(1,-2)$: $f(x)=a(x-1)^{2}-2$.\nParabola przechodzi przez $(3,0)$: $4a-2=0$, więc $a=\\frac{1}{2}$.\nOdpowiedź C."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-13": {
+    "difficulty": "trudne",
+    "solution": "Suma $n$ początkowych wyrazów: $S_{n}=a_{1}+\\ldots +a_{n}$, więc $a_{n}=S_{n}-S_{n-1}$.\n$a_{3}=S_{3}-S_{2}=15-8=7$. (Pułapka: $S_{3}=15$ to suma trzech wyrazów, a nie trzeci wyraz.)\nOdpowiedź B."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-14": {
+    "difficulty": "łatwe",
+    "solution": "Wzór na $n$-ty wyraz ciągu geometrycznego $a_{n}=a_{1}q^{n-1}$ daje $a_{5}=a_{2}\\cdot q^{3}$.\n$54=2q^{3}$, $q^{3}=27$, $q=3$.\nOdpowiedź A."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-16": {
+    "difficulty": "średnie",
+    "solution": "Jedynka trygonometryczna: $\\sin ^{2}\\alpha =1-\\frac{576}{625}=\\frac{49}{625}$, $\\sin \\alpha =\\frac{7}{25}$ (kąt ostry).\n$\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }=\\frac{7}{24}$.\nOdpowiedź B.",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\cos \\alpha =\\frac{24}{25}$.\nTangens kąta $\\alpha$ jest równy",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-17": {
+    "difficulty": "trudne",
+    "solution": "Definicja sinusa w trójkącie prostokątnym: $\\sin \\measuredangle CAB=\\frac{|BC|}{|AB|}=\\frac{3}{5}$, więc $|BC|=3k$, $|AB|=5k$.\n$5k-3k=8$, więc $k=4$ i $|AB|=20$.\nOdpowiedź B."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Twierdzenie cosinusów: $a^{2}=b^{2}+c^{2}-2bc\\cos \\alpha$.\n$|BC|^{2}=25+4-2\\cdot 5\\cdot 2\\cdot \\frac{3}{5}=17$, więc $|BC|=\\sqrt{17}$.\nOdpowiedź A.",
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "question": "Dany jest trójkąt $ABC$, w którym $|AB|=5$, $|AC|=2$ oraz $\\cos |\\measuredangle BAC|=\\frac{3}{5}$.\nDługość boku $BC$ tego trójkąta jest równa"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-19": {
+    "difficulty": "trudne",
+    "solution": "Kąt środkowy $KSM=160^{\\circ}$ opiera się na łuku $KM$ zawierającym $L$ (na rysunku $L$ leży po tej samej stronie). Kąt wpisany $KLM$ opiera się więc na drugim łuku $KM$, o mierze $360^{\\circ}-160^{\\circ}=200^{\\circ}$.\nKąty w okręgu: kąt wpisany to połowa kąta środkowego opartego na tym samym łuku – $\\frac{200^{\\circ}}{2}=100^{\\circ}$.\n(Pułapka: $80^{\\circ}$ – połowa $160^{\\circ}$, ale to inny łuk.)\nOdpowiedź C."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-22": {
+    "difficulty": "łatwe",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są równoległe wtedy i tylko wtedy, gdy $a_{1}=a_{2}$: $3m-2=2m+4$, $m=6$.\nOdpowiedź D."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-23": {
+    "difficulty": "średnie",
+    "solution": "Środek okręgu to środek średnicy: $S=\\left(\\frac{x_{A}+x_{B}}{2},\\frac{y_{A}+y_{B}}{2}\\right)=(1,3)$.\n$r^{2}=|AS|^{2}=5^{2}+4^{2}=41$; równanie okręgu: $(x-1)^{2}+(y-3)^{2}=41$.\nOdpowiedź A."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-24": {
+    "difficulty": "średnie",
+    "solution": "Ostrosłup o podstawie $n$-kąta ma $n+1$ ścian ($n$ bocznych i podstawę) i $n+1$ wierzchołków.\n$n+1=12$, więc wierzchołków też jest 12.\nOdpowiedź C."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Kolejne liczby parzyste z największą 10: krawędzie 6, 8, 10.\nPole powierzchni prostopadłościanu: $P_{c}=2(ab+bc+ac)=2(48+80+60)=376$.\nOdpowiedź A."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-26": {
+    "difficulty": "trudne",
+    "solution": "Krawędź $AB$ jest prostopadła do ściany $ADHE$, więc $AB\\perp AH$ – trójkąt $ABH$ jest prostokątny z kątem prostym przy $A$ i $|\\measuredangle AHB|=30^{\\circ}$.\nDefinicja sinusa: $\\sin 30^{\\circ}=\\frac{|AB|}{|BH|}$, czyli $\\frac{1}{2}=\\frac{6}{|BH|}$, więc $|BH|=12$.\nOdpowiedź C."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-27": {
+    "difficulty": "łatwe",
+    "solution": "Cyfra dziesiątek = jedności + 3 $\\le 9$, więc jedności to 0–6: 30, 41, 52, 63, 74, 85, 96.\nJest ich 7. (Pułapka: pominięcie liczby 30.)\nOdpowiedź C."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Średnia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}=\\frac{0+2+10+18+44+30}{32}=\\frac{104}{32}=3{,}25$.\nOdpowiedź B.",
+    "question": "W tabeli zestawiono liczbę punktów uzyskanych przez 32 uczniów pewnej klasy za rozwiązanie jednego z zadań testu z matematyki.\nLiczba punktów: 0, 1, 2, 3, 4, 5.\nLiczba uczniów: 2, 2, 5, 6, 11, 6 (odpowiednio).\nŚrednia arytmetyczna liczby punktów uzyskanych za rozwiązanie tego zadania przez uczniów tej klasy jest równa",
+    "_note": "tabela zapisana czytelnie"
+  }
+}

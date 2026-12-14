@@ -1,0 +1,14 @@
+Sprawdź jak obecnie działa oznaczanie zadań jako zrobionych na stronie (w plikach źródłowych oraz po zbudowaniu) i doprowadź ten mechanizm do porządku bez tworzenia kont ani backendu:
+
+1. Trwały zapis w `localStorage`:
+   - Zapisuj listę zrobionych zadań w `localStorage` pod kluczem np. `cke_done_tasks_v1` jako tablicę unikalnych `id` zadań (nigdy po indeksie listy ani po numerze na przefiltrowanym widoku).
+   - Odczyt i zapis opakuj w bezpieczny `try / catch`, żeby awaria lub zablokowany storage nie wywalały reszty skryptu.
+   - Po przeładowaniu strony (`F5`) zaznaczenia, liczniki i filtry (jeśli są, np. ukrycie/filtrowanie zrobionych) muszą odtwarzać się na podstawie `localStorage`.
+
+2. Przycisk resetowania zrobionych zadań:
+   - Dodaj wyraźny przycisk resetu (np. „Resetuj zrobione”) w panelu filtrów/postępu.
+   - Kliknięcie powinno wyczyścić listę zrobionych zadań w `localStorage` (np. poprosić o krótkie potwierdzenie lub wyczyścić od razu i zaktualizować interfejs) oraz natychmiast odświeżyć wygląd kart/przycisków i liczników bez konieczności ręcznego odświeżania strony.
+
+3. Spójność architektury i budowanie:
+   - Wprowadź zmiany we właściwych plikach źródłowych / skryptach generatora (nie edytuj ręcznie generowanych plików, jeśli nadpisuje je `build_site.py`), a na końcu uruchom `clean_tasks.py` oraz `build_site.py`.
+   - Na koniec podaj krótki raport: co było zepsute/brakujące wcześniej, jakie pliki zmieniono oraz jak zweryfikować zapis i reset w przeglądarce.

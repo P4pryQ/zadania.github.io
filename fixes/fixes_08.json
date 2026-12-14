@@ -1,0 +1,194 @@
+{
+  "p-2025sierpienpoprawkowapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Sprowadzamy do podstawy 5 z $(a^{r})^{s}=a^{r\\cdot s}$: $25^{-2}=5^{-4}$, $125^{-4}=5^{-12}$.\nZ $\\frac{a^{r}}{a^{s}}=a^{r-s}$: $5^{-4-(-12)}=5^{8}$. (Pułapka: $5^{-16}$ – dodanie wykładników zamiast odjęcia.)\nOdpowiedź D."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy czynnik spod pierwiastka z $\\sqrt[n]{a\\cdot b}=\\sqrt[n]{a}\\cdot \\sqrt[n]{b}$: $\\sqrt[3]{24}=\\sqrt[3]{8}\\cdot \\sqrt[3]{3}=2\\sqrt[3]{3}$, $\\sqrt[3]{192}=\\sqrt[3]{64}\\cdot \\sqrt[3]{3}=4\\sqrt[3]{3}$.\nSuma: $6\\sqrt[3]{3}$.\nOdpowiedź C."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm ilorazu: $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$, więc $\\log _{3}\\frac{2}{18}=\\log _{3}\\frac{1}{9}=-2$, bo $3^{-2}=\\frac{1}{9}$.\nOdpowiedź A."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$[(3x+y)-(3x-y)]\\cdot [(3x+y)+(3x-y)]=2y\\cdot 6x=12xy$.\nOdpowiedź A.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Mnożymy przez 2: $6-2x\\ge 5x-1$, czyli $7\\ge 7x$, więc $x\\le 1$.\nZbiór: $(-\\infty ,1]$.\nOdpowiedź A.",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $3-x\\ge \\frac{5x-1}{2}$ jest przedział"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-10": {
+    "difficulty": "łatwe",
+    "solution": "Iloczyn jest równy 0, gdy któryś czynnik jest równy 0: $x=4$, $x=-2$, $x=3$.\nSuma: $4-2+3=5$.\nOdpowiedź C."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "$g(x)=ax+b$; wykres przecina oś $Oy$ w $(0,b)$, więc $b=g(0)=-\\frac{3}{2}$.\n$g(-3)=0$: $-3a-\\frac{3}{2}=0$, więc $a=-\\frac{1}{2}$.\nOdpowiedź A."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-14.1": {
+    "difficulty": "średnie",
+    "solution": "Oś symetrii to $x=p$, a $p=\\frac{x_{1}+x_{2}}{2}$ (wzory Viète’a i $p=-\\frac{b}{2a}$): $\\frac{6+x_{2}}{2}=1$, więc $x_{2}=-4$.\nPostać iloczynowa: $f(x)=a(x-x_{1})(x-x_{2})=\\frac{1}{2}(x+4)(x-6)$.\nOdpowiedź C."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-14.3": {
+    "difficulty": "średnie",
+    "solution": "Przesunięcie wykresu o wektor $\\vec{u}=[p,q]$: $y=f(x-p)+q$. $g(x)=f(x-3)$ to przesunięcie o 3 w prawo.\nOś symetrii $x=1$ przechodzi na $x=4$.\nOdpowiedź D."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-15": {
+    "difficulty": "łatwe",
+    "solution": "Podstawiamy $n=6$: $a_{6}=\\frac{32\\cdot (-1)^{6}}{2^{5}}=\\frac{32}{32}=1$.\nOdpowiedź C.",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=\\frac{32\\cdot (-1)^{n}}{2^{n-1}}$ dla każdej liczby naturalnej $n\\ge 1$.\nSzósty wyraz ciągu $(a_{n})$ jest równy"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "Z wzoru $a_{n}=a_{1}+(n-1)r$ wynika $a_{10}=a_{6}+4r$.\n$-24=a_{6}-16$, więc $a_{6}=-8$.\nOdpowiedź B."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-17": {
+    "difficulty": "trudne",
+    "solution": "Wzór na $n$-ty wyraz ciągu geometrycznego $a_{n}=a_{1}q^{n-1}$ daje $a_{6}=a_{3}\\cdot q^{3}$.\n$a_{3}=-8a_{3}q^{3}$; dzielimy przez $a_{3}\\ne 0$: $q^{3}=-\\frac{1}{8}$, $q=-\\frac{1}{2}$.\n(Pułapka: $q=-2$ – odwrócenie zależności.)\nOdpowiedź B."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-18": {
+    "difficulty": "trudne",
+    "solution": "Arytmetyczny: $a_{n}=\\frac{a_{n-1}+a_{n+1}}{2}$, więc $x=2-\\sqrt{5}<0$ (bo $\\sqrt{5}>2$).\nGeometryczny: $a_{n}^{2}=a_{n-1}a_{n+1}$, więc $1=\\sqrt{5}\\cdot y$, $y=\\frac{1}{\\sqrt{5}}>0$.\nOdpowiedź B.",
+    "topic": "Ciągi (ogólne, rekurencyjne)"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-19": {
+    "difficulty": "łatwe",
+    "solution": "Jedynka trygonometryczna: $\\sin ^{2}\\alpha =1-\\frac{25}{169}=\\frac{144}{169}$, $\\sin \\alpha =\\frac{12}{13}$ (kąt ostry).\n$\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }=\\frac{12}{5}$.\nOdpowiedź D.",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\cos \\alpha =\\frac{5}{13}$.\nTangens kąta $\\alpha$ jest równy",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-20": {
+    "difficulty": "łatwe",
+    "solution": "Z tabeli wartości: $\\sin 30^{\\circ}=\\cos 60^{\\circ}=\\frac{1}{2}$, $\\sin 60^{\\circ}=\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}$.\n$\\frac{1}{4}+\\frac{3}{4}=1$ (zgodnie ze wzorem $\\sin (\\alpha +\\beta )=\\sin \\alpha \\cos \\beta +\\cos \\alpha \\sin \\beta$: to $\\sin 90^{\\circ}$).\nOdpowiedź D."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-21.1": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku. Kąt wpisany $BDA$ i środkowy $BSA$ opierają się na łuku $AB$.\n$|\\measuredangle BSA|=2\\cdot 40^{\\circ}=80^{\\circ}$.\nOdpowiedź D."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-21.2": {
+    "difficulty": "trudne",
+    "solution": "$BD$ jest średnicą, a kąt wpisany oparty na półokręgu jest prosty: $|\\measuredangle BCD|=90^{\\circ}$, więc $|\\measuredangle CDB|=180^{\\circ}-90^{\\circ}-65^{\\circ}=25^{\\circ}$.\nKąt środkowy oparty na łuku $BC$: $50^{\\circ}$. Długość łuku: $l=\\frac{\\alpha }{360^{\\circ}}\\cdot 2\\pi r=\\frac{50}{360}\\cdot 72\\pi =10\\pi$.\nOdpowiedź B."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-22.1": {
+    "difficulty": "łatwe",
+    "solution": "Pole trójkąta: $P_{\\Delta ABC}=\\frac{1}{2}bc\\sin \\alpha =\\frac{1}{2}\\cdot 6\\cdot 4\\cdot \\frac{\\sqrt{3}}{2}=6\\sqrt{3}$.\nOdpowiedź B."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-22.2": {
+    "difficulty": "średnie",
+    "solution": "Twierdzenie cosinusów: $a^{2}=b^{2}+c^{2}-2bc\\cos \\alpha$.\n$|BC|^{2}=36+16-2\\cdot 6\\cdot 4\\cdot \\frac{1}{2}=28$, więc $|BC|=\\sqrt{28}$.\nOdpowiedź A."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-27": {
+    "difficulty": "łatwe",
+    "solution": "Objętość walca: $V=\\pi r^{2}h=4\\pi h$.\n$4\\pi h=16\\pi ^{2}$, więc $h=4\\pi$. (Pułapka: w danych jest $\\pi ^{2}$, nie $\\pi$.)\nOdpowiedź D."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: cyfry nieparzyste to 1, 3, 5, 7, 9. Setki: 5, 7 lub 9 (z setkami 5 najmniejsza liczba to $511>500$) – 3 możliwości; dziesiątki i jedności – po 5.\n$3\\cdot 5\\cdot 5=75$.\nOdpowiedź C.",
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Z $a^{-n}=\\frac{1}{a^{n}}$ i $a^{\\frac{1}{2}}=\\sqrt{a}$: licznik $\\frac{1}{3}\\cdot 2=\\frac{2}{3}$, mianownik $\\frac{1}{9}\\cdot \\frac{1}{2}=\\frac{1}{18}$.\n$\\frac{2}{3}\\cdot 18=12$.\nOdpowiedź B.",
+    "question": "Liczba $\\frac{3^{-1}\\cdot 4^{0{,}5}}{3^{-2}\\cdot 2^{-1}}$ jest równa",
+    "_note": "przecinek dziesiętny w LaTeX jako {,}"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-3": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm iloczynu i ilorazu: $\\log _{a}b+\\log _{a}c=\\log _{a}(bc)$, $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$.\n$\\log _{8}\\frac{4\\cdot 32}{2}=\\log _{8}64=2$.\nOdpowiedź B."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$: $[(\\pi +1)-(\\pi -1)]\\cdot [(\\pi +1)+(\\pi -1)]=2\\cdot 2\\pi =4\\pi$.\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Z różnicy kwadratów: $(x-2)(x+2)(x-3)(x+3)=0$, rozwiązania: $\\pm 2$, $\\pm 3$.\nSuma: 0.\nOdpowiedź B."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Dzielenie to mnożenie przez odwrotność. Rozkład: $x^{2}+2x=x(x+2)$, $4-x^{2}=(2-x)(2+x)$ (różnica kwadratów).\n$\\frac{4}{x(x+2)}\\cdot \\frac{(2-x)(2+x)}{5x}=\\frac{4(2-x)}{5x^{2}}=\\frac{8-4x}{5x^{2}}$.\n(Pułapka: B ma przeciwny znak – $4-x^{2}$ to $(2-x)(2+x)$, nie $(x-2)(x+2)$.)\nOdpowiedź A.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "question": "Dla każdej liczby rzeczywistej $x$ różnej od $(-2)$, 0 oraz 2 wartość wyrażenia $\\frac{4}{x^{2}+2x}:\\frac{5x}{4-x^{2}}$ jest równa wartości wyrażenia"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-13.2": {
+    "difficulty": "łatwe",
+    "solution": "Z postaci kanonicznej do ogólnej – wzór $(a-b)^{2}=a^{2}-2ab+b^{2}$: $2(x^{2}-4x+4)+4=2x^{2}-8x+12$.\nOdpowiedź D."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-14.1": {
+    "difficulty": "średnie",
+    "solution": "$a_{3}=32\\cdot \\left(\\frac{1}{2}\\right)^{-2}$, a z $a^{-n}=\\frac{1}{a^{n}}$: $\\left(\\frac{1}{2}\\right)^{-2}=4$.\n$a_{3}=128$. (Pułapka: 8 wychodzi przy $\\left(\\frac{1}{2}\\right)^{2}$.)\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-14.2": {
+    "difficulty": "średnie",
+    "solution": "$\\frac{a_{n+1}}{a_{n}}=\\frac{1}{2}$ dla każdego $n$ – stały iloraz, więc ciąg jest geometryczny ($a_{n}=a_{1}q^{n-1}$ z $q=\\frac{1}{2}$).\nWyrazy dodatnie i $0<q<1$, więc ciąg jest malejący.\nOdpowiedź D.",
+    "topic": "Ciąg geometryczny"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-16": {
+    "difficulty": "średnie",
+    "solution": "Własność ciągu geometrycznego: $a_{n}^{2}=a_{n-1}a_{n+1}$: $(x+4)^{2}=x(2x+8)$.\n$x^{2}+8x+16=2x^{2}+8x$, więc $x^{2}=16$ i $x=4$ (wyrazy dodatnie). Ciąg $4,8,16$, $q=2$.\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-17": {
+    "difficulty": "trudne",
+    "solution": "Przenosimy wyrazy: $\\sin \\alpha -\\cos \\alpha +(\\sin ^{2}\\alpha +\\cos ^{2}\\alpha )=1$.\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$: $\\sin \\alpha =\\cos \\alpha$, więc $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }=1$.\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-18": {
+    "difficulty": "trudne",
+    "solution": "Kąt wpisany oparty na półokręgu jest prosty: $|\\measuredangle ADC|=90^{\\circ}$.\nKąty wpisane oparte na tym samym łuku $DC$ są równe: $|\\measuredangle DAC|=|\\measuredangle DBC|=\\beta$.\nSuma kątów ostrych w trójkącie prostokątnym $ADC$: $\\beta +\\gamma =90^{\\circ}$.\nOdpowiedź B."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "W trójkącie prostokątnym równoramiennym przeciwprostokątna to $a\\sqrt{2}$ (jak przekątna kwadratu): $a=\\frac{8}{\\sqrt{2}}=4\\sqrt{2}$.\nObwód: $8\\sqrt{2}+8=8(\\sqrt{2}+1)$.\nOdpowiedź C.",
+    "topic": "Trójkąty"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Stosunek obwodów figur podobnych jest równy skali podobieństwa: $k=\\frac{36}{6+9+12}=\\frac{4}{3}$.\nNajkrótszy bok: $6\\cdot \\frac{4}{3}=8$.\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-22.1": {
+    "difficulty": "łatwe",
+    "solution": "Współczynnik kierunkowy prostej przez dwa punkty: $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}=\\frac{8}{4}=2$; prosta przecina oś $Oy$ w $A=(0,-6)$, więc $b=-6$.\n$y=2x-6$.\nOdpowiedź D."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-22.2": {
+    "difficulty": "trudne",
+    "solution": "$a_{AB}=2$, $a_{BC}=\\frac{4-2}{0-4}=-\\frac{1}{2}$; $a_{AB}\\cdot a_{BC}=-1$, więc proste są prostopadłe – kąt prosty przy $B$.\nDługość odcinka: $|AB|=\\sqrt{4^{2}+8^{2}}=4\\sqrt{5}$, $|BC|=\\sqrt{4^{2}+2^{2}}=2\\sqrt{5}$.\nDefinicja tangensa: $\\operatorname{tg}\\measuredangle CAB=\\frac{|BC|}{|AB|}=\\frac{1}{2}$.\nOdpowiedź A.",
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-23.1": {
+    "difficulty": "średnie",
+    "solution": "Środek średnicy to środek okręgu: $S=\\left(\\frac{x_{A}+x_{B}}{2},\\frac{y_{A}+y_{B}}{2}\\right)$.\n$\\frac{-15+y_{B}}{2}=-6$, więc $y_{B}=3$.\nOdpowiedź A."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-23.2": {
+    "difficulty": "średnie",
+    "solution": "$r=|SA|=\\sqrt{12^{2}+9^{2}}=15$; równanie okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$: $(x+8)^{2}+(y+6)^{2}=225$.\nOdpowiedź A."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-24": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe: $a_{1}=a_{2}$, więc $m-3=-5$, $m=-2$ (wtedy $b=2\\ne 1$ – proste różne).\nOdpowiedź C."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Sześciokąt foremny = 6 trójkątów równobocznych: $P_{p}=6\\cdot \\frac{a^{2}\\sqrt{3}}{4}=\\frac{27\\sqrt{3}}{2}$.\nObjętość graniastosłupa: $V=P_{p}\\cdot h=\\frac{27\\sqrt{3}}{2}\\cdot 3=\\frac{81\\sqrt{3}}{2}$.\nOdpowiedź D."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-26": {
+    "difficulty": "średnie",
+    "solution": "Kąt nachylenia krawędzi do podstawy to kąt między krawędzią a jej rzutem; wysokość leży naprzeciw tego kąta.\nDefinicja sinusa: $H=12\\sin 60^{\\circ}=6\\sqrt{3}$. (Pułapka: 6 to $12\\cos 60^{\\circ}$ – rzut krawędzi.)\nOdpowiedź D."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-27": {
+    "difficulty": "średnie",
+    "solution": "Ostrosłup o podstawie $n$-kąta: $2n$ krawędzi, $n+1$ wierzchołków.\n$2n=n+1+9$, więc $n=10$.\nOdpowiedź D."
+  },
+  "p-2026sierpienpoprawkowapodstawowa-28": {
+    "difficulty": "łatwe",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}$, $|\\Omega |=36$.\nSuma $>10$: $(5,6)$, $(6,5)$, $(6,6)$, więc $P(A)=\\frac{3}{36}$.\nOdpowiedź C.",
+    "question": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek.\nZdarzenie $A$ polega na tym, że suma liczb wyrzuconych oczek będzie większa od 10.\nPrawdopodobieństwo zdarzenia $A$ jest równe",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  }
+}

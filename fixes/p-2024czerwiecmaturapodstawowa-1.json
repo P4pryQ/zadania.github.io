@@ -1,0 +1,7 @@
+{
+    "type": "abcd",
+    "question": "Liczba $2^{-1}\\cdot 32^{\\frac{3}{5}}$ jest równa",
+    "options": {"A": "$-16$", "B": "$-4$", "C": "2", "D": "4"},
+    "answer": "D",
+    "_note": "zamknięte rozponane jako otwarte"
+}

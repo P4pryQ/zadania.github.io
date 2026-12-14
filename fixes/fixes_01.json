@@ -1,0 +1,465 @@
+{
+  "p-2023czerwiecmaturapodstawowa-1": {
+    "question": "Wszystkich liczb całkowitych dodatnich spełniających nierówność $|x+5|<15$ jest",
+    "difficulty": "łatwe",
+    "solution": "Z własności wartości bezwzględnej: $|x-a|<b \\iff a-b<x<a+b$ (dla $b>0$). Tu $|x-(-5)|<15$, więc $-5-15<x<-5+15$, czyli $-20<x<10$.\nLiczby całkowite dodatnie z tego przedziału: $1,2,\\ldots ,9$ – jest ich 9.\nOdpowiedź A.",
+    "_note": "usunięte warianty A–D z treści (były wyświetlane podwójnie)"
+  },
+  "p-2023czerwiecmaturapodstawowa-13.1": {
+    "answer": "F, A",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk"
+  },
+  "p-2023czerwiecmaturapodstawowa-14": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "średnie",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=ax^{2}+bx+1$, gdzie $a$ oraz $b$ są pewnymi liczbami rzeczywistymi, takimi, że $a<0$ i $b>0$. Na jednym z rysunków A–D przedstawiono fragment wykresu tej funkcji w kartezjańskim układzie współrzędnych $(x,y)$.\nFragment wykresu funkcji $f$ przedstawiono na rysunku\nA. B.\n[[FIG:turapodstawowaa-p15-0]]\nC. D.\n[[FIG:turapodstawowaa-p15-1]]",
+    "solution": "$f(0)=1$, więc wykres przechodzi przez punkt $(0,1)$.\nSkoro $a<0$, ramiona paraboli są skierowane ku dołowi.\nZe wzoru na współrzędne wierzchołka paraboli $W=(p,q)$, gdzie $p=-\\frac{b}{2a}$: przy $b>0$ i $a<0$ mamy $p>0$ – wierzchołek leży na prawo od osi $Oy$.\nWszystkie trzy warunki spełnia wykres D.\nOdpowiedź D.",
+    "_note": "warianty A–D są rysunkami; usunięty śmieciowy wiersz $x$"
+  },
+  "p-2023czerwiecmaturapodstawowa-20": {
+    "answer": "C, F",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Korzystamy ze wzoru na pole trójkąta (dwa boki i sinus kąta między nimi): $P_{\\Delta ABC}=\\frac{1}{2}ab\\cdot \\sin \\gamma$.\nKąt $45^{\\circ}$ leży naprzeciw boku $b$, więc jest zawarty między bokami $a$ i $c$: $P=\\frac{1}{2}ac\\cdot \\sin 45^{\\circ}=\\frac{1}{2}ac\\cdot \\frac{\\sqrt{2}}{2}=\\frac{\\sqrt{2}}{4}ac$ – C.\nKąt $30^{\\circ}$ leży naprzeciw boku $a$, więc jest zawarty między bokami $b$ i $c$: $P=\\frac{1}{2}bc\\cdot \\sin 30^{\\circ}=\\frac{1}{2}bc\\cdot \\frac{1}{2}=\\frac{1}{4}bc$ – F.\nOdpowiedź: C, F."
+  },
+  "p-2023grudzienprobnapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczba $\\left(3^{-2{,}4}\\cdot 3^{\\frac{2}{5}}\\right)^{\\frac{1}{2}}$ jest równa",
+    "options": {
+      "A": "$\\sqrt{3}$",
+      "B": "$\\frac{\\sqrt{3}}{3}$",
+      "C": "$\\frac{1}{3}$",
+      "D": "$0{,}3$"
+    },
+    "answer": "C",
+    "difficulty": "łatwe",
+    "solution": "Z działań na potęgach: $a^{r}\\cdot a^{s}=a^{r+s}$ oraz $(a^{r})^{s}=a^{r\\cdot s}$.\n$3^{-2{,}4}\\cdot 3^{\\frac{2}{5}}=3^{-2{,}4+0{,}4}=3^{-2}$, więc $\\left(3^{-2}\\right)^{\\frac{1}{2}}=3^{-1}=\\frac{1}{3}$.\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2023grudzienprobnapodstawowa-11.3": {
+    "answer": "A, B",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Z wykresu: miejsca zerowe $x_{1}=2$, $x_{2}=6$, wierzchołek $W=(4,-2)$, $f(0)=6$.\nPostać iloczynowa funkcji kwadratowej: $f(x)=a(x-x_{1})(x-x_{2})=a(x-2)(x-6)$. Z $f(0)=6$: $12a=6$, więc $a=\\frac{1}{2}$ – wzór A.\nPostać kanoniczna: $f(x)=a(x-p)^{2}+q=a(x-4)^{2}-2$. Z $f(0)=6$: $16a-2=6$, więc $a=\\frac{1}{2}$ – wzór B.\nPozostałe wzory mają współczynnik $a=2$ lub wierzchołek/miejsca zerowe w innych punktach.\nOdpowiedź: A, B."
+  },
+  "p-2023grudzienprobnapodstawowa-11.4": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "średnie",
+    "solution": "Wykres $y=f(x+1)$ powstaje z wykresu $y=f(x)$ przez przesunięcie o wektor $\\vec{u}=[-1,0]$, które przekształca punkt $(x,y)$ na punkt $(x-1,y)$ – czyli o 1 jednostkę w lewo.\nWierzchołek $(4,-2)$ przechodzi na $(3,-2)$, miejsca zerowe $2$ i $6$ – na $1$ i $5$, a $g(0)=f(1)=\\frac{1}{2}(1-2)(1-6)=\\frac{5}{2}$.\nTaki wykres jest na rysunku B.\nOdpowiedź B.",
+    "_note": "warianty A–D są rysunkami (litery A, B / C, D na obrazkach)"
+  },
+  "p-2023majmaturapodstawowa-11": {
+    "answer": "C, E",
+    "difficulty": "łatwe",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk"
+  },
+  "p-2023majmaturapodstawowa-29": {
+    "answer": "C, A",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Z diagramu: 5,05 zł – 2 sklepy, 5,60 zł – 4 sklepy, 5,70 zł – 2 sklepy, 6,00 zł – 5 sklepów, 6,30 zł – 3 sklepy (razem 16).\nMediana dla parzystej liczby danych $n$ to średnia arytmetyczna dwóch środkowych wyrazów uporządkowanego ciągu: $\\frac{1}{2}\\left(a_{\\frac{n}{2}}+a_{\\frac{n}{2}+1}\\right)$. Dla $n=16$: $a_{8}=5{,}70$ (pozycje 7–8), $a_{9}=6{,}00$, więc mediana $=\\frac{5{,}70+6{,}00}{2}=5{,}85$ zł – C.\nŚrednia (średnia ważona cen z wagami równymi liczbie sklepów): $\\bar{x}=\\frac{2\\cdot 5{,}05+4\\cdot 5{,}60+2\\cdot 5{,}70+5\\cdot 6{,}00+3\\cdot 6{,}30}{16}=\\frac{92{,}8}{16}=5{,}80$ zł – A.\nOdpowiedź: 29.1 – C, 29.2 – A.",
+    "question": "Na diagramie poniżej przedstawiono ceny pomidorów w szesnastu wybranych sklepach.\n[[FIG:turapodstawowaa-p133-0]]\nOś pozioma – cena za 1 kg pomidorów (w zł), kolejne słupki: 5,05; 5,60; 5,70; 6,00; 6,30. Oś pionowa – liczba sklepów (od 0 do 6).\nUzupełnij tabelę. Wpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–E.\n29.1. Mediana ceny kilograma pomidorów w tych wybranych sklepach jest równa ……\n29.2. Średnia cena kilograma pomidorów w tych wybranych sklepach jest równa ……\nA. 5,80 zł B. 5,73 zł C. 5,85 zł D. 6,00 zł E. 5,70 zł"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-4": {
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $a$ wartość wyrażenia $(3+4a)^{2}-(3-4a)^{2}$ jest równa",
+    "options": {
+      "A": "$32a^{2}$",
+      "B": "$0$",
+      "C": "$48a$",
+      "D": "$8a^{2}$"
+    },
+    "answer": "C",
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru skróconego mnożenia na różnicę kwadratów: $a^{2}-b^{2}=(a-b)(a+b)$.\n$(3+4a)^{2}-(3-4a)^{2}=\\left[(3+4a)-(3-4a)\\right]\\cdot \\left[(3+4a)+(3-4a)\\right]=8a\\cdot 6=48a$.\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-5": {
+    "answer": "B, E",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Kąty wierzchołkowe mają równe miary: kąty $\\alpha +\\beta$ i $2\\alpha -\\beta$ są wierzchołkowe, więc $\\alpha +\\beta =2\\alpha -\\beta$.\nKąty przyległe sumują się do $180^{\\circ}$: kąty $\\alpha +\\beta$ i $\\beta$ są przyległe, więc $(\\alpha +\\beta )+\\beta =180^{\\circ}$ – z poprzednią równością daje to układ B.\nKąty $2\\alpha -\\beta$ i $\\beta$ też są przyległe: $180^{\\circ}-(2\\alpha -\\beta )=\\beta$; razem z $\\alpha +\\beta =2\\alpha -\\beta$ daje to układ E.\nPozostałe układy zawierają fałszywą zależność: $(\\alpha +\\beta )+\\beta =90^{\\circ}$ (A), $\\beta =2\\alpha -\\beta$ (C, D), $2\\alpha -\\beta =2\\beta$ (F).\nOdpowiedź: B, E."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-10.1": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "średnie",
+    "question": "Dana jest funkcja kwadratowa $f$, której fragment wykresu przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku obok. Wierzchołek paraboli, która jest wykresem funkcji $f$, oraz punkty przecięcia paraboli z osiami układu współrzędnych mają współrzędne całkowite.\n[[FIG:zckepodstawowaa-p182-0]]\nFunkcja $g$ jest określona za pomocą funkcji $f$ następująco: $g(x)=f(x-2)$.\nWykres funkcji $g$ przedstawiono na rysunku\nA. B.\n[[FIG:zckepodstawowaa-p182-1]]\nC. D.\n[[FIG:zckepodstawowaa-p182-2]]\n[[FIG:zckepodstawowaa-p182-3]]",
+    "solution": "Z wykresu $f$: miejsca zerowe $-1$ i $3$, wierzchołek $(1,4)$, $f(0)=3$.\nWykres $y=f(x-2)$ powstaje przez przesunięcie wykresu $f$ o wektor $\\vec{u}=[2,0]$, które przekształca punkt $(x,y)$ na punkt $(x+2,y)$ – czyli o 2 jednostki w prawo.\nWierzchołek $g$ to $(3,4)$, miejsca zerowe: $1$ i $5$, a $g(0)=f(-2)=-5$.\nTaki wykres (ramiona ku dołowi, wierzchołek $(3,4)$, miejsca zerowe 1 i 5) jest na rysunku D.\nOdpowiedź D.",
+    "_note": "warianty A–D są rysunkami; usunięte śmieciowe wiersze $yy$; 'mają współrzędne całkowite' przeniesione do zdania"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-12": {
+    "type": "abcd",
+    "question": "Firma przeprowadziła badania rynkowe dotyczące wpływu zmiany ceny $P$ swojego produktu na liczbę $Q$ kupujących ten produkt. Z badań wynika, że każdorazowe zwiększenie ceny o 1 jednostkę powoduje spadek liczby kupujących o 3 jednostki. Ponadto przy cenie równej 5 jednostek liczba kupujących jest równa 12 jednostek.\nFunkcja, która opisuje zależność liczby kupujących ten produkt od jego ceny, ma wzór",
+    "options": {
+      "A": "$Q=-0{,}9P^{2}+6{,}9$",
+      "B": "$Q=-3P+27$",
+      "C": "$P=-0{,}9Q^{2}+6{,}9$",
+      "D": "$P=-3Q+27$"
+    },
+    "answer": "B",
+    "difficulty": "średnie",
+    "solution": "Stały spadek $Q$ o 3 przy każdym wzroście $P$ o 1 oznacza zależność liniową $Q=aP+b$ ze współczynnikiem kierunkowym $a=-3$ (odpada A i C – funkcje kwadratowe).\nSzukamy $Q$ jako funkcji $P$ (nie odwrotnie – odpada D): $Q=-3P+b$.\nZ warunku $Q(5)=12$: $12=-15+b$, więc $b=27$ i $Q=-3P+27$.\nOdpowiedź B.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-17": {
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dany jest okrąg o środku $S=(2,-5)$ i promieniu $r=3$.\nRównanie tego okręgu ma postać",
+    "options": {
+      "A": "$(x-2)^{2}+(y+5)^{2}=9$",
+      "B": "$(x+2)^{2}+(y-5)^{2}=3$",
+      "C": "$(x-2)^{2}+(y+5)^{2}=3$",
+      "D": "$(x+2)^{2}+(y-3)^{2}=9$"
+    },
+    "answer": "A",
+    "difficulty": "łatwe",
+    "solution": "Równanie okręgu o środku $S=(a,b)$ i promieniu $r$ w postaci kanonicznej: $(x-a)^{2}+(y-b)^{2}=r^{2}$.\nDla $S=(2,-5)$ i $r=3$: $(x-2)^{2}+(y+5)^{2}=9$ (po prawej stronie $r^{2}=9$, a nie $r=3$).\nOdpowiedź A.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-19": {
+    "answer": "B, E",
+    "difficulty": "łatwe",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "dwa zdania do dokończenia (A–D oraz E–H) – zostaje jako 'open', odpowiedź = litery w kolejności",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są równoległe wtedy i tylko wtedy, gdy $a_{1}=a_{2}$. Prosta $k$ ma $a=-3$, więc równoległa jest prosta $y=-3x+2$ – B.\nProste są prostopadłe wtedy i tylko wtedy, gdy $a_{1}\\cdot a_{2}=-1$. Stąd $a_{2}=\\frac{-1}{-3}=\\frac{1}{3}$ – prosta $y=\\frac{1}{3}x+2$ – E.\nOdpowiedź: 19.1 – B, 19.2 – E."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-25": {
+    "type": "abcd",
+    "question": "Powierzchnię boczną graniastosłupa prawidłowego czworokątnego rozcięto wzdłuż krawędzi bocznej graniastosłupa i rozłożono na płaszczyźnie. Otrzymano w ten sposób prostokąt $ABCD$, w którym bok $BC$ odpowiada krawędzi rozcięcia (wysokości graniastosłupa).\nPrzekątna $AC$ tego prostokąta ma długość 16 i tworzy z bokiem $BC$ kąt o mierze $30^{\\circ}$ (zobacz rysunek).\n[[FIG:zckepodstawowaa-p196-0]]\nDługość krawędzi podstawy tego graniastosłupa jest równa",
+    "options": {
+      "A": "$8$",
+      "B": "$8\\sqrt{3}$",
+      "C": "$2\\sqrt{3}$",
+      "D": "$2$"
+    },
+    "answer": "D",
+    "difficulty": "średnie",
+    "solution": "Bok $AB$ rozłożonej powierzchni bocznej to obwód podstawy, czyli $4a$ ($a$ – krawędź podstawy).\nW trójkącie prostokątnym $ABC$ (kąt prosty przy $B$) bok $AB$ leży naprzeciw kąta $30^{\\circ}$. Ze związków miarowych w trójkącie prostokątnym (przyprostokątna = przeciwprostokątna $\\cdot$ sinus kąta naprzeciw niej): $|AB|=|AC|\\cdot \\sin 30^{\\circ}=16\\cdot \\frac{1}{2}=8$.\nZatem $4a=8$, czyli $a=2$. (Pułapka: 8 to obwód podstawy, a nie krawędź.)\nOdpowiedź D.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-27": {
+    "difficulty": "trudne",
+    "options": {
+      "A": "$\\alpha =\\measuredangle EAG$",
+      "B": "$\\alpha =\\measuredangle EAD$",
+      "C": "$\\alpha =\\measuredangle EAF$",
+      "D": "$\\alpha =\\measuredangle EAC$"
+    },
+    "_note": "w opcjach B i D były odwołania do rysunków, których nie ma w images.json – usunięte"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-1": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "łatwe",
+    "question": "Dana jest nierówność\n$|x-5|<2$\nNa którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych.\nA.\n[[FIG:kowapodstawowaa-p211-0]]\nB.\n[[FIG:kowapodstawowaa-p211-1]]\nC.\n[[FIG:kowapodstawowaa-p211-2]]\nD.\n[[FIG:kowapodstawowaa-p211-3]]",
+    "solution": "Z własności wartości bezwzględnej: $|x-a|<b \\iff a-b<x<a+b$ (dla $b>0$).\n$|x-5|<2\\iff 3<x<7$, czyli zbiorem rozwiązań jest przedział otwarty $(3,7)$ – na osi odcinek między 3 i 7 z niezamalowanymi końcami.\nOdpowiedź D.",
+    "_note": "warianty A–D są rysunkami; usunięty śmieciowy wiersz $x$"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-14.3": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "średnie",
+    "solution": "Wykres $y=f(-x)$ jest obrazem wykresu $y=f(x)$ w symetrii osiowej względem osi $Oy$, która przekształca punkt $(x,y)$ na punkt $(-x,y)$.\nCzęść wykresu $f$ na $[5,7]$ (rosnąca od 1 do 6) przechodzi na $[-7,-5]$, część malejąca na $[-1,4]$ – na $[-4,1]$, a część stała na $[-7,-1]$ – na $[1,7]$.\nTak wygląda wykres B.\nOdpowiedź B."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-15": {
+    "answer": "A, F",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Zbiór wartości $(-\\infty ,2]$ ma funkcja kwadratowa, której ramiona są skierowane ku dołowi ($a<0$) i której wierzchołek $W=(p,q)$ ma $q=2$.\nA: postać kanoniczna $f(x)=a(x-p)^{2}+q$ z $a=-1$, $p=3$, $q=2$ – ramiona ku dołowi, $q=2$ ✓.\nF: $a=-2$, $b=4$; ze wzoru $p=-\\frac{b}{2a}=1$, a $q=F(1)=-2+4=2$ – ramiona ku dołowi, $q=2$ ✓.\nB, D, E mają $a>0$ (zbiór wartości postaci $[q,+\\infty )$), a C ma $q=0$, czyli zbiór wartości $(-\\infty ,0]$.\nOdpowiedź: A, F."
+  },
+  "p-2024czerwiecmaturapodstawowa-1": {
+    "difficulty": "łatwe",
+    "solution": "Z działań na potęgach: $(a^{r})^{s}=a^{r\\cdot s}$ oraz $a^{-n}=\\frac{1}{a^{n}}$.\n$32^{\\frac{3}{5}}=\\left(2^{5}\\right)^{\\frac{3}{5}}=2^{3}=8$ oraz $2^{-1}=\\frac{1}{2}$, więc $2^{-1}\\cdot 32^{\\frac{3}{5}}=\\frac{1}{2}\\cdot 8=4$.\nOdpowiedź D."
+  },
+  "p-2024czerwiecmaturapodstawowa-32": {
+    "answer": "A, E",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "tabela z odpowiedziami A–E – zostaje jako 'open'; usunięte zasady oceniania (dyskalkulia) z answer i solution",
+    "solution": "$P(x)=(70-x)(20+x)$ to funkcja kwadratowa w postaci iloczynowej $P(x)=a(x-x_{1})(x-x_{2})$ z miejscami zerowymi $x_{1}=70$, $x_{2}=-20$ i $a=-1<0$ (ramiona ku dołowi).\n32.1. Największą wartość funkcja przyjmuje w wierzchołku; pierwsza współrzędna wierzchołka leży w połowie między miejscami zerowymi: $p=\\frac{x_{1}+x_{2}}{2}=\\frac{70+(-20)}{2}=25$, a $25\\in [0,60]$ – odpowiedź A.\n32.2. $(70-x)(20+x)=800 \\iff -x^{2}+50x+1400=800 \\iff x^{2}-50x-600=0$.\nWyróżnik: $\\Delta =b^{2}-4ac=2500+2400=4900$, $\\sqrt{\\Delta }=70$, więc $x=\\frac{-b-\\sqrt{\\Delta }}{2a}=\\frac{50-70}{2}=-10$ lub $x=\\frac{-b+\\sqrt{\\Delta }}{2a}=\\frac{50+70}{2}=60$.\nWarunki zadania spełnia tylko $x=60$ (sprawdzenie: $10\\cdot 80=800$) – odpowiedź E.\nOdpowiedź: 32.1 – A, 32.2 – E."
+  },
+  "p-2024grudzienprobnapodstawowa-2": {
+    "type": "abcd",
+    "question": "Liczba $\\left(\\sqrt[5]{5}\\cdot \\frac{1}{5}\\right)^{-5}$ jest równa",
+    "options": {
+      "A": "$5^{4}$",
+      "B": "$5^{-4}$",
+      "C": "$5^{0{,}25}$",
+      "D": "$5^{-0{,}25}$"
+    },
+    "answer": "A",
+    "difficulty": "łatwe",
+    "solution": "Z definicji potęgi o wykładniku wymiernym $a^{\\frac{m}{n}}=\\sqrt[n]{a^{m}}$ oraz $a^{-n}=\\frac{1}{a^{n}}$: $\\sqrt[5]{5}=5^{\\frac{1}{5}}$ i $\\frac{1}{5}=5^{-1}$.\nZ działań na potęgach $a^{r}\\cdot a^{s}=a^{r+s}$: $5^{\\frac{1}{5}}\\cdot 5^{-1}=5^{-\\frac{4}{5}}$.\nZ $(a^{r})^{s}=a^{r\\cdot s}$: $\\left(5^{-\\frac{4}{5}}\\right)^{-5}=5^{4}$.\nOdpowiedź A.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2024grudzienprobnapodstawowa-12.2": {
+    "answer": "B, D",
+    "difficulty": "łatwe",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Postać kanoniczna funkcji kwadratowej: $f(x)=a(x-p)^{2}+q$, gdzie $W=(p,q)=(3,0)$ – wierzchołek paraboli. Zatem $f(x)=a(x-3)^{2}$.\nParabola przechodzi przez $(0,-9)$: $-9=a\\cdot 9$, więc $a=-1$ i $f(x)=-(x-3)^{2}$ – B.\nZe wzoru skróconego mnożenia $(a-b)^{2}=a^{2}-2ab+b^{2}$: $-(x^{2}-6x+9)=-x^{2}+6x-9$ – D.\nPozostałe: A: $f(3)=-18\\ne 0$; C i F: wierzchołek w $x=-3$; E: $f(0)=9\\ne -9$.\nOdpowiedź: B, D."
+  },
+  "p-2024majmaturapodstawowa-1": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "łatwe",
+    "solution": "Z własności wartości bezwzględnej: $|x-a|\\ge b \\iff x\\le a-b$ lub $x\\ge a+b$ (dla $b\\ge 0$).\n$|x-1|\\ge 3\\iff x\\le -2$ lub $x\\ge 4$, czyli $x\\in (-\\infty ,-2]\\cup [4,+\\infty )$ – dwie półproste z zamalowanymi końcami $-2$ i $4$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-18": {
+    "answer": "B, F",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Kąt $\\alpha$ jest rozwarty ($90^{\\circ}<\\alpha <180^{\\circ}$), więc $\\sin \\alpha >0$ i $\\cos \\alpha <0$; zatem $\\sin \\alpha \\cdot \\cos \\alpha <0$ – prawdziwe B (fałszywe A, C, D).\nZe związku między funkcjami trygonometrycznymi tego samego kąta: $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$. Skoro $\\operatorname{tg}\\alpha =-3$, to $\\sin \\alpha =-3\\cos \\alpha$ – prawdziwe F (fałszywe E).\nOdpowiedź: B, F."
+  },
+  "p-2024majmaturapodstawowa-25.2": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "średnie",
+    "solution": "Kąt nachylenia prostej do płaszczyzny to kąt między tą prostą a jej rzutem prostokątnym na tę płaszczyznę.\nNajdłuższa przekątna graniastosłupa prawidłowego sześciokątnego łączy wierzchołek dolnej podstawy z przeciwległym wierzchołkiem górnej podstawy; jej rzutem na płaszczyznę podstawy jest najdłuższa przekątna podstawy (przechodząca przez środek sześciokąta).\nKąt między tymi dwiema przekątnymi zaznaczono na rysunku D.\nOdpowiedź D."
+  },
+  "r-2024majmaturarozszerzona-8": {
+    "difficulty": "trudne",
+    "solution": "Oznaczenia: $a=|BC|$, $b=|AC|$, $c=|AB|$, $\\alpha =|\\measuredangle BAC|$; wtedy $|\\measuredangle ABC|=2\\alpha$. Trzeba wykazać, że $b^{2}=a^{2}+ac$.\nSposób I (twierdzenie sinusów i twierdzenie cosinusów)\nZ twierdzenia sinusów $\\frac{a}{\\sin \\alpha }=\\frac{b}{\\sin \\beta }=2R$ w trójkącie $ABC$: $\\frac{b}{\\sin 2\\alpha }=\\frac{a}{\\sin \\alpha }$.\nZe wzoru na sinus podwojonego kąta $\\sin 2\\alpha =2\\sin \\alpha \\cos \\alpha$: $\\frac{b}{2\\sin \\alpha \\cos \\alpha }=\\frac{a}{\\sin \\alpha }$, czyli $\\cos \\alpha =\\frac{b}{2a}$.\nZ twierdzenia cosinusów $a^{2}=b^{2}+c^{2}-2bc\\cdot \\cos \\alpha$ otrzymujemy $a^{2}=b^{2}+c^{2}-2bc\\cdot \\frac{b}{2a}=b^{2}+c^{2}-\\frac{b^{2}c}{a}$.\nMnożymy przez $a$: $a^{3}-ac^{2}=ab^{2}-b^{2}c$, czyli $a(a-c)(a+c)=b^{2}(a-c)$.\nTrójkąt nie jest równoramienny, więc $a\\ne c$ i możemy podzielić przez $a-c$: $b^{2}=a(a+c)=a^{2}+ac$, czyli $|AC|^{2}=|BC|^{2}+|AB|\\cdot |BC|$. To należało wykazać.\nSposób II (trójkąty podobne)\nNa przedłużeniu boku $CB$ za punkt $B$ wybieramy punkt $E$ taki, że $|BE|=|AB|=c$.\nTrójkąt $ABE$ jest równoramienny, $|\\measuredangle ABE|=180^{\\circ}-2\\alpha$, więc $|\\measuredangle BEA|=|\\measuredangle BAE|=\\alpha$.\n[[FIG:zonaodpowiedzik-p280-0]]\nW trójkącie $EAC$: $|\\measuredangle CEA|=\\alpha$, $|\\measuredangle EAC|=\\alpha +\\alpha =2\\alpha$, $|\\measuredangle ACE|=180^{\\circ}-3\\alpha$ – takie same kąty jak w trójkącie $ABC$.\nZ cechy podobieństwa „kąt–kąt–kąt” trójkąty $EAC$ i $ABC$ są podobne (wierzchołkom $E$, $A$, $C$ odpowiadają $A$, $B$, $C$), więc $\\frac{|EC|}{|AC|}=\\frac{|AC|}{|BC|}$, czyli $\\frac{a+c}{b}=\\frac{b}{a}$.\nStąd $b^{2}=a(a+c)=a^{2}+ac$, czyli $|AC|^{2}=|BC|^{2}+|AB|\\cdot |BC|$. To należało wykazać.",
+    "_note": "rozwiązanie z zasad oceniania było ucięte w połowie wzoru i miało zepsute potęgi – przepisane (2 sposoby)"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczba wszystkich całkowitych rozwiązań nierówności $|x+1|<3$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$3$",
+      "C": "$5$",
+      "D": "$7$"
+    },
+    "answer": "C",
+    "difficulty": "łatwe",
+    "solution": "Z własności wartości bezwzględnej: $|x-a|<b \\iff a-b<x<a+b$ (dla $b>0$). Tu $a=-1$, $b=3$: $-4<x<2$.\nLiczby całkowite z tego przedziału: $-3,-2,-1,0,1$ – jest ich 5.\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-4": {
+    "answer": "C, E",
+    "difficulty": "średnie",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "zadanie zamknięte wielokrotnego wyboru (A–F) – zostaje jako 'open', odpowiedź = litery w kolejności luk",
+    "solution": "Logarytm iloczynu: $\\log _{a}(b\\cdot c)=\\log _{a}b+\\log _{a}c$, więc $\\log _{2}16+\\log _{2}9=\\log _{2}144$ – C prawdziwe (A i B fałszywe: $\\log _{2}25=2\\log _{2}5\\ne \\log _{2}144$).\nLogarytm potęgi: $\\log _{a}b^{r}=r\\cdot \\log _{a}b$, więc $\\log _{2}9=\\log _{2}3^{2}=2\\log _{2}3$, a $\\log _{2}16=4$ – E prawdziwe.\nZe wzoru na zamianę podstawy logarytmu $\\log _{a}c=\\frac{\\log _{b}c}{\\log _{b}a}$: $\\log _{4}144=\\frac{\\log _{2}144}{\\log _{2}4}=\\frac{\\log _{2}144}{2}=\\log _{2}12$, a także $2\\log _{4}12=\\log _{2}12$ – D i F fałszywe.\nOdpowiedź: C, E."
+  },
+  "p-2024sierpienpoprawkowapodstawowa-9": {
+    "answer": "D, C",
+    "difficulty": "łatwe",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ],
+    "_note": "tabela z odpowiedziami A–E – zostaje jako 'open'; poprawiony zapis tabeli i dział",
+    "solution": "9.1. Największa wartość funkcji to największa liczba w wierszu $y$: $5$ (dla $x=2$) – D.\n9.2. Miejsce zerowe to argument, dla którego $f(x)=0$: $f(4)=0$, więc miejscem zerowym jest $4$ – C.\nOdpowiedź: 9.1 – D, 9.2 – C.",
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "question": "Funkcja $y=f(x)$ jest określona za pomocą tabeli\n$x$: $-6$, $-4$, $-2$, $0$, $2$, $4$, $6$\n$y$: $-3$, $-4$, $4$, $1$, $5$, $0$, $2$\nUzupełnij poniższą tabelę. Wpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–E.\n9.1. Największa wartość funkcji $f$ jest równa ……\n9.2. Miejsce zerowe funkcji $f$ jest równe ……\nA. 1 B. 2 C. 4 D. 5 E. 6"
+  },
+  "p-2025czerwiecmaturapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczby $x_{1}$ i $x_{2}$ są różnymi rozwiązaniami równania $|x-6|=4$.\nIloczyn $x_{1}\\cdot x_{2}$ jest równy",
+    "options": {
+      "A": "$4$",
+      "B": "$20$",
+      "C": "$24$",
+      "D": "$100$"
+    },
+    "answer": "B",
+    "difficulty": "łatwe",
+    "solution": "Liczba $|x-6|$ to odległość punktu $x$ od punktu 6 na osi liczbowej; jest równa 4 dla $x-6=4$ lub $x-6=-4$.\nStąd $x_{1}=10$, $x_{2}=2$ i $x_{1}\\cdot x_{2}=20$.\nOdpowiedź B.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2025czerwiecmaturapodstawowa-31": {
+    "type": "abcd",
+    "question": "Producent latarek przeanalizował wpływ zmiany ceny latarki L25 na liczbę kupujących ten produkt. Z analizy wynika, że roczny zysk $Z$ ze sprzedaży latarek L25 wyraża się wzorem\n$Z(x)=(500+50x)(16-x)$\ngdzie:\n$x$ – kwota obniżki ceny latarki L25 (wyrażona w pełnych złotych), spełniająca warunki $x\\ge 1$ i $x\\le 14$,\n$Z$ – roczny zysk ze sprzedaży latarek L25 (wyrażony w złotych), liczony od momentu obniżenia ceny.\nRoczny zysk $Z$ ze sprzedaży latarek L25 będzie największy dla $x$ równego",
+    "options": {
+      "A": "$3$",
+      "B": "$4$",
+      "C": "$7$",
+      "D": "$14$"
+    },
+    "answer": "A",
+    "difficulty": "średnie",
+    "solution": "$Z(x)=(500+50x)(16-x)=-50(x+10)(x-16)$ – funkcja kwadratowa w postaci iloczynowej $f(x)=a(x-x_{1})(x-x_{2})$ z $a=-50<0$ (ramiona ku dołowi) i miejscami zerowymi $x_{1}=-10$, $x_{2}=16$.\nNajwiększą wartość przyjmuje w wierzchołku; jego pierwsza współrzędna leży w połowie między miejscami zerowymi: $p=\\frac{-10+16}{2}=3$, a $3\\in [1,14]$.\nOdpowiedź A.",
+    "_note": "zamknięte rozpoznane jako otwarte; usunięte zasady oceniania (dyskalkulia) z answer i solution; poprawiony dział",
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa"
+  },
+  "p-2025majmaturapodstawowa-6": {
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "difficulty": "łatwe",
+    "question": "Dana jest nierówność\n$3-2(1-2x)\\ge 2x-17$\nNa którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność? Wybierz właściwą odpowiedź spośród podanych.\nA.\n[[FIG:turapodstawowaa-p463-0]]\nB.\n[[FIG:turapodstawowaa-p463-1]]\nC.\n[[FIG:turapodstawowaa-p463-2]]\nD.\n[[FIG:turapodstawowaa-p463-3]]",
+    "solution": "$3-2+4x\\ge 2x-17$, więc $2x\\ge -18$, czyli $x\\ge -9$.\nZbiorem rozwiązań jest przedział $[-9,+\\infty )$ – półprosta z zamalowanym końcem $-9$, skierowana w prawo.\nOdpowiedź D.",
+    "_note": "warianty A–D są rysunkami; usunięte śmieciowe wiersze $x$"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczba $|\\sqrt{5}-3|+|\\sqrt{5}-1|$ jest równa",
+    "options": {
+      "A": "$2\\sqrt{5}-4$",
+      "B": "$2\\sqrt{5}+4$",
+      "C": "$2$",
+      "D": "$4$"
+    },
+    "answer": "C",
+    "difficulty": "średnie",
+    "solution": "Z definicji wartości bezwzględnej: $|x|=x$ dla $x\\ge 0$ oraz $|x|=-x$ dla $x<0$.\n$\\sqrt{5}\\approx 2{,}24$, więc $\\sqrt{5}-3<0$ i $\\sqrt{5}-1>0$. Zatem $|\\sqrt{5}-3|=3-\\sqrt{5}$ oraz $|\\sqrt{5}-1|=\\sqrt{5}-1$.\nSuma: $3-\\sqrt{5}+\\sqrt{5}-1=2$. (Pułapka: opuszczenie modułu bez zmiany znaku daje $2\\sqrt{5}-4$.)\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026czerwiecmaturapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczba $\\frac{\\sqrt[3]{-64}+\\sqrt[3]{27}}{\\sqrt[5]{-32}}$ jest równa",
+    "options": {
+      "A": "$-2$",
+      "B": "$-\\frac{1}{2}$",
+      "C": "$\\frac{1}{2}$",
+      "D": "$2$"
+    },
+    "answer": "C",
+    "difficulty": "łatwe",
+    "solution": "Pierwiastek nieparzystego stopnia z liczby ujemnej: jeżeli $a<0$ i $n$ jest nieparzysta, to $\\sqrt[n]{a}$ oznacza liczbę $b<0$ taką, że $b^{n}=a$.\n$\\sqrt[3]{-64}=-4$, $\\sqrt[3]{27}=3$, $\\sqrt[5]{-32}=-2$, więc $\\frac{-4+3}{-2}=\\frac{-1}{-2}=\\frac{1}{2}$.\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026marzecprobnapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczby $x$ oraz $y$ są całkowite i dodatnie. W wyniku dzielenia liczby $x$ przez liczbę $y$ otrzymano iloraz 20 i resztę 26.\nLiczba $\\frac{x}{y}$ jest równa",
+    "options": {
+      "A": "$26+\\frac{20}{x}$",
+      "B": "$26+\\frac{20}{y}$",
+      "C": "$20+\\frac{26}{x}$",
+      "D": "$20+\\frac{26}{y}$"
+    },
+    "answer": "D",
+    "difficulty": "średnie",
+    "solution": "Dzielenie z resztą: dzielna = iloraz $\\cdot$ dzielnik + reszta, czyli $x=20y+26$.\n$\\frac{x}{y}=\\frac{20y+26}{y}=20+\\frac{26}{y}$. (Pułapka: zamiana ilorazu z resztą – odpowiedź B.)\nOdpowiedź D.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026marzecprobnapodstawowa-3": {
+    "type": "abcd",
+    "question": "Liczba $\\frac{3^{10} \\cdot 9^{20}}{27^{15}}$ jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$3^{5}$",
+      "C": "$3^{15}$",
+      "D": "$3^{45}$"
+    },
+    "answer": "B",
+    "difficulty": "łatwe",
+    "solution": "Sprowadzamy do podstawy 3, korzystając z $(a^{r})^{s}=a^{r\\cdot s}$: $9^{20}=3^{40}$, $27^{15}=3^{45}$.\nZ $a^{r}\\cdot a^{s}=a^{r+s}$ oraz $\\frac{a^{r}}{a^{s}}=a^{r-s}$: $\\frac{3^{10}\\cdot 3^{40}}{3^{45}}=3^{50-45}=3^{5}$.\nOdpowiedź B.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026marzecprobnapodstawowa-7": {
+    "type": "abcd",
+    "question": "Równanie $2x(x^{2}-3)(x^{2}+2x+3)=0$ w zbiorze liczb rzeczywistych ma dokładnie",
+    "options": {
+      "A": "jedno rozwiązanie.",
+      "B": "dwa rozwiązania.",
+      "C": "trzy rozwiązania.",
+      "D": "pięć rozwiązań."
+    },
+    "answer": "C",
+    "difficulty": "średnie",
+    "solution": "Iloczyn jest równy 0, gdy co najmniej jeden czynnik jest równy 0.\n$2x=0\\Rightarrow x=0$; $x^{2}-3=0\\Rightarrow x=-\\sqrt{3}$ lub $x=\\sqrt{3}$.\n$x^{2}+2x+3=0$: wyróżnik $\\Delta =b^{2}-4ac=4-12=-8<0$, więc ten czynnik nie ma pierwiastków rzeczywistych.\nRozwiązania: $0$, $-\\sqrt{3}$, $\\sqrt{3}$ – trzy. (Pułapka: liczenie stopnia wielomianu daje 5.)\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026marzecprobnapodstawowa-23": {
+    "type": "abcd",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ proste $k$ oraz $l$ są określone równaniami\n$k: (m-1)x+3y+5=0$\n$l: 6x+y+7=0$\nProste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa",
+    "options": {
+      "A": "$6$",
+      "B": "$7$",
+      "C": "$18$",
+      "D": "$19$"
+    },
+    "answer": "D",
+    "difficulty": "średnie",
+    "solution": "Proste o równaniach ogólnych $A_{1}x+B_{1}y+C_{1}=0$ i $A_{2}x+B_{2}y+C_{2}=0$ są równoległe wtedy i tylko wtedy, gdy $A_{1}\\cdot B_{2}-A_{2}\\cdot B_{1}=0$.\nTu $A_{1}=m-1$, $B_{1}=3$, $A_{2}=6$, $B_{2}=1$: $(m-1)\\cdot 1-6\\cdot 3=0$, więc $m=19$.\n(Pułapka: porównanie samych współczynników przy $x$, $m-1=6$, daje 7.)\nOdpowiedź D.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026marzecprobnapodstawowa-31": {
+    "type": "abcd",
+    "question": "Podczas pewnego turnieju piłkarskiego rozegrano 50 meczów. Na diagramie kołowym przedstawiono informacje o liczbie goli strzelonych w tych meczach.\n[[FIG:obnapodstawowaa-p648-0]]\nLegenda (kolejno): mecze, w których strzelono 0 goli; 1 gola; 2 gole; 3 gole; 4 gole.\nMediana liczb goli strzelonych w meczach tego turnieju jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$1{,}5$",
+      "C": "$2$",
+      "D": "$2{,}5$"
+    },
+    "answer": "B",
+    "difficulty": "średnie",
+    "solution": "Z diagramu (50 meczów): 0 goli – 8% (4 mecze), 1 gol – 42% (21), 2 gole – 32% (16), 3 gole – 12% (6), 4 gole – 6% (3).\nMediana dla parzystej liczby danych $n$: $\\frac{1}{2}\\left(a_{\\frac{n}{2}}+a_{\\frac{n}{2}+1}\\right)$; dla $n=50$ to średnia 25. i 26. wyniku.\nNarastająco: 4, 25, 41, … – 25. wynik to 1, a 26. to 2. Mediana $=\\frac{1+2}{2}=1{,}5$.\nOdpowiedź B.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-1": {
+    "type": "abcd",
+    "question": "Liczba $\\sqrt[3]{-27}+\\sqrt[5]{-1}$ jest równa",
+    "options": {
+      "A": "$(-4)$",
+      "B": "$(-2)$",
+      "C": "$2$",
+      "D": "$4$"
+    },
+    "answer": "A",
+    "difficulty": "łatwe",
+    "solution": "Pierwiastek nieparzystego stopnia z liczby ujemnej: jeżeli $a<0$ i $n$ jest nieparzysta, to $\\sqrt[n]{a}$ oznacza liczbę $b<0$ taką, że $b^{n}=a$.\n$\\sqrt[3]{-27}=-3$, bo $(-3)^{3}=-27$; $\\sqrt[5]{-1}=-1$. Suma: $-3+(-1)=-4$.\nOdpowiedź A.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-6": {
+    "type": "abcd",
+    "question": "Dana jest nierówność\n$\\frac{7+2x}{5}\\ge \\frac{4}{15}$\nNajmniejszą liczbą całkowitą, która spełnia tę nierówność, jest",
+    "options": {
+      "A": "$(-4)$",
+      "B": "$(-3)$",
+      "C": "$(-2)$",
+      "D": "$(-1)$"
+    },
+    "answer": "C",
+    "difficulty": "łatwe",
+    "solution": "Mnożymy obie strony przez 15: $21+6x\\ge 4$, więc $6x\\ge -17$, czyli $x\\ge -\\frac{17}{6}\\approx -2{,}83$.\nNajmniejsza liczba całkowita nie mniejsza od $-2{,}83$ to $-2$ (a nie $-3$, bo $-3<-2{,}83$).\nOdpowiedź C.",
+    "_note": "zamknięte rozpoznane jako otwarte"
+  }
+}

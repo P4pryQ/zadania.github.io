@@ -1,0 +1,199 @@
+{
+  "p-2023grudzienprobnapodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm ilorazu: $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$, więc $\\log _{2}\\frac{96}{3}=\\log _{2}32=5$, bo $2^{5}=32$.\nOdpowiedź D."
+  },
+  "p-2023grudzienprobnapodstawowa-3": {
+    "difficulty": "trudne",
+    "solution": "Procent składany: $K_{n}=K\\left(1+\\frac{p}{100}\\right)^{n}$, tu szukamy kapitału początkowego: $K\\cdot 1{,}05^{2}=4851$.\n$1{,}05^{2}=1{,}1025$, więc $K=\\frac{4851}{1{,}1025}=4400$ zł.\n(Sprawdzenie: $4400\\cdot 1{,}05=4620$, $4620\\cdot 1{,}05=4851$.)\nOdpowiedź B."
+  },
+  "p-2023grudzienprobnapodstawowa-4": {
+    "difficulty": "średnie",
+    "solution": "Na osi zaznaczono przedział otwarty $(-3,7)$.\nZ własności wartości bezwzględnej: $|x-a|<b \\iff a-b<x<a+b$; $a$ – środek przedziału, $b$ – połowa jego długości.\n$a=\\frac{-3+7}{2}=2$, $b=5$: $|x-2|<5$.\nOdpowiedź A.",
+    "question": "Na osi liczbowej zaznaczono przedział.\n[[FIG:obnapodstawowaa-p76-0]]\nZbiór zaznaczony na osi jest zbiorem wszystkich rozwiązań nierówności"
+  },
+  "p-2023grudzienprobnapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Metoda podstawiania: z drugiego równania $y=-2x-3$; w pierwszym $x+6x+9+5=0$, więc $x=-2$, $y=1$.\n(Szybciej: podstawić warianty – tylko $(-2,1)$ spełnia oba równania.)\nOdpowiedź C.",
+    "question": "Dany jest układ równań $\\begin{cases}x-3y+5=0\\\\ 2x+y+3=0\\end{cases}$\nRozwiązaniem tego układu równań jest para liczb",
+    "_note": "poskładany rozbity zapis układu równań"
+  },
+  "p-2023grudzienprobnapodstawowa-7": {
+    "difficulty": "średnie",
+    "solution": "Rozkład na czynniki: $x^{2}+4x+4=(x+2)^{2}$ (wzór $(a+b)^{2}$), $x^{2}+2x=x(x+2)$, $2x+6=2(x+3)$.\n$\\frac{x+3}{(x+2)^{2}}\\cdot \\frac{x(x+2)}{2(x+3)}=\\frac{x}{2(x+2)}=\\frac{x}{2x+4}$.\nOdpowiedź C.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2023grudzienprobnapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Twierdzenie Bézouta: $W(x)$ dzieli się przez $(x-a)$ wtedy i tylko wtedy, gdy $W(a)=0$. Tu $(x+1)=(x-(-1))$, więc $W(-1)=0$.\n$W(-1)=3-1-k+1=3-k=0$, więc $k=3$.\nOdpowiedź D."
+  },
+  "p-2023grudzienprobnapodstawowa-11.1": {
+    "difficulty": "łatwe",
+    "solution": "Zbiór wartości funkcji kwadratowej z $a>0$: $[q,+\\infty )$, gdzie $W=(p,q)$.\nZ wykresu $W=(4,-2)$, ramiona w górę: $[-2,+\\infty )$.\nOdpowiedź C."
+  },
+  "p-2023grudzienprobnapodstawowa-12": {
+    "difficulty": "średnie",
+    "solution": "Podstawiamy $x=20$: $2^{-0{,}05\\cdot 20}=2^{-1}=\\frac{1}{2}$ (z $a^{-n}=\\frac{1}{a^{n}}$).\n$T(20)=78\\cdot \\frac{1}{2}+22=61\\,^{\\circ}C$. (Pułapka: 39 to sam pierwszy składnik.)\nOdpowiedź D.",
+    "question": "Proces stygnięcia naparu z ziół w otoczeniu o stałej temperaturze $22\\,^{\\circ}C$ opisuje funkcja wykładnicza $T(x)=78\\cdot 2^{-0{,}05x}+22$, gdzie $T(x)$ to temperatura naparu wyrażona w stopniach Celsjusza ($^{\\circ}C$) po $x$ minutach liczonych od momentu $x=0$, w którym zioła zalano wrzątkiem.\nTemperatura naparu po 20 minutach od momentu zalania ziół wrzątkiem jest równa",
+    "_note": "przecinek dziesiętny w wykładniku jako {,}"
+  },
+  "p-2023grudzienprobnapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "Ciąg arytmetyczny: $r=a_{3}-a_{2}=5$; z $a_{n}=a_{1}+(n-1)r$ mamy $a_{6}=a_{3}+3r$.\n$a_{6}=9+15=24$.\nOdpowiedź A."
+  },
+  "p-2023grudzienprobnapodstawowa-15": {
+    "difficulty": "łatwe",
+    "solution": "Własność ciągu geometrycznego: $a_{n}^{2}=a_{n-1}\\cdot a_{n+1}$: $144=48(1-2a)$.\n$1-2a=3$, więc $a=-1$.\nOdpowiedź A."
+  },
+  "p-2023grudzienprobnapodstawowa-17": {
+    "difficulty": "łatwe",
+    "solution": "Jedynka trygonometryczna: $\\cos ^{2}\\alpha =1-\\frac{5}{9}=\\frac{4}{9}$, $\\cos \\alpha =\\frac{2}{3}$ (kąt ostry).\n$\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }=\\frac{\\sqrt{5}}{2}$.\nOdpowiedź A.",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\sin \\alpha =\\frac{\\sqrt{5}}{3}$.\nTangens kąta $\\alpha$ jest równy"
+  },
+  "p-2023grudzienprobnapodstawowa-18": {
+    "difficulty": "łatwe",
+    "solution": "Proste prostopadłe: $a_{1}\\cdot a_{2}=-1$, więc $a_{k}=-\\frac{2}{3}$.\nRównanie prostej przez punkt: $y=-\\frac{2}{3}(x-6)+0=-\\frac{2}{3}x+4$.\nOdpowiedź D."
+  },
+  "p-2023grudzienprobnapodstawowa-19": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe: $a_{1}=a_{2}$, więc $2m-1=-\\frac{1}{2}$ i $m=\\frac{1}{4}$.\nOdpowiedź B.",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są proste $k$ oraz $l$ o równaniach $k: y=-\\frac{1}{2}x-7$ oraz $l: y=(2m-1)x+13$.\nProste $k$ oraz $l$ są równoległe, gdy $m$ jest równe",
+    "options": {
+      "A": "$m=-\\frac{1}{2}$",
+      "B": "$m=\\frac{1}{4}$",
+      "C": "$m=\\frac{3}{2}$",
+      "D": "$m=2$"
+    },
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści; dopisane 'm=' w wariantach"
+  },
+  "p-2023grudzienprobnapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "Okrąg styczny do osi $Ox$: promień równy odległości środka od tej osi, $r=|y_{S}|=2$.\nRównanie okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$: $(x-4)^{2}+(y+2)^{2}=4$.\n(Pułapki: po prawej $r^{2}$, nie $r$; znaki w nawiasach.)\nOdpowiedź A.",
+    "topic": "Okręgi"
+  },
+  "p-2023grudzienprobnapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Długość odcinka: $|KL|=\\sqrt{6^{2}+6^{2}}=6\\sqrt{2}$, więc $a^{2}=72$.\nPole trójkąta równobocznego: $P=\\frac{a^{2}\\sqrt{3}}{4}=\\frac{72\\sqrt{3}}{4}=18\\sqrt{3}$.\nOdpowiedź D."
+  },
+  "p-2023grudzienprobnapodstawowa-22": {
+    "difficulty": "trudne",
+    "solution": "Kąt między styczną a cięciwą jest równy kątowi wpisanemu opartemu na łuku wyznaczonym przez tę cięciwę: $|\\measuredangle ACB|=32^{\\circ}$.\n(Inaczej: styczna jest prostopadła do promienia $OA$, więc $|\\measuredangle BAC|=90^{\\circ}-32^{\\circ}=58^{\\circ}$, a kąt $ABC$ oparty na średnicy jest prosty.)\nTrójkąt $BOC$ jest równoramienny ($|OB|=|OC|$): $|\\measuredangle BOC|=180^{\\circ}-2\\cdot 32^{\\circ}=116^{\\circ}$.\nOdpowiedź B."
+  },
+  "p-2023grudzienprobnapodstawowa-23": {
+    "difficulty": "trudne",
+    "solution": "Przekątne rombu są prostopadłe i dzielą się na połowy: w trójkącie prostokątnym $ASB$ ($S$ – środek rombu) $|AS|=6$ i $|\\measuredangle SAB|=30^{\\circ}$.\nDefinicja tangensa: $|SB|=6\\cdot \\operatorname{tg}30^{\\circ}=6\\cdot \\frac{\\sqrt{3}}{3}=2\\sqrt{3}$, więc $|BD|=4\\sqrt{3}$.\nPole rombu: $P=\\frac{1}{2}\\cdot |AC|\\cdot |BD|=\\frac{1}{2}\\cdot 12\\cdot 4\\sqrt{3}=24\\sqrt{3}$.\nOdpowiedź C."
+  },
+  "p-2023grudzienprobnapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Sześcian ma 3 pary ścian równoległych. Odległości punktu wewnętrznego od dwóch ścian równoległych sumują się do odległości między tymi ścianami, czyli krawędzi 5.\nSuma: $3\\cdot 5=15$ – niezależnie od położenia $P$.\nOdpowiedź A."
+  },
+  "p-2023grudzienprobnapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}$, $|\\Omega |=36$.\nIloczyn jest nieparzysty tylko wtedy, gdy oba czynniki są nieparzyste: $|A|=3\\cdot 3=9$, $P(A)=\\frac{9}{36}=\\frac{1}{4}$.\nOdpowiedź C.",
+    "question": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek.\nPrawdopodobieństwo zdarzenia polegającego na tym, że iloczyn liczb wyrzuconych oczek jest liczbą nieparzystą, jest równe",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2023grudzienprobnapodstawowa-29.1": {
+    "difficulty": "średnie",
+    "solution": "Z wykresu: masy 17, 18, 19, 20, 21, 22, 23 dag ma kolejno 2, 6, 8, 17, 11, 3, 3 jabłek (razem 50).\nNormę spełniają masy 19, 20, 21 dag: $8+17+11=36$ jabłek.\nKlasyczna definicja prawdopodobieństwa: $P=\\frac{36}{50}=\\frac{18}{25}$.\nOdpowiedź C.",
+    "question": "W hurtowni owoców wyselekcjonowane jabłko spełnia normę jakości, gdy jego masa (po zaokrągleniu do pełnych dekagramów) mieści się w przedziale $[19\\text{ dag},\\,21\\text{ dag}]$.\nPobrano próbę kontrolną liczącą 50 jabłek i następnie zważono każde z nich.\nNa poniższym wykresie słupkowym przedstawiono rozkład masy jabłek w badanej próbie.\nNa osi poziomej podano – wyrażoną w dekagramach – masę jabłka (w zaokrągleniu do pełnych dekagramów), a na osi pionowej przedstawiono liczbę jabłek o określonej masie.\n[[FIG:obnapodstawowaa-p99-0]]\nOś pozioma – masa jabłka: kolejne słupki dla 17, 18, 19, 20, 21, 22, 23 dag. Oś pionowa – liczba jabłek (od 0 do 18, linie co 1, opisy co 2).\nSpośród 50 zważonych jabłek z pobranej próby kontrolnej losujemy jedno jabłko.\nPrawdopodobieństwo zdarzenia polegającego na tym, że wylosowane jabłko spełnia normę jakości, jest równe",
+    "_note": "podpisy osi wykresu przeniesione do czytelnego zdania; poprawiony zapis przedziału"
+  },
+  "p-2024grudzienprobnapodstawowa-1": {
+    "difficulty": "średnie",
+    "solution": "Z definicji wartości bezwzględnej: $|x-a|=b$ (dla $b>0$) $\\iff x=a-b$ lub $x=a+b$. Tu $|x-(-4)|=7$: $x=3$ lub $x=-11$.\nSuma: $-8$ (rozwiązania są symetryczne względem $-4$, więc suma to $2\\cdot (-4)$).\nOdpowiedź B."
+  },
+  "p-2024grudzienprobnapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm potęgi: $n\\log _{a}b=\\log _{a}b^{n}$, więc $6\\log _{7}y=\\log _{7}y^{6}$; logarytm iloczynu: $\\log _{7}x+\\log _{7}y^{6}=\\log _{7}(xy^{6})$.\n(Pułapka: B to $\\log _{7}(x^{6}y^{6})$ – szóstka obejmuje też $x$.)\nOdpowiedź D."
+  },
+  "p-2024grudzienprobnapodstawowa-5": {
+    "difficulty": "trudne",
+    "solution": "Procent składany: $K_{2}=K\\left(1+\\frac{p}{100}\\right)^{2}$: $60\\,000\\left(1+\\frac{p}{100}\\right)^{2}=67\\,925{,}76$, czyli $\\left(1+\\frac{p}{100}\\right)^{2}=1{,}132096$.\n$1{,}064^{2}=1{,}132096$, więc $p=6{,}4$. (Najłatwiej sprawdzić warianty: $60\\,000\\cdot 1{,}064^{2}=67\\,925{,}76$.)\nOdpowiedź B.",
+    "options": {
+      "A": "$6\\%$",
+      "B": "$6{,}4\\%$",
+      "C": "$6{,}5\\%$",
+      "D": "$7\\%$"
+    },
+    "_note": "przecinki dziesiętne w LaTeX jako {,}"
+  },
+  "p-2024grudzienprobnapodstawowa-6": {
+    "difficulty": "średnie",
+    "solution": "Dzielenie to mnożenie przez odwrotność; z różnicy kwadratów $x^{2}-1=(x-1)(x+1)$.\n$\\frac{x}{(x-1)(x+1)}\\cdot \\frac{x+1}{3x^{2}}=\\frac{1}{3x(x-1)}=\\frac{1}{3x^{2}-3x}$.\nOdpowiedź B.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "question": "Dla każdej liczby rzeczywistej $x$ różnej od $(-1)$, 0 oraz 1 wartość wyrażenia $\\frac{x}{x^{2}-1}:\\frac{3x^{2}}{x+1}$ jest równa wartości wyrażenia"
+  },
+  "p-2024grudzienprobnapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Para $(x,y)$ jest rozwiązaniem układu, gdy spełnia oba równania – podstawiamy $x=-1$, $y=6$:\n$-a+18=20$, więc $a=-2$; $-1+6b=5$, więc $b=1$.\n$a\\cdot b=-2$.\nOdpowiedź A.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "question": "Para liczb $x=-1$ i $y=6$ jest rozwiązaniem układu równań $\\begin{cases}ax+3y=20\\\\ x+by=5\\end{cases}$\ngdzie $a$ oraz $b$ są liczbami rzeczywistymi.\nWartość wyrażenia $a\\cdot b$ jest równa",
+    "options": {
+      "A": "$(-2)$",
+      "B": "$(-0{,}5)$",
+      "C": "0,5",
+      "D": "2"
+    },
+    "_note": "poskładany rozbity zapis układu równań"
+  },
+  "p-2024grudzienprobnapodstawowa-12.1": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna $f(x)=a(x-p)^{2}+q$ z $W=(3,0)$: $f(x)=a(x-3)^{2}$; punkt $(0,-9)$ daje $9a=-9$, $a=-1<0$.\nRamiona w dół: funkcja rośnie w $(-\\infty ,p]$ i maleje w $[p,+\\infty )=[3,+\\infty )$.\nOdpowiedź D."
+  },
+  "p-2024grudzienprobnapodstawowa-15": {
+    "difficulty": "łatwe",
+    "solution": "Własność ciągu arytmetycznego: $a_{n}=\\frac{a_{n-1}+a_{n+1}}{2}$: $2(4+2m)=5m+m$.\n$8+4m=6m$, więc $m=4$.\nOdpowiedź D."
+  },
+  "p-2024grudzienprobnapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "$q=\\frac{a_{3}}{a_{2}}=\\frac{1/9}{1/6}=\\frac{2}{3}$; z $a_{n}=a_{1}q^{n-1}$ mamy $a_{5}=a_{3}q^{2}$.\n$a_{5}=\\frac{1}{9}\\cdot \\frac{4}{9}=\\frac{4}{81}$.\nOdpowiedź C.",
+    "question": "Dany jest ciąg geometryczny $(a_{n})$ określony dla każdej liczby naturalnej $n\\ge 1$, w którym $a_{2}=\\frac{1}{6}$ oraz $a_{3}=\\frac{1}{9}$.\nPiąty wyraz ciągu $(a_{n})$ jest równy",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2024grudzienprobnapodstawowa-17.1": {
+    "difficulty": "łatwe",
+    "solution": "$AB$ jest przyprostokątną, a $|BC|=8>|AC|$, więc $BC$ jest przeciwprostokątną (kąt prosty przy $A$).\nDefinicja sinusa: $\\sin \\measuredangle ABC=\\frac{|AC|}{|BC|}=\\frac{\\sqrt{15}}{8}$.\nOdpowiedź D."
+  },
+  "p-2024grudzienprobnapodstawowa-17.2": {
+    "difficulty": "trudne",
+    "solution": "Twierdzenie Pitagorasa: $|AB|=\\sqrt{64-15}=7$, więc $|AD|=7-6=1$.\nTrójkąt $ADC$ jest prostokątny (kąt prosty przy $A$); definicja tangensa: $\\operatorname{tg}\\measuredangle ADC=\\frac{|AC|}{|AD|}=\\sqrt{15}$.\nOdpowiedź A."
+  },
+  "p-2024grudzienprobnapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Jedynka trygonometryczna: $\\cos ^{2}\\alpha =1-\\frac{3}{16}=\\frac{13}{16}$, więc $\\cos \\alpha =\\pm \\frac{\\sqrt{13}}{4}$.\nDla kąta rozwartego cosinus jest ujemny: $\\cos \\alpha =-\\frac{\\sqrt{13}}{4}$.\nOdpowiedź A."
+  },
+  "p-2024grudzienprobnapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy oparty na łuku $AB$ ma $2\\cdot 60^{\\circ}=120^{\\circ}$.\nDługość łuku: $l=\\frac{\\alpha }{360^{\\circ}}\\cdot 2\\pi r=\\frac{120}{360}\\cdot 12\\pi =4\\pi$.\nOdpowiedź B.",
+    "topic": "Okręgi i koła"
+  },
+  "p-2024grudzienprobnapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Długość odcinka: $|AC|=\\sqrt{5^{2}+5^{2}}=5\\sqrt{2}$ – to przekątna kwadratu.\nPrzekątna kwadratu o boku $a$ to $a\\sqrt{2}$, więc $a=5$. (Pułapka: $5\\sqrt{2}$ to przekątna.)\nOdpowiedź A."
+  },
+  "p-2024grudzienprobnapodstawowa-22": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe: $a_{1}=a_{2}$, więc $l: y=-7x+b$; przecina oś $Oy$ w $(0,b)=(0,6)$.\n$p=-7\\cdot 1+6=-1$.\nOdpowiedź B."
+  },
+  "p-2024grudzienprobnapodstawowa-23": {
+    "difficulty": "trudne",
+    "solution": "Z równania okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$ odczytujemy środek i promień. Okrąg nie ma punktów wspólnych z osią $Oy$, gdy $|a|>r$, a z osią $Ox$, gdy $|b|>r$.\n$o_{1}$: $(1,2)$, $r=1$ – $|a|=r$, styczny do $Oy$. $o_{2}$: $(-1,-2)$, $r=3$ – przecina obie osie.\n$o_{3}$: $(3,4)$, $r=2$ – $3>2$ i $4>2$, brak punktów wspólnych. $o_{4}$: $(-3,-4)$, $r=4$ – $|a|<4$, $|b|=4$.\nOdpowiedź C.",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są cztery okręgi: $o_{1}$, $o_{2}$, $o_{3}$, $o_{4}$, o równaniach:\n$o_{1}: (x-1)^{2}+(y-2)^{2}=1$, $o_{2}: (x+1)^{2}+(y+2)^{2}=9$,\n$o_{3}: (x-3)^{2}+(y-4)^{2}=4$, $o_{4}: (x+3)^{2}+(y+4)^{2}=16$.\nOkręgiem, który nie ma żadnego punktu wspólnego z osiami układu współrzędnych $(x,y)$, jest"
+  },
+  "p-2024grudzienprobnapodstawowa-24": {
+    "difficulty": "średnie",
+    "solution": "Kąt nachylenia ściany bocznej to kąt między wysokością ściany a jej rzutem na podstawę – odcinkiem od środka kwadratu do środka boku, długości $\\frac{4}{2}=2$.\nDefinicja tangensa: $\\operatorname{tg}\\alpha =\\frac{H}{2}=3$, więc $H=6$.\n(Pułapka: przyjęcie za rzut połowy przekątnej $2\\sqrt{2}$ daje $6\\sqrt{2}$.)\nOdpowiedź B."
+  },
+  "p-2024grudzienprobnapodstawowa-25": {
+    "difficulty": "trudne",
+    "solution": "Kolejne liczby parzyste z największą $p$: $p-4$, $p-2$, $p$.\nObjętość prostopadłościanu $V=abc=p(p-2)(p-4)=p(p^{2}-6p+8)=p^{3}-6p^{2}+8p$.\n(Pułapka: A odpowiada kolejnym liczbom naturalnym $p-2$, $p-1$, $p$.)\nOdpowiedź D."
+  },
+  "p-2024grudzienprobnapodstawowa-27": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: pierwsza cyfra 1, 2 lub 3 (bez zera) – 3 możliwości; trzy środkowe – po 4; ostatnia nieparzysta 1 lub 3 – 2 możliwości.\n$3\\cdot 4^{3}\\cdot 2=384$.\nOdpowiedź B."
+  }
+}

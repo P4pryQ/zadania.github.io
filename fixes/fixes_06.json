@@ -1,0 +1,187 @@
+{
+  "p-2025czerwiecmaturapodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Sprowadzamy do podstawy 2: $256=2^{8}$, a z $\\sqrt[n]{a^{m}}=a^{\\frac{m}{n}}$: $\\sqrt[3]{8^{2}}=\\sqrt[3]{2^{6}}=2^{2}$.\nZ $a^{r}\\cdot a^{s}=a^{r+s}$: $2^{8}\\cdot 2^{2}=2^{10}$.\nOdpowiedź B."
+  },
+  "p-2025czerwiecmaturapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Wzór skróconego mnożenia: $(a+b)^{2}=a^{2}+2ab+b^{2}$, więc $(\\sqrt{3}+1)^{2}=4+2\\sqrt{3}$; ponadto $\\sqrt{12}=2\\sqrt{3}$.\n$4+2\\sqrt{3}-2\\sqrt{3}=4$.\nOdpowiedź D."
+  },
+  "p-2025czerwiecmaturapodstawowa-6": {
+    "difficulty": "średnie",
+    "solution": "Mnożymy obie strony przez 2: $16-(1-2x)\\ge 6x$, czyli $15+2x\\ge 6x$, więc $x\\le 3{,}75$.\nNajwiększa liczba całkowita nie większa niż $3{,}75$ to 3. (Pułapka: zgubienie minusa przed ułamkiem – $16-1+2x$, a nie $16-1-2x$.)\nOdpowiedź C.",
+    "question": "Dana jest nierówność $8-\\frac{1-2x}{2}\\ge 3x$.\nNajwiększą liczbą całkowitą, która spełnia tę nierówność, jest"
+  },
+  "p-2025czerwiecmaturapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Iloczyn jest równy 0, gdy któryś czynnik jest równy 0: $(x-1)^{2}=0 \\iff x=1$; z różnicy kwadratów $x^{2}-25=(x-5)(x+5)=0 \\iff x=\\pm 5$.\nRóżne rozwiązania: $-5$, $1$, $5$ – trzy. (Pułapka: podwójny pierwiastek 1 liczymy raz.)\nOdpowiedź B."
+  },
+  "p-2025czerwiecmaturapodstawowa-11": {
+    "difficulty": "średnie",
+    "solution": "Miejsce zerowe: $\\frac{1}{2}x-k=0 \\iff x=2k$.\n$2k>2 \\iff k>1$, czyli $k\\in (1,+\\infty )$.\nOdpowiedź D."
+  },
+  "p-2025czerwiecmaturapodstawowa-12": {
+    "difficulty": "średnie",
+    "solution": "Przesunięcie wykresu o wektor $\\vec{u}=[p,q]$: $y=f(x-p)+q$. Tu $\\vec{u}=[1,0]$.\n$g(x)=f(x-1)=5(x-1)=5x-5$. (Pułapka: $5x-1$ – minus 1 trzeba wstawić pod argument, nie odjąć od wartości.)\nOdpowiedź A."
+  },
+  "p-2025czerwiecmaturapodstawowa-14.1": {
+    "difficulty": "łatwe",
+    "solution": "Obliczamy wyrazy ze wzoru ogólnego: $a_{1}=0$, $a_{2}=12-6=6$, $a_{3}=27-9=18$.\n$S_{3}=0+6+18=24$.\nOdpowiedź B."
+  },
+  "p-2025czerwiecmaturapodstawowa-15.1": {
+    "difficulty": "łatwe",
+    "solution": "Wzór na $n$-ty wyraz ciągu arytmetycznego: $a_{n}=a_{1}+(n-1)r$, więc $a_{25}=52+24r=2$.\n$24r=-50$, $r=-\\frac{25}{12}$.\nOdpowiedź A."
+  },
+  "p-2025czerwiecmaturapodstawowa-15.2": {
+    "difficulty": "łatwe",
+    "solution": "Suma $n$ początkowych wyrazów ciągu arytmetycznego: $S_{n}=\\frac{a_{1}+a_{n}}{2}\\cdot n$.\n$S_{25}=\\frac{52+2}{2}\\cdot 25=27\\cdot 25=675$.\nOdpowiedź A."
+  },
+  "p-2025czerwiecmaturapodstawowa-16": {
+    "difficulty": "średnie",
+    "solution": "Własność ciągu geometrycznego: $a_{n}^{2}=a_{n-1}\\cdot a_{n+1}$, więc $m^{2}=4(m-1)$.\n$m^{2}-4m+4=0$, czyli ze wzoru $(a-b)^{2}$: $(m-2)^{2}=0$, więc $m=2$ (ciąg $4,2,1$).\nOdpowiedź C."
+  },
+  "p-2025czerwiecmaturapodstawowa-17": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy $\\sin 25^{\\circ}$ w liczniku: $\\frac{\\sin 25^{\\circ}(\\sin ^{2}25^{\\circ}+\\cos ^{2}25^{\\circ})}{\\cos 25^{\\circ}}$.\nJedynka trygonometryczna $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$ i $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$: wynik to $\\operatorname{tg}25^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2025czerwiecmaturapodstawowa-19.1": {
+    "difficulty": "średnie",
+    "solution": "Promień okręgu wpisanego w trójkąt prostokątny o przyprostokątnych $a$, $b$ i przeciwprostokątnej $c$: $r=\\frac{a+b-c}{2}=\\frac{10+24-26}{2}=4$.\n(Sprawdzenie ze wzoru $P=p\\cdot r$: $P=\\frac{1}{2}\\cdot 10\\cdot 24=120$, $p=30$, $r=4$.)\nOdpowiedź B."
+  },
+  "p-2025czerwiecmaturapodstawowa-19.2": {
+    "difficulty": "łatwe",
+    "solution": "Kąt wpisany oparty na półokręgu jest prosty, więc przeciwprostokątna jest średnicą okręgu opisanego: $R=\\frac{c}{2}=\\frac{26}{2}=13$.\nOdpowiedź D."
+  },
+  "p-2025czerwiecmaturapodstawowa-20": {
+    "difficulty": "trudne",
+    "solution": "Kąt środkowy oparty na boku dziesięciokąta foremnego: $\\frac{360^{\\circ}}{10}=36^{\\circ}$.\nŁuk $AD$ niezawierający $G$ obejmuje boki $AB$, $BC$, $CD$: kąt środkowy $3\\cdot 36^{\\circ}=108^{\\circ}$.\nKąty w okręgu: kąt wpisany jest równy połowie kąta środkowego opartego na tym samym łuku – $|\\measuredangle AGD|=54^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2025czerwiecmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Stosunek pól figur podobnych jest równy kwadratowi skali podobieństwa: $P_{2}=5^{2}\\cdot P_{1}=25P_{1}$.\n$P_{1}+25P_{1}=78$, więc $P_{1}=3$ i bok $K_{1}$ ma długość $\\sqrt{3}$. (Pułapka: skala 5 dla pól daje $P_{1}=13$.)\nOdpowiedź A.",
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "question": "Kwadrat $K_{2}$ jest podobny do kwadratu $K_{1}$ w skali 5.\nSuma pól tych kwadratów jest równa 78.\nDługość boku kwadratu $K_{1}$ jest równa",
+    "_note": "usunięte resztki rysunku '$K_{1} K_{2}$' i odwołanie do brakującego rysunku"
+  },
+  "p-2025czerwiecmaturapodstawowa-23": {
+    "difficulty": "średnie",
+    "solution": "Z równania okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$: środek $O$ to $(-1,2)$, $r=3$.\nSymetria względem osi $Oy$: $(x,y)\\mapsto (-x,y)$, więc środek $K$ to $(1,2)$, promień bez zmian.\n$K:\\;(x-1)^{2}+(y-2)^{2}=9$.\nOdpowiedź D.",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $O$ o równaniu $(x+1)^{2}+(y-2)^{2}=9$.\nOkrąg $K$ jest obrazem okręgu $O$ w symetrii osiowej względem osi $Oy$ układu współrzędnych.\nOkrąg $K$ jest określony równaniem"
+  },
+  "p-2025czerwiecmaturapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Pole powierzchni całkowitej ostrosłupa: $P_{c}=P_{p}+P_{b}$. Tu $P_{b}=4P_{p}$, więc $5P_{p}=20$ i $P_{p}=4$.\nPodstawa ostrosłupa prawidłowego czworokątnego to kwadrat: $a^{2}=4$, $a=2$.\nOdpowiedź A."
+  },
+  "p-2025czerwiecmaturapodstawowa-26": {
+    "difficulty": "średnie",
+    "solution": "Przekrój osiowy stożka to trójkąt równoramienny o ramionach $l=6$ i kącie przy wierzchołku $60^{\\circ}$ – jest więc równoboczny o boku 6.\nWysokość stożka to wysokość trójkąta równobocznego: $h=\\frac{a\\sqrt{3}}{2}=3\\sqrt{3}$.\nOdpowiedź C."
+  },
+  "p-2025czerwiecmaturapodstawowa-28": {
+    "difficulty": "trudne",
+    "solution": "Liczba $\\overline{abc}$, $a\\ne 0$, parzysta, z dokładnie jednym zerem – rozpatrujemy, gdzie stoi zero (reguła dodawania i mnożenia):\n• zero na miejscu dziesiątek: $a$ – 9 sposobów, $c\\in \\{2,4,6,8\\}$ – 4 sposoby: $9\\cdot 4=36$;\n• zero na miejscu jedności: $a$ – 9, $b\\ne 0$ – 9: $9\\cdot 9=81$.\nRazem $36+81=117$.\nOdpowiedź B."
+  },
+  "p-2025czerwiecmaturapodstawowa-29": {
+    "difficulty": "średnie",
+    "solution": "Ze wzoru na średnią arytmetyczną: $a+b+c=3\\cdot 12=36$.\n$\\frac{2a+3a+2b+3b+2c+3c}{6}=\\frac{5\\cdot 36}{6}=30$.\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "$9^{4}=(3^{2})^{4}=3^{8}$; z $\\frac{a^{r}}{a^{s}}=a^{r-s}$: $\\frac{3^{8}}{3^{-20}}=3^{28}$.\n$3^{28}=(3^{2})^{14}=9^{14}$. (Pułapka: odjęcie wykładników bez zmiany znaku, $3^{8-20}$.)\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-3": {
+    "difficulty": "łatwe",
+    "solution": "$\\sqrt[3]{25}=(5^{2})^{\\frac{1}{3}}=5^{\\frac{2}{3}}$; z definicji logarytmu $\\log _{a}a^{c}=c$.\n$\\log _{5}5^{\\frac{2}{3}}=\\frac{2}{3}$.\nOdpowiedź B.",
+    "question": "Liczba $\\log _{5}\\sqrt[3]{25}$ jest równa",
+    "_note": "usunięte resztki wariantów z treści"
+  },
+  "p-2026czerwiecmaturapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Wyłączamy $x$: $x(x^{2}-2x+1)$, a ze wzoru $(a-b)^{2}=a^{2}-2ab+b^{2}$: $x^{2}-2x+1=(x-1)^{2}$.\nOdpowiedź A.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2026czerwiecmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "$V(x)\\cdot H(x)=(x^{3}+1)(x-2)=x^{4}-2x^{3}+x-2$.\n$W-V\\cdot H=x^{4}-x^{4}+2x^{3}-x+2=2x^{3}-x+2$.\nOdpowiedź A.",
+    "question": "Dane są wielomiany $W$, $V$ oraz $H$ określone wzorami: $W(x)=x^{4}$, $V(x)=x^{3}+1$, $H(x)=x-2$.\nWielomian $W(x)-V(x)\\cdot H(x)$ jest określony wzorem"
+  },
+  "p-2026czerwiecmaturapodstawowa-7": {
+    "difficulty": "średnie",
+    "solution": "Dzielimy przez $-2$ (zmiana zwrotu): $(x+3)(x-2)<0$.\nPostać iloczynowa $a(x-x_{1})(x-x_{2})$ z $a>0$: parabola ma ramiona w górę i jest ujemna między miejscami zerowymi $-3$ i $2$.\n$x\\in (-3,2)$ – nierówność ostra, więc przedział otwarty.\nOdpowiedź B.",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $-2(x+3)(x-2)>0$ jest przedział"
+  },
+  "p-2026czerwiecmaturapodstawowa-9": {
+    "difficulty": "średnie",
+    "solution": "Po dosadzeniu byłoby $x+18$ drzew iglastych i $y$ liściastych; liściastych 3 razy więcej niż iglastych: $y=3(x+18)$.\nObecnie łącznie: $x+y=198$.\n(Pułapka: w B mnożymy tylko $x$, w A i C odwrócono stosunek.)\nOdpowiedź D.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "question": "W parku miejskim rosną drzewa iglaste i drzewa liściaste. Wszystkich drzew łącznie jest 198.\nGdyby w tym parku rosło o 18 drzew iglastych więcej niż teraz, to wtedy drzew liściastych byłoby tam 3 razy więcej niż drzew iglastych.\nPrzyjmijmy następujące oznaczenia:\n$x$ – liczba drzew iglastych rosnących w parku miejskim, $y$ – liczba drzew liściastych rosnących w parku miejskim.\nUkładem równań, którego poprawne rozwiązanie prowadzi do obliczenia liczby $x$ drzew iglastych oraz liczby $y$ drzew liściastych, jest",
+    "_note": "usunięty zbędny wiersz '$x+y=198$' na końcu treści"
+  },
+  "p-2026czerwiecmaturapodstawowa-11": {
+    "difficulty": "łatwe",
+    "solution": "Liczba 2 jest miejscem zerowym, więc $f(2)=0$: $8-2k+6=0$.\n$k=7$.\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-13.1": {
+    "difficulty": "średnie",
+    "solution": "Wykres funkcji kwadratowej jest symetryczny względem prostej $x=p$, tu $x=-3$. Równe wartości mają argumenty symetryczne względem $-3$.\n$t=2\\cdot (-3)-(-9)=3$.\nOdpowiedź A."
+  },
+  "p-2026czerwiecmaturapodstawowa-13.2": {
+    "difficulty": "średnie",
+    "solution": "Przesunięcie wykresu o wektor $\\vec{u}=[p,q]$: $y=f(x-p)+q$. $g(x)=f(x-5)$ to przesunięcie o $[5,0]$ – w prawo o 5.\nWierzchołek $(-3,7)\\to (2,7)$. (Pułapka: $(-8,7)$ – przesunięcie w złą stronę.)\nOdpowiedź D."
+  },
+  "p-2026czerwiecmaturapodstawowa-14.1": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru rekurencyjnego każdy wyraz jest o 6 mniejszy – to ciąg arytmetyczny z $r=-6$, więc $a_{n}=a_{1}+(n-1)r$.\n$a_{5}=2+4\\cdot (-6)=-22$.\nOdpowiedź C.",
+    "question": "Ciąg $(a_{n})$ jest określony następująco: $a_{1}=2$ oraz $a_{n+1}=a_{n}-6$ dla każdej liczby naturalnej $n\\ge 1$.\nPiąty wyraz ciągu $(a_{n})$ jest równy",
+    "_note": "usunięta rozbita klamra '$\\{$'"
+  },
+  "p-2026czerwiecmaturapodstawowa-16": {
+    "difficulty": "trudne",
+    "solution": "Wyrazy wyrażamy przez $a_{3}=2$ i iloraz $q$: $a_{1}=\\frac{2}{q^{2}}$, $a_{2}=\\frac{2}{q}$, $a_{4}=2q$, $a_{5}=2q^{2}$.\nStąd $a_{1}a_{5}=a_{2}a_{4}=a_{3}^{2}=4$ (uogólnienie własności $a_{n}^{2}=a_{n-1}a_{n+1}$).\nIloczyn: $4\\cdot 4\\cdot 2=32=2^{5}$.\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-17": {
+    "difficulty": "średnie",
+    "solution": "Definicja sinusa w trójkącie prostokątnym: $\\sin \\alpha =\\frac{a}{c}$, gdzie $a$ – przyprostokątna naprzeciw $\\alpha$. $a=8\\cdot \\frac{1}{4}=2$.\nDruga przyprostokątna: $\\sqrt{64-4}=2\\sqrt{15}>2$, więc 2 to krótsza.\nOdpowiedź B."
+  },
+  "p-2026czerwiecmaturapodstawowa-18": {
+    "difficulty": "trudne",
+    "solution": "Kąt wpisany oparty na półokręgu jest prosty: $|\\measuredangle BAD|=90^{\\circ}$, więc w trójkącie $ABD$: $|\\measuredangle ADB|=90^{\\circ}-18^{\\circ}=72^{\\circ}$.\nKąty wpisane oparte na tym samym łuku $AB$ są równe: $|\\measuredangle BCA|=|\\measuredangle BDA|=72^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Twierdzenie Talesa / podobieństwo: $k\\parallel l$, więc $\\triangle ABC\\sim \\triangle ADE$, a $|AD|=6+2=8$.\n$\\frac{|DE|}{|BC|}=\\frac{|AD|}{|AB|}=\\frac{8}{6}$, więc $|DE|=4\\cdot \\frac{4}{3}=\\frac{16}{3}$. (Pułapka: $\\frac{|AD|}{|AB|}$, a nie $\\frac{|BD|}{|AB|}$.)\nOdpowiedź B.",
+    "topic": "Podobieństwo i twierdzenia"
+  },
+  "p-2026czerwiecmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Jedynka trygonometryczna: $\\cos ^{2}\\alpha =1-\\sin ^{2}\\alpha =\\frac{16}{25}$, więc $\\cos \\alpha =\\pm \\frac{4}{5}$.\nDla kąta rozwartego cosinus jest ujemny ($\\cos (180^{\\circ}-\\beta )=-\\cos \\beta$): $\\cos \\alpha =-\\frac{4}{5}$.\nOdpowiedź A."
+  },
+  "p-2026czerwiecmaturapodstawowa-23": {
+    "difficulty": "łatwe",
+    "solution": "Długość odcinka: $|AB|=\\sqrt{(1+3)^{2}+(-3-1)^{2}}=\\sqrt{32}=4\\sqrt{2}$ – to bok kwadratu (kolejne wierzchołki).\nObwód: $4\\cdot 4\\sqrt{2}=16\\sqrt{2}$.\nOdpowiedź B."
+  },
+  "p-2026czerwiecmaturapodstawowa-24": {
+    "difficulty": "średnie",
+    "solution": "Środek średnicy jest środkiem okręgu: $S=\\left(\\frac{x_{A}+x_{B}}{2},\\frac{y_{A}+y_{B}}{2}\\right)=(2,0)$.\n$r^{2}=|AS|^{2}=1+1=2$; równanie okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$: $(x-2)^{2}+y^{2}=2$.\n(Pułapka: $|AB|^{2}=8$ to kwadrat średnicy.)\nOdpowiedź C."
+  },
+  "p-2026czerwiecmaturapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Spodek wysokości ostrosłupa prawidłowego to środek kwadratu; połowa przekątnej podstawy: $\\frac{12\\sqrt{2}}{2}=6\\sqrt{2}$.\nTwierdzenie Pitagorasa (krawędź boczna, wysokość, pół przekątnej): $H=\\sqrt{144-72}=6\\sqrt{2}$.\nOdpowiedź D."
+  },
+  "p-2026czerwiecmaturapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: cyfra jedności jest parzysta i równa cyfrze tysięcy ($\\ne 0$) – 2, 4, 6 lub 8, czyli 4 możliwości (wybór jednej wyznacza drugą).\nSetki i dziesiątki: po 10 możliwości. $4\\cdot 10\\cdot 10=400$.\nOdpowiedź A."
+  },
+  "p-2026czerwiecmaturapodstawowa-29": {
+    "difficulty": "trudne",
+    "solution": "Średnia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+w_{2}x_{2}}{w_{1}+w_{2}}$, gdzie wagi to liczby uczniów: $3n$ i $n$.\n$\\bar{x}=\\frac{3n\\cdot 9+n\\cdot 13}{4n}=\\frac{40}{4}=10$. (Pułapka: zwykła średnia $\\frac{9+13}{2}=11$.)\nOdpowiedź A."
+  },
+  "p-2026czerwiecmaturapodstawowa-30": {
+    "difficulty": "średnie",
+    "solution": "Z diagramu: oceny 1–6 uzyskało kolejno 2, 1, 6, 5, 7, 5 uczniów (razem 26).\nMediana dla $n=26$: $\\frac{1}{2}(a_{13}+a_{14})$. Narastająco: 2, 3, 9, 14, … – więc $a_{13}=a_{14}=4$ i mediana wynosi 4.\nOdpowiedź C.",
+    "question": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej.\nNa osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:turapodstawowaa-p573-0]]\nOś pozioma – ocena: kolejne słupki dla ocen 1, 2, 3, 4, 5, 6. Oś pionowa – liczba uczniów (od 0 do 8, co 1).\nMediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa",
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania (obrazek ich nie ma)"
+  }
+}

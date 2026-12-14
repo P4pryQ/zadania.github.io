@@ -1,0 +1,250 @@
+{
+  "p-2023czerwiecmaturapodstawowa-9": {
+    "answer": "$x=-4$ lub $x=-3$ lub $x=3$",
+    "difficulty": "średnie",
+    "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$x^{3}+4x^{2}-9x-36=0$\n$x^{2}(x+4)-9(x+4)=0$\n$(x+4)(x^{2}-9)=0$\nZe wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(x+4)(x-3)(x+3)=0$\nIloczyn jest równy 0, gdy co najmniej jeden z czynników jest równy 0.\nRozwiązania równania: $x=-4$, $x=-3$, $x=3$.",
+    "topic": "Wielomiany"
+  },
+  "p-2023majmaturapodstawowa-9": {
+    "answer": "$x=-2$ lub $x=\\frac{2}{3}$ lub $x=2$",
+    "difficulty": "średnie",
+    "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$3x^{3}-2x^{2}-12x+8=0$\n$x^{2}(3x-2)-4(3x-2)=0$\n$(3x-2)(x^{2}-4)=0$\nZe wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(3x-2)(x-2)(x+2)=0$\nIloczyn jest równy 0, gdy co najmniej jeden z czynników jest równy 0.\nRozwiązania równania: $x=-2$, $x=\\frac{2}{3}$, $x=2$.",
+    "topic": "Wielomiany"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-9": {
+    "answer": "$x=-1$ lub $x=\\frac{2}{3}$ lub $x=1$",
+    "difficulty": "średnie",
+    "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$3x^{3}-2x^{2}-3x+2=0$\n$x^{2}(3x-2)-(3x-2)=0$\n$(3x-2)(x^{2}-1)=0$\nZe wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(3x-2)(x-1)(x+1)=0$\nIloczyn jest równy 0, gdy co najmniej jeden z czynników jest równy 0.\nRozwiązania równania: $x=-1$, $x=\\frac{2}{3}$, $x=1$.",
+    "topic": "Wielomiany"
+  },
+  "p-2024czerwiecmaturapodstawowa-10": {
+    "answer": "$x=-\\frac{1}{2}$ lub $x=\\frac{1}{2}$ lub $x=3$",
+    "difficulty": "średnie",
+    "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$4x^{3}-12x^{2}-x+3=0$\n$4x^{2}(x-3)-(x-3)=0$\n$(x-3)(4x^{2}-1)=0$\nZe wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(x-3)(2x-1)(2x+1)=0$\nIloczyn jest równy 0, gdy co najmniej jeden z czynników jest równy 0.\nRozwiązania równania: $x=-\\frac{1}{2}$, $x=\\frac{1}{2}$, $x=3$.",
+    "topic": "Wielomiany"
+  },
+  "p-2023czerwiecmaturapodstawowa-33": {
+    "answer": "plac 50 m $\\times$ 200 m, największa powierzchnia 10 000 m$^{2}$",
+    "difficulty": "trudne",
+    "solution": "Niech $x$ – bok prostokąta prostopadły do $AB$ (wysokość trapezu $ABFE$), $y=|EF|$ – drugi bok.\n[[FIG:wowaodpowiedzik-p26-0]]\nWzór na pole trapezu: $P=\\frac{a+b}{2}\\cdot h$. Z warunku $P_{ABCD}=P_{ABFE}+P_{EFCD}$:\n$\\frac{100+400}{2}\\cdot 75=\\frac{400+y}{2}\\cdot x+\\frac{100+y}{2}\\cdot (75-x)$\n$37\\,500=400x+xy+7500-100x+75y-xy$, czyli $30\\,000=300x+75y$, skąd $y=400-4x$.\nPole placu: $P(x)=x(400-4x)=-4x(x-100)$ dla $x\\in (0,75]$ – funkcja kwadratowa w postaci iloczynowej o miejscach zerowych 0 i 100 i ramionach skierowanych ku dołowi.\nNajwiększą wartość przyjmuje w wierzchołku: $p=\\frac{x_{1}+x_{2}}{2}=\\frac{0+100}{2}=50\\in (0,75]$.\nWtedy $y=400-4\\cdot 50=200$, a pole placu $P(50)=50\\cdot 200=10\\,000$ m$^{2}$.\nOdpowiedź: plac 50 m $\\times$ 200 m, największa powierzchnia 10 000 m$^{2}$.",
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "_note": "usunięte zasady oceniania (dyskalkulia) z answer i solution"
+  },
+  "r-2023czerwiecmaturarozszerzona-9": {
+    "answer": "$P=20$",
+    "difficulty": "trudne",
+    "solution": "Okrąg $(x-1)^{2}+(y-2)^{2}=25$ ma środek $S=(1,2)$ i promień $r=5$ (równanie okręgu w postaci kanonicznej $(x-a)^{2}+(y-b)^{2}=r^{2}$).\nProsta $4x-3y+2=0$ przechodzi przez $S$: $4\\cdot 1-3\\cdot 2+2=0$. Zatem $AB$ jest średnicą okręgu i $|AB|=10$.\nZ $|AD|=4|DB|$ i $|AD|+|DB|=10$: $|AD|=8$, $|DB|=2$.\nKąt wpisany oparty na półokręgu jest kątem prostym, więc $|\\measuredangle ACB|=90^{\\circ}$, a $CD$ jest wysokością opuszczoną na przeciwprostokątną.\nZe związków miarowych w trójkącie prostokątnym: $h_{c}=\\sqrt{|AD|\\cdot |DB|}=\\sqrt{8\\cdot 2}=4$.\nPole: $P_{\\Delta ABC}=\\frac{1}{2}\\cdot |AB|\\cdot h_{c}=\\frac{1}{2}\\cdot 10\\cdot 4=20$.",
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "_note": "rozwiązanie z zasad oceniania miało zniekształcone ułamki i współrzędne – przepisane"
+  },
+  "r-2023czerwiecmaturarozszerzona-11": {
+    "answer": "$a=1$, $b=3$, $c=9$",
+    "difficulty": "trudne",
+    "solution": "Z warunku $c-b=6$: $c=b+6$, więc ciąg $(2a,2b,b+7)$ jest arytmetyczny.\nDla sąsiednich wyrazów ciągu arytmetycznego $a_{n}=\\frac{a_{n-1}+a_{n+1}}{2}$: $2b=\\frac{2a+b+7}{2}$, czyli $3b=2a+7$, $b=\\frac{2a+7}{3}$, a stąd $c=\\frac{2a+25}{3}$.\nDla sąsiednich wyrazów ciągu geometrycznego $(a_{n})^{2}=a_{n-1}\\cdot a_{n+1}$: $\\left(\\frac{2a+7}{3}\\right)^{2}=a\\cdot \\frac{2a+25}{3}$.\n$(2a+7)^{2}=3a(2a+25)$, czyli $4a^{2}+28a+49=6a^{2}+75a$, czyli $2a^{2}+47a-49=0$.\n$\\Delta =47^{2}+4\\cdot 2\\cdot 49=2601$, $\\sqrt{\\Delta }=51$, więc $a=\\frac{-47+51}{4}=1$ lub $a=\\frac{-47-51}{4}=-\\frac{49}{2}$.\nWyrazy ciągu są dodatnie, więc $a=1$. Wtedy $b=3$, $c=9$.\nSprawdzenie: $(1,3,9)$ – ciąg geometryczny o ilorazie 3, $(2,6,10)$ – ciąg arytmetyczny o różnicy 4.",
+    "topic": "Ciąg geometryczny",
+    "_note": "answer zawierał uwagę z zasad oceniania; rozwiązanie miało zniekształcone ułamki"
+  },
+  "p-2023grudzienprobnapodstawowa-26": {
+    "answer": "$h_{b}=10$",
+    "difficulty": "trudne",
+    "solution": "Oznaczenia: $a$ – krawędź podstawy, $H$ – wysokość ostrosłupa, $h_{b}$ – wysokość ściany bocznej, $O$ – środek podstawy, $E$ – środek krawędzi podstawy; $|OE|=\\frac{a}{2}$.\n[[FIG:wowaodpowiedzik-p79-0]]\nW trójkącie prostokątnym $SOE$: $\\operatorname{tg}\\alpha =\\frac{H}{\\frac{a}{2}}=\\frac{4}{3}$, więc $H=\\frac{2}{3}a$.\nObjętość ostrosłupa: $V=\\frac{1}{3}\\cdot P_{p}\\cdot h$, czyli $384=\\frac{1}{3}\\cdot a^{2}\\cdot \\frac{2}{3}a=\\frac{2}{9}a^{3}$. Stąd $a^{3}=1728$, $a=12$ i $H=8$.\nZ twierdzenia Pitagorasa w trójkącie $SOE$: $h_{b}^{2}=H^{2}+\\left(\\frac{a}{2}\\right)^{2}=64+36=100$, więc $h_{b}=10$.",
+    "_note": "answer był zdaniem z innego sposobu rozwiązania; rozwiązanie miało zniekształcone ułamki"
+  },
+  "r-2023majmaturarozszerzona-11": {
+    "answer": "$m\\in \\left(\\frac{11}{5},\\frac{9}{4}\\right)$",
+    "difficulty": "trudne",
+    "solution": "Dwa różne pierwiastki $\\iff \\Delta >0$: $\\Delta =16+4\\cdot \\frac{m-3}{m-2}=\\frac{20m-44}{m-2}>0$, czyli $(20m-44)(m-2)>0$, $m\\in (-\\infty ,2)\\cup \\left(\\frac{11}{5},+\\infty \\right)$.\nWzory Viète’a: $x_{1}+x_{2}=-\\frac{b}{a}=-4$, $x_{1}\\cdot x_{2}=\\frac{c}{a}=-\\frac{m-3}{m-2}$.\nZe wzoru na sumę sześcianów: $x_{1}^{3}+x_{2}^{3}=(x_{1}+x_{2})^{3}-3x_{1}x_{2}(x_{1}+x_{2})$, więc warunek ma postać $-64-12\\cdot \\frac{m-3}{m-2}>-28$.\n$\\frac{m-3}{m-2}<-3 \\iff \\frac{4m-9}{m-2}<0 \\iff (4m-9)(m-2)<0$, czyli $m\\in \\left(2,\\frac{9}{4}\\right)$.\nCzęść wspólna obu warunków: $m\\in \\left(\\frac{11}{5},\\frac{9}{4}\\right)$ (bo $\\frac{11}{5}=2{,}2<2{,}25=\\frac{9}{4}$).",
+    "_note": "answer był zdaniem z III etapu zasad oceniania; skrócone, bez zepsutych pierwiastków"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-8": {
+    "type": "abcd",
+    "options": null,
+    "answer": "A",
+    "difficulty": "łatwe",
+    "_ignore": [
+      "abcd_bez_opcji"
+    ],
+    "solution": "Z własności wartości bezwzględnej: $|x-a|\\le b \\iff a-b\\le x\\le a+b$ (dla $b\\ge 0$).\n$|x+1|\\le 2 \\iff -3\\le x\\le 1$, czyli zbiorem rozwiązań jest przedział domknięty $[-3,1]$ – odcinek z zamalowanymi końcami $-3$ i $1$.\nOdpowiedź A.",
+    "_note": "zadanie zamknięte z wariantami na rysunkach (było 'open' z dopiskiem 'Arkusz pokazowy')"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-10.2": {
+    "answer": "$(-\\infty ,-1]\\cup [3,+\\infty )$",
+    "difficulty": "łatwe",
+    "solution": "Z wykresu: miejsca zerowe funkcji $f$ to $-1$ i $3$, wierzchołek paraboli $(1,4)$ – ramiona skierowane ku dołowi.\nNierówność $f(x)\\le 0$ spełniają argumenty, dla których wykres leży na osi $Ox$ lub pod nią, czyli na zewnątrz przedziału między miejscami zerowymi (z końcami).\nZbiór rozwiązań: $(-\\infty ,-1]\\cup [3,+\\infty )$."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-28": {
+    "answer": "$\\frac{1}{900}$",
+    "difficulty": "średnie",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}$.\nLosów jest $9999-999=9000$, więc $|\\Omega |=9000$.\nLiczby czterocyfrowe o sumie cyfr 3 (pierwsza cyfra $\\ge 1$): 3000, 2100, 2010, 2001, 1200, 1020, 1002, 1110, 1101, 1011 – jest ich 10, więc $|A|=10$.\n$P(A)=\\frac{10}{9000}=\\frac{1}{900}$.",
+    "question": "W pojemniku znajdują się losy loterii fantowej ponumerowane kolejnymi liczbami naturalnymi od 1000 do 9999. Każdy los, którego numer jest liczbą o sumie cyfr równej 3, jest wygrywający. Uczestnicy loterii losują z pojemnika po jednym losie.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że pierwszy los wyciągnięty z pojemnika był wygrywający.\nZapisz obliczenia."
+  },
+  "r-2023przykladowyarkuszckerozszerzona-4": {
+    "answer": "$m\\in \\left(-\\infty ,-\\frac{19}{3}\\right)\\cup (2,11)\\cup (11,+\\infty )$",
+    "difficulty": "trudne",
+    "solution": "Liczba 6 jest rozwiązaniem równania. Pozostałe dwa rozwiązania muszą więc być dodatnie, różne od siebie i różne od 6, czyli równanie $(m-2)x^{2}-4(m+3)x+m+1=0$ musi mieć dwa różne pierwiastki dodatnie różne od 6.\n(W1) Równanie kwadratowe: $m\\ne 2$ (dla $m=2$ jest liniowe i ma jedno rozwiązanie).\n(W2) $\\Delta =b^{2}-4ac=16(m+3)^{2}-4(m-2)(m+1)=12m^{2}+100m+152>0$, czyli $m\\in \\left(-\\infty ,-\\frac{19}{3}\\right)\\cup (-2,+\\infty )$.\nZe wzorów Viète’a $x_{1}\\cdot x_{2}=\\frac{c}{a}$, $x_{1}+x_{2}=-\\frac{b}{a}$:\n(W3) $x_{1}x_{2}=\\frac{m+1}{m-2}>0$, czyli $m\\in (-\\infty ,-1)\\cup (2,+\\infty )$.\n(W4) $x_{1}+x_{2}=\\frac{4(m+3)}{m-2}>0$, czyli $m\\in (-\\infty ,-3)\\cup (2,+\\infty )$.\n(W5) 6 nie jest pierwiastkiem: $36(m-2)-24(m+3)+m+1=13m-143\\ne 0$, czyli $m\\ne 11$.\nCzęść wspólna (W1)–(W5): $m\\in \\left(-\\infty ,-\\frac{19}{3}\\right)\\cup (2,11)\\cup (11,+\\infty )$.",
+    "question": "Dane jest równanie\n$(x-6)\\cdot [(m-2)x^{2}-4(m+3)x+m+1]=0$\nz niewiadomą $x$ i parametrem $m\\in \\mathbb{R}$.\nWyznacz wszystkie wartości parametru $m$, dla których to równanie ma trzy różne rozwiązania rzeczywiste tego samego znaku.\nZapisz obliczenia."
+  },
+  "r-2023przykladowyarkuszckerozszerzona-6.2": {
+    "answer": "$K=\\left(\\frac{3}{2},\\frac{7}{2}\\right)$, najdłuższy tor: $\\frac{5\\sqrt{2}}{2}$",
+    "difficulty": "trudne",
+    "solution": "Najpierw zauważamy, że koniec toru musi leżeć na brzegu opisanym funkcją $g$: każdy punkt $C$ łuku paraboli $f$ między punktami przecięcia $A$ i $B$ wykresów jest bliżej $P$ niż punkt $B$ (obie różnice współrzędnych są nie większe), a $B$ leży na wykresie $g$.\n[[FIG:zonaodpowiedzik-p168-0]]\nPunkty przecięcia: $x^{2}=-\\frac{1}{2}\\left(x-\\frac{1}{2}\\right)^{2}+4 \\iff 12x^{2}-4x-31=0$, więc $x_{A}=\\frac{1-\\sqrt{94}}{6}\\approx -1{,}45$, $x_{B}=\\frac{1+\\sqrt{94}}{6}\\approx 1{,}78$.\nZe wzoru na długość odcinka $|PR|=\\sqrt{(x_{R}-x_{P})^{2}+(y_{R}-y_{P})^{2}}$ dla $R=(x,g(x))$ otrzymujemy wzór ze wskazówki; maksymalizujemy wyrażenie pod pierwiastkiem $k(x)=\\frac{1}{4}x^{4}-\\frac{1}{2}x^{3}-\\frac{13}{8}x^{2}+\\frac{39}{8}x+\\frac{593}{64}$ na $[x_{A},x_{B}]$.\nPochodna (wzór $(x^{n})'=n\\cdot x^{n-1}$): $k'(x)=x^{3}-\\frac{3}{2}x^{2}-\\frac{13}{4}x+\\frac{39}{8}=\\frac{1}{8}(2x-3)(4x^{2}-13)$.\nMiejsca zerowe: $\\frac{3}{2}$, $\\pm \\frac{\\sqrt{13}}{2}\\approx \\pm 1{,}80$ – w przedziale $[x_{A},x_{B}]$ leży tylko $\\frac{3}{2}$. Na $\\left[x_{A},\\frac{3}{2}\\right)$ jest $k'>0$, na $\\left(\\frac{3}{2},x_{B}\\right]$ jest $k'<0$, więc $k$ (a z nim $|PR|$) ma maksimum dla $x=\\frac{3}{2}$.\n$g\\left(\\frac{3}{2}\\right)=-\\frac{1}{2}+4=\\frac{7}{2}$, więc $K=\\left(\\frac{3}{2},\\frac{7}{2}\\right)$ i $|PK|=\\sqrt{\\left(\\frac{5}{2}\\right)^{2}+\\left(\\frac{5}{2}\\right)^{2}}=\\frac{5\\sqrt{2}}{2}$.",
+    "question": "Na obrzeżach miasta znajduje się jezioro, na którym postanowiono stworzyć tor regatowy. Na podstawie dostępnych map wymodelowano w pewnej skali kształt linii brzegowej jeziora w kartezjańskim układzie współrzędnych $(x,y)$ za pomocą fragmentów wykresów funkcji $f$ oraz $g$ (zobacz rysunek).\nFunkcje $f$ oraz $g$ są określone wzorami $f(x)=x^{2}$ oraz $g(x)=-\\frac{1}{2}\\left(x-\\frac{1}{2}\\right)^{2}+4$.\nPoczątek toru postanowiono zlokalizować na brzegu jeziora w miejscu, któremu odpowiada w układzie współrzędnych punkt $P=(-1,1)$.\n[[FIG:ckerozszerzonaa-p145-0]]\nKoniec toru regatowego należy umieścić na linii brzegowej.\nOblicz współrzędne punktu $K$, w którym należy zlokalizować koniec toru, aby długość toru (tj. odległość końca $K$ toru od początku $P$) była możliwie największa. Oblicz długość najdłuższego toru.\nZapisz obliczenia.\nWskazówka.\nPrzy rozwiązywaniu zadania możesz skorzystać z tego, że odległość dowolnego punktu $R$ leżącego na wykresie funkcji $g$ od punktu $P$ wyraża się wzorem\n$|PR|=\\sqrt{\\frac{1}{4}x^{4}-\\frac{1}{2}x^{3}-\\frac{13}{8}x^{2}+\\frac{39}{8}x+\\frac{593}{64}}$\ngdzie $x$ jest pierwszą współrzędną punktu $R$.",
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i monotoniczność",
+    "_note": "poprawiony wzór g (brakowało kwadratu) i pierwiastek we wskazówce (sprawdzone rachunkiem); w pochodnej z klucza była literówka x^2 zamiast x"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-14.2": {
+    "answer": "$[-7,-5]\\cup [-4,2)\\cup (5,7]$",
+    "difficulty": "łatwe",
+    "solution": "Szukamy argumentów, dla których punkty wykresu leżą powyżej prostej $y=1$.\nZ wykresu odczytujemy trzy takie fragmenty dziedziny. Kropka zamalowana oznacza, że koniec należy do przedziału, a punkt, w którym wartość jest równa 1, nie należy do zbioru (nierówność ostra).\nZbiór: $[-7,-5]\\cup [-4,2)\\cup (5,7]$."
+  },
+  "p-2023sierpienpoprawkowapodstawowa-33": {
+    "answer": "24 krzesła dziennie, największy zysk 2064 zł",
+    "difficulty": "średnie",
+    "solution": "Zysk to przychód minus koszt: $Z(x)=196x-(4x^{2}+4x+240)=-4x^{2}+192x-240$ dla $x\\in \\{0,1,\\ldots ,30\\}$.\nWykres to punkty paraboli o ramionach skierowanych ku dołowi ($a=-4<0$), więc największa wartość jest w wierzchołku $W=(p,q)$.\nZe wzoru $p=-\\frac{b}{2a}=-\\frac{192}{2\\cdot (-4)}=24$, a $24\\in \\{0,1,\\ldots ,30\\}$.\n$q=Z(24)=-4\\cdot 576+192\\cdot 24-240=2064$.\nOdpowiedź: 24 krzesła dziennie, zysk 2064 zł.",
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "_note": "answer 'Stosuje się zasady oceniania arkusza standardowego'; usunięte zasady oceniania (dyskalkulia); poprawiony dział"
+  },
+  "p-2024czerwiecmaturapodstawowa-11.1": {
+    "answer": "$[0,4]$",
+    "difficulty": "łatwe",
+    "solution": "Nierówność $f(x)\\le 2$ spełniają argumenty, dla których wykres leży na prostej $y=2$ lub pod nią.\nWykres przecina prostą $y=2$ w punktach o pierwszych współrzędnych 0 i 4, a między nimi leży pod tą prostą.\nZbiór rozwiązań: $[0,4]$."
+  },
+  "r-2024czerwiecmaturarozszerzona-4": {
+    "answer": "$\\frac{1}{15}$",
+    "difficulty": "średnie",
+    "solution": "$A$ – orzeł wypadł dokładnie trzy razy z rzędu, $B$ – orzeł wypadł dokładnie trzy razy. Szukamy $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$ (prawdopodobieństwo warunkowe).\nWszystkie ciągi 10 rzutów są jednakowo prawdopodobne, więc $P(A|B)=\\frac{|A\\cap B|}{|B|}$.\n$|B|$ – liczba sposobów wyboru 3 pozycji orłów spośród 10 (kombinacje): $\\binom{10}{3}=\\frac{10\\cdot 9\\cdot 8}{3!}=120$.\n$|A\\cap B|$ – trzy orły obok siebie, pozostałe reszki: blok trzech orłów może zaczynać się na pozycjach $1,2,\\ldots ,8$, więc $|A\\cap B|=8$.\n$P(A|B)=\\frac{8}{120}=\\frac{1}{15}$.",
+    "topic": "Prawdopodobieństwo warunkowe",
+    "_note": "w solution był schemat oceniania z pustymi wzorami – przepisane"
+  },
+  "p-2024grudzienprobnapodstawowa-10": {
+    "answer": "1. $(-4,4]$; 2. $[-1,3]$; 3. $(1,3)$; 4. $(-4,-2]$",
+    "difficulty": "średnie",
+    "solution": "1. Dziedzina to suma przedziałów z definicji: $(-4,-2]\\cup (-2,2]\\cup (2,4]=(-4,4]$.\n2. Na $(-4,-2]$ wartość 3; na $(-2,2]$ funkcja $-x+1$ maleje od 3 (bez 3) do $-1$; na $(2,4]$ funkcja $x-3$ rośnie od $-1$ (bez) do 1. Zbiór wartości: $[-1,3]$.\n3. $-x+1<0 \\iff x>1$, czyli $(1,2]$; $x-3<0 \\iff x<3$, czyli $(2,3)$. Razem: $(1,3)$.\n4. Największa wartość to 3 – przyjmowana dla $x\\in (-4,-2]$.",
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=3$ dla $x\\in (-4,-2]$\n$f(x)=-x+1$ dla $x\\in (-2,2]$\n$f(x)=x-3$ dla $x\\in (2,4]$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:obnapodstawowaa-p316-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dziedziną funkcji $f$ jest przedział …………… .\n2. Zbiorem wartości funkcji $f$ jest przedział …………… .\n3. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości ujemne, jest przedział …………… .\n4. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje największą wartość, jest przedział …………… .",
+    "_note": "poprawiony zapis wzoru funkcji; poprawiony dział (był 'Optymalizacja')"
+  },
+  "p-2024grudzienprobnapodstawowa-29": {
+    "answer": "1. 6,38; 2. 6,5",
+    "difficulty": "średnie",
+    "solution": "1. Średnia ważona (wagi = liczby uczniów): $\\bar{x}=\\frac{5\\cdot 4+8\\cdot 5+12\\cdot 6+13\\cdot 7+12\\cdot 8}{50}=\\frac{20+40+72+91+96}{50}=\\frac{319}{50}=6{,}38$.\n2. Mediana dla parzystej liczby danych $n=50$: $\\frac{1}{2}\\left(a_{25}+a_{26}\\right)$. Narastająco: 5, 13, 25, 38, 50 – więc $a_{25}=6$, $a_{26}=7$ i mediana $=\\frac{6+7}{2}=6{,}5$.",
+    "question": "Do szkolnego koła czytelniczego należy 50 uczniów. Opiekun koła zebrał dane dotyczące liczby książek przeczytanych przez tych uczniów w listopadzie 2024 roku. W poniższej tabeli przedstawiono wyniki zebrane przez opiekuna.\nLiczba przeczytanych książek: 4, 5, 6, 7, 8\nLiczba uczniów, którzy przeczytali daną liczbę książek: 5, 8, 12, 13, 12\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Średnia arytmetyczna liczby przeczytanych książek w tej grupie uczniów jest równa …………… .\n2. Mediana liczby przeczytanych książek w tej grupie uczniów jest równa …………… ."
+  },
+  "p-2024majmaturapodstawowa-14.1": {
+    "answer": "$[-2,4]$",
+    "difficulty": "łatwe",
+    "solution": "Nierówność $f(x)\\ge 0$ spełniają argumenty, dla których parabola leży na osi $Ox$ lub nad nią.\nZ wykresu: miejsca zerowe $-2$ i $4$, ramiona skierowane ku dołowi – parabola jest nad osią między miejscami zerowymi.\nZbiór rozwiązań: $[-2,4]$."
+  },
+  "r-2024majmaturarozszerzona-11": {
+    "answer": "$S=(6,7)$ lub $S=(-4,-3)$",
+    "difficulty": "trudne",
+    "solution": "Promień poprowadzony do punktu styczności jest prostopadły do stycznej, więc trójkąty $ABS$ i $ACS$ są prostokątne. Z twierdzenia o odcinkach stycznych $|AB|=|AC|=m$, więc trójkąty są przystające (cecha „bok–bok–bok”).\n[[FIG:zonaodpowiedzik-p303-0]]\n$P_{ABSC}=2\\cdot \\frac{1}{2}\\cdot m\\cdot \\sqrt{5}=15$, więc $m=3\\sqrt{5}$.\nZ twierdzenia Pitagorasa: $|AS|^{2}=m^{2}+r^{2}=45+5=50$.\n$S$ leży na prostej $y=x+1$, więc $S=(s,s+1)$. Ze wzoru na długość odcinka $|AS|=\\sqrt{(x_{S}-x_{A})^{2}+(y_{S}-y_{A})^{2}}$: $(s-1)^{2}+(s-1)^{2}=50$, czyli $(s-1)^{2}=25$.\n$s=6$ lub $s=-4$, czyli $S=(6,7)$ lub $S=(-4,-3)$ (w obu przypadkach $|AS|=5\\sqrt{2}>\\sqrt{5}$)."
+  },
+  "r-2024majmaturarozszerzona-12": {
+    "answer": "$m\\in (-\\infty ,-3)$",
+    "difficulty": "trudne",
+    "solution": "Dwa różne pierwiastki $\\iff \\Delta >0$: $\\Delta =(3m+1)^{2}-4(2m^{2}+m+1)=m^{2}+2m-3=(m-1)(m+3)>0$, czyli $m\\in (-\\infty ,-3)\\cup (1,+\\infty )$.\nWzory Viète’a: $x_{1}+x_{2}=3m+1$, $x_{1}x_{2}=2m^{2}+m+1$.\nZe wzoru $x_{1}^{3}+x_{2}^{3}=(x_{1}+x_{2})^{3}-3x_{1}x_{2}(x_{1}+x_{2})$ lewa strona warunku jest równa $(x_{1}+x_{2})^{3}-9x_{1}x_{2}$.\n$(3m+1)^{3}-9(2m^{2}+m+1)\\le 3m-7 \\iff 27m^{3}+9m^{2}-3m-1\\le 0$.\n$9m^{2}(3m+1)-(3m+1)=(3m+1)(9m^{2}-1)=(3m+1)^{2}(3m-1)\\le 0$, czyli $m\\in \\left(-\\infty ,\\frac{1}{3}\\right]$.\nCzęść wspólna: $m\\in (-\\infty ,-3)$."
+  },
+  "p-2025czerwiecmaturapodstawowa-10": {
+    "answer": "1. $(-5,3]$; 2. $[0,3]$; 3. $[-2,1]$; 4. $(-3,1]$",
+    "difficulty": "średnie",
+    "solution": "1. Dziedzina: $(-5,-2]\\cup (-2,1]\\cup (1,3]=(-5,3]$.\n2. Na $(-5,-2]$ funkcja $-x-2$ przyjmuje wartości z $[0,3)$; na $(-2,1]$ – wartość 0; na $(1,3]$ funkcja $x$ – wartości z $(1,3]$. Zbiór wartości: $[0,3]$.\n3. $-x-2=0$ dla $x=-2$ oraz $f(x)=0$ dla każdego $x\\in (-2,1]$. Zbiór miejsc zerowych: $[-2,1]$.\n4. $f(-3)=1$. $f(x)<1$: na $(-5,-2]$: $-x-2<1 \\iff x>-3$, czyli $(-3,-2]$; na $(-2,1]$ zawsze ($0<1$); na $(1,3]$ nigdy. Razem: $(-3,1]$.",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=-x-2$ dla $x\\in (-5,-2]$\n$f(x)=0$ dla $x\\in (-2,1]$\n$f(x)=x$ dla $x\\in (1,3]$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p433-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dziedziną funkcji $f$ jest przedział ……………… .\n2. Zbiorem wartości funkcji $f$ jest przedział ……………… .\n3. Zbiorem wszystkich miejsc zerowych funkcji $f$ jest przedział ……………… .\n4. Zbiorem wszystkich rozwiązań nierówności $f(x)<f(-3)$ jest przedział ……………… .",
+    "_note": "poprawiony zapis wzoru funkcji"
+  },
+  "p-2025majmaturapodstawowa-11": {
+    "answer": "1. $[-4,4)$; 2. $(-3,3]$; 3. $[-4,3)$; 4. $[-2,2]$",
+    "difficulty": "średnie",
+    "solution": "1. Dziedzina: $[-4,-2]\\cup (-2,2]\\cup (2,4)=[-4,4)$.\n2. Na $[-4,-2]$ funkcja $x+5$ przyjmuje wartości z $[1,3]$; na $(-2,2]$ – wartość 3; na $(2,4)$ funkcja $-3x+9$ maleje od 3 do $-3$ (bez końców). Zbiór wartości: $(-3,3]$.\n3. Wartości dodatnie: na $[-4,2]$ zawsze; na $(2,4)$: $-3x+9>0 \\iff x<3$. Razem: $[-4,3)$.\n4. $f(x)=3$: $x+5=3$ dla $x=-2$ oraz każde $x\\in (-2,2]$; $-3x+9=3$ dla $x=2\\notin (2,4)$. Razem: $[-2,2]$.",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=x+5$ dla $x\\in [-4,-2]$\n$f(x)=3$ dla $x\\in (-2,2]$\n$f(x)=-3x+9$ dla $x\\in (2,4)$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p467-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dziedziną funkcji $f$ jest przedział …………………… .\n2. Zbiorem wartości funkcji $f$ jest przedział …………………… .\n3. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości dodatnie, jest przedział …………………… .\n4. Zbiorem wszystkich rozwiązań równania $f(x)=3$ jest przedział …………………… .",
+    "_note": "poprawiony zapis wzoru funkcji"
+  },
+  "p-2025majmaturapodstawowa-30": {
+    "answer": "1. 4,5; 2. 6",
+    "difficulty": "łatwe",
+    "solution": "Z diagramu: ocena 1 – 1 uczeń, 2 – 3, 3 – 4, 4 – 4, 5 – 5, 6 – 7 (razem 24).\n1. Mediana dla $n=24$: $\\frac{1}{2}\\left(a_{12}+a_{13}\\right)$. Narastająco: 1, 4, 8, 12, 17, 24 – więc $a_{12}=4$, $a_{13}=5$ i mediana $=4{,}5$.\n2. Dominanta to wartość najczęstsza: ocenę 6 uzyskało najwięcej uczniów (7).",
+    "question": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej liczącej 24 uczniów. Na osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:turapodstawowaa-p483-0]]\nOś pozioma – ocena: kolejne słupki dla ocen 1, 2, 3, 4, 5, 6. Oś pionowa – liczba uczniów (od 0 do 8, co 1).\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Mediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa ………… .\n2. Dominanta ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa ………… .",
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania (obrazek ich nie ma)"
+  },
+  "p-2025majmaturapodstawowa-31": {
+    "answer": "$P(x)=-2x^{2}+22x+88$, $x\\in (0,11)$; największe pole dla $x=\\frac{11}{2}$",
+    "difficulty": "trudne",
+    "solution": "Krawędzie wychodzące z $B$: $|AB|=x$, $|BC|=4$, $|BF|$. Z warunku $x+4+|BF|=15$: $|BF|=11-x$.\n[[FIG:wowaodpowiedzik-p452-0]]\nPole powierzchni całkowitej prostopadłościanu: $P_{c}=2(ab+bc+ac)$, więc $P(x)=2\\left[4x+x(11-x)+4(11-x)\\right]=-2x^{2}+22x+88$.\nDziedzina: $x>0$ i $11-x>0$, czyli $x\\in (0,11)$.\nWykres to fragment paraboli o ramionach ku dołowi; największa wartość w wierzchołku: $p=-\\frac{b}{2a}=-\\frac{22}{2\\cdot (-2)}=\\frac{11}{2}\\in (0,11)$.\nNajwiększe pole ma prostopadłościan z $x=\\frac{11}{2}$.",
+    "_note": "usunięte zasady oceniania (dyskalkulia) z answer i solution"
+  },
+  "r-2025majmaturarozszerzona-9": {
+    "answer": "$x\\in \\left\\{-\\frac{2\\pi }{3},-\\frac{\\pi }{6},\\frac{\\pi }{3},\\frac{5\\pi }{6}\\right\\}$",
+    "difficulty": "trudne",
+    "solution": "Ze wzoru na cosinus podwojonego kąta $\\cos 2\\alpha =\\cos ^{2}\\alpha -\\sin ^{2}\\alpha$ równanie przyjmuje postać $3\\cos 2x+\\sqrt{3}\\sin 2x=0$.\nGdyby $\\cos 2x=0$, to $\\sin 2x=\\pm 1$ i lewa strona byłaby równa $\\pm \\sqrt{3}\\ne 0$. Zatem $\\cos 2x\\ne 0$ i możemy podzielić przez $\\cos 2x$.\nZ $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$: $3+\\sqrt{3}\\operatorname{tg}2x=0$, czyli $\\operatorname{tg}2x=-\\sqrt{3}$.\n$2x=-\\frac{\\pi }{3}+k\\pi$, czyli $x=-\\frac{\\pi }{6}+\\frac{k\\pi }{2}$, $k\\in \\mathbb{Z}$.\nW przedziale $[-\\pi ,\\pi ]$: $k=-1,0,1,2$ dają $x=-\\frac{2\\pi }{3}$, $-\\frac{\\pi }{6}$, $\\frac{\\pi }{3}$, $\\frac{5\\pi }{6}$.",
+    "_note": "skrócone do jednego sposobu; w kluczu były zniekształcone zapisy sinxcosx"
+  },
+  "r-2025majmaturarozszerzona-11": {
+    "answer": "$m\\in (-8,-3)\\cup \\left(1,\\frac{3}{2}\\right]$",
+    "difficulty": "trudne",
+    "solution": "Dwa miejsca zerowe $\\iff$ $m\\ne 2$ i $\\Delta >0$: $\\Delta =4(2m+1)^{2}-4(2-m)(m+8)=20m^{2}+40m-60=20(m-1)(m+3)>0$, czyli $m\\in (-\\infty ,-3)\\cup (1,+\\infty )$.\nTen sam znak $\\iff x_{1}x_{2}>0$. Ze wzorów Viète’a $x_{1}x_{2}=\\frac{c}{a}=\\frac{m+8}{2-m}>0$, czyli $m\\in (-8,2)$.\n$(x_{1}-x_{2})^{2}=(x_{1}+x_{2})^{2}-4x_{1}x_{2}=\\frac{\\Delta }{a^{2}}=\\frac{20m^{2}+40m-60}{(2-m)^{2}}\\le 180$.\nMnożymy przez $(2-m)^{2}>0$: $20m^{2}+40m-60\\le 180(m-2)^{2}$, czyli $8m^{2}-38m+39\\ge 0$; $\\Delta _{m}=196$, pierwiastki $\\frac{3}{2}$ i $\\frac{13}{4}$, więc $m\\in \\left(-\\infty ,\\frac{3}{2}\\right]\\cup \\left[\\frac{13}{4},+\\infty \\right)$.\nCzęść wspólna wszystkich warunków: $m\\in (-8,-3)\\cup \\left(1,\\frac{3}{2}\\right]$."
+  },
+  "r-2025majmaturarozszerzona-12.2": {
+    "answer": "$h=5\\sqrt{3}$, $V_{\\min }=\\frac{125\\sqrt{3}\\pi }{2}$",
+    "difficulty": "średnie",
+    "solution": "Pochodna ilorazu: $\\left[\\frac{f(x)}{g(x)}\\right]'=\\frac{f'(x)\\cdot g(x)-f(x)\\cdot g'(x)}{[g(x)]^{2}}$.\n$V'(h)=\\frac{\\pi }{3}\\cdot \\frac{75h^{2}(h^{2}-25)-25h^{3}\\cdot 2h}{(h^{2}-25)^{2}}=\\frac{\\pi }{3}\\cdot \\frac{25h^{2}(h^{2}-75)}{(h^{2}-25)^{2}}$ dla $h\\in (5,+\\infty )$.\n$V'(h)=0 \\iff h^{2}=75$, czyli $h=5\\sqrt{3}$ (jedyny pierwiastek w dziedzinie).\n$V'(h)<0$ dla $h\\in (5,5\\sqrt{3})$ i $V'(h)>0$ dla $h\\in (5\\sqrt{3},+\\infty )$ – funkcja maleje, potem rośnie, więc ma najmniejszą wartość dla $h=5\\sqrt{3}$.\n$V(5\\sqrt{3})=\\frac{\\pi }{3}\\cdot \\frac{25\\cdot 375\\sqrt{3}}{75-25}=\\frac{125\\sqrt{3}\\pi }{2}$."
+  },
+  "p-2025sierpienpoprawkowapodstawowa-12.2": {
+    "answer": "1. $[-4,3]$; 2. $(-4,-1)$",
+    "difficulty": "średnie",
+    "solution": "1. Na $(-5,-3]$ funkcja $-2x-10$ maleje od 0 (bez) do $-4$; na $(-3,4]$ funkcja $x-1$ rośnie od $-4$ (bez) do 3. Zbiór wartości: $[-4,3]$.\n2. $-2x-10<-2 \\iff x>-4$, czyli $(-4,-3]$; $x-1<-2 \\iff x<-1$, czyli $(-3,-1)$. Razem: $(-4,-1)$.",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=-2x-10$ dla $x\\in (-5,-3]$\n$f(x)=x-1$ dla $x\\in (-3,4]$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:kowapodstawowaa-p523-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Zbiorem wartości funkcji $f$ jest przedział ………………… .\n2. Zbiorem wszystkich rozwiązań nierówności $f(x)<-2$ jest przedział ………………… .",
+    "_note": "poprawiony zapis wzoru funkcji"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-30": {
+    "answer": "1. 1; 2. 2; 3. 125",
+    "difficulty": "średnie",
+    "solution": "Z diagramu: 1 usterka – 16 samochodów, 2 – 10, 3 – 6, 4 – 2, 5 – 2 (razem 36).\n1. Dominanta (wartość najczęstsza): 1.\n2. Średnia ważona: $\\bar{x}=\\frac{16\\cdot 1+10\\cdot 2+6\\cdot 3+2\\cdot 4+2\\cdot 5}{36}=\\frac{72}{36}=2$.\n3. Co najmniej dwie usterki: $10+6+2+2=20$ samochodów; $\\frac{20}{16}\\cdot 100\\%=125\\%$.",
+    "question": "W stacji diagnostycznej odnotowywano liczby usterek wykrytych podczas przeglądów technicznych pięcioletnich samochodów w lipcu 2025 roku.\nWszystkie odnotowane wyniki przedstawiono na poniższym diagramie.\nNa osi poziomej podano liczbę usterek, które zostały wykryte podczas przeglądów, a na osi pionowej podano liczbę samochodów, w których wykryto daną liczbę usterek.\n[[FIG:kowapodstawowaa-p539-0]]\nOś pozioma – liczba usterek: kolejne słupki dla 1, 2, 3, 4, 5. Oś pionowa – liczba samochodów (od 0 do 18, co 2).\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dominanta liczby usterek wykrytych na tej stacji podczas tych przeglądów jest równa ………… .\n2. Średnia arytmetyczna liczby usterek wykrytych na tej stacji podczas tych przeglądów jest równa ………… .\n3. Liczba samochodów, w których wykryto podczas tych przeglądów co najmniej dwie usterki, stanowi ………… procent liczby samochodów, w których wykryto dokładnie jedną usterkę.",
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania (obrazek ich nie ma)"
+  },
+  "r-2026czerwiecmaturarozszerzona-11": {
+    "answer": "$m\\in (-\\infty ,-1]\\cup (4,+\\infty )$",
+    "difficulty": "trudne",
+    "solution": "Dwa różne pierwiastki $\\iff \\Delta =m^{2}-4m>0$, czyli $m\\in (-\\infty ,0)\\cup (4,+\\infty )$.\nWzory Viète’a: $x_{1}+x_{2}=-m$, $x_{1}x_{2}=m$.\n$x_{1}^{4}+x_{2}^{4}=(x_{1}^{2}+x_{2}^{2})^{2}-2(x_{1}x_{2})^{2}$ oraz $x_{1}^{2}+x_{2}^{2}=(x_{1}+x_{2})^{2}-2x_{1}x_{2}=m^{2}-2m$.\nWarunek: $(m^{2}-2m)^{2}-2m^{2}+4m^{3}\\ge 3 \\iff m^{4}+2m^{2}-3\\ge 0 \\iff (m^{2}-1)(m^{2}+3)\\ge 0$, czyli $m\\in (-\\infty ,-1]\\cup [1,+\\infty )$.\nCzęść wspólna: $m\\in (-\\infty ,-1]\\cup (4,+\\infty )$."
+  },
+  "p-2026majmaturapodstawowa-12.2": {
+    "answer": "1. $[-2,4]$; 2. $(-1,4)$",
+    "difficulty": "średnie",
+    "solution": "1. Na $[-4,2]$ funkcja $x+2$ przyjmuje wartości z $[-2,4]$; na $(2,5)$ funkcja $-x+5$ – z $(0,3)$. Zbiór wartości: $[-2,4]$.\n2. $x+2>1 \\iff x>-1$, czyli $(-1,2]$; $-x+5>1 \\iff x<4$, czyli $(2,4)$. Razem: $(-1,4)$.",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=x+2$ dla $x\\in [-4,2]$\n$f(x)=-x+5$ dla $x\\in (2,5)$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p593-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Zbiorem wartości funkcji $f$ jest przedział ………………… .\n2. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości większe od 1, jest przedział ………………… .",
+    "_note": "poprawiony zapis wzoru funkcji"
+  },
+  "r-2026majmaturarozszerzona-11": {
+    "answer": "$|BC|=5$, $|CD|=6$, $P=30\\sqrt{3}$",
+    "difficulty": "trudne",
+    "solution": "Oznaczenia: $x=|BC|$, $y=|CD|$, $d=|BD|$.\n[[FIG:zonaodpowiedzik-p494-0]]\nOkrąg opisany na czworokącie: sumy przeciwległych kątów są równe $180^{\\circ}$, więc $|\\measuredangle BCD|=120^{\\circ}$.\nOkrąg wpisany w czworokąt: sumy długości przeciwległych boków są równe, więc $9+y=10+x$, czyli $y=x+1$.\nTwierdzenie cosinusów $a^{2}=b^{2}+c^{2}-2bc\\cos \\alpha$ w trójkątach $ABD$ i $BCD$:\n$d^{2}=81+100-2\\cdot 9\\cdot 10\\cdot \\frac{1}{2}=91$ oraz $d^{2}=x^{2}+(x+1)^{2}-2x(x+1)\\cdot \\left(-\\frac{1}{2}\\right)=3x^{2}+3x+1$.\n$3x^{2}+3x+1=91 \\iff x^{2}+x-30=0$, więc $x=5$ ($x=-6$ odrzucamy). Zatem $|BC|=5$, $|CD|=6$.\nPole trójkąta $P=\\frac{1}{2}ab\\sin \\gamma$: $P=\\frac{1}{2}\\cdot 9\\cdot 10\\cdot \\sin 60^{\\circ}+\\frac{1}{2}\\cdot 5\\cdot 6\\cdot \\sin 120^{\\circ}=\\frac{45\\sqrt{3}}{2}+\\frac{15\\sqrt{3}}{2}=30\\sqrt{3}$."
+  },
+  "r-2026majmaturarozszerzona-12.2": {
+    "answer": "$x=4\\sqrt{3}$ m, $P_{\\min }=12\\sqrt{3}$ m$^{2}$",
+    "difficulty": "średnie",
+    "solution": "Pochodna ilorazu: $\\left[\\frac{f(x)}{g(x)}\\right]'=\\frac{f'(x)\\cdot g(x)-f(x)\\cdot g'(x)}{[g(x)]^{2}}$.\n$P'(x)=\\frac{6x^{2}(x^{2}-16)-2x^{3}\\cdot 2x}{(x^{2}-16)^{2}}=\\frac{2x^{2}(x^{2}-48)}{(x^{2}-16)^{2}}$ dla $x\\in (4,10]$.\n$P'(x)=0 \\iff x^{2}=48$, czyli $x=4\\sqrt{3}\\approx 6{,}93\\in (4,10]$.\n$P'(x)<0$ dla $x\\in (4,4\\sqrt{3})$ i $P'(x)>0$ dla $x\\in (4\\sqrt{3},10]$, więc najmniejsza wartość jest dla $x=4\\sqrt{3}$.\n$P(4\\sqrt{3})=\\frac{2\\cdot 192\\sqrt{3}}{48-16}=12\\sqrt{3}$ m$^{2}$."
+  },
+  "p-2026marzecprobnapodstawowa-11.2": {
+    "answer": "1. 4; 2. 3",
+    "difficulty": "średnie",
+    "solution": "1. Na $[-4,-2)$ funkcja $x+5$ przyjmuje wartości z $[1,3)$; na $[-2,1]$ funkcja $x+3$ – z $[1,4]$; na $(1,3]$ funkcja $-2x+5$ – z $[-1,3)$. Największa wartość: $f(1)=4$.\n2. $\\sqrt{5}\\approx 2{,}24$. $x+5=\\sqrt{5} \\Rightarrow x\\approx -2{,}76\\in [-4,-2)$; $x+3=\\sqrt{5} \\Rightarrow x\\approx -0{,}76\\in [-2,1]$; $-2x+5=\\sqrt{5} \\Rightarrow x=\\frac{5-\\sqrt{5}}{2}\\approx 1{,}38\\in (1,3]$. Równanie ma 3 rozwiązania.",
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "question": "Funkcja $f$ jest określona następująco:\n$f(x)=x+5$ dla $x\\in [-4,-2)$\n$f(x)=x+3$ dla $x\\in [-2,1]$\n$f(x)=-2x+5$ dla $x\\in (1,3]$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:obnapodstawowaa-p628-0]]\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Największa wartość funkcji $f$ jest równa ……… .\n2. Równanie $f(x)=\\sqrt{5}$ ma ……… rozwiązania.",
+    "_note": "poprawiony zapis wzoru funkcji; poprawiony dział (był 'Optymalizacja')"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-29": {
+    "answer": "1. 7,5; 2. 8; 3. $\\frac{1}{10}$",
+    "difficulty": "średnie",
+    "solution": "1. Mediana dla $n=120$: $\\frac{1}{2}\\left(a_{60}+a_{61}\\right)$. Narastająco: 6, 10, 24, 60, 98, … – więc $a_{60}=7$, $a_{61}=8$ i mediana $=7{,}5$.\n2. Dominanta (wartość najczęstsza): 8 godzin (38 osób).\n3. Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}=\\frac{12}{120}=\\frac{1}{10}$.",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "question": "Wśród 120 osób przeprowadzono ankietę, w której zadano pytanie: Ile godzin snu potrzebujesz, aby być wypoczętym?. Każdy z ankietowanych zaznaczył dokładnie jedną odpowiedź. Wyniki ankiety przedstawiono w poniższej tabeli.\nLiczba godzin snu: 4, 5, 6, 7, 8, 9, 10\nLiczba osób: 6, 4, 14, 36, 38, 10, 12\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Mediana deklarowanej liczby godzin snu przez osoby uczestniczące w ankiecie jest równa ………… .\n2. Dominanta deklarowanej liczby godzin snu przez osoby uczestniczące w ankiecie jest równa ………… .\n3. Prawdopodobieństwo zdarzenia polegającego na tym, że jedna osoba wybrana losowo spośród ankietowanych zadeklarowała 10 godzin snu, jest równe ………… .",
+    "has_figure": false,
+    "_note": "tabela zapisana czytelnie zamiast obrazka-ramki"
+  }
+}

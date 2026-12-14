@@ -1,0 +1,239 @@
+{
+  "p-2025majmaturapodstawowa-1": {
+    "difficulty": "łatwe",
+    "solution": "Wyłączamy czynnik spod pierwiastka: $\\sqrt{32}=\\sqrt{16\\cdot 2}=4\\sqrt{2}$, więc $\\sqrt{32}-\\sqrt{2}=3\\sqrt{2}$.\n$(3\\sqrt{2})^{2}=9\\cdot 2=18$.\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Z działań na potęgach $\\frac{a^{r}}{a^{s}}=a^{r-s}$ dzielimy każdy składnik licznika przez $5^{12}$:\n$\\frac{5^{12}}{5^{12}}+\\frac{5^{13}}{5^{12}}+\\frac{5^{14}}{5^{12}}=1+5+25=31$.\n(Pułapka: $5^{12}+5^{13}+5^{14}\\ne 5^{39}$ – potęgi dodaje się tylko przy mnożeniu.)\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Logarytm potęgi: $n\\cdot \\log _{a}b=\\log _{a}b^{n}$, więc $2\\log _{3}2=\\log _{3}4$.\nLogarytm ilorazu: $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$, więc $\\log _{3}108-\\log _{3}4=\\log _{3}27=3$.\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Wzory skróconego mnożenia: $(a+b)^{2}=a^{2}+2ab+b^{2}$, $(a-b)^{2}=a^{2}-2ab+b^{2}$.\n$(3x+2)^{2}-(2x-3)^{2}=(9x^{2}+12x+4)-(4x^{2}-12x+9)=5x^{2}+24x-5$.\nOdpowiedź C.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2025majmaturapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Iloczyn jest równy 0, gdy co najmniej jeden czynnik jest równy 0: $2x=0$ lub $x+3=0$ lub $x^{2}+25=0$.\n$x^{2}+25>0$ dla każdego $x$, więc rozwiązania to tylko $x=0$ i $x=-3$.\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Rozkładamy na czynniki: $x^{2}+x=x(x+1)$, a ze wzoru $(a+b)^{2}=a^{2}+2ab+b^{2}$: $x^{2}+4x+4=(x+2)^{2}$.\n$\\frac{x(x+1)}{(x+2)^{2}}\\cdot \\frac{x+2}{x}=\\frac{x+1}{x+2}$.\nOdpowiedź C.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2025majmaturapodstawowa-12.2": {
+    "difficulty": "łatwe",
+    "solution": "Wykres funkcji kwadratowej jest symetryczny względem prostej $x=p$, gdzie $W=(p,q)$ – wierzchołek paraboli.\n$W=(3,6)$, więc osią symetrii jest prosta $x=3$. (Pułapka: $y=6$ to prosta pozioma przez wierzchołek.)\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-13": {
+    "difficulty": "średnie",
+    "solution": "Funkcja liniowa $f(x)=ax+b$ nie ma miejsca zerowego wtedy i tylko wtedy, gdy $a=0$ i $b\\ne 0$ (wykres – prosta pozioma poza osią $Ox$).\n$3-m=0 \\iff m=3$, a $b=-4\\ne 0$.\nOdpowiedź C."
+  },
+  "p-2025majmaturapodstawowa-14.1": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru rekurencyjnego obliczamy kolejne wyrazy: $a_{2}=2\\cdot 2+1=5$, $a_{3}=2\\cdot 5+1=11$.\nOdpowiedź D.",
+    "question": "Ciąg $(a_{n})$ jest określony następująco: $a_{1}=2$ oraz $a_{n+1}=2a_{n}+1$ dla każdej liczby naturalnej $n\\ge 1$.\nTrzeci wyraz ciągu $(a_{n})$ jest równy",
+    "_note": "usunięta rozbita klamra '$\\{$' – wzór rekurencyjny zapisany w jednej linii"
+  },
+  "p-2025majmaturapodstawowa-14.2": {
+    "difficulty": "średnie",
+    "solution": "$a_{1}=2$, $a_{2}=5$, $a_{3}=11$.\n1. Ciąg arytmetyczny ma stałą różnicę $a_{n+1}-a_{n}=r$; tu $5-2=3\\ne 6=11-5$. Fałsz.\n2. Ciąg geometryczny ma stały iloraz $\\frac{a_{n+1}}{a_{n}}=q$ (równoważnie $a_{2}^{2}=a_{1}a_{3}$); tu $25\\ne 22$. Fałsz.\nOdpowiedź: F, F.",
+    "question": "Ciąg $(a_{n})$ jest określony następująco: $a_{1}=2$ oraz $a_{n+1}=2a_{n}+1$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest arytmetyczny.\n2. Ciąg $(a_{n})$ jest geometryczny.",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "_note": "usunięta rozbita klamra; stwierdzenia ponumerowane"
+  },
+  "p-2025majmaturapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "Ciąg geometryczny: $q=\\frac{a_{2}}{a_{1}}=\\frac{9}{27}=\\frac{1}{3}$; wzór na $n$-ty wyraz: $a_{n}=a_{1}q^{n-1}$.\n$a_{4}=27\\cdot \\left(\\frac{1}{3}\\right)^{3}=1$.\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-17": {
+    "difficulty": "średnie",
+    "solution": "Z tożsamości $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$: $\\sqrt{3}\\cdot \\frac{\\sin \\alpha }{\\cos \\alpha }=2\\sin \\alpha$.\nKąt jest ostry, więc $\\sin \\alpha \\ne 0$; dzielimy przez $\\sin \\alpha$: $\\frac{\\sqrt{3}}{\\cos \\alpha }=2$, czyli $\\cos \\alpha =\\frac{\\sqrt{3}}{2}$.\nOdpowiedź C."
+  },
+  "p-2025majmaturapodstawowa-18.1": {
+    "difficulty": "średnie",
+    "solution": "Kąt prosty jest przy $A$; środkowa $CD$ dzieli $AB$ na połowy, więc $|AD|=3$.\nTwierdzenie Pitagorasa w trójkącie $ADC$: $|AC|=\\sqrt{5^{2}-3^{2}}=4$.\nDefinicja tangensa w trójkącie prostokątnym: przyprostokątna naprzeciw kąta przez przyprostokątną przy kącie, $\\operatorname{tg}\\alpha =\\frac{|AC|}{|AD|}=\\frac{4}{3}$.\nOdpowiedź D."
+  },
+  "p-2025majmaturapodstawowa-18.2": {
+    "difficulty": "średnie",
+    "solution": "Z poprzedniej części $|AC|=4$; twierdzenie Pitagorasa w trójkącie $ABC$: $|BC|=\\sqrt{6^{2}+4^{2}}=\\sqrt{52}=2\\sqrt{13}$.\nDefinicja sinusa: przyprostokątna naprzeciw kąta przez przeciwprostokątną, $\\sin \\beta =\\frac{|AC|}{|BC|}=\\frac{4}{2\\sqrt{13}}=\\frac{2}{\\sqrt{13}}$.\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku, więc $|\\measuredangle AOB|=2\\cdot 50^{\\circ}=100^{\\circ}$.\nTrójkąt $AOB$ jest równoramienny ($|OA|=|OB|$ – promienie), więc $|\\measuredangle ABO|=\\frac{180^{\\circ}-100^{\\circ}}{2}=40^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2025majmaturapodstawowa-20": {
+    "difficulty": "trudne",
+    "solution": "Z podobieństwa $\\triangle ABC\\sim \\triangle BDA$ wierzchołki odpowiadają sobie w kolejności $A\\to B$, $B\\to D$, $C\\to A$.\nZatem bok $BD$ odpowiada bokowi $AB$, a bok $BA$ – bokowi $AC$. Stosunek odpowiadających boków jest stały (skala podobieństwa):\n$\\frac{|BD|}{|AB|}=\\frac{|BA|}{|AC|}$, czyli $\\frac{|BD|}{3}=\\frac{3}{4}$, więc $|BD|=\\frac{9}{4}=2{,}25$.\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "1. Twierdzenie cosinusów: $c^{2}=a^{2}+b^{2}-2ab\\cos \\gamma$, więc $|AC|^{2}=121+144-2\\cdot 11\\cdot 12\\cdot \\frac{1}{2}=133$, $|AC|=\\sqrt{133}$ – boki 11, 12, $\\sqrt{133}$ są różne. Fałsz.\n2. Pole trójkąta: $P_{\\Delta ABC}=\\frac{1}{2}ab\\sin \\gamma =\\frac{1}{2}\\cdot 11\\cdot 12\\cdot \\frac{\\sqrt{3}}{2}=33\\sqrt{3}$. Prawda.\nOdpowiedź: F, P.",
+    "question": "Dany jest trójkąt $ABC$, w którym $|AB|=11$, $|BC|=12$ oraz $|\\measuredangle ABC|=60^{\\circ}$ (zobacz rysunek).\n[[FIG:turapodstawowaa-p477-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Trójkąt $ABC$ jest równoramienny.\n2. Pole trójkąta $ABC$ jest równe $33\\sqrt{3}$.",
+    "topic": "Trójkąty"
+  },
+  "p-2025majmaturapodstawowa-22": {
+    "difficulty": "średnie",
+    "solution": "Długość odcinka: $|AB|=\\sqrt{(x_{B}-x_{A})^{2}+(y_{B}-y_{A})^{2}}$, więc $|AS|=\\sqrt{3^{2}+4^{2}}=5$.\nPrzekątne kwadratu dzielą się na połowy, więc przekątna ma długość $2\\cdot 5=10$. (Pułapka: 5 to połowa przekątnej.)\nOdpowiedź C."
+  },
+  "p-2025majmaturapodstawowa-23": {
+    "difficulty": "łatwe",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są równoległe wtedy i tylko wtedy, gdy $a_{1}=a_{2}$.\n$m-2=-4$, więc $m=-2$ (wtedy wyrazy wolne 5 i 1 są różne – proste się nie pokrywają).\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-24": {
+    "difficulty": "średnie",
+    "solution": "Równanie okręgu o środku $S=(a,b)$ i promieniu $r$: $(x-a)^{2}+(y-b)^{2}=r^{2}$.\n$r^{2}=|SP|^{2}=2^{2}+4^{2}=20$, więc $(x-2)^{2}+(y-4)^{2}=20$.\n(Pułapki: po prawej stronie stoi $r^{2}$, a nie $r=2\\sqrt{5}$; znaki w nawiasach są przeciwne do współrzędnych środka.)\nOdpowiedź B."
+  },
+  "p-2025majmaturapodstawowa-26": {
+    "difficulty": "łatwe",
+    "solution": "Objętość sześcianu $V=a^{3}=729$, więc $a=9$. Przekątna sześcianu o krawędzi $a$: $a\\sqrt{3}=9\\sqrt{3}$.\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-27": {
+    "difficulty": "trudne",
+    "solution": "Reguła mnożenia z analizą pozycji: zero nie może stać na miejscu setek ani jedności (liczba ma być nieparzysta), więc stoi na miejscu dziesiątek – 1 możliwość.\nSetki: cyfry 1–9 (9 możliwości); jedności: 1, 3, 5, 7, 9 (5 możliwości).\n$9\\cdot 1\\cdot 5=45$.\nOdpowiedź A."
+  },
+  "p-2025majmaturapodstawowa-28": {
+    "difficulty": "łatwe",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}$. $|\\Omega |=6\\cdot 6=36$.\nSuma 11: $(5,6)$ i $(6,5)$, więc $|A|=2$ i $P(A)=\\frac{2}{36}$.\nOdpowiedź D."
+  },
+  "p-2025majmaturapodstawowa-29": {
+    "difficulty": "łatwe",
+    "solution": "Średnia arytmetyczna: $\\bar{x}=\\frac{x_{1}+\\ldots +x_{n}}{n}$, więc suma liczb to $7\\cdot 3=21$.\n$x+y=21-(1+2+3+4+5)=6$.\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-1": {
+    "difficulty": "łatwe",
+    "solution": "$\\sqrt{a}\\cdot \\sqrt{b}=\\sqrt{ab}$: $\\sqrt{\\frac{25}{8}\\cdot 2}=\\sqrt{\\frac{25}{4}}=\\frac{5}{2}$. Z $a^{-n}=\\frac{1}{a^{n}}$: $2^{-1}=\\frac{1}{2}$.\n$\\frac{5}{2}+\\frac{1}{2}=3$.\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Procent składany: kapitał po $n$ okresach $K_{n}=K\\left(1+\\frac{p}{100}\\right)^{n}$.\n$K_{2}=10\\,000\\cdot 1{,}06^{2}=10\\,000\\cdot 1{,}1236=11\\,236$ zł, odsetki: $11\\,236-10\\,000=1236$ zł.\n(Pułapka: 1200 zł to odsetki przy procencie prostym.)\nOdpowiedź B."
+  },
+  "p-2026majmaturapodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Z $\\sqrt{a}=a^{\\frac{1}{2}}$, $a^{r}\\cdot a^{s}=a^{r+s}$ i $(a^{r})^{s}=a^{r\\cdot s}$:\n$\\sqrt{5\\sqrt{5}}=\\left(5^{1}\\cdot 5^{\\frac{1}{2}}\\right)^{\\frac{1}{2}}=\\left(5^{\\frac{3}{2}}\\right)^{\\frac{1}{2}}=5^{\\frac{3}{4}}$.\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-4": {
+    "difficulty": "średnie",
+    "solution": "Logarytm ilorazu: $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$, więc $\\log _{8}4-\\log _{8}32=\\log _{8}\\frac{1}{8}$.\nZ definicji logarytmu: $8^{-1}=\\frac{1}{8}$, więc wynik to $-1$.\nOdpowiedź B."
+  },
+  "p-2026majmaturapodstawowa-5": {
+    "difficulty": "średnie",
+    "solution": "$4^{12}=(2^{2})^{12}=2^{24}$, a z $a^{r}\\cdot b^{r}=(a\\cdot b)^{r}$: $2^{24}\\cdot 5^{24}=10^{24}$.\n1. $10^{24}=20\\cdot 5\\cdot 10^{22}$ – liczba dzieli się przez 20. Prawda.\n2. $10^{24}$ to jedynka i 24 zera – liczba 25-cyfrowa. Prawda.\nOdpowiedź: P, P.",
+    "question": "Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Liczba naturalna $4^{12}\\cdot 5^{24}$ jest podzielna przez 20.\n2. Liczba naturalna $4^{12}\\cdot 5^{24}$ jest w zapisie dziesiętnym liczbą 25-cyfrową."
+  },
+  "p-2026majmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Wzór skróconego mnożenia $(a+b)^{2}=a^{2}+2ab+b^{2}$: $x^{2}+10x+25=(x+5)^{2}$.\nDla $x=\\sqrt{2}-5$: $(\\sqrt{2})^{2}=2$.\nOdpowiedź A."
+  },
+  "p-2026majmaturapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Iloczyn jest równy 0, gdy któryś czynnik jest równy 0: rozwiązania to $x=-3$, $x=m$, $x=-2$.\nSuma rozwiązań: $-3+m-2=0$, więc $m=5$ (wtedy rozwiązania są różne, więc suma jest poprawnie policzona).\nOdpowiedź C.",
+    "question": "Dane jest równanie $3(x+3)(x-m)(2x+4)=0$, gdzie $x$ jest niewiadomą, natomiast $m$ jest pewną liczbą rzeczywistą.\nSuma wszystkich rozwiązań tego równania jest równa 0.\nLiczba $m$ jest równa"
+  },
+  "p-2026majmaturapodstawowa-9": {
+    "difficulty": "łatwe",
+    "solution": "Dziedzina: $3x-1\\ne 0$, czyli $x\\ne \\frac{1}{3}$. Z proporcji $\\frac{a}{b}=\\frac{c}{d}\\iff ad=bc$: $5(x+2)=2(3x-1)$.\n$5x+10=6x-2$, więc $x=12$.\nOdpowiedź D.",
+    "question": "Rozwiązaniem równania $\\frac{x+2}{3x-1}=\\frac{2}{5}$ jest liczba"
+  },
+  "p-2026majmaturapodstawowa-13.1": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja $f(x)=ax+b$ jest malejąca dla $a<0$; wykres przecina oś $Oy$ w punkcie $(0,b)$.\n1. Prosta opada, więc $a<0$. Fałsz.\n2. Wykres przecina oś $Oy$ w $(0,-3)$, więc $b=-3<0$. Fałsz.\nOdpowiedź: F, F.",
+    "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są pewnymi liczbami rzeczywistymi. W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment wykresu funkcji $f$. Każdy z punktów przecięcia wykresu funkcji $f$ z osiami układu współrzędnych ma obie współrzędne całkowite. Wykres funkcji $f$ jest nachylony do osi $Ox$ układu współrzędnych pod kątem o mierze $\\alpha$ (zobacz rysunek).\n[[FIG:turapodstawowaa-p595-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Współczynnik $a$ we wzorze funkcji $f$ jest liczbą dodatnią.\n2. Współczynnik $b$ we wzorze funkcji $f$ jest liczbą dodatnią."
+  },
+  "p-2026majmaturapodstawowa-13.2": {
+    "difficulty": "średnie",
+    "solution": "Współczynnik kierunkowy prostej jest równy tangensowi kąta nachylenia prostej do osi $Ox$: $a=\\operatorname{tg}\\alpha$.\nProsta przechodzi przez $(-2,0)$ i $(0,-3)$: $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}=\\frac{-3-0}{0-(-2)}=-\\frac{3}{2}$.\nKąt $\\alpha$ jest rozwarty, więc tangens jest ujemny: $\\operatorname{tg}\\alpha =-\\frac{3}{2}$.\nOdpowiedź A.",
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa"
+  },
+  "p-2026majmaturapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "Wzór na $n$-ty wyraz ciągu arytmetycznego: $a_{n}=a_{1}+(n-1)r$.\n$a_{5}=1+4r=17$, więc $r=4$; $a_{9}=1+8\\cdot 4=33$.\nOdpowiedź B."
+  },
+  "p-2026majmaturapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Kąt prosty jest przy $B$. Twierdzenie Pitagorasa: $|AB|=\\sqrt{(2\\sqrt{10})^{2}-2^{2}}=\\sqrt{36}=6$.\nDefinicja sinusa: przyprostokątna naprzeciw kąta przez przeciwprostokątną, $\\sin \\gamma =\\frac{|AB|}{|AC|}=\\frac{6}{2\\sqrt{10}}=\\frac{3}{\\sqrt{10}}$.\n(Pułapka: $\\frac{|BC|}{|AC|}=\\frac{1}{\\sqrt{10}}$ to $\\cos \\gamma$.)\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku. Kąt wpisany $CDA$ opiera się na łuku $AC$, więc $|\\measuredangle COA|=2\\cdot 50^{\\circ}=100^{\\circ}$.\n$B$ leży na krótszym łuku $AC$, więc $|\\measuredangle BOA|=100^{\\circ}-30^{\\circ}=70^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "$k\\parallel l$, więc kąty naprzemianległe przy prostych $m$ i $n$ są równe, a kąty $AOD$ i $COB$ są wierzchołkowe – trójkąty $OAD$ i $OCB$ są podobne (cecha kąt-kąt).\nStosunek odpowiadających boków: $\\frac{|OD|}{|OB|}=\\frac{|OA|}{|OC|}=\\frac{12}{8}$, więc $|OD|=6\\cdot \\frac{3}{2}=9$.\nOdpowiedź B.",
+    "topic": "Podobieństwo i twierdzenia"
+  },
+  "p-2026majmaturapodstawowa-23": {
+    "difficulty": "trudne",
+    "solution": "Rozbijamy ułamek: $\\frac{3\\sin \\alpha }{4\\cos \\alpha }+\\frac{4\\cos \\alpha }{4\\cos \\alpha }=6$.\nZ tożsamości $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$: $\\frac{3}{4}\\operatorname{tg}\\alpha +1=6$, więc $\\operatorname{tg}\\alpha =\\frac{20}{3}$.\nOdpowiedź D."
+  },
+  "p-2026majmaturapodstawowa-24.1": {
+    "difficulty": "średnie",
+    "solution": "Bok $AC$ leży na osi $Oy$: $|AC|=2-(-3)=5$. Wysokość opuszczona z $B$ na $AC$ to odległość $B$ od osi $Oy$, czyli 2.\nPole trójkąta: $P=\\frac{1}{2}a\\cdot h_{a}=\\frac{1}{2}\\cdot 5\\cdot 2=5$.\nOdpowiedź B."
+  },
+  "p-2026majmaturapodstawowa-24.2": {
+    "difficulty": "trudne",
+    "solution": "Proste $AB$ i $BC$: $a_{AB}=\\frac{1-(-3)}{2-0}=2$, $a_{BC}=\\frac{2-1}{0-2}=-\\frac{1}{2}$; $a_{AB}\\cdot a_{BC}=-1$, więc kąt prosty jest przy $B$.\nŚrodek okręgu opisanego na trójkącie prostokątnym to środek przeciwprostokątnej (kąt wpisany oparty na półokręgu jest prosty).\nŚrodek odcinka: $\\left(\\frac{x_{A}+x_{C}}{2},\\frac{y_{A}+y_{C}}{2}\\right)=\\left(0,-\\frac{1}{2}\\right)$.\nOdpowiedź D."
+  },
+  "p-2026majmaturapodstawowa-25": {
+    "difficulty": "średnie",
+    "solution": "Równanie okręgu o środku $S=(a,b)$ i promieniu $r$: $(x-a)^{2}+(y-b)^{2}=r^{2}$.\n1. $|SA|=\\sqrt{(4-1)^{2}+(-7+3)^{2}}=\\sqrt{25}=5=r$, więc $A$ leży na okręgu. Prawda.\n2. Poprawne równanie: $(x-1)^{2}+(y+3)^{2}=25$, a nie $=5$. Fałsz.\nOdpowiedź: P, F.",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $O$ o środku w punkcie $S=(1,-3)$ i o promieniu 5.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Punkt $A=(4,-7)$ leży na okręgu $O$.\n2. Okrąg $O$ jest określony równaniem $(x-1)^{2}+(y+3)^{2}=5$."
+  },
+  "p-2026majmaturapodstawowa-26": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe mają równe współczynniki kierunkowe ($a_{1}=a_{2}$): $l: y=-\\frac{1}{3}x+b$.\nPunkt $(2,-2)$: $-2=-\\frac{2}{3}+b$, więc $b=-\\frac{4}{3}$; prosta przecina oś $Oy$ w $(0,b)=\\left(0,-\\frac{4}{3}\\right)$.\nOdpowiedź D."
+  },
+  "p-2026majmaturapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Objętość walca $V=\\pi r^{2}h$, objętość stożka $V=\\frac{1}{3}\\pi r^{2}h$.\n$V_{s}=\\frac{1}{3}\\pi (2r)^{2}h=\\frac{4}{3}\\pi r^{2}h$, $V_{w}=\\pi r^{2}h$, więc $\\frac{V_{s}}{V_{w}}=\\frac{4}{3}$.\n(Pułapka: zapomnienie o podniesieniu $2r$ do kwadratu daje $\\frac{2}{3}$.)\nOdpowiedź D."
+  },
+  "p-2026majmaturapodstawowa-29": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: jedności – 1, 3 lub 5 (3 możliwości, liczba nieparzysta); setki – 1–6 (6 możliwości, bez zera); dziesiątki – 0–6 (7 możliwości).\nRazem $6\\cdot 7\\cdot 3$.\nOdpowiedź A."
+  },
+  "p-2026majmaturapodstawowa-31": {
+    "difficulty": "trudne",
+    "solution": "Z diagramów (oceny 1–6): IV A – 1, 6, 3, 3, 6, 1 uczniów; IV B – 1, 3, 6, 6, 3, 1 uczniów (po 20).\n1. Średnia ważona $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}$: IV A $\\frac{1+12+9+12+30+6}{20}=3{,}5$, IV B $\\frac{1+6+18+24+15+6}{20}=3{,}5$. Prawda.\n(Szybciej: oba diagramy są symetryczne względem 3,5.)\n2. Mediana dla $n=20$: $\\frac{1}{2}(a_{10}+a_{11})$. W obu klasach $a_{10}=3$, $a_{11}=4$, więc obie mediany to 3,5. Prawda.\nOdpowiedź: P, P.",
+    "question": "Nauczyciel matematyki po każdym sprawdzianie porównuje wyniki uzyskane przez uczniów dwóch klas: klasy IV A oraz klasy IV B. Na dwóch poniższych diagramach przedstawiono wyniki sprawdzianu ze statystyki, jakie uzyskali uczniowie tych klas.\nNa osiach poziomych podano oceny, które uzyskali uczniowie tych klas, a na osiach pionowych podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:turapodstawowaa-p611-0]]\nLewy diagram – klasa IV A, prawy – klasa IV B. Kolejne słupki odpowiadają ocenom 1, 2, 3, 4, 5, 6; oś pionowa od 0 do 7, co 1.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Średnia arytmetyczna ocen uzyskanych ze sprawdzianu ze statystyki przez uczniów klasy IV A jest równa średniej arytmetycznej ocen uzyskanych z tego sprawdzianu przez uczniów klasy IV B.\n2. Mediana ocen uzyskanych ze sprawdzianu ze statystyki przez uczniów klasy IV A jest równa medianie ocen uzyskanych z tego sprawdzianu przez uczniów klasy IV B.",
+    "_note": "dopisany opis osi diagramów (obrazek ich nie zawiera)"
+  },
+  "p-2026majmaturapodstawowa-32": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru na średnią arytmetyczną suma liczb = średnia $\\cdot$ liczba liczb: $a+b+c=3\\cdot 2=6$, $d+e+f+g=4\\cdot 5{,}5=22$.\nŚrednia siedmiu liczb: $\\frac{6+22}{7}=4$. (Pułapka: $\\frac{2+5{,}5}{2}=3{,}75$ – średnia średnich.)\nOdpowiedź C."
+  },
+  "p-2026majmaturapodstawowa-33.1": {
+    "difficulty": "średnie",
+    "solution": "Piłeczka uderza w ziemię, gdy $h(t)=0$. Z postaci iloczynowej: $-4{,}9t^{2}+14{,}7t=-4{,}9t(t-3)=0$.\n$t=0$ to chwila wyrzutu, więc pierwsze uderzenie następuje w chwili $t=3$ s.\nOdpowiedź D.",
+    "question": "W chwili $t=0$ z poziomu ziemi wyrzucono piłeczkę pionowo do góry.\nPrzyjmijmy, że wysokość $h$, na której znajduje się piłeczka w danej chwili $t$, jest określona wzorem\n$h(t)=-4{,}9t^{2}+14{,}7t$\ngdzie:\n$\\bullet$ czas $t$ jest wyrażony w sekundach (s) i zmienia się od 0 do chwili pierwszego uderzenia piłeczki o ziemię\n$\\bullet$ wysokość $h$ jest wyrażona w metrach i jest liczona względem poziomu ziemi.\nWyrzucona piłeczka po raz pierwszy uderzy w ziemię w chwili",
+    "options": {
+      "A": "$t=1{,}5$ s",
+      "B": "$t=2$ s",
+      "C": "$t=2{,}5$ s",
+      "D": "$t=3$ s"
+    },
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "_note": "przecinki dziesiętne w LaTeX jako {,}; złączona rozbita linia"
+  },
+  "p-2026majmaturapodstawowa-33.2": {
+    "difficulty": "średnie",
+    "solution": "$h$ to funkcja kwadratowa z $a<0$, więc największą wartość przyjmuje w wierzchołku, dla $p=-\\frac{b}{2a}$.\n$p=-\\frac{14{,}7}{2\\cdot (-4{,}9)}=1{,}5$ s (środek między miejscami zerowymi 0 i 3).\nOdpowiedź A.",
+    "question": "W chwili $t=0$ z poziomu ziemi wyrzucono piłeczkę pionowo do góry.\nPrzyjmijmy, że wysokość $h$, na której znajduje się piłeczka w danej chwili $t$, jest określona wzorem\n$h(t)=-4{,}9t^{2}+14{,}7t$\ngdzie:\n$\\bullet$ czas $t$ jest wyrażony w sekundach (s) i zmienia się od 0 do chwili pierwszego uderzenia piłeczki o ziemię\n$\\bullet$ wysokość $h$ jest wyrażona w metrach i jest liczona względem poziomu ziemi.\nWyrzucona piłeczka osiągnęła największą wysokość w chwili",
+    "options": {
+      "A": "$t=1{,}5$ s",
+      "B": "$t=2$ s",
+      "C": "$t=2{,}5$ s",
+      "D": "$t=3$ s"
+    },
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "_note": "przecinki dziesiętne w LaTeX jako {,}; złączona rozbita linia"
+  }
+}

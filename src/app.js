@@ -5,7 +5,9 @@
 const WEB3FORMS_ENDPOINT_URL = "https://api.web3forms.com/submit"; // <- adres Web3Forms
 const WEB3FORMS_ACCESS_KEY   = "f53dbade-cec1-44c1-8424-9a062cfa5afc"; // <- klucz dostępu Web3Forms
 const PAGE_SIZE = 24;
-const PROGRESS_KEY = "matura_done_v1";
+const DONE_KEY = "cke_done_tasks_v1";          // localStorage: tablica id zrobionych zadań
+const LEGACY_DONE_KEYS = ["matura_done_v1"];   // stare klucze – przenoszone jednorazowo do DONE_KEY
+const PREFS_KEY = "cke_done_prefs_v1";         // localStorage: filtr „Status” i „tylko niezrobione”
 const REPORT_CATEGORIES = ["Błędny wzór / potęga / ułamek","Błędna odpowiedź lub rozwiązanie","Śmieci z PDF-a / formatowanie","Zły dział lub brak rysunku","Inne"];
 const TYPE_LABEL = {abcd:"zamknięte",pf:"zamknięte",open:"otwarte",proof:"dowód"};
 const SORTS = [["new","Arkusze: od najnowszych"],["old","Arkusze: od najstarszych"],["easy","Trudność: od łatwych"],["hard","Trudność: od trudnych"],["ptsd","Punkty: od największej liczby"],["ptsa","Punkty: od najmniejszej liczby"],["dz","Dział (A–Z)"],["rnd","Losowo"]];
@@ -71,21 +73,59 @@ function sameAnswer(user,correct){
   const x=numVal(a),y=numVal(b); return x!==null&&y!==null&&Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x),Math.abs(y))}
 
 /* =====================================================================
-   4. POSTĘP („Zrobione”): localStorage + konto (db), zapis na bieżąco
+   4. POSTĘP („Zrobione”): localStorage (bez kont i backendu)
+      - zapisywana jest tablica unikalnych id zadań (nigdy indeksów listy),
+      - każdy dostęp do localStorage jest w try/catch – zablokowany storage
+        (tryb prywatny, brak miejsca, sandbox) nie psuje reszty strony,
+      - opcjonalna synchronizacja z kontem działa tylko w środowisku Claude
+        (obiekt `claude`); na GitHub Pages jest po prostu pomijana.
    ===================================================================== */
-let done={},dbRef=null,dbReady=false,dbTimer=null;
-function loadLocal(){try{const s=localStorage.getItem(PROGRESS_KEY);if(s)JSON.parse(s).forEach(i=>done[i]=1)}catch(e){}}
-function saveLocal(){try{localStorage.setItem(PROGRESS_KEY,JSON.stringify(Object.keys(done)))}catch(e){}}
-function saveRemote(){if(!dbRef||!dbReady)return;clearTimeout(dbTimer);dbTimer=setTimeout(()=>{dbRef.set({done:Object.keys(done),updated:Date.now()}).catch(()=>{})},400)}
-function setDone(id,v){if(v)done[id]=1;else delete done[id];saveLocal();saveRemote()}
-function updateProgress(){const n=Object.keys(done).length;$("prog").textContent="Zrobione: "+n+" / "+TASKS.length;$("pb").style.width=(100*n/TASKS.length)+"%"}
+const store={
+  get(k){try{return window.localStorage.getItem(k)}catch(e){return null}},
+  set(k,v){try{window.localStorage.setItem(k,v);return true}catch(e){return false}},
+  del(k){try{window.localStorage.removeItem(k)}catch(e){}}};
+let done=new Set(),storageOk=true,dbRef=null,dbReady=false,dbTimer=null;
+function parseIds(raw){try{const a=JSON.parse(raw);return Array.isArray(a)?[...new Set(a.filter(x=>typeof x==="string"&&x))]:[]}catch(e){return[]}}
+function loadDone(){
+  let raw=store.get(DONE_KEY);
+  if(raw===null){const old=LEGACY_DONE_KEYS.find(k=>store.get(k)!==null);
+    if(old){done=new Set(parseIds(store.get(old)));if(saveDone())LEGACY_DONE_KEYS.forEach(k=>store.del(k))}return}
+  done=new Set(parseIds(raw))}
+function saveDone(){storageOk=store.set(DONE_KEY,JSON.stringify([...done]));return storageOk}
+function saveRemote(){if(!dbRef||!dbReady)return;clearTimeout(dbTimer);dbTimer=setTimeout(()=>{dbRef.set({done:[...done],updated:Date.now()}).catch(()=>{})},400)}
+function setDone(id,v){if(v)done.add(id);else done.delete(id);saveDone();saveRemote()}
+function isDone(id){return done.has(id)}
+/* licznik liczy tylko id istniejących zadań (stare id z usuniętych zadań zostają w zapisie, ale nie zawyżają postępu) */
+function doneCount(){let n=0;TASKS.forEach(t=>{if(done.has(t.id))n++});return n}
+function updateProgress(){const n=doneCount();
+  $("prog").textContent="Zrobione: "+n+" / "+TASKS.length+(storageOk?"":" · uwaga: przeglądarka blokuje zapis, postęp zniknie po zamknięciu strony");
+  $("pb").style.width=(100*n/TASKS.length)+"%";$("rstDone").disabled=!n}
+/* odświeża karty, liczniki i filtr „Status” po zmianie zbioru zrobionych z zewnątrz (reset, inna karta, konto) */
+function refreshDoneUI(){
+  if(F.status!==ALL){applyFilters();return}
+  document.querySelectorAll("#list .card").forEach(c=>{const d=isDone(c.dataset.id);c.classList.toggle("dn",d);const i=c.querySelector(".chk input");if(i)i.checked=d});
+  updateProgress()}
+function loadPrefs(){try{const p=JSON.parse(store.get(PREFS_KEY)||"{}");
+  if([ALL,"do zrobienia","zrobione"].includes(p.status))F.status=p.status;$("sU").checked=!!p.onlyUndone}catch(e){}}
+function savePrefs(){store.set(PREFS_KEY,JSON.stringify({status:F.status,onlyUndone:$("sU").checked}))}
+let resetArmed=null;
+function bindDone(){
+  const b=$("rstDone"),label=b.textContent;
+  const disarm=()=>{clearTimeout(resetArmed);resetArmed=null;b.textContent=label;b.classList.remove("dng")};
+  b.onclick=()=>{
+    if(!resetArmed){b.textContent="Na pewno? Kliknij ponownie ("+doneCount()+")";b.classList.add("dng");resetArmed=setTimeout(disarm,4000);return}
+    disarm();done.clear();saveDone();saveRemote();refreshDoneUI()};
+  $("sU").addEventListener("change",savePrefs);
+  /* zmiana w innej karcie przeglądarki */
+  window.addEventListener("storage",e=>{if(e.key===DONE_KEY){done=new Set(parseIds(e.newValue||"[]"));refreshDoneUI()}})}
 async function initRemote(){try{
+  if(typeof claude==="undefined"||!claude||!claude.use)return;
   const db=await claude.use("db"),user=await claude.use("user");if(!db||!user)return;const id=await user.id();if(!id)return;
   dbRef=db.doc("data/users/"+id+"/progress");const snap=await dbRef.get();
   if(snap.metadata&&snap.metadata.fromCache&&!snap.exists)return;
-  if(snap.exists){done={};((snap.data().done)||[]).forEach(i=>done[i]=1);saveLocal()}
-  dbReady=true;if(!snap.exists&&Object.keys(done).length)saveRemote();
-  if(F.status!=="wszystkie")applyFilters();else{document.querySelectorAll("#list .card").forEach(c=>{const d=!!done[c.dataset.id];c.classList.toggle("dn",d);c.querySelector("input").checked=d});updateProgress()}
+  if(snap.exists){done=new Set(parseIds(JSON.stringify((snap.data()||{}).done||[])));saveDone()}
+  dbReady=true;if(!snap.exists&&done.size)saveRemote();
+  refreshDoneUI()
  }catch(e){}}
 
 /* =====================================================================
@@ -100,11 +140,11 @@ function renderControls(){
   seg("fL",[ALL,"podstawowy","rozszerzony"],F.level,v=>{F.level=v;applyFilters()});
   seg("fP",[ALL,"zamknięte","otwarte","dowód"],F.kind,v=>{F.kind=v;applyFilters()});
   seg("fT",[ALL,"łatwe","średnie","trudne"],F.diff,v=>{F.diff=v;applyFilters()});
-  seg("fS",[ALL,"do zrobienia","zrobione"],F.status,v=>{F.status=v;applyFilters()});
+  seg("fS",[ALL,"do zrobienia","zrobione"],F.status,v=>{F.status=v;savePrefs();applyFilters()});
   fillSelect($("fD"),SECTIONS,"wszystkie działy",F.section);fillSelect($("fM"),topicsOf(F.section),"wszystkie tematy",F.topic);
   $("fG").value=F.figure;$("q").value=F.queryRaw;$("sortS").value=F.sort}
 function matches(t){return (F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
-  &&(!F.figure||(F.figure==="1")===t.has_figure)&&(F.status===ALL||(F.status==="zrobione")===!!done[t.id])&&(!F.query||F.query.split(" ").every(w=>t.search.includes(w)))}
+  &&(!F.figure||(F.figure==="1")===t.has_figure)&&(F.status===ALL||(F.status==="zrobione")===isDone(t.id))&&(!F.query||F.query.split(" ").every(w=>t.search.includes(w)))}
 function compare(a,b){let r=0;const s=F.sort;
   if(s==="new")r=b.sheetKey-a.sheetKey;else if(s==="old")r=a.sheetKey-b.sheetKey;else if(s==="easy")r=DIFF_RANK[a.difficulty]-DIFF_RANK[b.difficulty]||a.points-b.points;
   else if(s==="hard")r=DIFF_RANK[b.difficulty]-DIFF_RANK[a.difficulty]||b.points-a.points;else if(s==="ptsd")r=b.points-a.points;else if(s==="ptsa")r=a.points-b.points;
@@ -114,7 +154,7 @@ function applyFilters(){if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.rando
   filtered=TASKS.filter(matches).sort(compare);shown=0;$("list").innerHTML="";renderControls();showMore();
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);$("sN").max=filtered.length||1;updateProgress()}
 function cardHTML(t){
-  const dn=!!done[t.id],tabs=[];
+  const dn=isDone(t.id),tabs=[];
   if(t.type!=="proof")tabs.push('<details><summary>Wynik</summary><div class="ans">'+answerHTML(t)+"</div></details>");
   tabs.push('<details><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>");
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+" · s. "+t.page+"</span></div>"
@@ -134,7 +174,7 @@ function bindList(){
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
   $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};$("fG").onchange=e=>{F.figure=e.target.value;applyFilters()};
   const so=$("sortS");SORTS.forEach(s=>{const o=document.createElement("option");o.value=s[0];o.textContent=s[1];so.appendChild(o)});so.onchange=e=>{F.sort=e.target.value;rndKeys=null;applyFilters()};
-  $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;applyFilters()}}
+  $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;savePrefs();applyFilters()}}
 
 /* =====================================================================
    6. ZGŁASZANIE BŁĘDÓW (Web3Forms + kopiowanie)
@@ -173,7 +213,7 @@ let S=null;
 function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function startStudy(list){S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
 function closeStudy(){$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0}
-function studyStart(){let pool=filtered.slice();if($("sU").checked)pool=pool.filter(t=>!done[t.id]);
+function studyStart(){let pool=filtered.slice();if($("sU").checked)pool=pool.filter(t=>!isDone(t.id));
   if(!pool.length){alert("Brak zadań do nauki dla tych filtrów.");return}
   const n=Math.max(1,Math.min(pool.length,parseInt($("sN").value)||10));startStudy(shuffled(pool).slice(0,n))}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
@@ -242,5 +282,5 @@ function bindToTop(){
    9. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-loadLocal();bindList();bindReport();bindStudy();bindToTop();applyFilters();initRemote();
+loadDone();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();applyFilters();initRemote();
 

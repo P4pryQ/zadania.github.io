@@ -1,7 +1,15 @@
 # fixes/ – ręczne poprawki zadań
 
 `tasks.json` to surowy wynik generatora – **nie edytuj go ręcznie** (kolejne generowanie nadpisałoby poprawki).
-Każda poprawka to osobny plik `fixes/<id-zadania>.json`, np. `fixes/p-2023czerwiecmaturapodstawowa-1.json`:
+Poprawki zapisuje się na dwa sposoby:
+
+- **partia**: `fixes/fixes_NN.json` (np. `fixes_01.json`), czyli obiekt `{"<id-zadania>": {...poprawka...}, ...}`; tak zapisywane są kolejne partie poprawek,
+- **pojedyncze zadanie**: `fixes/<id-zadania>.json`, w którym cały plik to jedna poprawka.
+
+Pliki są czytane alfabetycznie; jeśli dwa pliki poprawiają to samo pole, wygrywa późniejszy.
+W zadaniach dowodowych (`"type": "proof"`) pole `answer` ma być puste. W `answer` wpisuje się sam wynik końcowy, bez komentarzy z zasad oceniania.
+
+Przykład pojedynczej poprawki, np. `fixes/p-2023czerwiecmaturapodstawowa-1.json`:
 
 ```json
 {

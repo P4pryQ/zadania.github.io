@@ -3,11 +3,14 @@
 
 Wejście:  tasks.json   (surowe dane z generatora – NIE edytuj ręcznie)
           images.json  (rysunki: id -> data URI)
-          fixes/*.json (ręczne poprawki, jeden plik = jedno zadanie, nazwa = id zadania)
+          fixes/*.json (ręczne poprawki):
+            - fixes/<id>.json       – poprawka jednego zadania (nazwa pliku = id zadania)
+            - fixes/fixes_NN.json   – partia poprawek: {"<id>": {...poprawka...}, ...}
+            Pliki są czytane alfabetycznie; późniejszy plik nadpisuje pola wcześniejszego.
 Wyjście:  build/tasks.clean.json  (dane dla build_site.py)
           do-przegladu.json       (zadania z wykrytymi problemami)
 
-Format pliku fixes/<id>.json:
+Format jednej poprawki (cały plik <id>.json albo wartość w fixes_NN.json):
   {
     "answer": "A",                       # dowolne pole zadania -> nadpisuje wartość z tasks.json
     "options": {"A": "...", ...},
@@ -15,6 +18,7 @@ Format pliku fixes/<id>.json:
     "_note": "dlaczego ta poprawka",     # komentarz, pomijany przy budowaniu
     "_drop": true                        # usuń zadanie z bazy
   }
+W zadaniach dowodowych (type "proof") pole answer ma być puste.
 """
 import json
 import re
@@ -39,6 +43,7 @@ TYPES = {"abcd", "pf", "open", "proof"}
 FIG_RE = re.compile(r"\[\[FIG:([^\]]+)\]\]")
 INLINE_ABCD = re.compile(r"(^|\s)A\.\s.*\sB\.\s.*\sC\.\s.*\sD\.\s", re.S)
 PF_RE = re.compile(r"^[PF](\s*,\s*[PF])*$")
+ANSWER_JUNK = re.compile(r"Arkusz pokazowy|zdając|otrzymuje|punkt|zasad\w* oceniania|poprawn\w* metod|rozwiązanie poprawne|\(odp\. ?[A-F]\)", re.I)
 
 CHECKS = {
     "nieznana_wartosc": "level / difficulty / type spoza dozwolonych wartości",
@@ -48,6 +53,8 @@ CHECKS = {
     "otwarte_z_abcd": "typ 'open', ale treść zawiera warianty A. B. C. D. (pewnie zamknięte)",
     "pf_zla_odpowiedz": "odpowiedź P/F nie ma postaci np. 'P, F'",
     "brak_odpowiedzi": "brak odpowiedzi (answer) w zadaniu innym niż dowód",
+    "odpowiedz_z_komentarzem": "answer zawiera komentarz z zasad oceniania / dopisek zamiast samego wyniku",
+    "dowod_z_odpowiedzia": "zadanie dowodowe ma niepuste answer (powinno być puste)",
     "brak_rozwiazania": "brak rozwiązania (solution)",
     "brak_rysunku": "odwołanie [[FIG:…]] do rysunku, którego nie ma w images.json",
     "has_figure_niezgodne": "has_figure nie zgadza się z obecnością [[FIG:…]] w treści",
@@ -62,33 +69,47 @@ def load_json(path):
         return json.load(f)
 
 
+def _validate(name, tid, fx, ids):
+    if not isinstance(fx, dict):
+        return f"{name}: poprawka dla '{tid}' nie jest obiektem JSON"
+    if tid not in ids:
+        return f"{name}: nie ma zadania o id '{tid}' w tasks.json"
+    bad = [k for k in fx if k not in FIELDS and k not in META]
+    if bad or "id" in fx:
+        return f"{name} ['{tid}']: nieznane/niedozwolone pola {bad or ['id']}"
+    unknown_ign = [c for c in fx.get("_ignore", []) if c not in CHECKS]
+    if unknown_ign:
+        return f"{name} ['{tid}']: nieznane kody w _ignore {unknown_ign}"
+    return None
+
+
 def load_fixes(ids):
-    fixes, errors = {}, []
+    """Zwraca {id: poprawka}. Obsługuje fixes/<id>.json oraz partie fixes/*.json ({id: poprawka})."""
+    fixes, errors, files = {}, [], 0
     if not FIXES.is_dir():
-        return fixes, errors
+        return fixes, errors, files
     for p in sorted(FIXES.glob("*.json")):
-        tid = p.stem
         try:
-            fx = load_json(p)
+            data = load_json(p)
         except json.JSONDecodeError as e:
             errors.append(f"{p.name}: niepoprawny JSON ({e})")
             continue
-        if not isinstance(fx, dict):
+        if not isinstance(data, dict):
             errors.append(f"{p.name}: oczekiwano obiektu JSON")
             continue
-        if tid not in ids:
-            errors.append(f"{p.name}: nie ma zadania o id '{tid}' w tasks.json")
-            continue
-        bad = [k for k in fx if k not in FIELDS and k not in META]
-        if bad or "id" in fx:
-            errors.append(f"{p.name}: nieznane/niedozwolone pola {bad or ['id']}")
-            continue
-        unknown_ign = [c for c in fx.get("_ignore", []) if c not in CHECKS]
-        if unknown_ign:
-            errors.append(f"{p.name}: nieznane kody w _ignore {unknown_ign}")
-            continue
-        fixes[tid] = fx
-    return fixes, errors
+        items = {p.stem: data} if p.stem in ids else data   # pojedyncze zadanie albo partia
+        files += 1
+        for tid, fx in items.items():
+            err = _validate(p.name, tid, fx, ids)
+            if err:
+                errors.append(err)
+                continue
+            cur = fixes.setdefault(tid, {})
+            ign = set(cur.get("_ignore", [])) | set(fx.get("_ignore", []))
+            cur.update(fx)
+            if ign:
+                cur["_ignore"] = sorted(ign)
+    return fixes, errors, files
 
 
 def math_segments(s):
@@ -117,6 +138,10 @@ def check(t, images):
         add("pf_zla_odpowiedz")
     if typ != "proof" and not ans:
         add("brak_odpowiedzi")
+    if typ != "proof" and ans and (ANSWER_JUNK.search(ans) or len(ans) > 160):
+        add("odpowiedz_z_komentarzem")
+    if typ == "proof" and ans:
+        add("dowod_z_odpowiedzia")
     if not (t.get("solution") or "").strip():
         add("brak_rozwiazania")
     texts = [q, t.get("answer") or "", t.get("solution") or ""]
@@ -147,7 +172,7 @@ def main():
     if dups:
         sys.exit(f"BŁĄD: powtórzone id w tasks.json: {dups[:10]}")
 
-    fixes, errors = load_fixes(set(ids))
+    fixes, errors, fix_files = load_fixes(set(ids))
     if errors:
         print("BŁĘDY w fixes/:", *errors, sep="\n  ", file=sys.stderr)
         sys.exit(1)
@@ -169,7 +194,7 @@ def main():
             review.append({
                 "id": t["id"], "sheet": t["sheet"], "level": t["level"], "number": t["number"],
                 "page": t["page"], "type": t["type"], "issues": issues,
-                "fix_file": f"fixes/{t['id']}.json",
+                "fix_file": "fixes/fixes_NN.json",
                 "question": (t.get("question") or "")[:300],
             })
 
@@ -181,8 +206,10 @@ def main():
         "generated": datetime.now().isoformat(timespec="seconds"),
         "tasks_total": len(clean),
         "fixes_applied": len(fixes),
+        "fix_files": fix_files,
         "dropped": dropped,
         "to_review": len(review),
+        "difficulty_closed": dict(Counter(t["difficulty"] for t in clean if t["type"] in ("abcd", "pf"))),
         "by_check": {c: {"count": stats[c], "opis": CHECKS[c]} for c in CHECKS if stats[c]},
         "tasks": review,
     }
@@ -192,10 +219,12 @@ def main():
 
     used = {f for t in clean for f in FIG_RE.findall(json.dumps(t, ensure_ascii=False))}
     unused = len(set(images) - used)
-    print(f"Zadania: {len(tasks)} w tasks.json, {len(clean)} po czyszczeniu (usunięte: {dropped}), poprawki z fixes/: {len(fixes)}")
+    print(f"Zadania: {len(tasks)} w tasks.json, {len(clean)} po czyszczeniu (usunięte: {dropped}), poprawione zadania: {len(fixes)} (plików w fixes/: {fix_files})")
     print(f"Do przeglądu: {len(review)} zadań -> {REVIEW.name}")
     for c, n in stats.most_common():
         print(f"  {n:4}  {c}")
+    closed = Counter(t["difficulty"] for t in clean if t["type"] in ("abcd", "pf"))
+    print("Trudność zadań zamkniętych:", ", ".join(f"{d} {closed[d]}" for d in ("łatwe", "średnie", "trudne")))
     if unused:
         print(f"Uwaga: {unused} rysunków w images.json nie jest używanych")
     print(f"Zapisano {OUT.relative_to(ROOT)}")

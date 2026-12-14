@@ -1,0 +1,173 @@
+{
+  "p-2023przykladowyarkuszckepodstawowa-1": {
+    "difficulty": "średnie",
+    "solution": "Sześć jednakowych składników: $6\\cdot 6^{100}$, a z $a^{r}\\cdot a^{s}=a^{r+s}$: $6^{1}\\cdot 6^{100}=6^{101}$.\n(Pułapka: $6^{600}$ – przy dodawaniu wykładniki się nie sumują.)\nOdpowiedź B.",
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm ilorazu: $\\log _{a}b-\\log _{a}c=\\log _{a}\\frac{b}{c}$: $\\log _{7}49=2$.\nOdpowiedź B."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: setki – cyfry 1–9 bez 2 (8 możliwości); dziesiątki i jedności – cyfry 0–9 bez 2 (po 9).\n$8\\cdot 9\\cdot 9=648$. (Pułapka: $9^{3}=729$ dopuszcza 0 na początku.)\nOdpowiedź C."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-6": {
+    "difficulty": "średnie",
+    "solution": "Liczba $-2$ jest pierwiastkiem wielomianu, więc $W(-2)=0$ (twierdzenie Bézouta).\n$W(-2)=-24+4k+24-7k+12=12-3k=0$, więc $k=4$.\nOdpowiedź B.",
+    "question": "Dany jest wielomian $W(x)=3x^{3}+kx^{2}-12x-7k+12$, gdzie $k$ jest pewną liczbą rzeczywistą. Wiadomo, że liczba $(-2)$ jest pierwiastkiem tego wielomianu.\nLiczba $k$ jest równa"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-7": {
+    "difficulty": "trudne",
+    "solution": "Dziedzina: $2x(x-1{,}5)(x+6)\\ne 0$, czyli $x\\notin \\{0;\\,1{,}5;\\,-6\\}$.\nLicznik: $(4x-6)(x-2)^{2}=0 \\iff x=1{,}5$ lub $x=2$; ale $1{,}5$ zeruje mianownik.\nJedyne rozwiązanie: $x=2$. (Pułapki: B nie sprawdza dziedziny, C i D biorą miejsca zerowe mianownika.)\nOdpowiedź A.",
+    "question": "Równanie $\\frac{(4x-6)(x-2)^{2}}{2x(x-1{,}5)(x+6)}=0$ ma w zbiorze liczb rzeczywistych",
+    "options": {
+      "A": "dokładnie jedno rozwiązanie: $x=2$.",
+      "B": "dokładnie dwa rozwiązania: $x=1{,}5$, $x=2$.",
+      "C": "dokładnie trzy rozwiązania: $x=-6$, $x=0$, $x=2$.",
+      "D": "dokładnie cztery rozwiązania: $x=-6$, $x=0$, $x=1{,}5$, $x=2$."
+    },
+    "_note": "przecinki dziesiętne w LaTeX jako {,}"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-11": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja liniowa $f(x)=ax+b$ jest rosnąca dla $a>0$; jej wykres przecina oś $Oy$ w punkcie $(0,b)$.\nWykres rośnie, więc $a>0$; przecina oś $Oy$ poniżej początku układu, więc $b<0$.\nOdpowiedź B.",
+    "question": "Dana jest funkcja liniowa $f$ określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są liczbami rzeczywistymi.\nWykres funkcji $f$ (rysunek w arkuszu CKE) jest prostą rosnącą, która przecina oś $Oy$ poniżej początku układu współrzędnych, a oś $Ox$ – na prawo od początku układu.\nWspółczynniki $a$ i $b$ we wzorze funkcji $f$ spełniają warunki",
+    "_note": "brak rysunku w images.json – wykres opisany słownie; usunięte rozbite podpisy osi"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-13.1": {
+    "difficulty": "trudne",
+    "solution": "Zależność wykładnicza $m(t)=m_{0}\\left(\\frac{1}{2}\\right)^{\\frac{t}{T}}$ z $T=4$: w ciągu 4 dób masa każdej dawki maleje o połowę.\n$t=4$: $100\\cdot \\frac{1}{2}=50$ mg, po dawce 150 mg; $t=8$: 75 mg, po dawce 175 mg; $t=12$: 87,5 mg itd.\nMasa maleje po krzywych wykładniczych i skacze o 100 mg w chwilach $t=4,8,12$ – tak wygląda wykres A.\n(B: masa wraca do 100 mg – dawki się nie sumują; C: brak skoków; D: odcinki prostoliniowe zamiast krzywych.)\nOdpowiedź A."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-14": {
+    "difficulty": "łatwe",
+    "solution": "Procent składany: $K_{n}=K\\left(1+\\frac{p}{100}\\right)^{n}$, tu $K_{2}=20\\,000\\cdot (1{,}03)^{2}$.\n(Pułapka: C to procent prosty – $2\\cdot 3\\%$.)\nOdpowiedź D.",
+    "options": {
+      "A": "$20\\,000\\cdot (1{,}12)^{2}$",
+      "B": "$20\\,000\\cdot 2\\cdot 1{,}03$",
+      "C": "$20\\,000\\cdot 1{,}06$",
+      "D": "$20\\,000\\cdot (1{,}03)^{2}$"
+    },
+    "_note": "przecinki dziesiętne i spacja tysięcy w LaTeX"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-20": {
+    "difficulty": "łatwe",
+    "solution": "Długość odcinka: $|AC|=\\sqrt{(x_{C}-x_{A})^{2}+(y_{C}-y_{A})^{2}}=\\sqrt{6^{2}+4^{2}}=\\sqrt{52}=2\\sqrt{13}$.\nOdpowiedź B."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Kąt wpisany oparty na półokręgu jest prosty: $|\\measuredangle ACB|=90^{\\circ}$; $|AB|=2r=16$.\nDefinicja cosinusa: $\\cos \\measuredangle BAC=\\frac{|AC|}{|AB|}=\\frac{8\\sqrt{3}}{16}=\\frac{\\sqrt{3}}{2}$, więc $|\\measuredangle BAC|=30^{\\circ}$.\nOdpowiedź A.",
+    "question": "Odcinek $AB$ jest średnicą okręgu o środku w punkcie $O$ i promieniu $r=8$ (zobacz rysunek). Cięciwa $AC$ ma długość $8\\sqrt{3}$.\n[[FIG:zckepodstawowaa-p193-0]]\nMiara kąta $BAC$ jest równa",
+    "_note": "poprawiona literówka 'promienu'"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-22": {
+    "difficulty": "łatwe",
+    "solution": "Jedynka trygonometryczna: $3\\sin ^{2}\\alpha +3\\cos ^{2}\\alpha =3(\\sin ^{2}\\alpha +\\cos ^{2}\\alpha )=3$.\n$4\\operatorname{tg}\\alpha =3$, więc $\\operatorname{tg}\\alpha =\\frac{3}{4}$.\nOdpowiedź A."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-24": {
+    "difficulty": "trudne",
+    "solution": "Styczna jest prostopadła do promienia w punkcie styczności: $|\\measuredangle OAS|=|\\measuredangle OBS|=90^{\\circ}$.\nSuma kątów czworokąta $OASB$: $|\\measuredangle AOB|=360^{\\circ}-180^{\\circ}-76^{\\circ}=104^{\\circ}$.\nTrójkąt $AOB$ jest równoramienny: $|\\measuredangle OBA|=\\frac{180^{\\circ}-104^{\\circ}}{2}=38^{\\circ}$.\nOdpowiedź D."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-26": {
+    "difficulty": "średnie",
+    "solution": "$D$, $E$, $F$ – środki krawędzi bocznych, więc ostrosłup $DEFS$ jest podobny do $ABCS$ w skali $k=\\frac{1}{2}$.\nStosunek objętości brył podobnych to sześcian skali: $k^{3}=\\frac{1}{8}$. (Pułapka: $1:4$ to stosunek pól podstaw.)\nOdpowiedź C."
+  },
+  "p-2023przykladowyarkuszckepodstawowa-30.2": {
+    "difficulty": "łatwe",
+    "solution": "Dominanta to wartość występująca najczęściej – najwyższy słupek (26 uczniów) odpowiada 2,5 godziny.\nOdpowiedź B.",
+    "question": "W pewnej grupie 100 uczniów przeprowadzono sondaż dotyczący dziennego czasu korzystania z komputera. Wyniki sondażu przedstawia poniższy diagram. Na osi poziomej podano – wyrażony w godzinach – dzienny czas korzystania przez ucznia z komputera.\nNa osi pionowej przedstawiono liczbę uczniów, którzy dziennie korzystają z komputera przez określony czas.\n[[FIG:zckepodstawowaa-p202-0]]\nOś pozioma – kolejne słupki dla czasu 1; 1,5; 2; 2,5; 3; 3,5; 4; 4,5 godziny. Oś pionowa – liczba uczniów (od 0 do 30, co 5).\nDominanta dziennego czasu korzystania przez ucznia z komputera jest równa",
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania"
+  },
+  "p-2026marzecprobnapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Działania na pierwiastkach: $\\sqrt[n]{a}\\cdot \\sqrt[n]{b}=\\sqrt[n]{ab}$, $\\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}}=\\sqrt[n]{\\frac{a}{b}}$ (pierwiastek nieparzystego stopnia z liczby ujemnej istnieje).\n$\\sqrt[3]{\\frac{50\\cdot (-15)}{6}}=\\sqrt[3]{-125}=-5$.\nOdpowiedź B."
+  },
+  "p-2026marzecprobnapodstawowa-4": {
+    "difficulty": "średnie",
+    "solution": "Sprowadzamy do podstawy 2: $\\sqrt[5]{2}=2^{\\frac{1}{5}}$, $8=2^{3}$. Z definicji logarytmu: $8^{c}=2^{\\frac{1}{5}}$, czyli $2^{3c}=2^{\\frac{1}{5}}$.\n$3c=\\frac{1}{5}$, więc $c=\\frac{1}{15}$.\nOdpowiedź A."
+  },
+  "p-2026marzecprobnapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Wzór skróconego mnożenia: $x^{2}+20x+100=(x+10)^{2}$.\n$\\frac{(x+10)^{2}}{x^{3}}\\cdot \\frac{x^{2}}{x+10}=\\frac{x+10}{x}$.\nOdpowiedź C.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "question": "Dla każdej liczby rzeczywistej $x$ różnej od $(-10)$ oraz różnej od 0 wartość wyrażenia $\\frac{x^{2}+20x+100}{x^{3}}\\cdot \\frac{x^{2}}{x+10}$ jest równa wartości wyrażenia"
+  },
+  "p-2026marzecprobnapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "Wielkości odwrotnie proporcjonalne mają stały iloczyn: $x\\cdot y=\\text{const}$.\n$18\\cdot 9=24\\cdot a$, więc $a=\\frac{162}{24}=6{,}75$. (Pułapka: 12 – proporcjonalność prosta.)\nOdpowiedź B.",
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "question": "Wielkości $x$ oraz $y$ zestawione w tabeli poniżej są odwrotnie proporcjonalne.\n$x$: 18, 24\n$y$: 9, $a$\nLiczba $a$ jest równa",
+    "has_figure": false,
+    "_note": "tabela zapisana tekstem (obrazek zawierał tylko nagłówki wierszy)"
+  },
+  "p-2026marzecprobnapodstawowa-15": {
+    "difficulty": "średnie",
+    "solution": "$a_{n+1}-a_{n}=2$ – ciąg arytmetyczny z $a_{1}=5$, $r=2$; $a_{100}=a_{1}+99r=203$.\nSuma ciągu arytmetycznego: $S_{n}=\\frac{a_{1}+a_{n}}{2}\\cdot n=\\frac{5+203}{2}\\cdot 100=10\\,400$.\n(Pułapka: 203 to setny wyraz.)\nOdpowiedź C.",
+    "topic": "Ciąg arytmetyczny",
+    "question": "Ciąg $(a_{n})$ jest określony następująco: $a_{1}=5$ oraz $a_{n+1}=a_{n}+2$ dla każdej liczby naturalnej $n\\ge 1$.\nSuma stu początkowych kolejnych wyrazów ciągu $(a_{n})$ jest równa",
+    "_note": "usunięta rozbita klamra '$\\{$'"
+  },
+  "p-2026marzecprobnapodstawowa-16": {
+    "difficulty": "trudne",
+    "solution": "Z $a_{n}=a_{1}q^{n-1}$: $a_{8}=a_{6}q^{2}$, więc $a_{6}=25a_{6}q^{2}$ i $q^{2}=\\frac{1}{25}$, $q=\\pm \\frac{1}{5}$.\nDla $q<0$ wyrazy na przemian zmieniają znak – ciąg nie jest monotoniczny. Ciąg malejący wymaga $q=\\frac{1}{5}$ (przy $a_{1}>0$).\nOdpowiedź A."
+  },
+  "p-2026marzecprobnapodstawowa-18": {
+    "difficulty": "łatwe",
+    "solution": "Kąt prosty przy $A$. Definicja tangensa: $\\operatorname{tg}\\measuredangle BCA=\\frac{|AB|}{|AC|}=\\frac{3}{2}$.\n$|AB|=\\frac{3}{2}\\cdot 6=9$.\nOdpowiedź C."
+  },
+  "p-2026marzecprobnapodstawowa-19": {
+    "difficulty": "łatwe",
+    "solution": "Środek okręgu wpisanego jest jednakowo odległy od boków, więc leży na dwusiecznych kątów trójkąta – w ich punkcie przecięcia.\n(Symetralne boków – środek okręgu opisanego; środkowe – środek ciężkości; wysokości – ortocentrum.)\nOdpowiedź A.",
+    "topic": "Trójkąty"
+  },
+  "p-2026marzecprobnapodstawowa-20": {
+    "difficulty": "trudne",
+    "solution": "$|\\measuredangle COB|=90^{\\circ}$, więc kąt wpisany $CAB$ oparty na łuku $BC$ ma $45^{\\circ}$ (kąt wpisany = połowa środkowego).\nKąt $AKB$ jest przyległy do $AKD$: $|\\measuredangle AKB|=180^{\\circ}-78^{\\circ}=102^{\\circ}$; w trójkącie $AKB$: $|\\measuredangle ABK|=180^{\\circ}-102^{\\circ}-45^{\\circ}=33^{\\circ}$.\n$BD$ – średnica, więc $|\\measuredangle BAD|=90^{\\circ}$ (kąt oparty na półokręgu) i $|\\measuredangle BDA|=90^{\\circ}-33^{\\circ}=57^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2026marzecprobnapodstawowa-22": {
+    "difficulty": "średnie",
+    "solution": "Pole koła: $P=\\pi r^{2}=\\pi$. Sześciokąt foremny wpisany w okrąg o promieniu 1 ma bok 1 i składa się z 6 trójkątów równobocznych: $6\\cdot \\frac{\\sqrt{3}}{4}=\\frac{3\\sqrt{3}}{2}$.\nFigura zacieniowana = koło bez sześciokąta: $\\pi -\\frac{3\\sqrt{3}}{2}$.\nOdpowiedź B."
+  },
+  "p-2026marzecprobnapodstawowa-25": {
+    "difficulty": "trudne",
+    "solution": "Boki trójkąta $ACH$ to przekątne ścian sześcianu, więc trójkąt jest równoboczny o boku $a\\sqrt{2}$.\nPole trójkąta równobocznego: $\\frac{(a\\sqrt{2})^{2}\\sqrt{3}}{4}=\\frac{a^{2}\\sqrt{3}}{2}=4\\sqrt{3}$, więc $a^{2}=8$ i $a=2\\sqrt{2}$.\nOdpowiedź B."
+  },
+  "p-2026marzecprobnapodstawowa-28": {
+    "difficulty": "trudne",
+    "solution": "Reguła mnożenia: kolorujemy obszary po kolei tak, by każdy następny graniczył tylko z jednym już pokolorowanym (sąsiedztwa: 1–2, 2–3, 3–4, 3–5, 5–6).\nPierwszy obszar – 7 kolorów, każdy kolejny – 6 (dowolny poza kolorem sąsiada): $7\\cdot 6^{5}$.\n(Pułapka: D zakłada, że wszystkie obszary mają różne kolory.)\nOdpowiedź A."
+  },
+  "p-2026marzecprobnapodstawowa-29": {
+    "difficulty": "średnie",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $|\\Omega |=90$ (liczby 10–99), $A=\\{34,68\\}$.\n$P(A)=\\frac{2}{90}$. (Pułapka: liczb dwucyfrowych jest 90, a nie 89.)\nOdpowiedź D.",
+    "question": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy jedną liczbę.\nZdarzenie $A$ polega na tym, że wylosujemy liczbę, która jest wielokrotnością liczby 34.\nPrawdopodobieństwo zdarzenia $A$ jest równe",
+    "_note": "usunięte resztki wariantów (rozbite ułamki) z treści"
+  },
+  "p-2026marzecprobnapodstawowa-30": {
+    "difficulty": "średnie",
+    "solution": "Średnia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}$.\nLicznik: $2\\cdot (4+4+3)+3\\cdot (2+5)+4\\cdot (5+4)=22+21+36=79$; suma wag: $3\\cdot 2+2\\cdot 3+2\\cdot 4=20$.\n$\\bar{x}=\\frac{79}{20}=3{,}95$.\nOdpowiedź C.",
+    "question": "Wykładowca akademicki, aby ustalić oceny semestralne, oblicza średnie ważone ocen otrzymanych przez studentów. Ocenom przypisano następujące wagi:\n$\\bullet$ ocena z kartkówki – waga 2, $\\bullet$ ocena z projektu – waga 3, $\\bullet$ ocena za aktywność – waga 4.\nKarolina w trakcie semestru otrzymała następujące oceny:\nkartkówki: 4, 4, 3; projekty: 2, 5; aktywność: 5, 4.\nŚrednia ważona ocen uzyskanych przez Karolinę jest równa",
+    "options": {
+      "A": "3,85",
+      "B": "3,9",
+      "C": "3,95",
+      "D": "4"
+    },
+    "has_figure": false,
+    "_note": "tabela ocen zapisana tekstem (obrazek zawierał tylko nagłówki kolumn)"
+  },
+  "p-2026marzecprobnapodstawowa-32.1": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna $f(x)=a(x-p)^{2}+q$: $a=-5<0$, wierzchołek $p=\\pi \\approx 3{,}14$.\nRamiona w dół, $p\\in [0,6]$, więc największa wartość jest w wierzchołku: $x=\\pi$.\nOdpowiedź C.",
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa"
+  },
+  "p-2026marzecprobnapodstawowa-32.2": {
+    "difficulty": "trudne",
+    "solution": "Ramiona w dół, więc najmniejsza wartość w przedziale domkniętym jest na tym końcu, który leży dalej od osi symetrii $x=\\pi$.\n$|0-\\pi |\\approx 3{,}14>|6-\\pi |\\approx 2{,}86$, więc najmniejsza wartość dla $x=0$. (Pułapka: 6 – „większy koniec”.)\nOdpowiedź A.",
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa"
+  }
+}

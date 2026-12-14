@@ -1,0 +1,196 @@
+{
+  "p-2023czerwiecmaturapodstawowa-2": {
+    "difficulty": "średnie",
+    "solution": "Zamieniamy pierwiastki na potęgi: $\\sqrt[n]{a}=a^{\\frac{1}{n}}$, i korzystamy z $a^{r}\\cdot a^{s}=a^{r+s}$:\n$x^{\\frac{1}{2}}\\cdot x^{\\frac{1}{3}}\\cdot x^{\\frac{1}{6}}=x^{\\frac{3+2+1}{6}}=x^{1}=x$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-4": {
+    "difficulty": "średnie",
+    "solution": "Procent składany: $K_{n}=K\\left(1+\\frac{p}{100}\\right)^{n}$, więc $K_{2}=30\\,000\\cdot 1{,}07^{2}=30\\,000\\cdot 1{,}1449=34\\,347$ zł.\nOdsetki: $34\\,347-30\\,000=4347$ zł. (Pułapka: 4200 zł to odsetki przy procencie prostym.)\nOdpowiedź D."
+  },
+  "p-2023czerwiecmaturapodstawowa-5": {
+    "difficulty": "łatwe",
+    "solution": "Z definicji logarytmu $\\log _{a}b=c \\iff a^{c}=b$: $\\log _{2}\\frac{1}{8}=-3$ (bo $2^{-3}=\\frac{1}{8}$), $\\log _{2}4=2$.\n$-3+2=-1$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$[(1+\\sqrt{5})-(1-\\sqrt{5})]\\cdot [(1+\\sqrt{5})+(1-\\sqrt{5})]=2\\sqrt{5}\\cdot 2=4\\sqrt{5}$.\nOdpowiedź C."
+  },
+  "p-2023czerwiecmaturapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Rozkładamy licznik na czynniki: $x^{2}+x=x(x+1)$.\n$\\frac{x(x+1)}{(x-2)^{2}}\\cdot \\frac{x-2}{x}=\\frac{x+1}{x-2}$ (skracamy $x\\ne 0$ i $x-2\\ne 0$).\nOdpowiedź D.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2023czerwiecmaturapodstawowa-10": {
+    "difficulty": "średnie",
+    "solution": "Dziedzina: $x^{2}-4\\ne 0$, czyli $x\\ne -2$ i $x\\ne 2$.\nUłamek jest równy 0, gdy licznik jest równy 0: $x(x-3)(x+2)=0 \\iff x\\in \\{0,3,-2\\}$; liczba $-2$ nie należy do dziedziny.\nRozwiązania: $0$ i $3$. (Pułapka: liczenie $-2$ jako rozwiązania daje odpowiedź C.)\nOdpowiedź B."
+  },
+  "p-2023czerwiecmaturapodstawowa-11": {
+    "difficulty": "średnie",
+    "solution": "Wykresy dwóch funkcji liniowych nie mają punktów wspólnych, gdy proste są równoległe i różne: $a_{1}=a_{2}$ i $b_{1}\\ne b_{2}$.\n$2m+3=-1 \\iff m=-2$; wyrazy wolne $5\\ne 0$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-12": {
+    "difficulty": "łatwe",
+    "solution": "Współczynnik kierunkowy prostej przez dwa punkty: $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}$.\n$a=\\frac{3-(-1)}{4-(-3)}=\\frac{4}{7}$.\nOdpowiedź D."
+  },
+  "p-2023czerwiecmaturapodstawowa-16": {
+    "difficulty": "średnie",
+    "solution": "Rozwiązujemy nierówność dla $n$: $\\frac{n-2}{3}<10 \\iff n<32$.\nLiczby naturalne $n\\ge 1$ spełniające $n<32$ to $1,2,\\ldots ,31$ – jest ich 31.\n(Pułapka: $n=32$ daje wyraz równy 10, który nie jest mniejszy od 10.)\nOdpowiedź B."
+  },
+  "p-2023czerwiecmaturapodstawowa-17": {
+    "difficulty": "łatwe",
+    "solution": "Własność ciągu arytmetycznego: $a_{n}=\\frac{a_{n-1}+a_{n+1}}{2}$.\n$4=\\frac{1+(a+5)}{2}$, czyli $8=a+6$, więc $a=2$.\nOdpowiedź C."
+  },
+  "p-2023czerwiecmaturapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Iloraz: $q=\\frac{a_{2}}{a_{1}}=\\frac{-7{,}5}{3{,}75}=-2$, więc $a_{3}=a_{2}q=15$.\nSuma $n$ początkowych wyrazów ciągu geometrycznego: $S_{n}=a_{1}\\cdot \\frac{1-q^{n}}{1-q}=3{,}75\\cdot \\frac{1-(-8)}{3}=11{,}25$ (to samo: $3{,}75-7{,}5+15$).\nOdpowiedź A.",
+    "question": "Ciąg geometryczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. W tym ciągu $a_{1}=3{,}75$ oraz $a_{2}=-7{,}5$.\nSuma trzech początkowych wyrazów ciągu $(a_{n})$ jest równa",
+    "options": {
+      "A": "11,25",
+      "B": "$(-18{,}75)$",
+      "C": "15",
+      "D": "$(-15)$"
+    },
+    "_note": "przecinki dziesiętne w LaTeX jako {,}"
+  },
+  "p-2023czerwiecmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy $\\cos \\alpha$ przed nawias: $\\cos \\alpha (1-\\sin ^{2}\\alpha )$.\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$: $1-\\sin ^{2}\\alpha =\\cos ^{2}\\alpha$, więc wyrażenie to $\\cos ^{3}\\alpha$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-21": {
+    "difficulty": "trudne",
+    "solution": "Kąt wpisany oparty na półokręgu jest prosty: $|\\measuredangle ACB|=90^{\\circ}$, więc $AC\\perp BD$.\nStyczna jest prostopadła do promienia w punkcie styczności: $AD\\perp AB$, więc trójkąt $ABD$ jest prostokątny, a $AC$ to jego wysokość opuszczona na przeciwprostokątną $BD$.\nWysokość w trójkącie prostokątnym jest średnią geometryczną odcinków, na które dzieli przeciwprostokątną (na karcie: $h_{c}=\\sqrt{|AD||DB|}$, gdzie $D$ – spodek wysokości). Tu spodkiem jest $C$: $|AC|=\\sqrt{|BC|\\cdot |CD|}=\\sqrt{4\\cdot 3}=\\sqrt{12}$.\nOdległość punktu $A$ od prostej $l$ to właśnie $|AC|$.\nOdpowiedź C."
+  },
+  "p-2023czerwiecmaturapodstawowa-23": {
+    "difficulty": "trudne",
+    "solution": "Kąty wpisane oparte na tym samym łuku są równe: $|\\measuredangle ACB|=|\\measuredangle ADB|=20^{\\circ}$ (oba oparte na łuku $AB$).\nW trójkącie $KBC$: $|\\measuredangle BKC|=180^{\\circ}-40^{\\circ}-20^{\\circ}=120^{\\circ}$.\nKąt $DKC$ jest przyległy do kąta $BKC$: $|\\measuredangle DKC|=180^{\\circ}-120^{\\circ}=60^{\\circ}$.\nOdpowiedź B."
+  },
+  "p-2023czerwiecmaturapodstawowa-25": {
+    "difficulty": "trudne",
+    "solution": "Wzór na pole równoległoboku: $P=a\\cdot b\\cdot \\sin \\alpha$. Kąty przy jednym boku sumują się do $180^{\\circ}$, a $\\sin (180^{\\circ}-\\alpha )=\\sin \\alpha$, więc $\\sin 135^{\\circ}=\\sin 45^{\\circ}=\\frac{\\sqrt{2}}{2}$.\n$40\\sqrt{6}=10\\cdot |AB|\\cdot \\frac{\\sqrt{2}}{2}=5\\sqrt{2}\\,|AB|$, więc $|AB|=\\frac{40\\sqrt{6}}{5\\sqrt{2}}=8\\sqrt{3}$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-26": {
+    "difficulty": "łatwe",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są prostopadłe wtedy i tylko wtedy, gdy $a_{1}\\cdot a_{2}=-1$: $a_{g}\\cdot (-1)=-1$, więc $a_{g}=1$.\nWykres przechodzi przez $(0,-1)$, więc $b=-1$: $g(x)=x-1$.\nOdpowiedź D."
+  },
+  "p-2023czerwiecmaturapodstawowa-27": {
+    "difficulty": "średnie",
+    "solution": "Długość odcinka: $|AC|=\\sqrt{(x_{C}-x_{A})^{2}+(y_{C}-y_{A})^{2}}=\\sqrt{4^{2}+(-8)^{2}}=\\sqrt{80}$.\nKwadrat o przekątnej $d$ ma bok $\\frac{d}{\\sqrt{2}}$, więc $P=\\frac{d^{2}}{2}=\\frac{80}{2}=40$.\n(Pułapka: $d^{2}=80$ to nie pole kwadratu.)\nOdpowiedź C."
+  },
+  "p-2023czerwiecmaturapodstawowa-28": {
+    "difficulty": "trudne",
+    "solution": "$|AP|:|PB|=1:3$, więc $P$ leży na odcinku $AB$ i $\\overrightarrow{AB}=4\\cdot \\overrightarrow{AP}$.\nWspółrzędne wektora: $\\overrightarrow{AP}=[x_{P}-x_{A},y_{P}-y_{A}]=[2,-6]$, więc $\\overrightarrow{AB}=[8,-24]$.\n$B=(1+8,\\,7-24)=(9,-17)$.\nOdpowiedź B."
+  },
+  "p-2023czerwiecmaturapodstawowa-29.2": {
+    "difficulty": "trudne",
+    "solution": "Krawędź prostopadła do podstawy jest wysokością $H=12$, a jej spodek to wierzchołek kwadratu. Najdłuższa krawędź boczna kończy się w przeciwległym wierzchołku kwadratu – jej rzutem na podstawę jest przekątna $6\\sqrt{2}$.\nKąt nachylenia krawędzi do podstawy to kąt między krawędzią a jej rzutem: $\\operatorname{tg}\\alpha =\\frac{12}{6\\sqrt{2}}=\\sqrt{2}$.\nOdpowiedź A."
+  },
+  "p-2023czerwiecmaturapodstawowa-30": {
+    "difficulty": "trudne",
+    "solution": "Sześciokąt foremny o boku 5 składa się z 6 trójkątów równobocznych, więc najdłuższa przekątna podstawy $|AD|=2\\cdot 5=10$ – jest rzutem $AD'$ na podstawę.\nKąt $45^{\\circ}$: trójkąt $ADD'$ jest prostokątny równoramienny, więc $H=|AD|=10$.\nŚciana boczna to prostokąt $5\\times 10$: $P=50$.\nOdpowiedź C."
+  },
+  "p-2023czerwiecmaturapodstawowa-31": {
+    "difficulty": "średnie",
+    "solution": "Wypisujemy systematycznie (pierwsza cyfra $\\ge 1$): pierwsza 3 – $300$; pierwsza 2 – $210$, $201$; pierwsza 1 – $120$, $102$, $111$.\nRazem 6 liczb.\nOdpowiedź D."
+  },
+  "p-2024czerwiecmaturapodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm iloczynu: $\\log _{a}b+\\log _{a}c=\\log _{a}(b\\cdot c)$.\n$\\log _{3}\\left(\\frac{3}{2}\\cdot \\frac{2}{9}\\right)=\\log _{3}\\frac{1}{3}=-1$.\nOdpowiedź C.",
+    "question": "Liczba $\\log _{3}\\frac{3}{2}+\\log _{3}\\frac{2}{9}$ jest równa"
+  },
+  "p-2024czerwiecmaturapodstawowa-3": {
+    "difficulty": "średnie",
+    "solution": "Wzór skróconego mnożenia: $(a+b)^{2}=a^{2}+2ab+b^{2}$.\n$(2\\sqrt{10})^{2}+2\\cdot 2\\sqrt{10}\\cdot \\sqrt{2}+(\\sqrt{2})^{2}=40+4\\sqrt{20}+2=42+8\\sqrt{5}$, bo $\\sqrt{20}=2\\sqrt{5}$.\n(Pułapka: pominięcie podwojonego iloczynu daje 42.)\nOdpowiedź D."
+  },
+  "p-2024czerwiecmaturapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Procent składany: $K_{n}=K\\left(1+\\frac{p}{100}\\right)^{n}$, tu $p=6$ i $n=3$: $K_{3}=K_{0}\\cdot (1{,}06)^{3}$.\n(Pułapka: $K_{0}\\cdot 1{,}18$ to procent prosty.)\nOdpowiedź A."
+  },
+  "p-2024czerwiecmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Mnożymy przez 12: $3x-5<4$, czyli $x<3$.\nCałkowite dodatnie rozwiązania: 1 i 2 – są dwa.\nOdpowiedź A."
+  },
+  "p-2024czerwiecmaturapodstawowa-7": {
+    "difficulty": "średnie",
+    "solution": "Drugie równanie to pierwsze pomnożone przez $-4$: $-4(x-2y)=-12$. Równania są równoważne – opisują tę samą prostą.\nUkład jest nieoznaczony: ma nieskończenie wiele rozwiązań (wszystkie punkty prostej $x-2y=3$).\nOdpowiedź D.",
+    "question": "Układ równań $\\begin{cases}x-2y=3\\\\ -4x+8y=-12\\end{cases}$",
+    "_note": "poskładany rozbity zapis układu równań"
+  },
+  "p-2024czerwiecmaturapodstawowa-8": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$: $x^{2}-1=(x-1)(x+1)$.\n$\\frac{2x^{2}}{(x-1)(x+1)}\\cdot \\frac{x+1}{x}=\\frac{2x}{x-1}$.\nOdpowiedź B.",
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń"
+  },
+  "p-2024czerwiecmaturapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "Liczba 2 jest miejscem zerowym, więc $f(2)=0$: $(3-m)\\cdot 2+4=0$.\n$3-m=-2$, więc $m=5$.\nOdpowiedź D."
+  },
+  "p-2024czerwiecmaturapodstawowa-15.1": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna $f(x)=a(x-p)^{2}+q$: tu $a=-1<0$ (ramiona w dół), wierzchołek $W=(p,q)=(-1,4)$.\nDodatkowo $f(0)=-1+4=3$, a miejsca zerowe z $(x+1)^{2}=4$: $x=-3$ i $x=1$.\nRamiona w dół mają wykresy B i D; wierzchołek $(-1,4)$ ma tylko B. (Pułapka: D ma wierzchołek $(1,4)$ – znak w nawiasie.)\nOdpowiedź B.",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-(x+1)^{2}+4$.\nNa jednym z rysunków A–D przedstawiono, w kartezjańskim układzie współrzędnych $(x,y)$, fragment wykresu funkcji $y=f(x)$.\n[[FIG:turapodstawowaa-p287-0]]\nFragment wykresu funkcji $y=f(x)$ przedstawiono na rysunku"
+  },
+  "p-2024czerwiecmaturapodstawowa-16.1": {
+    "difficulty": "średnie",
+    "solution": "Dla $n$ nieparzystych $(-1)^{n+1}=1$, więc $a_{n}=7$; dla parzystych $(-1)^{n+1}=-1$, więc $a_{n}=3$. Ciąg: $7,3,7,3,\\ldots$\nWśród 10 wyrazów jest pięć siódemek i pięć trójek: $5\\cdot 7+5\\cdot 3=50$.\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-17": {
+    "difficulty": "łatwe",
+    "solution": "Wzór na $n$-ty wyraz ciągu arytmetycznego: $a_{n}=a_{1}+(n-1)r$, gdzie $r=a_{2}-a_{1}=6$.\n$a_{10}=7+9\\cdot 6=61$.\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Ciąg arytmetyczny: $a_{n}=\\frac{a_{n-1}+a_{n+1}}{2}$, więc $2=\\frac{-1+x}{2}$ i $x=5>0$.\nCiąg geometryczny: $a_{n}^{2}=a_{n-1}\\cdot a_{n+1}$, więc $4=-y$ i $y=-4<0$.\nOdpowiedź B.",
+    "topic": "Ciągi (ogólne, rekurencyjne)"
+  },
+  "p-2024czerwiecmaturapodstawowa-19": {
+    "difficulty": "łatwe",
+    "solution": "Z jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$: $\\cos ^{2}27^{\\circ}=1-\\sin ^{2}27^{\\circ}$.\n$1+\\cos ^{2}27^{\\circ}=2-\\sin ^{2}27^{\\circ}$.\nOdpowiedź A."
+  },
+  "p-2024czerwiecmaturapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "Wysokość $CE$ z wierzchołka $C$ odcina trójkąt prostokątny $EBC$: $|EB|=8-5=3$, $|CE|=\\sqrt{3}$.\nDefinicja tangensa w trójkącie prostokątnym: $\\operatorname{tg}\\measuredangle ABC=\\frac{|CE|}{|EB|}=\\frac{\\sqrt{3}}{3}$, a z tablicy wartości $\\operatorname{tg}30^{\\circ}=\\frac{\\sqrt{3}}{3}$.\nOdpowiedź B."
+  },
+  "p-2024czerwiecmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Długość łuku jest proporcjonalna do kąta środkowego: łuk $\\frac{1}{5}$ okręgu to kąt środkowy $\\frac{360^{\\circ}}{5}=72^{\\circ}$.\nKąty w okręgu: kąt wpisany jest równy połowie kąta środkowego opartego na tym samym łuku – $36^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-23.2": {
+    "difficulty": "średnie",
+    "solution": "Z równania okręgu $(x-a)^{2}+(y-b)^{2}=r^{2}$: środek $O$ to $(1,-2)$, $r=\\sqrt{5}$.\nSymetria względem początku układu współrzędnych: $(x,y)\\mapsto (-x,-y)$, więc środek $K$ to $(-1,2)$, promień bez zmian.\n$K:\\;(x+1)^{2}+(y-2)^{2}=5$.\nOdpowiedź D.",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $O$ o równaniu $(x-1)^{2}+(y+2)^{2}=5$.\nOkrąg $K$ jest obrazem okręgu $O$ w symetrii środkowej względem początku układu współrzędnych.\nOkrąg $K$ jest określony równaniem"
+  },
+  "p-2024czerwiecmaturapodstawowa-25": {
+    "difficulty": "łatwe",
+    "solution": "Ostrosłup o podstawie $n$-kąta ma $n$ ścian bocznych i $2n$ krawędzi ($n$ w podstawie i $n$ bocznych).\n$n=2024$, więc krawędzi jest $2\\cdot 2024=4048$.\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-26": {
+    "difficulty": "łatwe",
+    "solution": "Przekątna kwadratu o boku $a$: $a\\sqrt{2}=2\\sqrt{2}$, więc $a=2$.\nObjętość sześcianu: $V=a^{3}=8$.\nOdpowiedź A."
+  },
+  "p-2024czerwiecmaturapodstawowa-27": {
+    "difficulty": "średnie",
+    "solution": "Rzutem przekątnej graniastosłupa na podstawę jest przekątna kwadratu $4\\sqrt{2}$.\nDefinicja tangensa w trójkącie prostokątnym: $\\operatorname{tg}\\alpha =\\frac{H}{4\\sqrt{2}}=2$, więc $H=8\\sqrt{2}$.\n(Pułapka: 8 wychodzi, gdy za rzut przyjąć bok podstawy.)\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Z diagramu: oceny 1–6 uzyskało kolejno 2, 9, 5, 3, 5, 1 uczniów (razem 25).\nŚrednia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}=\\frac{2+18+15+12+25+6}{25}=\\frac{78}{25}=3{,}12$.\nOdpowiedź B.",
+    "question": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej.\nNa osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:turapodstawowaa-p299-0]]\nOś pozioma – ocena: kolejne słupki dla ocen 1, 2, 3, 4, 5, 6. Oś pionowa – liczba uczniów (od 0 do 10, co 1).\nŚrednia arytmetyczna ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa",
+    "options": {
+      "A": "3",
+      "B": "3,12",
+      "C": "3,5",
+      "D": "$4{,}1(6)$"
+    },
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania (obrazek ich nie ma)"
+  },
+  "p-2024czerwiecmaturapodstawowa-29": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia: ostatnia cyfra 2 lub 4 (liczba parzysta) – 2 możliwości; każda z pozostałych trzech cyfr: 2, 4 lub 7 – po 3 możliwości.\n$3\\cdot 3\\cdot 3\\cdot 2=54$.\nOdpowiedź C."
+  },
+  "p-2024czerwiecmaturapodstawowa-30": {
+    "difficulty": "łatwe",
+    "solution": "Klasyczna definicja prawdopodobieństwa: $P(A)=\\frac{|A|}{|\\Omega |}$, więc $\\frac{18}{n}=\\frac{3}{5}$ i $n=30$.\nKul białych: $30-18=12$.\nOdpowiedź B."
+  }
+}

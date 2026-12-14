@@ -1,0 +1,210 @@
+{
+  "p-2023majmaturapodstawowa-1": {
+    "difficulty": "średnie",
+    "solution": "Na osi zaznaczono dwie półproste: $(-\\infty ,-2]$ oraz $[5,+\\infty )$ – końce $-2$ i $5$ należą do zbioru.\nZ własności wartości bezwzględnej: $|x-a|\\ge b \\iff x\\le a-b$ lub $x\\ge a+b$. Liczba $a$ to środek między końcami, a $b$ – odległość końca od środka.\n$a=\\frac{-2+5}{2}=1{,}5$, $b=5-1{,}5=3{,}5$, więc zbiór opisuje nierówność $|x-1{,}5|\\ge 3{,}5$.\n(Pułapka: znak $\\le$ opisywałby odcinek między $-2$ i $5$, a nie dwie półproste.)\nOdpowiedź B.",
+    "question": "Na osi liczbowej zaznaczono sumę przedziałów.\n[[FIG:turapodstawowaa-p112-0]]\nZbiór zaznaczony na osi jest zbiorem wszystkich rozwiązań nierówności"
+  },
+  "p-2023majmaturapodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Dla pierwiastków nieparzystego stopnia $\\sqrt[3]{a}\\cdot \\sqrt[3]{b}=\\sqrt[3]{a\\cdot b}$ (z $(a\\cdot b)^{r}=a^{r}\\cdot b^{r}$ dla $r=\\frac{1}{3}$).\n$\\sqrt[3]{-\\frac{27}{16}}\\cdot \\sqrt[3]{2}=\\sqrt[3]{-\\frac{27}{8}}=-\\frac{3}{2}$, bo $\\left(-\\frac{3}{2}\\right)^{3}=-\\frac{27}{8}$.\nOdpowiedź A."
+  },
+  "p-2023majmaturapodstawowa-4": {
+    "difficulty": "łatwe",
+    "solution": "Logarytm iloczynu: $\\log _{a}(b\\cdot c)=\\log _{a}b+\\log _{a}c$.\n$\\log _{9}27+\\log _{9}3=\\log _{9}81$, a z definicji logarytmu $\\log _{a}b=c \\iff a^{c}=b$: $\\log _{9}81=2$, bo $9^{2}=81$.\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-5": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(2a-3)^{2}-(2a+3)^{2}=[(2a-3)-(2a+3)]\\cdot [(2a-3)+(2a+3)]=(-6)\\cdot 4a=-24a$.\nOdpowiedź A."
+  },
+  "p-2023majmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "Mnożymy obie strony przez 3: $-6x-18\\le 2-x$, czyli $-5x\\le 20$.\nDzielimy przez $-5$ (liczbę ujemną – zmieniamy zwrot nierówności): $x\\ge -4$, czyli $x\\in [-4,+\\infty )$.\nOdpowiedź C."
+  },
+  "p-2023majmaturapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Iloczyn jest równy 0, gdy co najmniej jeden czynnik jest równy 0 (czynnik $\\sqrt{3}\\ne 0$).\n$x^{2}-2=0 \\iff x=-\\sqrt{2}$ lub $x=\\sqrt{2}$; $x+3=0 \\iff x=-3$.\nWśród podanych liczb rozwiązaniem jest $\\sqrt{2}$.\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-8": {
+    "difficulty": "średnie",
+    "solution": "Dziedzina: mianownik $\\ne 0$, czyli $x\\ne 1$ i $x\\ne -1$.\nUłamek jest równy 0 tylko wtedy, gdy licznik jest równy 0: $(x+1)(x-1)^{2}=0 \\iff x=-1$ lub $x=1$ – ale obie liczby są wyłączone z dziedziny.\nRównanie nie ma rozwiązania. (Pułapka: rozwiązanie licznika bez sprawdzenia dziedziny.)\nOdpowiedź A.",
+    "section": "Równania i nierówności",
+    "topic": "Równania"
+  },
+  "p-2023majmaturapodstawowa-10": {
+    "difficulty": "łatwe",
+    "solution": "Współczynnik kierunkowy prostej przez dwa punkty: $a=\\frac{y_{B}-y_{A}}{x_{B}-x_{A}}$; prosta $y=ax+b$ przecina oś $Oy$ w punkcie $(0,b)$.\nPierwsza prosta: przez $(0,-1)$ i $(1,1)$, więc $a=2$, $b=-1$: $y=2x-1$.\nDruga prosta: przez $(0,2)$ i $(1,1)$, więc $a=-1$, $b=2$: $y=-x+2$.\nOdpowiedź D.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań"
+  },
+  "p-2023majmaturapodstawowa-12.1": {
+    "difficulty": "łatwe",
+    "solution": "Dziedzina to zbiór pierwszych współrzędnych wszystkich punktów wykresu.\nWykres składa się z części dla $x\\in [-6,-3)$, $x\\in [-3,1]$ i $x\\in (1,5]$, a punkty dla $x=-6$ i $x=5$ są zamalowane. Razem: $[-6,5]$.\nOdpowiedź A."
+  },
+  "p-2023majmaturapodstawowa-12.2": {
+    "difficulty": "średnie",
+    "solution": "Patrzymy tylko na część wykresu nad przedziałem $[-4,1]$.\nNa $[-4,-3)$ funkcja jest stała i równa 2, a na $[-3,1]$ rośnie od $-3$ do $1$. Największa wartość w $[-4,1]$ to 2.\n(Pułapka: 5 to największa wartość w całej dziedzinie, przyjmowana dopiero dla $x>1$.)\nOdpowiedź C.",
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ narysowano wykres funkcji $y=f(x)$ (zobacz rysunek).\n[[FIG:turapodstawowaa-p120-0]]\nNajwiększa wartość funkcji $f$ w przedziale $[-4,1]$ jest równa",
+    "_note": "usunięty wiersz z wariantami (były wyświetlane podwójnie); poprawiony dział"
+  },
+  "p-2023majmaturapodstawowa-12.3": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja jest malejąca w zbiorze, w którym większemu argumentowi odpowiada mniejsza wartość – wykres opada.\nNa $[-6,-3)$ funkcja jest stała, na $[-3,1]$ rosnąca, na $(1,2]$ stała, a na $[2,5]$ maleje od 5 do 3.\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja liniowa $f(x)=ax+b$ jest malejąca dla $a<0$, a jej wykres przecina oś $Oy$ w punkcie $(0,b)$.\nWykres opada, więc $a<0$; przecina oś $Oy$ nad początkiem układu, więc $b>0$.\nOdpowiedź C.",
+    "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są pewnymi liczbami rzeczywistymi. Na rysunku obok przedstawiono fragment wykresu funkcji $f$ w kartezjańskim układzie współrzędnych $(x,y)$.\n[[FIG:turapodstawowaa-p121-0]]\nLiczba $a$ oraz liczba $b$ we wzorze funkcji $f$ spełniają warunki:"
+  },
+  "p-2023majmaturapodstawowa-14": {
+    "difficulty": "średnie",
+    "solution": "Ze wzorów Viète’a $x_{1}+x_{2}=-\\frac{b}{a}$ oraz wzoru na wierzchołek $p=-\\frac{b}{2a}$ wynika $p=\\frac{x_{1}+x_{2}}{2}$ – wierzchołek leży w połowie między miejscami zerowymi.\n$3=\\frac{-5+x_{2}}{2}$, więc $x_{2}=11$.\nOdpowiedź A."
+  },
+  "p-2023majmaturapodstawowa-15": {
+    "difficulty": "łatwe",
+    "solution": "Podstawiamy $n=4$ do wzoru ogólnego: $a_{4}=2^{4}\\cdot (4+1)=16\\cdot 5=80$.\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-16": {
+    "difficulty": "łatwe",
+    "solution": "Dla sąsiednich wyrazów ciągu geometrycznego: $(a_{n})^{2}=a_{n-1}\\cdot a_{n+1}$.\n$9^{2}=27\\cdot (a-1)$, czyli $81=27a-27$, więc $a=4$.\nOdpowiedź C."
+  },
+  "p-2023majmaturapodstawowa-18": {
+    "difficulty": "średnie",
+    "solution": "Definicja funkcji trygonometrycznych dowolnego kąta: dla punktu $P=(x,y)$ na końcowym ramieniu kąta $\\operatorname{tg}\\alpha =\\frac{y}{x}$ (o ile $x\\ne 0$).\n$P=(-3,1)$, więc $\\operatorname{tg}\\alpha =\\frac{1}{-3}=-\\frac{1}{3}$.\n(Pułapki: $\\frac{x}{y}=-3$ oraz $\\frac{x}{r}$, $\\frac{y}{r}$ z $r=\\sqrt{10}$ to cosinus i sinus.)\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy $\\sin ^{2}\\alpha$ przed nawias: $\\sin ^{4}\\alpha +\\sin ^{2}\\alpha \\cos ^{2}\\alpha =\\sin ^{2}\\alpha (\\sin ^{2}\\alpha +\\cos ^{2}\\alpha )$.\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$ wyrażenie jest równe $\\sin ^{2}\\alpha$.\nOdpowiedź A."
+  },
+  "p-2023majmaturapodstawowa-20": {
+    "difficulty": "trudne",
+    "solution": "Łączymy dwa wzory na pole rombu: $P=a^{2}\\cdot \\sin \\alpha$ oraz $P=\\frac{1}{2}\\cdot |AC|\\cdot |BD|$.\nZe wzoru redukcyjnego $\\sin (180^{\\circ}-\\alpha )=\\sin \\alpha$: $\\sin 150^{\\circ}=\\sin 30^{\\circ}=\\frac{1}{2}$, więc $P=(6\\sqrt{2})^{2}\\cdot \\frac{1}{2}=36$.\n$\\frac{1}{2}d_{1}d_{2}=36$, czyli $d_{1}d_{2}=72$. (Pułapka: 36 to pole, a nie iloczyn przekątnych.)\nOdpowiedź B."
+  },
+  "p-2023majmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "$|OA|=|OC|$ (promienie), więc trójkąt $AOC$ jest równoramienny: $|\\measuredangle OAC|=|\\measuredangle ACO|=70^{\\circ}$ i $|\\measuredangle AOC|=180^{\\circ}-140^{\\circ}=40^{\\circ}$.\nKąty w okręgu: miara kąta wpisanego jest równa połowie miary kąta środkowego opartego na tym samym łuku, więc $|\\measuredangle ABC|=\\frac{1}{2}\\cdot 40^{\\circ}=20^{\\circ}$.\nOdpowiedź B."
+  },
+  "p-2023majmaturapodstawowa-24": {
+    "difficulty": "łatwe",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są równoległe wtedy i tylko wtedy, gdy $a_{1}=a_{2}$, więc $a=-\\frac{1}{3}$.\nRównanie prostej o współczynniku $a$ przez punkt $P=(x_{0},y_{0})$: $y=a(x-x_{0})+y_{0}=-\\frac{1}{3}(x-3)+5=-\\frac{1}{3}x+6$, więc $b=6$.\nOdpowiedź D."
+  },
+  "p-2023majmaturapodstawowa-25": {
+    "difficulty": "trudne",
+    "solution": "Kąt nachylenia przekątnej $d$ graniastosłupa do podstawy to kąt między nią a jej rzutem – przekątną podstawy.\nPrzekątna kwadratu o boku 15: $15\\sqrt{2}$.\nW trójkącie prostokątnym (przyprostokątna przy kącie = przeciwprostokątna $\\cdot \\cos \\alpha$): $15\\sqrt{2}=d\\cdot \\cos \\alpha =d\\cdot \\frac{\\sqrt{2}}{3}$, więc $d=45$.\nOdpowiedź B."
+  },
+  "p-2023majmaturapodstawowa-27": {
+    "difficulty": "średnie",
+    "solution": "Ostrosłup o podstawie $n$-kąta ma $W=n+1$ wierzchołków ($n$ w podstawie i wierzchołek) oraz $K=2n$ krawędzi ($n$ w podstawie i $n$ bocznych).\n$\\frac{n+1}{2n}=\\frac{3}{5}$, czyli $5n+5=6n$, więc $n=5$ – pięciokąt foremny.\nOdpowiedź B."
+  },
+  "p-2023majmaturapodstawowa-28": {
+    "difficulty": "średnie",
+    "solution": "Reguła mnożenia (jak przy wariacjach z powtórzeniami $n^{k}$): pierwsza cyfra – 5 lub 7 (nie 0), czyli 2 możliwości; każda z pozostałych 4 cyfr – 0, 5 lub 7, czyli 3 możliwości.\nLiczba takich liczb: $2\\cdot 3^{4}$. (Pułapka: $3^{5}$ liczy też „liczby” zaczynające się od 0.)\nOdpowiedź C."
+  },
+  "p-2023majmaturapodstawowa-31.1": {
+    "difficulty": "średnie",
+    "solution": "1. $L(30)=-900+660+279=39$ to liczba klientów tylko w 30. dniu; łączna liczba to suma $L(1)+L(2)+\\ldots +L(30)$. Fałsz.\n2. $L(3)=-9+66+279=336$. Prawda.\nOdpowiedź: F, P.",
+    "question": "Właściciel pewnej apteki przeanalizował dane dotyczące liczby obsługiwanych klientów z 30 kolejnych dni. Przyjmijmy, że liczbę $L$ obsługiwanych klientów $n$-tego dnia opisuje funkcja\n$L(n)=-n^{2}+22n+279$\ngdzie $n$ jest liczbą naturalną spełniającą warunki $n\\ge 1$ i $n\\le 30$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Łączna liczba klientów obsłużonych w czasie wszystkich analizowanych dni jest równa $L(30)$.\n2. W trzecim dniu analizowanego okresu obsłużono 336 klientów.",
+    "_note": "usunięte śmieciowe 'P F' z treści, stwierdzenia ponumerowane"
+  },
+  "p-2024majmaturapodstawowa-2": {
+    "difficulty": "łatwe",
+    "solution": "Sprowadzamy do podstawy 2, korzystając z $(a^{r})^{s}=a^{r\\cdot s}$ i $a^{-n}=\\frac{1}{a^{n}}$: $\\left(\\frac{1}{16}\\right)^{8}=(2^{-4})^{8}=2^{-32}$, $8^{16}=(2^{3})^{16}=2^{48}$.\nZ $a^{r}\\cdot a^{s}=a^{r+s}$: $2^{-32}\\cdot 2^{48}=2^{16}$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-4": {
+    "difficulty": "średnie",
+    "solution": "Z definicji logarytmu: $\\log _{a}b=c \\iff a^{c}=b$. Szukamy $c$ takiego, że $(\\sqrt{3})^{c}=9$.\n$\\sqrt{3}=3^{\\frac{1}{2}}$, więc $(\\sqrt{3})^{c}=3^{\\frac{c}{2}}=3^{2}$, czyli $c=4$.\n(Pułapka: $\\log _{3}9=2$ – podstawa to $\\sqrt{3}$, a nie 3.)\nOdpowiedź C."
+  },
+  "p-2024majmaturapodstawowa-5": {
+    "difficulty": "łatwe",
+    "solution": "Ze wzoru skróconego mnożenia na różnicę kwadratów $a^{2}-b^{2}=(a-b)(a+b)$:\n$(2a+b)^{2}-(2a-b)^{2}=[(2a+b)-(2a-b)]\\cdot [(2a+b)+(2a-b)]=2b\\cdot 4a=8ab$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-6": {
+    "difficulty": "łatwe",
+    "solution": "$1-\\frac{3}{2}x<\\frac{2}{3}-x \\iff 1-\\frac{2}{3}<\\frac{3}{2}x-x \\iff \\frac{1}{3}<\\frac{1}{2}x \\iff x>\\frac{2}{3}$.\nZbiór rozwiązań: $\\left(\\frac{2}{3},+\\infty \\right)$.\nOdpowiedź D."
+  },
+  "p-2024majmaturapodstawowa-7": {
+    "difficulty": "łatwe",
+    "solution": "Ułamek jest równy 0, gdy licznik jest równy 0, a mianownik jest różny od 0.\n$x+1=0 \\iff x=-1$, a $(-1+2)(-1-3)=-4\\ne 0$. Liczby $-2$ i $3$ zerują mianownik – nie należą do dziedziny.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-8": {
+    "difficulty": "łatwe",
+    "solution": "1. Wyłączamy $3x$ przed nawias: $W(x)=3x(x^{2}+2x+3)=F(x)\\cdot G(x)$. Prawda.\n2. $W(-1)=-3+6-9=-6\\ne 0$. Fałsz. (Trójmian $x^{2}+2x+3$ ma $\\Delta =4-12<0$, więc jedynym pierwiastkiem $W$ jest 0.)\nOdpowiedź: P, F.",
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "question": "Dany jest wielomian $W(x)=3x^{3}+6x^{2}+9x$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Wielomian $W$ jest iloczynem wielomianów $F(x)=3x$ i $G(x)=x^{2}+2x+3$.\n2. Liczba $(-1)$ jest rozwiązaniem równania $W(x)=0$."
+  },
+  "p-2024majmaturapodstawowa-10": {
+    "difficulty": "średnie",
+    "solution": "Po roku w pierwszym sadzie zostało $95\\%$ drzew, czyli $0{,}95x$, a w drugim $90\\%$, czyli $0{,}9y$.\n„Liczba w drugim sadzie stanowi $60\\%$ liczby w pierwszym”: $0{,}9y=0{,}6\\cdot 0{,}95x$. Razem posadzono $x+y=1960$.\n(Pułapki: $0{,}05x$ i $0{,}1y$ to drzewa uschnięte; w B procent przypisano do złego sadu.)\nOdpowiedź A."
+  },
+  "p-2024majmaturapodstawowa-11": {
+    "difficulty": "łatwe",
+    "solution": "Proste równoległe mają równe współczynniki kierunkowe ($a_{1}=a_{2}$) – odpadają B i D.\nProste na rysunku maleją, więc $a<0$; górna przecina oś $Oy$ w $(0,3)$, dolna w $(0,-1)$. Przechodząc o 2 w prawo, prosta spada o 3, więc $a=-\\frac{3}{2}$.\nOdpowiedź A.",
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "question": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono dwie proste równoległe, które są interpretacją geometryczną jednego z poniższych układów równań A–D.\n[[FIG:turapodstawowaa-p350-0]]\nUkładem równań, którego interpretację geometryczną przedstawiono na rysunku, jest"
+  },
+  "p-2024majmaturapodstawowa-12": {
+    "difficulty": "łatwe",
+    "solution": "Funkcja liniowa $f(x)=ax+b$ jest malejąca wtedy i tylko wtedy, gdy $a<0$.\n$-2k+3<0 \\iff k>\\frac{3}{2}$.\nOdpowiedź D."
+  },
+  "p-2024majmaturapodstawowa-13": {
+    "difficulty": "łatwe",
+    "solution": "Miejsce zerowe $f$: $3x+6=0$, czyli $x=-2$.\n$g(-2)=0$: $-2a+7=0$, więc $a=\\frac{7}{2}$.\nOdpowiedź D."
+  },
+  "p-2024majmaturapodstawowa-14.2": {
+    "difficulty": "średnie",
+    "solution": "Postać kanoniczna funkcji kwadratowej: $f(x)=a(x-p)^{2}+q$, gdzie $W=(p,q)$ – wierzchołek. Z wykresu $W=(1,9)$, więc $f(x)=a(x-1)^{2}+9$.\nParabola przechodzi przez $(4,0)$: $9a+9=0$, więc $a=-1$ i $f(x)=-(x-1)^{2}+9$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-14.3": {
+    "difficulty": "średnie",
+    "solution": "Wykres funkcji kwadratowej jest symetryczny względem prostej $x=p$, gdzie $p=1$ – pierwsza współrzędna wierzchołka.\nArgumenty symetryczne względem $x=1$ mają równe wartości: obrazem $-4$ jest $2\\cdot 1-(-4)=6$, więc $f(-4)=f(6)$.\nOdpowiedź A."
+  },
+  "p-2024majmaturapodstawowa-15": {
+    "difficulty": "łatwe",
+    "solution": "1. $a_{1}=(-1)\\cdot (-4)=4$, $a_{3}=(-1)\\cdot (-2)=2$ – pierwszy wyraz jest dwa razy większy od trzeciego. Prawda.\n2. $a_{2}=1\\cdot (-3)=-3<0$. Fałsz.\nOdpowiedź: P, F.",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=(-1)^{n}\\cdot (n-5)$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pierwszy wyraz ciągu $(a_{n})$ jest dwa razy większy od trzeciego wyrazu tego ciągu.\n2. Wszystkie wyrazy ciągu $(a_{n})$ są dodatnie.",
+    "_note": "usunięte śmieciowe 'P F' z treści, stwierdzenia ponumerowane"
+  },
+  "p-2024majmaturapodstawowa-19": {
+    "difficulty": "średnie",
+    "solution": "Wyłączamy $\\sin 20^{\\circ}$ przed nawias: $\\sin 20^{\\circ}(\\sin ^{2}20^{\\circ}+\\cos ^{2}20^{\\circ})$.\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$ wyrażenie jest równe $\\sin 20^{\\circ}$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-20": {
+    "difficulty": "średnie",
+    "solution": "Twierdzenie o dwusiecznej kąta: dwusieczna kąta $M$ dzieli bok $KL$ w stosunku długości boków przyległych, $\\frac{|KN|}{|NL|}=\\frac{|KM|}{|LM|}$.\n$\\frac{c}{d}=\\frac{a}{b}$, czyli $a\\cdot d=b\\cdot c$.\nOdpowiedź B."
+  },
+  "p-2024majmaturapodstawowa-21": {
+    "difficulty": "średnie",
+    "solution": "Wzór na pole równoległoboku: $P=a\\cdot b\\cdot \\sin \\alpha$.\nZe wzoru redukcyjnego $\\sin (180^{\\circ}-\\alpha )=\\sin \\alpha$: $\\sin 120^{\\circ}=\\sin 60^{\\circ}=\\frac{\\sqrt{3}}{2}$.\n$P=3\\cdot 4\\cdot \\frac{\\sqrt{3}}{2}=6\\sqrt{3}$.\nOdpowiedź D."
+  },
+  "p-2024majmaturapodstawowa-22": {
+    "difficulty": "średnie",
+    "solution": "Kąty w okręgu: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku, więc $|\\measuredangle ASB|=2\\cdot 42^{\\circ}=84^{\\circ}$.\nTrójkąt $ABS$ jest równoramienny ($|SA|=|SB|$ – promienie), więc $|\\measuredangle BAS|=\\frac{180^{\\circ}-84^{\\circ}}{2}=48^{\\circ}$.\nOdpowiedź C."
+  },
+  "p-2024majmaturapodstawowa-23": {
+    "difficulty": "łatwe",
+    "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są prostopadłe wtedy i tylko wtedy, gdy $a_{1}\\cdot a_{2}=-1$.\n$(m+1)\\cdot (-2)=-1$, więc $m+1=\\frac{1}{2}$ i $m=-\\frac{1}{2}$.\nOdpowiedź A."
+  },
+  "p-2024majmaturapodstawowa-25.1": {
+    "difficulty": "trudne",
+    "solution": "Sześciokąt foremny o boku $a$ składa się z 6 trójkątów równobocznych; ze wzoru na pole trójkąta równobocznego $P_{\\Delta }=\\frac{a^{2}\\sqrt{3}}{4}$: $P_{p}=6\\cdot \\frac{a^{2}\\sqrt{3}}{4}=\\frac{3a^{2}\\sqrt{3}}{2}$.\n$\\frac{3a^{2}\\sqrt{3}}{2}=15\\sqrt{3}$, więc $a^{2}=10$ i $a=\\sqrt{10}$.\nŚciana boczna graniastosłupa prostego to prostokąt $a\\times h$: $P=\\sqrt{10}\\cdot 6=6\\sqrt{10}$.\nOdpowiedź C."
+  },
+  "p-2024majmaturapodstawowa-27": {
+    "difficulty": "łatwe",
+    "solution": "Permutacje: $n$ różnych elementów można ustawić w ciąg na $n!$ sposobów.\n$4!=4\\cdot 3\\cdot 2\\cdot 1=24$.\nOdpowiedź C.",
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)"
+  },
+  "p-2024majmaturapodstawowa-28": {
+    "difficulty": "łatwe",
+    "solution": "Średnia arytmetyczna: $\\bar{x}=\\frac{x_{1}+x_{2}+\\ldots +x_{n}}{n}$. Z $\\frac{a+b+c}{3}=9$: $a+b+c=27$.\n$\\frac{2a+2b+2c}{6}=\\frac{54}{6}=9$.\nOdpowiedź A."
+  },
+  "p-2024majmaturapodstawowa-29": {
+    "difficulty": "średnie",
+    "solution": "Z diagramu: oceny 1–6 uzyskało kolejno 2, 7, 4, 3, 6, 4 uczniów (razem 26).\nMediana dla parzystej liczby danych $n=26$: $\\frac{1}{2}\\left(a_{13}+a_{14}\\right)$. Narastająco: 2, 9, 13, 16, … – więc $a_{13}=3$, $a_{14}=4$.\nMediana $=\\frac{3+4}{2}=3{,}5$.\nOdpowiedź C.",
+    "question": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej.\nNa osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:turapodstawowaa-p364-0]]\nOś pozioma – ocena: kolejne słupki dla ocen 1, 2, 3, 4, 5, 6. Oś pionowa – liczba uczniów (od 0 do 8, co 1).\nMediana ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa",
+    "_note": "podpisy osi diagramu przeniesione do czytelnego zdania (obrazek ich nie ma)"
+  }
+}
