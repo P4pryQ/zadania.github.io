@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zadania maturalne z matematyki – formuła 2023</title>
+<meta name="claude:search" content="Baza zadań z matury z matematyki (formuła 2023): poziom podstawowy i rozszerzony, arkusze 2023–2026. Filtry, sortowanie, zaznaczanie zrobionych zadań, tryb nauki (zamknięte, otwarte, dowody), zgłaszanie błędów.">
+<style>
+{{STYLES}}</style>
+</head>
+<body>
+<main>
+<h1>Zadania maturalne z matematyki</h1>
+<p class="sub">Formuła 2023 · arkusze główne, dodatkowe, poprawkowe i próbne 2023–2026 · <span id="tot"></span></p>
+<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie.</p>
+
+
+<section class="bar" aria-label="Filtry">
+<div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button id="rst">Resetuj filtry</button></div>
+<div class="grp">
+<div class="g"><b>Poziom</b><div class="seg" id="fL"></div></div>
+<div class="g"><b>Typ</b><div class="seg" id="fP"></div></div>
+<div class="g"><b>Trudność</b><div class="seg" id="fT"></div></div>
+<div class="g"><b>Status</b><div class="seg" id="fS"></div></div>
+</div>
+<div class="sel"><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label><label>Rysunek<select id="fG"><option value="">dowolnie</option><option value="1">z rysunkiem</option><option value="0">bez rysunku</option></select></label></div>
+<div class="stat"><span class="cnt" id="cnt"></span><span class="pr" id="prog"></span></div>
+<div class="pbar"><i id="pb"></i></div>
+<div class="learn"><b>Tryb nauki:</b> wylosuj <input type="number" id="sN" min="1" value="10" aria-label="Liczba zadań"> zadań z filtrów <label><input type="checkbox" id="sU"> tylko niezrobione</label> <button class="pri" id="sGo">Rozpocznij naukę</button></div>
+</section>
+
+<div id="list"></div>
+<div class="more"><button id="more" hidden>Pokaż więcej</button></div>
+<footer>Źródło arkuszy: <a href="https://arkusze.pl/matematyka-matura-poziom-podstawowy/" target="_blank" rel="noopener">arkusze.pl</a> (pliki CKE). Arkusze próbne Politechniki Łódzkiej (marzec 2024 i 2025) są skanami bez tekstu i zostały pominięte.</footer>
+</main>
+<button class="totop" id="toTop" hidden aria-label="Wróć na górę do filtrów">↑ Filtry</button>
+
+<div class="mbg" id="rpBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="rpT">
+<h3 id="rpT">Zgłoś błąd w zadaniu</h3><div class="prev" id="rpPrev"></div>
+<label for="rpCat">Kategoria błędu</label><select id="rpCat"></select>
+<label for="rpDesc">Krótki opis problemu</label><textarea id="rpDesc" maxlength="2000" placeholder="Co jest nie tak? Jak powinno wyglądać?"></textarea>
+<div class="btns"><button class="pri" id="rpSend">Wyślij zgłoszenie</button><button id="rpCopy">Kopiuj tekst zgłoszenia</button><button id="rpCancel">Anuluj</button></div>
+<div class="st" id="rpSt" role="status"></div></div></div>
+
+<div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
+
+<script>window.MathJax={tex:{inlineMath:[["$","$"]]},svg:{fontCache:"none"},startup:{typeset:false}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
+<!-- PLIK GENEROWANY: nie edytuj index.html ani tasks.json ręcznie. Poprawki zadań -> fixes/<id>.json, potem: python clean_tasks.py && python build_site.py -->
+<script id="tasks-data" type="application/json">{{TASKS_JSON}}</script>
+<script id="images-data" type="application/json">{{IMAGES_JSON}}</script>
+<script>
+{{APP_JS}}</script>
+</body>
+</html>
