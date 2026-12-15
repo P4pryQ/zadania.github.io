@@ -1,14 +1,1088 @@
 {
-  "generated": "2026-12-15T14:39:05",
-  "tasks_total": 692,
-  "fixes_applied": 417,
-  "fix_files": 12,
+  "generated": "2026-12-15T17:15:06",
+  "tasks_total": 929,
+  "fixes_applied": 979,
+  "fix_files": 33,
   "dropped": 0,
+  "merged_formulas": 306,
+  "merge_metadata_diffs": [
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-11",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-11",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-16",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-13",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-18",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-16",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-19",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-23",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-25",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-27",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-24",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-28",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-23",
+      "field": "topic",
+      "2015": "Proste i odcinki",
+      "2023": "Punkty i figury na płaszczyźnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-28",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-23",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-30",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-27",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-31",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-29",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-6",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-5",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-6",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-5",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2023czerwiecmaturapodstawowa-8",
+      "id_2015": "p-2023czerwiecmaturastarapodstawowa-30",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-1",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-1",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "łatwe"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-18",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-17",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Ciągi (ogólne, rekurencyjne)"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-21",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-27",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-24",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-3",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-3",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-3",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-3",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-3",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-3",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-31",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-35",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024czerwiecmaturapodstawowa-7",
+      "id_2015": "p-2024czerwiecmaturastarapodstawowa-7",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-12",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-10",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-19.1",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-17",
+      "field": "topic",
+      "2015": "Trójkąty",
+      "2023": "Okręgi i koła"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-19.2",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-18",
+      "field": "topic",
+      "2015": "Trójkąty",
+      "2023": "Okręgi i koła"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-20",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-19",
+      "field": "topic",
+      "2015": "Okręgi i koła",
+      "2023": "Trójkąty"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-20",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-21",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-25",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-22",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-29",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-25",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-4",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-3",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-4",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-3",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2025czerwiecmaturapodstawowa-9",
+      "id_2015": "p-2025czerwiecmaturastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-15",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-29",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-16",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-13",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-17",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-14",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-18",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-16",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-19",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-18",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-29",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-24",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-3",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-3",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "łatwe"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-5",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-28",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026czerwiecmaturapodstawowa-7",
+      "id_2015": "p-2026czerwiecmaturastarapodstawowa-5",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-14",
+      "id_2015": "p-2023majmaturastarapodstawowa-14",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-17",
+      "id_2015": "p-2023majmaturastarapodstawowa-31",
+      "field": "topic",
+      "2015": "Ciąg arytmetyczny",
+      "2023": "Ciągi (ogólne, rekurencyjne)"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-18",
+      "id_2015": "p-2023majmaturastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-2",
+      "id_2015": "p-2023majmaturastarapodstawowa-2",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "łatwe"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-20",
+      "id_2015": "p-2023majmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-22",
+      "id_2015": "p-2023majmaturastarapodstawowa-33",
+      "field": "topic",
+      "2015": "Podobieństwo i twierdzenia",
+      "2023": "Czworokąty"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-22",
+      "id_2015": "p-2023majmaturastarapodstawowa-33",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-25",
+      "id_2015": "p-2023majmaturastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-5",
+      "id_2015": "p-2023majmaturastarapodstawowa-4",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2023majmaturapodstawowa-5",
+      "id_2015": "p-2023majmaturastarapodstawowa-4",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-10",
+      "id_2015": "p-2024majmaturastarapodstawowa-8",
+      "field": "topic",
+      "2015": "Zadania z kontekstem (układy, tekstowe)",
+      "2023": "Procenty i zadania z kontekstem"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-14.2",
+      "id_2015": "p-2024majmaturastarapodstawowa-14",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-19",
+      "id_2015": "p-2024majmaturastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-22",
+      "id_2015": "p-2024majmaturastarapodstawowa-23",
+      "field": "topic",
+      "2015": "Okręgi i koła",
+      "2023": "Trójkąty"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-24",
+      "id_2015": "p-2024majmaturastarapodstawowa-34",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-25.1",
+      "id_2015": "p-2024majmaturastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-30",
+      "id_2015": "p-2024majmaturastarapodstawowa-35",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-5",
+      "id_2015": "p-2024majmaturastarapodstawowa-4",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2024majmaturapodstawowa-5",
+      "id_2015": "p-2024majmaturastarapodstawowa-4",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-10",
+      "id_2015": "p-2025majmaturastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-13",
+      "id_2015": "p-2025majmaturastarapodstawowa-10",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-2",
+      "id_2015": "p-2025majmaturastarapodstawowa-3",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-20",
+      "id_2015": "p-2025majmaturastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-22",
+      "id_2015": "p-2025majmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-27",
+      "id_2015": "p-2025majmaturastarapodstawowa-23",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2025majmaturapodstawowa-3",
+      "id_2015": "p-2025majmaturastarapodstawowa-4",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-10",
+      "id_2015": "p-2026majmaturastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-18",
+      "id_2015": "p-2026majmaturastarapodstawowa-16",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-20",
+      "id_2015": "p-2026majmaturastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-23",
+      "id_2015": "p-2026majmaturastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-33.1",
+      "id_2015": "p-2026majmaturastarapodstawowa-13",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-4",
+      "id_2015": "p-2026majmaturastarapodstawowa-4",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026majmaturapodstawowa-8",
+      "id_2015": "p-2026majmaturastarapodstawowa-6",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-10",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-6",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-12",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-9",
+      "field": "topic",
+      "2015": "Funkcje wykładnicza, logarytmiczna, wymierna",
+      "2023": "Własności funkcji i wykresy"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-13",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-11",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-18",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-31",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-22",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-24",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-33",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-28",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-24",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-29.1",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-25",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2023sierpienpoprawkowapodstawowa-31",
+      "id_2015": "p-2023sierpienpoprawkowastarapodstawowa-35",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-13",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-18",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-16",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-20",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-17",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-19",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-22",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-2",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-2",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-20",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-34",
+      "field": "topic",
+      "2015": "Podobieństwo i twierdzenia",
+      "2023": "Czworokąty"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-24",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-25",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-25",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-27",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-26",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-28",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-29",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2024sierpienpoprawkowapodstawowa-29",
+      "id_2015": "p-2024sierpienpoprawkowastarapodstawowa-35",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-11",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-29",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-17",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-14",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-21.1",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-21.2",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-18",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-5",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-27",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2025sierpienpoprawkowapodstawowa-9",
+      "id_2015": "p-2025sierpienpoprawkowastarapodstawowa-26",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-10",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-28",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-12",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-29",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-14.1",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-12",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Ciągi (ogólne, rekurencyjne)"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-14.1",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-12",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-17",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-15",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-18",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-16",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-19",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-32",
+      "field": "section",
+      "2015": "Planimetria",
+      "2023": "Trygonometria"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-19",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-32",
+      "field": "topic",
+      "2015": "Czworokąty",
+      "2023": "Wartości funkcji i tożsamości"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-20",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-17",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-21",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-18",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-22.2",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-21",
+      "field": "topic",
+      "2015": "Punkty i figury na płaszczyźnie",
+      "2023": "Proste i odcinki"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-22.2",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-21",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-23.1",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-19",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-4",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-4",
+      "field": "section",
+      "2015": "Wyrażenia algebraiczne",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-4",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-4",
+      "field": "topic",
+      "2015": "Przekształcanie wyrażeń",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "p-2026sierpienpoprawkowapodstawowa-6",
+      "id_2015": "p-2026sierpienpoprawkowastarapodstawowa-5",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "łatwe"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-10",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-12",
+      "field": "section",
+      "2015": "Funkcje",
+      "2023": "Równania i nierówności"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-10",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-12",
+      "field": "topic",
+      "2015": "Funkcja kwadratowa",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-12",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-13",
+      "field": "topic",
+      "2015": "Okręgi i koła",
+      "2023": "Czworokąty"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-4",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-6",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-7",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-9",
+      "field": "section",
+      "2015": "Ciągi",
+      "2023": "Wyrażenia algebraiczne"
+    },
+    {
+      "id": "r-2023czerwiecmaturarozszerzona-7",
+      "id_2015": "r-2023czerwiecmaturastararozszerzona-9",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Przekształcanie wyrażeń"
+    },
+    {
+      "id": "r-2024czerwiecmaturarozszerzona-11",
+      "id_2015": "r-2024czerwiecmaturastararozszerzona-13",
+      "field": "section",
+      "2015": "Geometria analityczna",
+      "2023": "Funkcje"
+    },
+    {
+      "id": "r-2024czerwiecmaturarozszerzona-11",
+      "id_2015": "r-2024czerwiecmaturastararozszerzona-13",
+      "field": "topic",
+      "2015": "Punkty i figury na płaszczyźnie",
+      "2023": "Funkcja kwadratowa"
+    },
+    {
+      "id": "r-2024czerwiecmaturarozszerzona-12",
+      "id_2015": "r-2024czerwiecmaturastararozszerzona-14",
+      "field": "topic",
+      "2015": "Wielomiany",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2025czerwiecmaturarozszerzona-4",
+      "id_2015": "r-2025czerwiecmaturastararozszerzona-7",
+      "field": "difficulty",
+      "2015": "trudne",
+      "2023": "średnie"
+    },
+    {
+      "id": "r-2025czerwiecmaturarozszerzona-5",
+      "id_2015": "r-2025czerwiecmaturastararozszerzona-8",
+      "field": "topic",
+      "2015": "Wielomiany",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2025czerwiecmaturarozszerzona-9",
+      "id_2015": "r-2025czerwiecmaturastararozszerzona-12",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Ciąg arytmetyczny"
+    },
+    {
+      "id": "r-2025czerwiecmaturarozszerzona-9",
+      "id_2015": "r-2025czerwiecmaturastararozszerzona-12",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-11",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-14",
+      "field": "topic",
+      "2015": "Wielomiany",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-2",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-6",
+      "field": "section",
+      "2015": "Kombinatoryka",
+      "2023": "Liczby i potęgi"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-2",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-6",
+      "field": "topic",
+      "2015": "Zliczanie (reguła mnożenia, wybory)",
+      "2023": "Działania na liczbach"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-5",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-9",
+      "field": "difficulty",
+      "2015": "trudne",
+      "2023": "średnie"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-6",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-10",
+      "field": "topic",
+      "2015": "Prawdopodobieństwo warunkowe",
+      "2023": "Prawdopodobieństwo klasyczne"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-8",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-11",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Ciąg arytmetyczny"
+    },
+    {
+      "id": "r-2026czerwiecmaturarozszerzona-9",
+      "id_2015": "r-2026czerwiecmaturastararozszerzona-12",
+      "field": "topic",
+      "2015": "Okręgi i koła",
+      "2023": "Czworokąty"
+    },
+    {
+      "id": "r-2023majmaturarozszerzona-11",
+      "id_2015": "r-2023majmaturastararozszerzona-15",
+      "field": "topic",
+      "2015": "Wielomiany",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2023majmaturarozszerzona-8",
+      "id_2015": "r-2023majmaturastararozszerzona-13",
+      "field": "section",
+      "2015": "Planimetria",
+      "2023": "Trygonometria"
+    },
+    {
+      "id": "r-2023majmaturarozszerzona-8",
+      "id_2015": "r-2023majmaturastararozszerzona-13",
+      "field": "topic",
+      "2015": "Czworokąty",
+      "2023": "Wartości funkcji i tożsamości"
+    },
+    {
+      "id": "r-2023majmaturarozszerzona-9",
+      "id_2015": "r-2023majmaturastararozszerzona-10",
+      "field": "topic",
+      "2015": "Wartość bezwzględna",
+      "2023": "Nierówności"
+    },
+    {
+      "id": "r-2024majmaturarozszerzona-11",
+      "id_2015": "r-2024majmaturastararozszerzona-14",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "r-2024majmaturarozszerzona-12",
+      "id_2015": "r-2024majmaturastararozszerzona-15",
+      "field": "topic",
+      "2015": "Wielomiany",
+      "2023": "Równania"
+    },
+    {
+      "id": "r-2024majmaturarozszerzona-4",
+      "id_2015": "r-2024majmaturastararozszerzona-9",
+      "field": "difficulty",
+      "2015": "łatwe",
+      "2023": "średnie"
+    },
+    {
+      "id": "r-2024majmaturarozszerzona-5",
+      "id_2015": "r-2024majmaturastararozszerzona-6",
+      "field": "topic",
+      "2015": "Algebra i liczby",
+      "2023": "Inne dowody"
+    },
+    {
+      "id": "r-2024majmaturarozszerzona-7",
+      "id_2015": "r-2024majmaturastararozszerzona-11",
+      "field": "topic",
+      "2015": "Ciąg geometryczny",
+      "2023": "Ciąg arytmetyczny"
+    },
+    {
+      "id": "r-2025majmaturarozszerzona-11",
+      "id_2015": "r-2025majmaturastararozszerzona-14",
+      "field": "topic",
+      "2015": "Funkcja kwadratowa",
+      "2023": "Własności funkcji i wykresy"
+    },
+    {
+      "id": "r-2025majmaturarozszerzona-8",
+      "id_2015": "r-2025majmaturastararozszerzona-11",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "r-2025majmaturarozszerzona-9",
+      "id_2015": "r-2025majmaturastararozszerzona-12",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    },
+    {
+      "id": "r-2026majmaturarozszerzona-11",
+      "id_2015": "r-2026majmaturastararozszerzona-14",
+      "field": "topic",
+      "2015": "Okręgi i koła",
+      "2023": "Czworokąty"
+    },
+    {
+      "id": "r-2026majmaturarozszerzona-8",
+      "id_2015": "r-2026majmaturastararozszerzona-11",
+      "field": "difficulty",
+      "2015": "trudne",
+      "2023": "średnie"
+    },
+    {
+      "id": "r-2026majmaturarozszerzona-9",
+      "id_2015": "r-2026majmaturastararozszerzona-12",
+      "field": "difficulty",
+      "2015": "średnie",
+      "2023": "trudne"
+    }
+  ],
   "to_review": 0,
   "difficulty_closed": {
-    "łatwe": 147,
-    "średnie": 170,
-    "trudne": 47
+    "łatwe": 258,
+    "średnie": 210,
+    "trudne": 49
   },
   "by_check": {},
   "tasks": []

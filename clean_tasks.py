@@ -3,6 +3,7 @@
 
 Wejście:  tasks.json   (surowe dane z generatora – NIE edytuj ręcznie)
           images.json  (rysunki: id -> data URI)
+          fixes/merge_formuly.json (pary identycznych zadań formuły 2015 i 2023 do scalenia)
           fixes/*.json (ręczne poprawki):
             - fixes/<id>.json       – poprawka jednego zadania (nazwa pliku = id zadania)
             - fixes/fixes_NN.json   – partia poprawek: {"<id>": {...poprawka...}, ...}
@@ -18,7 +19,20 @@ Format jednej poprawki (cały plik <id>.json albo wartość w fixes_NN.json):
     "_note": "dlaczego ta poprawka",     # komentarz, pomijany przy budowaniu
     "_drop": true                        # usuń zadanie z bazy
   }
+Nowe zadanie (spoza tasks.json, np. arkusze formuły 2015): wpis w partii z "_new": true i kompletem pól
+  {"<nowe-id>": {"_new": true, "level": ..., "formula": "2015", "sheet": ..., "number": ..., "page": ...,
+                 "points": ..., "section": ..., "topic": ..., "difficulty": ..., "type": ..., "question": ...,
+                 "options": ... | null, "answer": ..., "solution": ..., "has_figure": ...}}
+Rysunki spoza images.json: fixes/img/<id>.png|jpg|svg (odwołanie w treści: [[FIG:<id>]] w osobnej linii).
 W zadaniach dowodowych (type "proof") pole answer ma być puste.
+Pole "formulas" (lista, np. ["2015", "2023"]): brak w tasks.json = ["2023"]; można je zmienić poprawką
+("formulas": [...]; dawny zapis "formula": "2015" też działa).
+
+Scalanie formuł (fixes/merge_formuly.json): {"pairs": {"<id zadania 2015>": "<id zadania 2023>", ...}}
+  Po nałożeniu poprawek zadanie 2015 znika jako osobny wpis, a zadanie 2023 (zostaje jego id, treść, rozwiązanie
+  i postęp „Zrobione”) dostaje "formulas": ["2015", "2023"] oraz "also": [{id, formula, sheet, number, page, points}]
+  z danymi arkusza 2015. Usunięcie pary z pliku cofa scalenie. Jeśli poprawka zadania 2023 sama ustawia "formulas",
+  wygrywa ta poprawka.
 """
 import json
 import re
@@ -34,10 +48,17 @@ FIXES = ROOT / "fixes"
 OUT = ROOT / "build" / "tasks.clean.json"
 REVIEW = ROOT / "do-przegladu.json"
 
-FIELDS = ["id", "level", "sheet", "number", "page", "points", "section", "topic", "difficulty",
+FIELDS = ["id", "level", "formulas", "sheet", "number", "page", "points", "section", "topic", "difficulty",
           "type", "question", "options", "answer", "solution", "has_figure", "review"]
-META = {"_ignore", "_note", "_drop"}
+META = {"_ignore", "_note", "_drop", "_new"}
+LEGACY = {"formula"}                # dawne pole: "formula": "2015" == "formulas": ["2015"]
+NEW_REQUIRED = [f for f in FIELDS if f not in ("id", "review", "formulas")]
+MERGE = FIXES / "merge_formuly.json"
+IMG_DIR = FIXES / "img"
+IMG_MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml"}
 LEVELS = {"podstawowy", "rozszerzony"}
+FORMULAS = {"2023", "2015"}      # formuła egzaminu maturalnego
+DEFAULT_FORMULA = "2023"         # zadania bez pola "formula" w tasks.json należą do formuły 2023
 DIFFS = {"łatwe", "średnie", "trudne"}
 TYPES = {"abcd", "pf", "open", "proof"}
 FIG_RE = re.compile(r"\[\[FIG:([^\]]+)\]\]")
@@ -46,7 +67,7 @@ PF_RE = re.compile(r"^[PF](\s*,\s*[PF])*$")
 ANSWER_JUNK = re.compile(r"Arkusz pokazowy|zdając|otrzymuje|punkt|zasad\w* oceniania|poprawn\w* metod|rozwiązanie poprawne|\(odp\. ?[A-F]\)", re.I)
 
 CHECKS = {
-    "nieznana_wartosc": "level / difficulty / type spoza dozwolonych wartości",
+    "nieznana_wartosc": "level / formula / difficulty / type spoza dozwolonych wartości",
     "pusta_tresc": "brak treści zadania (question)",
     "abcd_bez_opcji": "zadanie zamknięte ABCD bez kompletu opcji A–D",
     "abcd_zla_odpowiedz": "odpowiedź ABCD nie jest jedną literą A–D",
@@ -74,7 +95,7 @@ def _validate(name, tid, fx, ids):
         return f"{name}: poprawka dla '{tid}' nie jest obiektem JSON"
     if tid not in ids:
         return f"{name}: nie ma zadania o id '{tid}' w tasks.json"
-    bad = [k for k in fx if k not in FIELDS and k not in META]
+    bad = [k for k in fx if k not in FIELDS and k not in META and k not in LEGACY]
     if bad or "id" in fx:
         return f"{name} ['{tid}']: nieznane/niedozwolone pola {bad or ['id']}"
     unknown_ign = [c for c in fx.get("_ignore", []) if c not in CHECKS]
@@ -83,12 +104,28 @@ def _validate(name, tid, fx, ids):
     return None
 
 
+def load_images():
+    """images.json + dodatkowe rysunki z fixes/img/ (nazwa pliku bez rozszerzenia = id rysunku)."""
+    import base64
+    images = load_json(IMAGES)
+    if IMG_DIR.is_dir():
+        for p in sorted(IMG_DIR.iterdir()):
+            mime = IMG_MIME.get(p.suffix.lower())
+            if mime:
+                images[p.stem] = f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode("ascii")
+    return images
+
+
 def load_fixes(ids):
-    """Zwraca {id: poprawka}. Obsługuje fixes/<id>.json oraz partie fixes/*.json ({id: poprawka})."""
-    fixes, errors, files = {}, [], 0
+    """Zwraca ({id: poprawka}, błędy, liczba plików, [id nowych zadań w kolejności]).
+    Obsługuje fixes/<id>.json oraz partie fixes/*.json ({id: poprawka}); wpisy z "_new": true dodają zadania."""
+    fixes, errors, files, new_ids = {}, [], 0, []
     if not FIXES.is_dir():
-        return fixes, errors, files
+        return fixes, errors, files, new_ids
+    loaded = []
     for p in sorted(FIXES.glob("*.json")):
+        if p == MERGE:
+            continue
         try:
             data = load_json(p)
         except json.JSONDecodeError as e:
@@ -97,6 +134,24 @@ def load_fixes(ids):
         if not isinstance(data, dict):
             errors.append(f"{p.name}: oczekiwano obiektu JSON")
             continue
+        loaded.append((p, data))
+    # najpierw nowe zadania (żeby późniejsze pliki mogły je poprawiać)
+    for p, data in loaded:
+        if p.stem in ids:
+            continue
+        for tid, fx in data.items():
+            if isinstance(fx, dict) and fx.get("_new"):
+                if tid in ids:
+                    errors.append(f"{p.name}: '_new' dla '{tid}', ale takie id już istnieje")
+                    continue
+                missing = [k for k in NEW_REQUIRED if k not in fx] + ([] if "formula" in fx or "formulas" in fx else ["formulas"])
+                if missing:
+                    errors.append(f"{p.name} ['{tid}']: nowe zadanie bez pól {missing}")
+                    continue
+                if tid not in new_ids:
+                    new_ids.append(tid)
+    ids = set(ids) | set(new_ids)
+    for p, data in loaded:
         items = {p.stem: data} if p.stem in ids else data   # pojedyncze zadanie albo partia
         files += 1
         for tid, fx in items.items():
@@ -109,7 +164,7 @@ def load_fixes(ids):
             cur.update(fx)
             if ign:
                 cur["_ignore"] = sorted(ign)
-    return fixes, errors, files
+    return fixes, errors, files, new_ids
 
 
 def math_segments(s):
@@ -120,7 +175,8 @@ def math_segments(s):
 def check(t, images):
     issues = []
     add = issues.append
-    if t.get("level") not in LEVELS or t.get("difficulty") not in DIFFS or t.get("type") not in TYPES:
+    fs = t.get("formulas")
+    if t.get("level") not in LEVELS or not isinstance(fs, list) or not fs or any(f not in FORMULAS for f in fs) or t.get("difficulty") not in DIFFS or t.get("type") not in TYPES:
         add("nieznana_wartosc")
     q = t.get("question") or ""
     if not q.strip():
@@ -164,27 +220,72 @@ def check(t, images):
     return issues
 
 
+def formulas_of(fx, raw):
+    """Lista formuł zadania: poprawka "formulas" > poprawka "formula" > tasks.json > domyślna."""
+    if "formulas" in fx:
+        v = fx["formulas"]
+        return sorted({str(x) for x in v}) if isinstance(v, list) else v
+    one = fx.get("formula") or raw.get("formula") or DEFAULT_FORMULA
+    return [str(one)]
+
+
+def merge_formulas(clean, fixes):
+    """Scala pary z fixes/merge_formuly.json. Zwraca (liczba scalonych par, błędy, różnice metadanych)."""
+    if not MERGE.exists():
+        return 0, [], []
+    try:
+        pairs = load_json(MERGE).get("pairs", {})
+    except (json.JSONDecodeError, AttributeError) as e:
+        return 0, [f"{MERGE.name}: niepoprawny plik ({e})"], []
+    by = {t["id"]: t for t in clean}
+    errors, diffs, drop = [], [], set()
+    targets = Counter(pairs.values())
+    for src_id, dst_id in pairs.items():
+        src, dst = by.get(src_id), by.get(dst_id)
+        if src is None or dst is None:
+            errors.append(f"{MERGE.name}: brak zadania '{src_id if src is None else dst_id}'")
+            continue
+        if targets[dst_id] > 1 or src_id in pairs.values() or dst_id in pairs:
+            errors.append(f"{MERGE.name}: zadanie '{dst_id}' występuje w więcej niż jednej parze")
+            continue
+        if src["level"] != dst["level"] or set(src["formulas"]) & set(dst["formulas"]):
+            errors.append(f"{MERGE.name}: '{src_id}' i '{dst_id}' – inny poziom albo ta sama formuła")
+            continue
+        for k in ("points", "section", "topic", "difficulty", "type"):
+            if src.get(k) != dst.get(k):
+                diffs.append((dst_id, src_id, k, src.get(k), dst.get(k)))
+        if "formulas" not in fixes.get(dst_id, {}):
+            dst["formulas"] = sorted(set(dst["formulas"]) | set(src["formulas"]))
+        dst.setdefault("also", []).append({"id": src_id, "formula": "/".join(src["formulas"]), "sheet": src["sheet"],
+                                            "number": src["number"], "page": src["page"], "points": src["points"]})
+        drop.add(src_id)
+    clean[:] = [t for t in clean if t["id"] not in drop]
+    return len(drop), errors, diffs
+
+
 def main():
     tasks = load_json(TASKS)
-    images = load_json(IMAGES)
+    images = load_images()
     ids = Counter(t["id"] for t in tasks)
     dups = [i for i, n in ids.items() if n > 1]
     if dups:
         sys.exit(f"BŁĄD: powtórzone id w tasks.json: {dups[:10]}")
 
-    fixes, errors, fix_files = load_fixes(set(ids))
+    fixes, errors, fix_files, new_ids = load_fixes(set(ids))
     if errors:
         print("BŁĘDY w fixes/:", *errors, sep="\n  ", file=sys.stderr)
         sys.exit(1)
 
     clean, review, stats, dropped = [], [], Counter(), 0
-    for raw in tasks:
+    for raw in tasks + [{"id": i} for i in new_ids]:
         fx = fixes.get(raw["id"], {})
         if fx.get("_drop"):
             dropped += 1
             continue
-        t = dict(raw)
-        t.update({k: v for k, v in fx.items() if k not in META})
+        t = dict(raw) if raw["id"] not in new_ids else {k: None for k in FIELDS} | {"id": raw["id"]}
+        t.pop("formula", None)
+        t.update({k: v for k, v in fx.items() if k not in META and k not in LEGACY})
+        t["formulas"] = formulas_of(fx, raw)
         ignored = set(fx.get("_ignore", []))
         issues = [c for c in check(t, images) if c not in ignored]
         t["review"] = issues
@@ -198,6 +299,14 @@ def main():
                 "question": (t.get("question") or "")[:300],
             })
 
+    merged, merr, mdiffs = merge_formulas(clean, fixes)
+    if merr:
+        print("BŁĘDY w scalaniu formuł:", *merr, sep="\n  ", file=sys.stderr)
+        sys.exit(1)
+    kept = {t["id"] for t in clean}
+    review = [r for r in review if r["id"] in kept]
+    stats = Counter(c for r in review for c in r["issues"])
+
     OUT.parent.mkdir(exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(clean, f, ensure_ascii=False, indent=1)
@@ -208,6 +317,8 @@ def main():
         "fixes_applied": len(fixes),
         "fix_files": fix_files,
         "dropped": dropped,
+        "merged_formulas": merged,
+        "merge_metadata_diffs": [{"id": d, "id_2015": src, "field": k, "2015": v15, "2023": v23} for d, src, k, v15, v23 in mdiffs],
         "to_review": len(review),
         "difficulty_closed": dict(Counter(t["difficulty"] for t in clean if t["type"] in ("abcd", "pf"))),
         "by_check": {c: {"count": stats[c], "opis": CHECKS[c]} for c in CHECKS if stats[c]},
@@ -219,7 +330,9 @@ def main():
 
     used = {f for t in clean for f in FIG_RE.findall(json.dumps(t, ensure_ascii=False))}
     unused = len(set(images) - used)
-    print(f"Zadania: {len(tasks)} w tasks.json, {len(clean)} po czyszczeniu (usunięte: {dropped}), poprawione zadania: {len(fixes)} (plików w fixes/: {fix_files})")
+    print(f"Zadania: {len(tasks)} w tasks.json + {len(new_ids)} nowych z fixes/, {len(clean)} po czyszczeniu (usunięte: {dropped}), poprawione zadania: {len(fixes) - len(new_ids)} (plików w fixes/: {fix_files})")
+    print(f"Scalone pary formuł 2015+2023: {merged} (różnice metadanych: {len(mdiffs)})")
+    print("Formuła (zadanie scalone liczy się w obu):", ", ".join(f"{k} {v}" for k, v in sorted(Counter(f for t in clean for f in t["formulas"]).items())))
     print(f"Do przeglądu: {len(review)} zadań -> {REVIEW.name}")
     for c, n in stats.most_common():
         print(f"  {n:4}  {c}")

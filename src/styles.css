@@ -25,6 +25,7 @@ button{cursor:pointer}button:hover:not(:disabled){border-color:var(--ac)}button:
 .learn input[type=number]{width:72px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px 18px 10px;margin:0 0 14px}.card.dn{border-left:4px solid var(--ok)}
 .ch{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.nr{font-weight:700;font-size:1.02rem}.src{color:var(--mut);font-size:.8rem;margin-left:8px}
+.src.als{margin:2px 0 0;font-size:.76rem}
 .chk{display:flex;align-items:center;gap:6px;font-size:.84rem;color:var(--mut);cursor:pointer;white-space:nowrap;padding:2px 4px}.chk input{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}.card.dn .chk{color:var(--ok);font-weight:600}
 .bds{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.bd{font-size:.72rem;color:var(--mut);border:1px solid var(--bd);border-radius:6px;padding:1px 8px;line-height:1.6}
 .d{margin:18px 0 20px;max-width:78ch;line-height:1.65;overflow-wrap:break-word}.ln{margin:0 0 .45em}.ln:last-child{margin-bottom:0}
@@ -40,7 +41,7 @@ details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:7px 12
 .foot{display:flex;justify-content:flex-end;margin-top:4px}
 .more{text-align:center;margin:18px 0}.empty{color:var(--mut);text-align:center;padding:36px 0}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-footer{color:var(--mut);font-size:.78rem;margin:28px 0 12px}footer a{color:var(--ac)}
+
 /* modal zgłoszenia */
 .mbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}.mbg[hidden],.study[hidden]{display:none}
 .modal{background:var(--card);border-radius:14px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:18px;border:1px solid var(--bd)}
@@ -77,6 +78,7 @@ footer{color:var(--mut);font-size:.78rem;margin:28px 0 12px}footer a{color:var(-
 .emain{flex:1;overflow:auto;padding:14px 18px 40px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-content:start}
 .ef label{display:block;font-size:.72rem;color:var(--mut);margin:9px 0 3px;font-weight:600}
 .ef input,.ef select,.ef textarea{width:100%}
+.efchk{display:flex;gap:14px;padding:6px 0}.efchk label{display:flex;align-items:center;gap:5px;margin:0;font-size:.85rem;color:inherit;font-weight:400}.efchk input{width:auto}
 .ef textarea{font-family:ui-monospace,Consolas,monospace;font-size:.82rem;line-height:1.45;resize:vertical;padding:8px 10px}
 .egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0 10px}
 .eopts{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.eopts.dim{opacity:.6}

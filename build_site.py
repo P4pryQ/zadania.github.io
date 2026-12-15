@@ -4,7 +4,7 @@
 Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{EDITOR_META}}, {{APP_JS}})
           src/styles.css, src/app.js
           build/tasks.clean.json  (wynik clean_tasks.py)
-          images.json
+          images.json + fixes/img/*  (rysunki)
 Wyjście:  index.html  (jeden samodzielny plik dla GitHub Pages – nie edytuj go ręcznie)
 
 Użycie:   python clean_tasks.py && python build_site.py
@@ -45,12 +45,14 @@ def main():
         sys.exit(f"BŁĄD: brak {tasks_path} – uruchom najpierw: python clean_tasks.py")
     if tasks_path == CLEAN:
         newest = max([(ROOT / "tasks.json").stat().st_mtime, (ROOT / "images.json").stat().st_mtime]
-                     + [p.stat().st_mtime for p in (ROOT / "fixes").glob("*.json")])
+                     + [p.stat().st_mtime for p in (ROOT / "fixes").glob("*.json")]
+                     + [p.stat().st_mtime for p in (ROOT / "fixes" / "img").glob("*")])
         if CLEAN.stat().st_mtime < newest:
             sys.exit("BŁĄD: build/tasks.clean.json jest starszy niż tasks.json / images.json / fixes/ – uruchom: python clean_tasks.py")
 
     tasks = json.loads(read(tasks_path))
-    images = json.loads(read(ROOT / "images.json"))
+    from clean_tasks import load_images   # images.json + rysunki z fixes/img/
+    images = load_images()
     template, css, js = read(SRC / "template.html"), read(SRC / "styles.css"), read(SRC / "app.js")
 
     if re.search(r"</script", js, re.I):

@@ -23,7 +23,9 @@ const MONTHS = {Marzec:3,Maj:5,Czerwiec:6,"Sierpień":8,"Grudzień":12};
 const DIFF_RANK = {"łatwe":0,"średnie":1,"trudne":2};
 const $ = id => document.getElementById(id);
 const byId = {};
-TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type]; 
+TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type];
+  if(!Array.isArray(t.formulas))t.formulas=[String(t.formula||"2023")];delete t.formula;t.also=t.also||[];
+
   const m=t.sheet.match(/^(\S+) (\d{4})/); t.sheetKey=m?(+m[2])*100+(MONTHS[m[1]]||0):202300;
   const p=t.number.split("."); t.numKey=(+p[0])*100+(+p[1]||0);
   t.search=taskSearch(t); });
@@ -34,7 +36,10 @@ const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t
    3. NARZĘDZIA: tekst, wzory, porównywanie odpowiedzi
    ===================================================================== */
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-function taskSearch(t){return plain([t.question,Object.values(t.options||{}).join(" "),t.section,t.topic,t.sheet,t.number].join(" "))}
+function taskSearch(t){return plain([t.question,Object.values(t.options||{}).join(" "),t.section,t.topic,t.sheet,t.number,...(t.also||[]).map(a=>a.sheet+" "+a.number)].join(" "))}
+/* „formuła 2015 · 2023” – zadanie scalone należy do obu formuł */
+const formulaLabel=t=>"formuła "+[...t.formulas].sort().join(" · ");
+const alsoHTML=t=>(t.also||[]).length?'<div class="src als">także: '+t.also.map(a=>esc(a.sheet)+", zad. "+esc(a.number)+" · s. "+esc(a.page)).join("; ")+"</div>":"";
 function plain(s){return String(s).replace(/\[\[FIG:[^\]]+\]\]/g," ").replace(/\\[a-zA-Z]+/g," ").replace(/[$^_{}]/g," ").replace(/\s+/g," ").toLowerCase().trim()}
 function cleanLines(s){return String(s||"").split("\n").map(l=>l.trim()).filter(l=>l&&!JUNK_LINES.some(r=>r.test(l)))}
 function rich(s){return cleanLines(s).map(l=>{
@@ -133,18 +138,20 @@ async function initRemote(){try{
    5. FILTRY, SORTOWANIE, LISTA ZADAŃ
    ===================================================================== */
 const ALL="wszystkie";
-const DEFAULT_FILTERS={level:ALL,kind:ALL,diff:ALL,status:ALL,section:"",topic:"",figure:"",query:"",queryRaw:"",sort:"new"};
+const FORMULAS=["2023","2015"];
+const DEFAULT_FILTERS={formula:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,section:"",topic:"",figure:"",query:"",queryRaw:"",sort:"new"};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
 function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
 function fillSelect(el,vals,first,cur){el.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=first;el.appendChild(o);vals.forEach(v=>{const p=document.createElement("option");p.value=v;p.textContent=v;el.appendChild(p)});el.value=cur||""}
 function renderControls(){
+  seg("fF",[ALL,...FORMULAS],F.formula,v=>{F.formula=v;applyFilters()},v=>v===ALL?v:"formuła "+v);
   seg("fL",[ALL,"podstawowy","rozszerzony"],F.level,v=>{F.level=v;applyFilters()});
   seg("fP",[ALL,"zamknięte","otwarte","dowód"],F.kind,v=>{F.kind=v;applyFilters()});
   seg("fT",[ALL,"łatwe","średnie","trudne"],F.diff,v=>{F.diff=v;applyFilters()});
   seg("fS",[ALL,"do zrobienia","zrobione"],F.status,v=>{F.status=v;savePrefs();applyFilters()});
   fillSelect($("fD"),SECTIONS,"wszystkie działy",F.section);fillSelect($("fM"),topicsOf(F.section),"wszystkie tematy",F.topic);
   $("fG").value=F.figure;$("q").value=F.queryRaw;$("sortS").value=F.sort}
-function matches(t){return (F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
+function matches(t){return (F.formula===ALL||t.formulas.includes(F.formula))&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
   &&(!F.figure||(F.figure==="1")===t.has_figure)&&(F.status===ALL||(F.status==="zrobione")===isDone(t.id))&&(!F.query||F.query.split(" ").every(w=>t.search.includes(w)))}
 function compare(a,b){let r=0;const s=F.sort;
   if(s==="new")r=b.sheetKey-a.sheetKey;else if(s==="old")r=a.sheetKey-b.sheetKey;else if(s==="easy")r=DIFF_RANK[a.difficulty]-DIFF_RANK[b.difficulty]||a.points-b.points;
@@ -158,9 +165,9 @@ function cardHTML(t){
   const dn=isDone(t.id),tabs=[];
   if(t.type!=="proof")tabs.push('<details><summary>Wynik</summary><div class="ans">'+answerHTML(t)+"</div></details>");
   tabs.push('<details><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>");
-  return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+" · s. "+t.page+"</span></div>"
+  return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+" · s. "+t.page+"</span>"+alsoHTML(t)+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
-   +'<div class="bds"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span></div>"
+   +'<div class="bds"><span class="bd">'+esc(formulaLabel(t))+'</span><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span></div>"
    +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
@@ -288,7 +295,7 @@ function bindToTop(){
         potem: python clean_tasks.py && python build_site.py i wypchnij na GitHuba.
    ===================================================================== */
 const EDIT_KEY="cke_editor_draft_v1";
-const EDIT_FIELDS=["section","topic","difficulty","type","points","question","options","answer","solution","has_figure"];
+const EDIT_FIELDS=["formulas","section","topic","difficulty","type","points","question","options","answer","solution","has_figure"];
 const EDIT_TYPES={abcd:"zamknięte A–D",pf:"prawda / fałsz",open:"otwarte",proof:"dowód"};
 const EDIT_ANS_HINT={abcd:"jedna litera A–D",pf:"np. P, F, P",open:"sam goły wynik, np. $\\frac{3}{4}$ (bez komentarzy)",proof:"zostaw puste (dowód)"};
 const EDIT_FILTERS=[["","wszystkie zadania"],["review","do sprawdzenia"],["nosol","brak rozwiązania"],["noans","brak odpowiedzi"],["changed","zmienione (niewyeksportowane)"],["rep","zgłoszone – otwarte"],["repall","zgłoszone – wszystkie"]];
@@ -314,6 +321,7 @@ const changedCount=()=>Object.values(EDIT.drafts).filter(hasDiff).length;
 /* kontrole jak w clean_tasks.py (podzbiór), liczone na żywo */
 function liveIssues(t){const w=[],typ=t.type,ans=String(t.answer||"").trim(),o=t.options;
   if(!String(t.question||"").trim())w.push("pusta treść zadania");
+  if(!t.formulas||!t.formulas.length)w.push("zaznacz co najmniej jedną formułę");
   if(typ==="abcd"&&!/^[ABCD]$/.test(ans))w.push("odpowiedź w zadaniu A–D ma być jedną literą A–D");
   if(typ==="abcd"&&o&&["A","B","C","D"].some(k=>!String(o[k]||"").trim()))w.push("niekompletne opcje A–D");
   if(typ==="pf"&&!/^[PF](\s*,\s*[PF])*$/.test(ans))w.push("odpowiedź P/F ma mieć postać np. „P, F”");
@@ -382,7 +390,7 @@ function editMatch(t){
   if(EDIT.flt==="changed"&&!hasDiff(EDIT.drafts[t.id]))return false;
   if((EDIT.flt==="rep"||EDIT.flt==="repall")&&!(t._rep&&(EDIT.flt==="repall"?t._rep.all:t._rep.open)))return false;
   const q=EDIT.q.trim().toLowerCase();if(!q)return true;
-  const hay=(t.id+" "+t.sheet+" "+t.level+" zad. "+t.number+" "+t.search).toLowerCase();
+  const hay=(t.id+" "+t.sheet+" "+formulaLabel(t)+" "+t.level+" zad. "+t.number+" "+t.search).toLowerCase();
   return q.split(/\s+/).every(w=>hay.includes(w)||hay.includes(plain(w)))}
 function editorShell(){
   const opt=(a,cur)=>a.map(x=>'<option value="'+esc(x[0])+'"'+(x[0]===cur?" selected":"")+">"+esc(x[1])+"</option>").join("");
@@ -433,7 +441,7 @@ function formHTML(t){
    +'<div class="ewarn" id="efW"></div>'
    +'<div class="egrid">'+lab("Dział",'<input type="text" id="efSec" list="efSecL" value="'+esc(t.section)+'">')+lab("Temat",'<input type="text" id="efTop" list="efTopL" value="'+esc(t.topic)+'">')
    +lab("Trudność",sel("efDif",["łatwe","średnie","trudne"],t.difficulty))+lab("Typ",sel("efTyp",["abcd","pf","open","proof"],t.type,EDIT_TYPES))
-   +lab("Punkty",'<input id="efPts" type="number" min="0" max="10" value="'+esc(t.points)+'">')+"</div>"
+   +lab("Formuła",'<div class="efchk">'+FORMULAS.map(f=>'<label><input type="checkbox" id="efFor'+f+'"'+(t.formulas.includes(f)?" checked":"")+"> "+f+"</label>").join("")+"</div>")+lab("Punkty",'<input id="efPts" type="number" min="0" max="10" value="'+esc(t.points)+'">')+"</div>"
    +lab("Treść (question) – wzory w $…$, rysunek: [[FIG:id]]",'<textarea id="efQ" rows="7" spellcheck="false">'+esc(t.question||"")+"</textarea>")
    +'<div class="eopts" id="efOpts">'+["A","B","C","D"].map(k=>lab("Opcja "+k,'<input type="text" id="efO'+k+'" value="'+ov(k)+'" spellcheck="false">')).join("")+"</div>"
    +lab('Odpowiedź (answer) – <span id="efAH"></span>','<input type="text" id="efA" value="'+esc(t.answer||"")+'" spellcheck="false">')
@@ -446,7 +454,7 @@ function formVals(id){
   const opts={A:g("efOA"),B:g("efOB"),C:g("efOC"),D:g("efOD")};
   let options=["A","B","C","D"].some(k=>opts[k].trim())?opts:null;
   if(options&&o.options)["A","B","C","D"].forEach(k=>options[k]=keep(options[k],o.options[k]==null?"":String(o.options[k])));
-  const v={section:keep(g("efSec"),o.section),topic:keep(g("efTop"),o.topic),difficulty:g("efDif"),type:g("efTyp"),
+  const v={formulas:FORMULAS.filter(f=>$("efFor"+f).checked).sort(),section:keep(g("efSec"),o.section),topic:keep(g("efTop"),o.topic),difficulty:g("efDif"),type:g("efTyp"),
     points:Number.isFinite(parseInt(g("efPts")))?parseInt(g("efPts")):o.points,question:keep(g("efQ"),o.question||""),options,
     answer:keep(g("efA").trim(),o.answer||""),solution:keep(g("efS"),o.solution||"")};
   if(v.question===(o.question||""))v.question=o.question;if(v.answer===(o.answer||""))v.answer=o.answer;if(v.solution===(o.solution||""))v.solution=o.solution;
@@ -454,7 +462,7 @@ function formVals(id){
   v._note=g("efN");return v}
 function renderPreview(t){
   const el=$("efPrev");if(!el)return;if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el]);
-  el.innerHTML='<div class="bds" style="margin:0"><span class="bd">'+esc(t.level)+'</span><span class="bd">'+esc(t.difficulty)+'</span><span class="bd">'+esc(t.kind)+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+esc(t.points)+" pkt</span></div>"
+  el.innerHTML='<div class="bds" style="margin:0"><span class="bd">'+esc(formulaLabel(t))+'</span><span class="bd">'+esc(t.level)+'</span><span class="bd">'+esc(t.difficulty)+'</span><span class="bd">'+esc(t.kind)+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+esc(t.points)+" pkt</span></div>"
    +'<div class="d">'+questionHTML(t)+"</div>"+(t.type==="proof"?"":'<div class="eph">Wynik</div><div class="ans">'+answerHTML(t)+"</div>")+'<div class="eph" style="margin-top:12px">Rozwiązanie</div><div class="ans">'+solutionHTML(t)+"</div>";
   typeset(el)}
 function refreshForm(){const t=byId[EDIT.cur];if(!t)return;

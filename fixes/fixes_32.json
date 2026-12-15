@@ -1,0 +1,78 @@
+{
+ "r-2026czerwiecmaturarozszerzona-2": {
+  "answer": "$33\\,600$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026czerwiecmaturastararozszerzona-6 (klucz CKE)"
+ },
+ "r-2026czerwiecmaturarozszerzona-6": {
+  "answer": "$\\frac{5}{29}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026czerwiecmaturastararozszerzona-10 (klucz CKE)"
+ },
+ "r-2026czerwiecmaturarozszerzona-10": {
+  "answer": "$x=\\frac{\\pi}{6}+2k\\pi$, $x=\\frac{5\\pi}{6}+2k\\pi$, $x=\\frac{2\\pi}{3}+2k\\pi$, $x=-\\frac{2\\pi}{3}+2k\\pi$, $k\\in\\mathbb{Z}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026czerwiecmaturastararozszerzona-13 (klucz CKE)"
+ },
+ "r-2026majmaturarozszerzona-2": {
+  "answer": "$\\frac{1}{28}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026majmaturastararozszerzona-6 (klucz CKE)"
+ },
+ "r-2026majmaturarozszerzona-7": {
+  "answer": "$x=\\frac{k\\pi}{2}$, $x=\\frac{\\pi}{12}+\\frac{k\\pi}{2}$, $x=-\\frac{\\pi}{12}+\\frac{k\\pi}{2}$, $k\\in\\mathbb{Z}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026majmaturastararozszerzona-10 (klucz CKE)"
+ },
+ "r-2026majmaturarozszerzona-8": {
+  "answer": "$a=3\\sqrt{6}$, $\\cos\\beta=\\frac{5}{14}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026majmaturastararozszerzona-11 (klucz CKE)"
+ },
+ "r-2026majmaturarozszerzona-9": {
+  "answer": "$\\left(x-\\frac{6}{5}\\right)^{2}+\\left(y+\\frac{3}{5}\\right)^{2}=\\frac{16}{5}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2026majmaturastararozszerzona-12 (klucz CKE)"
+ },
+ "r-2025czerwiecmaturarozszerzona-8": {
+  "answer": "$f(x)=x^{3}+3x^{2}+3x+2$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025czerwiecmaturastararozszerzona-11 (klucz CKE)"
+ },
+ "r-2025czerwiecmaturarozszerzona-9": {
+  "answer": "$\\frac{245}{4}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025czerwiecmaturastararozszerzona-12 (klucz CKE)"
+ },
+ "r-2025majmaturarozszerzona-4": {
+  "answer": "$\\frac{9}{25}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025majmaturastararozszerzona-8 (klucz CKE)"
+ },
+ "r-2025majmaturarozszerzona-5": {
+  "answer": "$x\\in(-\\infty,-10)\\cup\\left(-\\frac{2}{3},+\\infty\\right)$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025majmaturastararozszerzona-9 (klucz CKE)"
+ },
+ "r-2025majmaturarozszerzona-6": {
+  "answer": "$27$ lub $\\frac{27}{2}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025majmaturastararozszerzona-10 (klucz CKE)"
+ },
+ "r-2025majmaturarozszerzona-8": {
+  "answer": "$A=\\left(\\frac{16}{5},-\\frac{13}{5}\\right)$, $B=(-1,-2)$, $M=\\left(\\frac{2}{5},-\\frac{11}{5}\\right)$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2025majmaturastararozszerzona-11 (klucz CKE)"
+ },
+ "r-2024czerwiecmaturarozszerzona-7": {
+  "answer": "$a_{n}=12\\cdot\\left(\\frac{1}{2}\\right)^{n-1}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2024czerwiecmaturastararozszerzona-9 (klucz CKE)"
+ },
+ "r-2024czerwiecmaturarozszerzona-9": {
+  "answer": "$x=\\frac{k\\pi}{5}$, $x=\\frac{5\\pi}{6}+2k\\pi$, $x=-\\frac{5\\pi}{6}+2k\\pi$, $k\\in\\mathbb{Z}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2024czerwiecmaturastararozszerzona-11 (klucz CKE)"
+ },
+ "r-2023czerwiecmaturarozszerzona-4": {
+  "answer": "$x_{0}=2$, $y=17x-16$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2023czerwiecmaturastararozszerzona-6 (klucz CKE)"
+ },
+ "r-2023majmaturarozszerzona-3": {
+  "answer": "$x_{0}=-3$, $y=-\\frac{8}{11}x+\\frac{9}{11}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2023majmaturastararozszerzona-9 (klucz CKE)"
+ },
+ "r-2023majmaturarozszerzona-9": {
+  "answer": "$x\\in\\left(-\\frac{11}{3},\\frac{14}{3}\\right)$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2023majmaturastararozszerzona-10 (klucz CKE)"
+ },
+ "r-2023majmaturarozszerzona-10": {
+  "answer": "$\\frac{8a(4+\\sqrt{10})}{3}$",
+  "_note": "scalanie formuł: answer z OCR był uszkodzony/niepełny – wynik zweryfikowany przy r-2023majmaturastararozszerzona-11 (klucz CKE)"
+ }
+}
