@@ -127,3 +127,5 @@ details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:7px 12
 .optb.sel{border-color:var(--ac);background:var(--acbg)}.pfr>button{min-width:44px}.pfr>button[aria-pressed="true"]{background:var(--acbg);color:var(--ac);font-weight:700;border-color:var(--ac)}
 .xr.ok{border-left:4px solid var(--ok)}.xr.bad{border-left:4px solid var(--bad)}.xa{font-size:.9rem;margin:6px 0}.xpts{font-size:.84rem;white-space:nowrap}.xmeta{color:var(--mut);font-size:.84rem}
 .dng{border-color:var(--bad)!important;color:var(--bad)!important}
+/* stopka z kontaktem */
+.ftr{max-width:860px;margin:0 auto;padding:14px 16px 28px;border-top:1px solid var(--bd);text-align:center;font-size:.8rem;color:var(--mut)}.ftr a{color:var(--ac)}
