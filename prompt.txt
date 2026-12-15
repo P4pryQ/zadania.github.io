@@ -1,14 +1,10 @@
-Sprawdź jak obecnie działa oznaczanie zadań jako zrobionych na stronie (w plikach źródłowych oraz po zbudowaniu) i doprowadź ten mechanizm do porządku bez tworzenia kont ani backendu:
+Dodaj do aplikacji lekki, opcjonalny tryb edytora dla właściciela (np. włączany parametrem ?edit=1 lub skrótem Ctrl+Shift+E, bez systemu kont i backendu), który ułatwi szybkie wyszukiwanie i poprawianie zadań bez ręcznego przeszukiwania dużych plików JSON:
 
-1. Trwały zapis w `localStorage`:
-   - Zapisuj listę zrobionych zadań w `localStorage` pod kluczem np. `cke_done_tasks_v1` jako tablicę unikalnych `id` zadań (nigdy po indeksie listy ani po numerze na przefiltrowanym widoku).
-   - Odczyt i zapis opakuj w bezpieczny `try / catch`, żeby awaria lub zablokowany storage nie wywalały reszty skryptu.
-   - Po przeładowaniu strony (`F5`) zaznaczenia, liczniki i filtry (jeśli są, np. ukrycie/filtrowanie zrobionych) muszą odtwarzać się na podstawie `localStorage`.
+1. Szybkie wyszukiwanie i filtrowanie:
+   - Dodaj wyszukiwarkę po ID, treści zadania, arkuszu oraz filtr np. „brak rozwiązania” / „do sprawdzenia”.
+2. Formularz edycji zadania z podglądem na żywo:
+   - Pozwól edytować kategorię, poziom trudności, treść, opcje A–D, answer (sam goły wynik lub litera A–D; puste dla dowodów) oraz solution (z podglądem renderowania matematyki).
+3. Eksport do pliku fixes/fixes_NN.json:
+   - Zbieraj modyfikowane zadania w pamięci i dodaj przycisk eksportu pliku JSON w formacie zgodnym z fixes/, aby można go było zapisać w fixes/, uruchomić clean_tasks.py i build_site.py oraz wypchnąć na GitHuba.
 
-2. Przycisk resetowania zrobionych zadań:
-   - Dodaj wyraźny przycisk resetu (np. „Resetuj zrobione”) w panelu filtrów/postępu.
-   - Kliknięcie powinno wyczyścić listę zrobionych zadań w `localStorage` (np. poprosić o krótkie potwierdzenie lub wyczyścić od razu i zaktualizować interfejs) oraz natychmiast odświeżyć wygląd kart/przycisków i liczników bez konieczności ręcznego odświeżania strony.
-
-3. Spójność architektury i budowanie:
-   - Wprowadź zmiany we właściwych plikach źródłowych / skryptach generatora (nie edytuj ręcznie generowanych plików, jeśli nadpisuje je `build_site.py`), a na końcu uruchom `clean_tasks.py` oraz `build_site.py`.
-   - Na koniec podaj krótki raport: co było zepsute/brakujące wcześniej, jakie pliki zmieniono oraz jak zweryfikować zapis i reset w przeglądarce.
+Na koniec uruchom clean_tasks.py oraz build_site.py i podaj krótki raport, które pliki zmieniono i jak włączyć tryb edycji.

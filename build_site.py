@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """build_site.py – składa index.html z src/ i danych.
 
-Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{APP_JS}})
+Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{EDITOR_META}}, {{APP_JS}})
           src/styles.css, src/app.js
           build/tasks.clean.json  (wynik clean_tasks.py)
           images.json
@@ -61,11 +61,17 @@ def main():
     used = {f for t in tasks for f in FIG_RE.findall(json.dumps(t, ensure_ascii=False))}
     images = {k: v for k, v in images.items() if k in used}  # tylko rysunki używane przez zadania
 
-    parts = {"STYLES": css, "TASKS_JSON": embed(tasks), "IMAGES_JSON": embed(images), "APP_JS": js}
+    # Dane dla trybu edytora (?edit=1): następny wolny numer fixes_NN.json i zadania z własnym plikiem fixes/<id>.json
+    fix_nums = [int(m.group(1)) for p in (ROOT / "fixes").glob("fixes_*.json") if (m := re.fullmatch(r"fixes_(\d+)", p.stem))]
+    task_ids = {t["id"] for t in tasks}
+    single = sorted(p.stem for p in (ROOT / "fixes").glob("*.json") if p.stem in task_ids)
+    meta = {"next_fix": max(fix_nums, default=0) + 1, "single_ids": single}
+
+    parts = {"STYLES": css, "TASKS_JSON": embed(tasks), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
     missing = [k for k in parts if "{{%s}}" % k not in template]
     if missing:
         sys.exit(f"BŁĄD: w src/template.html brakuje miejsc: {missing}")
-    html = re.sub(r"\{\{(STYLES|TASKS_JSON|IMAGES_JSON|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
+    html = re.sub(r"\{\{(STYLES|TASKS_JSON|IMAGES_JSON|EDITOR_META|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
 
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         f.write(html)

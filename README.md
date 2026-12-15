@@ -16,3 +16,21 @@
 python clean_tasks.py
 python build_site.py
 ```
+
+## Tryb edytora (dla właściciela)
+
+Otwórz stronę z `?edit=1` (np. `index.html?edit=1`) albo naciśnij **Ctrl+Shift+E**. Edytor ma wyszukiwarkę (ID, treść, arkusz) i filtry
+(„do sprawdzenia”, „brak rozwiązania”, „brak odpowiedzi”, „zmienione”), a formularz pokazuje podgląd na żywo.
+Zmiany są trzymane w tej przeglądarce. **Eksportuj plik** pobiera `fixes_NN.json`. Zapisz go w `fixes/`, uruchom
+`python clean_tasks.py && python build_site.py`, a potem zrób commit i push. Po przebudowie wyeksportowane zmiany same znikają z kopii roboczej.
+
+### Zgłoszenia błędów w edytorze
+
+Edytor ma filtr **„zgłoszone – otwarte / wszystkie”** i sortowanie **„najstarsze / najnowsze zgłoszenia”**. Przy zadaniu widać listę zgłoszeń
+z przyciskami „Oznacz jako załatwione” i „Usuń”. Strona nie ma serwera, więc:
+- zgłoszenia wysłane z tej przeglądarki dodają się same,
+- zgłoszenia innych osób przychodzą e-mailem (Web3Forms). Treść e-maili wklej w edytorze: **Zgłoszenia → Importuj**.
+  Każde zgłoszenie od teraz ma w tekście linię „Data zgłoszenia”.
+
+Zgłoszenia są zapisane w localStorage tej przeglądarki. „Eksportuj zgłoszenia (JSON)” robi kopię zapasową
+(`zgloszenia_*.json` jest w `.gitignore`, bo opisy nie powinny być publiczne).

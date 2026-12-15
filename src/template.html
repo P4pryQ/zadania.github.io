@@ -44,11 +44,16 @@
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 
+<!-- tryb edytora (właściciel): ?edit=1 albo Ctrl+Shift+E -->
+<div class="edt" id="edt" hidden role="dialog" aria-label="Edytor zadań"></div>
+<button class="edfab" id="edFab" hidden>✎ Edytor</button>
+
 <script>window.MathJax={tex:{inlineMath:[["$","$"]]},svg:{fontCache:"none"},startup:{typeset:false}};</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
 <!-- PLIK GENEROWANY: nie edytuj index.html ani tasks.json ręcznie. Poprawki zadań -> fixes/<id>.json, potem: python clean_tasks.py && python build_site.py -->
 <script id="tasks-data" type="application/json">{{TASKS_JSON}}</script>
 <script id="images-data" type="application/json">{{IMAGES_JSON}}</script>
+<script id="editor-meta" type="application/json">{{EDITOR_META}}</script>
 <script>
 {{APP_JS}}</script>
 </body>

@@ -26,7 +26,7 @@ const byId = {};
 TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type]; 
   const m=t.sheet.match(/^(\S+) (\d{4})/); t.sheetKey=m?(+m[2])*100+(MONTHS[m[1]]||0):202300;
   const p=t.number.split("."); t.numKey=(+p[0])*100+(+p[1]||0);
-  t.search=plain([t.question,Object.values(t.options||{}).join(" "),t.section,t.topic,t.sheet,t.number].join(" ")); });
+  t.search=taskSearch(t); });
 const SECTIONS = [...new Set(TASKS.map(t=>t.section))].sort((a,b)=>a.localeCompare(b,"pl"));
 const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"pl"));
 
@@ -34,6 +34,7 @@ const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t
    3. NARZĘDZIA: tekst, wzory, porównywanie odpowiedzi
    ===================================================================== */
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function taskSearch(t){return plain([t.question,Object.values(t.options||{}).join(" "),t.section,t.topic,t.sheet,t.number].join(" "))}
 function plain(s){return String(s).replace(/\[\[FIG:[^\]]+\]\]/g," ").replace(/\\[a-zA-Z]+/g," ").replace(/[$^_{}]/g," ").replace(/\s+/g," ").toLowerCase().trim()}
 function cleanLines(s){return String(s||"").split("\n").map(l=>l.trim()).filter(l=>l&&!JUNK_LINES.some(r=>r.test(l)))}
 function rich(s){return cleanLines(s).map(l=>{
@@ -160,7 +161,7 @@ function cardHTML(t){
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+" · s. "+t.page+"</span></div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +'<div class="bds"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span></div>"
-   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot"><button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
@@ -170,7 +171,7 @@ function bindList(){
   $("more").onclick=showMore;
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
   $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);c.classList.toggle("dn",e.target.checked);updateProgress()});
-  $("list").addEventListener("click",e=>{const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report)});
+  $("list").addEventListener("click",e=>{const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
   $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};$("fG").onchange=e=>{F.figure=e.target.value;applyFilters()};
   const so=$("sortS");SORTS.forEach(s=>{const o=document.createElement("option");o.value=s[0];o.textContent=s[1];so.appendChild(o)});so.onchange=e=>{F.sort=e.target.value;rndKeys=null;applyFilters()};
@@ -180,7 +181,7 @@ function bindList(){
    6. ZGŁASZANIE BŁĘDÓW (Web3Forms + kopiowanie)
    ===================================================================== */
 let reportTask=null;
-function reportText(t){return["ZGŁOSZENIE BŁĘDU W ZADANIU","ID zadania: "+t.id,"Arkusz: "+t.sheet+" ("+t.level+")","Numer zadania: "+t.number,"Strona PDF arkusza: "+t.page,"Kategoria: "+$("rpCat").value,"Opis: "+($("rpDesc").value.trim()||"(brak opisu)"),"","Aktualna treść zadania (question):",t.question+(t.options?"\n"+["A","B","C","D"].map(k=>k+". "+t.options[k]).join("\n"):"")].join("\n")}
+function reportText(t,when){return["ZGŁOSZENIE BŁĘDU W ZADANIU","ID zadania: "+t.id,"Data zgłoszenia: "+(when||new Date().toISOString()),"Arkusz: "+t.sheet+" ("+t.level+")","Numer zadania: "+t.number,"Strona PDF arkusza: "+t.page,"Kategoria: "+$("rpCat").value,"Opis: "+($("rpDesc").value.trim()||"(brak opisu)"),"","Aktualna treść zadania (question):",t.question+(t.options?"\n"+["A","B","C","D"].map(k=>k+". "+t.options[k]).join("\n"):"")].join("\n")}
 function setStatus(msg,cls){const s=$("rpSt");s.textContent=msg;s.className="st "+(cls||"")}
 function openReport(id){reportTask=byId[id];const t=reportTask;
   $("rpPrev").innerHTML="<b>ID:</b> "+esc(t.id)+"<br><b>Arkusz:</b> "+esc(t.sheet)+" · <b>zadanie:</b> "+esc(t.number)+" · <b>strona PDF:</b> "+t.page;
@@ -191,10 +192,11 @@ async function sendReport(){
   const t=reportTask;if(!t)return;
   if(!$("rpDesc").value.trim()){setStatus("Opisz krótko problem przed wysłaniem.","er");$("rpDesc").focus();return}
   $("rpSend").disabled=true;setStatus("Wysyłanie…");
-  const payload={access_key:WEB3FORMS_ACCESS_KEY,subject:"Zgłoszenie błędu: "+t.id,from_name:"Baza zadań maturalnych",task_id:t.id,sheet:t.sheet,task_number:t.number,pdf_page:t.page,category:$("rpCat").value,description:$("rpDesc").value.trim(),question:t.question,message:reportText(t)};
+  const when=new Date().toISOString(),rec={task:t.id,date:when,cat:$("rpCat").value,desc:$("rpDesc").value.trim()};
+  const payload={reported_at:when,access_key:WEB3FORMS_ACCESS_KEY,subject:"Zgłoszenie błędu: "+t.id,from_name:"Baza zadań maturalnych",task_id:t.id,sheet:t.sheet,task_number:t.number,pdf_page:t.page,category:$("rpCat").value,description:$("rpDesc").value.trim(),question:t.question,message:reportText(t,when)};
   try{const r=await fetch(WEB3FORMS_ENDPOINT_URL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
     const j=await r.json().catch(()=>({}));
-    if(r.ok&&j.success!==false){setStatus("Dziękuję! Zgłoszenie zostało wysłane.","ok");$("rpDesc").value=""}
+    if(r.ok&&j.success!==false){setStatus("Dziękuję! Zgłoszenie zostało wysłane.","ok");$("rpDesc").value="";rememberReport(rec)}
     else{setStatus("Nie udało się wysłać ("+(j.message||r.status)+"). Użyj „Kopiuj tekst zgłoszenia”.","er");$("rpSend").disabled=false}
   }catch(e){setStatus("Brak połączenia z Web3Forms. Użyj „Kopiuj tekst zgłoszenia”.","er");$("rpSend").disabled=false}}
 async function copyReport(){
@@ -279,8 +281,249 @@ function bindToTop(){
   else{const f=()=>{btn.hidden=bar.getBoundingClientRect().bottom>0};window.addEventListener("scroll",f,{passive:true});f()}}
 
 /* =====================================================================
-   9. START
+   9. TRYB EDYTORA (tylko dla właściciela; bez kont i backendu)
+      - włączanie: adres strony z ?edit=1 albo skrót Ctrl+Shift+E,
+      - zmiany trzymane w pamięci (kopia robocza w localStorage tej przeglądarki),
+      - eksport: plik fixes_NN.json w formacie fixes/ – zapisz go w fixes/,
+        potem: python clean_tasks.py && python build_site.py i wypchnij na GitHuba.
+   ===================================================================== */
+const EDIT_KEY="cke_editor_draft_v1";
+const EDIT_FIELDS=["section","topic","difficulty","type","points","question","options","answer","solution","has_figure"];
+const EDIT_TYPES={abcd:"zamknięte A–D",pf:"prawda / fałsz",open:"otwarte",proof:"dowód"};
+const EDIT_ANS_HINT={abcd:"jedna litera A–D",pf:"np. P, F, P",open:"sam goły wynik, np. $\\frac{3}{4}$ (bez komentarzy)",proof:"zostaw puste (dowód)"};
+const EDIT_FILTERS=[["","wszystkie zadania"],["review","do sprawdzenia"],["nosol","brak rozwiązania"],["noans","brak odpowiedzi"],["changed","zmienione (niewyeksportowane)"],["rep","zgłoszone – otwarte"],["repall","zgłoszone – wszystkie"]];
+const EDIT_SORTS=[["","sortuj: arkusze"],["repold","najstarsze zgłoszenia"],["repnew","najnowsze zgłoszenia"]];
+const EDIT_META=(()=>{try{return JSON.parse($("editor-meta").textContent)||{}}catch(e){return{}}})();
+const EDIT={on:false,open:false,cur:null,q:"",flt:"",lvl:"",sort:"",drafts:{},touched:new Set(),timer:null};
+const deep=v=>v==null?v:JSON.parse(JSON.stringify(v));
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const ORIG={};TASKS.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});
+const hasDiff=fx=>!!fx&&Object.keys(fx).some(k=>k!=="_note");
+/* poprawka = tylko pola różne od wersji zbudowanej (+ opcjonalna notatka) */
+function pruneFix(id,fx){const out={};
+  EDIT_FIELDS.forEach(k=>{if(k in fx&&!same(fx[k],ORIG[id][k]))out[k]=deep(fx[k])});
+  const note=String(fx._note||"").trim();if(note)out._note=note;
+  return Object.keys(out).length?out:null}
+function applyToTask(t){const fx=EDIT.drafts[t.id]||{};
+  EDIT_FIELDS.forEach(k=>t[k]=deep(k in fx?fx[k]:ORIG[t.id][k]));t.kind=TYPE_LABEL[t.type]||t.type;t.search=taskSearch(t)}
+function saveDrafts(){store.set(EDIT_KEY,JSON.stringify(EDIT.drafts))}
+function loadDrafts(){let d={};try{d=JSON.parse(store.get(EDIT_KEY)||"{}")||{}}catch(e){}
+  EDIT.drafts={};for(const id in d){if(!byId[id]||!d[id]||typeof d[id]!=="object")continue;const fx=pruneFix(id,d[id]);if(fx)EDIT.drafts[id]=fx}
+  saveDrafts()}
+const changedCount=()=>Object.values(EDIT.drafts).filter(hasDiff).length;
+/* kontrole jak w clean_tasks.py (podzbiór), liczone na żywo */
+function liveIssues(t){const w=[],typ=t.type,ans=String(t.answer||"").trim(),o=t.options;
+  if(!String(t.question||"").trim())w.push("pusta treść zadania");
+  if(typ==="abcd"&&!/^[ABCD]$/.test(ans))w.push("odpowiedź w zadaniu A–D ma być jedną literą A–D");
+  if(typ==="abcd"&&o&&["A","B","C","D"].some(k=>!String(o[k]||"").trim()))w.push("niekompletne opcje A–D");
+  if(typ==="pf"&&!/^[PF](\s*,\s*[PF])*$/.test(ans))w.push("odpowiedź P/F ma mieć postać np. „P, F”");
+  if(typ!=="proof"&&!ans)w.push("brak odpowiedzi (answer)");
+  if(typ==="proof"&&ans)w.push("w dowodzie answer ma być puste");
+  if(typ!=="proof"&&ans&&(ans.length>160||/Arkusz pokazowy|zdając|otrzymuje|punkt|zasad\w* oceniania|poprawn\w* metod|rozwiązanie poprawne/i.test(ans)))w.push("answer wygląda na komentarz z zasad oceniania – wpisz sam wynik");
+  if(!String(t.solution||"").trim())w.push("brak rozwiązania (solution)");
+  const texts=[t.question,t.answer,t.solution].concat(o?Object.values(o):[]).map(x=>String(x||""));
+  if(texts.some(s=>(s.match(/(?<!\\)\$/g)||[]).length%2))w.push("nieparzysta liczba znaków $ (niedomknięty wzór)");
+  else if(texts.some(s=>s.split(/(?<!\\)\$/).filter((x,i)=>i%2).some(m=>m.replace(/\\\{/g,"").split("{").length!==m.replace(/\\\}/g,"").split("}").length)))w.push("niezbalansowane nawiasy { } we wzorze");
+  if((texts.join("\n").match(/\[\[FIG:[^\]]+\]\]/g)||[]).some(f=>!IMAGES[f.slice(6,-2)]))w.push("odwołanie do rysunku, którego nie ma na tej stronie – sprawdź id w images.json");
+  if(typ!=="abcd"&&o)w.push("opcje A–D w zadaniu, które nie jest typu „zamknięte A–D”");
+  return w}
+/* ZGŁOSZENIA BŁĘDÓW w edytorze.
+   Strona nie ma backendu: Web3Forms wysyła zgłoszenia tylko e-mailem. Do edytora trafiają więc:
+   - automatycznie: zgłoszenia wysłane z tej przeglądarki,
+   - przez import: wklejony tekst e-maili Web3Forms / „Kopiuj tekst zgłoszenia” albo plik JSON z eksportu.
+   Zapis: localStorage tej przeglądarki (nie trafia do repozytorium ani na stronę). */
+const REPORTS_KEY="cke_reports_v1";
+function readReports(){try{const a=JSON.parse(store.get(REPORTS_KEY)||"[]");return Array.isArray(a)?a.filter(r=>r&&typeof r.task==="string"):[]}catch(e){return[]}}
+function writeReports(a){store.set(REPORTS_KEY,JSON.stringify(a))}
+const repKey=r=>r.task+"|"+(r.approx?"":String(r.date||"").slice(0,16))+"|"+String(r.desc||"").trim().slice(0,200);
+function addReports(list){const a=readReports(),keys=new Set(a.map(repKey));let n=0;
+  list.forEach(r=>{const x={rid:r.rid||("r"+Date.now().toString(36)+Math.random().toString(36).slice(2,7)),task:String(r.task),date:r.date||new Date().toISOString(),approx:!!r.approx,cat:String(r.cat||""),desc:String(r.desc||""),status:r.status==="done"?"done":"open"};
+    if(keys.has(repKey(x)))return;keys.add(repKey(x));a.push(x);n++});
+  writeReports(a);return n}
+function rememberReport(rec){try{addReports([rec]);updEditCount()}catch(e){}}
+const reportsOf=(id,all)=>readReports().filter(r=>r.task===id&&(all||r.status!=="done")).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+function fmtDate(d){const x=new Date(d);return isNaN(x)?String(d||"?"):x.toLocaleString("pl-PL",{dateStyle:"short",timeStyle:"short"})}
+function normDate(s){s=String(s||"").trim();let m=s.match(/^(\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)/);
+  if(m){const d=new Date(m[1].replace(" ","T"));return isNaN(d)?null:d.toISOString()}
+  m=s.match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})(?:,?\s+(\d{1,2}):(\d{2}))?/);
+  if(m){const d=new Date(+m[3],m[2]-1,+m[1],+(m[4]||0),+(m[5]||0));return isNaN(d)?null:d.toISOString()}return null}
+/* tekst wklejony z e-maili: każdy blok zaczyna się od „ZGŁOSZENIE BŁĘDU W ZADANIU” */
+function parseReports(text){text=String(text||"").trim();if(!text)return{list:[],bad:0};
+  if(/^[\[{]/.test(text)){try{let j=JSON.parse(text);if(!Array.isArray(j))j=j.reports||[j];
+    return{list:j.filter(r=>r&&(r.task||r.task_id)).map(r=>({task:r.task||r.task_id,date:normDate(r.date||r.reported_at)||new Date().toISOString(),approx:!!r.approx||!normDate(r.date||r.reported_at),cat:r.cat||r.category||"",desc:r.desc||r.description||"",status:r.status})),bad:0}}catch(e){}}
+  const list=[];let bad=0;
+  text.split(/ZGŁOSZENIE BŁĘDU W ZADANIU/i).slice(1).forEach(b=>{
+    const g=re=>{const m=b.match(re);return m?m[1].trim():""};
+    const id=g(/ID zadania:\s*(\S+)/i);if(!byId[id]){bad++;return}
+    const d=normDate(g(/Data zgłoszenia:\s*([^\n]+)/i));
+    list.push({task:id,date:d||new Date().toISOString(),approx:!d,cat:g(/Kategoria:\s*([^\n]*?)(?=\s+Opis:|\n|$)/i),desc:g(/Opis:\s*([\s\S]*?)(?=\n\s*\n|\s*Aktualna treść|$)/i).replace(/^\(brak opisu\)$/,"")})});
+  return{list,bad}}
+function setReportStatus(rid,st){const a=readReports();a.forEach(r=>{if(r.rid===rid)r.status=st});writeReports(a)}
+function deleteReport(rid){writeReports(readReports().filter(r=>r.rid!==rid))}
+function reportsBlock(id){const all=reportsOf(id,true);if(!all.length)return"";
+  return '<div class="erep"><div class="eph">Zgłoszenia błędów · otwarte: '+all.filter(r=>r.status!=="done").length+" / wszystkie: "+all.length+"</div>"
+   +all.map(r=>'<div class="erp'+(r.status==="done"?" dn":"")+'"><div class="erh"><b>'+esc(fmtDate(r.date))+(r.approx?' <span title="Data importu – w tekście nie było daty zgłoszenia">(≈)</span>':"")+"</b> · "+esc(r.cat||"bez kategorii")
+     +'<span class="esp"></span><button class="lnk" data-rst="'+esc(r.rid)+'" data-to="'+(r.status==="done"?"open":"done")+'">'+(r.status==="done"?"Otwórz ponownie":"Oznacz jako załatwione")+'</button><button class="lnk" data-rdel="'+esc(r.rid)+'">Usuń</button></div>'
+     +'<div class="erd">'+(r.desc?esc(r.desc):'<span class="muted">(brak opisu)</span>')+"</div></div>").join("")+"</div>"}
+function reportsPanel(){const a=readReports(),open=a.filter(r=>r.status!=="done").length;
+  return '<div class="ef epanel"><h3>Zgłoszenia błędów</h3><p class="einfo">W tej przeglądarce: '+a.length+" zgłoszeń, w tym otwartych: "+open+'. Zgłoszenia wysłane z tej przeglądarki pojawiają się tu same. Zgłoszenia innych osób przychodzą tylko e-mailem (Web3Forms), bo strona nie ma serwera. Wklej treść jednego lub wielu takich e-maili poniżej: każde zgłoszenie zaczyna się od „ZGŁOSZENIE BŁĘDU W ZADANIU”. Starsze zgłoszenia bez linii „Data zgłoszenia” dostaną datę importu (≈).</p>'
+   +'<label for="eRepTxt">Tekst e-maili ze zgłoszeniami albo JSON z eksportu</label><textarea id="eRepTxt" rows="10" spellcheck="false"></textarea>'
+   +'<div class="btns"><button class="pri" id="eRepImp">Importuj</button><label class="filebtn">Wczytaj plik JSON<input type="file" id="eRepFile" accept=".json,application/json" hidden></label><button id="eRepExp">Eksportuj zgłoszenia (JSON)</button><button id="eRepShow">Pokaż zgłoszone (od najstarszych)</button></div>'
+   +'<p class="einfo">Plik z eksportu służy do kopii zapasowej lub przeniesienia na inny komputer. Nie wrzucaj go do repozytorium, bo opisy zgłoszeń stałyby się publiczne.</p></div>'}
+function showReportsView(){EDIT.flt="rep";EDIT.sort="repold";$("eFlt").value="rep";$("eSort").value="repold";EDIT.q="";$("eSearch").value="";renderEList()}
+function importReports(text){const {list,bad}=parseReports(text);const n=addReports(list);
+  eStatus("Zaimportowano "+n+" nowych zgłoszeń"+(list.length-n?", pominięto duplikaty: "+(list.length-n):"")+(bad?", nierozpoznane id zadania: "+bad:"")+".",n?"ok":"er");
+  if(n)showReportsView();updEditCount()}
+function editMatch(t){
+  if(EDIT.lvl&&t.level!==EDIT.lvl)return false;
+  if(EDIT.flt==="review"&&!((t.review&&t.review.length)||liveIssues(t).length))return false;
+  if(EDIT.flt==="nosol"&&String(t.solution||"").trim())return false;
+  if(EDIT.flt==="noans"&&(t.type==="proof"||String(t.answer||"").trim()))return false;
+  if(EDIT.flt==="changed"&&!hasDiff(EDIT.drafts[t.id]))return false;
+  if((EDIT.flt==="rep"||EDIT.flt==="repall")&&!(t._rep&&(EDIT.flt==="repall"?t._rep.all:t._rep.open)))return false;
+  const q=EDIT.q.trim().toLowerCase();if(!q)return true;
+  const hay=(t.id+" "+t.sheet+" "+t.level+" zad. "+t.number+" "+t.search).toLowerCase();
+  return q.split(/\s+/).every(w=>hay.includes(w)||hay.includes(plain(w)))}
+function editorShell(){
+  const opt=(a,cur)=>a.map(x=>'<option value="'+esc(x[0])+'"'+(x[0]===cur?" selected":"")+">"+esc(x[1])+"</option>").join("");
+  const nn=String(EDIT_META.next_fix||1).padStart(2,"0");
+  return '<div class="ehd"><b>Edytor zadań</b><span class="ecn" id="eCnt"></span><span class="esp"></span>'
+   +'<label class="enn" title="Numer pliku – większy niż istniejące w fixes/, żeby nadpisywał wcześniejsze poprawki">fixes_<input type="text" id="eNN" value="'+nn+'" inputmode="numeric" maxlength="3">.json</label>'
+   +'<button id="eRep">Zgłoszenia</button><button class="pri" id="eExp">Eksportuj plik</button><button id="eCopy">Kopiuj JSON</button><button id="eClr">Wyczyść zmiany</button><button id="eClose">Zamknij (Esc)</button>'
+   +'<span class="est" id="eSt" role="status"></span></div>'
+   +'<div class="ebody"><aside class="eside"><input type="search" id="eSearch" placeholder="ID, treść, arkusz (np. maj 2024 rozszerzony 7)…" aria-label="Szukaj zadań do edycji">'
+   +'<div class="erow"><select id="eFlt" aria-label="Filtr">'+opt(EDIT_FILTERS,EDIT.flt)+'</select><select id="eLvl" aria-label="Poziom">'+opt([["","oba poziomy"],["podstawowy","podstawowy"],["rozszerzony","rozszerzony"]],EDIT.lvl)+'</select></div>'
+   +'<select id="eSort" aria-label="Sortowanie">'+opt(EDIT_SORTS,EDIT.sort)+"</select>"
+   +'<div class="ecn" id="eNum"></div><div class="elist" id="eList"></div></aside>'
+   +'<section class="emain" id="eMain"><div class="empty">Wybierz zadanie z listy.</div></section></div>'
+   +'<datalist id="efSecL">'+SECTIONS.map(s=>'<option value="'+esc(s)+'">').join("")+'</datalist><datalist id="efTopL">'+topicsOf("").map(s=>'<option value="'+esc(s)+'">').join("")+"</datalist>"}
+function renderEList(){
+  /* zgłoszenia per zadanie: liczba otwartych/wszystkich, najstarsza i najnowsza data (otwartych, a gdy brak – wszystkich) */
+  const rep={};readReports().forEach(r=>{const x=rep[r.task]||(rep[r.task]={open:0,all:0,od:[],ad:[]});x.all++;x.ad.push(r.date);if(r.status!=="done"){x.open++;x.od.push(r.date)}});
+  TASKS.forEach(t=>{const x=rep[t.id];if(!x){t._rep=null;return}const d=(x.od.length?x.od:x.ad).slice().sort();t._rep={open:x.open,all:x.all,first:d[0],last:d[d.length-1]}});
+  const base=(a,b)=>a.level.localeCompare(b.level)||b.sheetKey-a.sheetKey||a.numKey-b.numKey;
+  const rk=(t,k)=>t._rep&&(EDIT.flt==="repall"||t._rep.open)?t._rep[k]:null;
+  const cmp=EDIT.sort==="repold"?(a,b)=>{const x=rk(a,"first"),y=rk(b,"first");return x&&y?String(x).localeCompare(String(y))||base(a,b):x?-1:y?1:base(a,b)}
+    :EDIT.sort==="repnew"?(a,b)=>{const x=rk(a,"last"),y=rk(b,"last");return x&&y?String(y).localeCompare(String(x))||base(a,b):x?-1:y?1:base(a,b)}:base;
+  const res=TASKS.filter(editMatch).sort(cmp),max=200;
+  EDIT.list=res;
+  $("eNum").textContent="Wyniki: "+res.length+(res.length>max?" (pokazano "+max+" – zawęź wyszukiwanie)":"");
+  $("eList").innerHTML=res.slice(0,max).map(t=>{const tags=[];
+    if(hasDiff(EDIT.drafts[t.id]))tags.push('<span class="etg ch">zmienione</span>');
+    if(t._rep&&t._rep.open)tags.push('<span class="etg rp" title="Najstarsze otwarte zgłoszenie">zgłoszenia: '+t._rep.open+" · od "+esc(fmtDate(t._rep.first))+"</span>");
+    else if(t._rep)tags.push('<span class="etg ok">zgłoszenia załatwione</span>');
+    if((t.review&&t.review.length)||liveIssues(t).length)tags.push('<span class="etg">do sprawdzenia</span>');
+    return '<button class="eit" data-eid="'+esc(t.id)+'"'+(t.id===EDIT.cur?' aria-current="true"':"")+'><span class="eid">'+esc(t.id)+"</span><b>"+esc(t.sheet)+" · zad. "+esc(t.number)+"</b>"+tags.join("")
+     +'<span class="etx">'+esc(plain(t.question).slice(0,110))+"</span></button>"}).join("")||'<div class="empty">Brak wyników.</div>';
+  updEditCount()}
+function updEditCount(){const n=changedCount(),r=EDIT.on?readReports().filter(x=>x.status!=="done").length:0;
+  if($("eCnt"))$("eCnt").textContent="zmienione zadania: "+n;if($("eRep"))$("eRep").textContent="Zgłoszenia"+(r?" ("+r+")":"");
+  const f=$("edFab");if(f){f.hidden=!EDIT.on||EDIT.open;f.textContent="✎ Edytor"+(n?" · "+n+" zmian":"")+(r?" · "+r+" zgłoszeń":"")}}
+function eStatus(msg,cls){const s=$("eSt");if(s){s.textContent=msg||"";s.className="est "+(cls||"")}}
+function formHTML(t){
+  const lab=(l,h,cls)=>'<div'+(cls?' class="'+cls+'"':"")+"><label>"+l+"</label>"+h+"</div>";
+  const sel=(id,vals,cur,names)=>'<select id="'+id+'">'+vals.map(v=>'<option value="'+v+'"'+(v===cur?" selected":"")+">"+esc(names?names[v]:v)+"</option>").join("")+"</select>";
+  const ov=k=>esc(t.options&&t.options[k]!=null?t.options[k]:"");
+  const multi=EDIT.list&&EDIT.list.length>1;
+  const fx=EDIT.drafts[t.id]||{};
+  const single=(EDIT_META.single_ids||[]).includes(t.id);
+  return '<div class="ef"><div class="einfo"><b>'+esc(t.id)+"</b><br>"+esc(t.sheet)+" · "+esc(t.level)+" · zad. "+esc(t.number)+" · strona PDF "+t.page+"</div>"
+   +(single?'<div class="ewarn"><div>Uwaga: to zadanie ma też plik fixes/'+esc(t.id)+'.json, który jest czytany po fixes_NN.json i nadpisze te same pola – popraw je raczej tam.</div></div>':"")
+   +'<div id="efR">'+reportsBlock(t.id)+"</div>"
+   +'<div class="ewarn" id="efW"></div>'
+   +'<div class="egrid">'+lab("Dział",'<input type="text" id="efSec" list="efSecL" value="'+esc(t.section)+'">')+lab("Temat",'<input type="text" id="efTop" list="efTopL" value="'+esc(t.topic)+'">')
+   +lab("Trudność",sel("efDif",["łatwe","średnie","trudne"],t.difficulty))+lab("Typ",sel("efTyp",["abcd","pf","open","proof"],t.type,EDIT_TYPES))
+   +lab("Punkty",'<input id="efPts" type="number" min="0" max="10" value="'+esc(t.points)+'">')+"</div>"
+   +lab("Treść (question) – wzory w $…$, rysunek: [[FIG:id]]",'<textarea id="efQ" rows="7" spellcheck="false">'+esc(t.question||"")+"</textarea>")
+   +'<div class="eopts" id="efOpts">'+["A","B","C","D"].map(k=>lab("Opcja "+k,'<input type="text" id="efO'+k+'" value="'+ov(k)+'" spellcheck="false">')).join("")+"</div>"
+   +lab('Odpowiedź (answer) – <span id="efAH"></span>','<input type="text" id="efA" value="'+esc(t.answer||"")+'" spellcheck="false">')
+   +lab("Rozwiązanie (solution) – nowa linia = nowy akapit",'<textarea id="efS" rows="9" spellcheck="false">'+esc(t.solution||"")+"</textarea>")
+   +lab("Notatka do poprawki (_note, nie trafia na stronę)",'<input type="text" id="efN" value="'+esc(fx._note||"")+'">')
+   +'<div class="btns"><button id="efRev">Cofnij zmiany tego zadania</button>'+(multi?'<button id="efPrevT">← Poprzednie</button><button id="efNextT">Następne →</button>':"")+'<span class="ecn" id="efDiff"></span></div></div>'
+   +'<div class="eprev"><div class="eph">Podgląd na żywo</div><div class="card" id="efPrev"></div></div>'}
+function formVals(id){
+  const o=ORIG[id],g=k=>$(k).value,keep=(v,ov)=>typeof ov==="string"&&v.trim()===ov.trim()?ov:v;
+  const opts={A:g("efOA"),B:g("efOB"),C:g("efOC"),D:g("efOD")};
+  let options=["A","B","C","D"].some(k=>opts[k].trim())?opts:null;
+  if(options&&o.options)["A","B","C","D"].forEach(k=>options[k]=keep(options[k],o.options[k]==null?"":String(o.options[k])));
+  const v={section:keep(g("efSec"),o.section),topic:keep(g("efTop"),o.topic),difficulty:g("efDif"),type:g("efTyp"),
+    points:Number.isFinite(parseInt(g("efPts")))?parseInt(g("efPts")):o.points,question:keep(g("efQ"),o.question||""),options,
+    answer:keep(g("efA").trim(),o.answer||""),solution:keep(g("efS"),o.solution||"")};
+  if(v.question===(o.question||""))v.question=o.question;if(v.answer===(o.answer||""))v.answer=o.answer;if(v.solution===(o.solution||""))v.solution=o.solution;
+  v.has_figure=same(v.question,o.question)?o.has_figure:/\[\[FIG:[^\]]+\]\]/.test(v.question);
+  v._note=g("efN");return v}
+function renderPreview(t){
+  const el=$("efPrev");if(!el)return;if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el]);
+  el.innerHTML='<div class="bds" style="margin:0"><span class="bd">'+esc(t.level)+'</span><span class="bd">'+esc(t.difficulty)+'</span><span class="bd">'+esc(t.kind)+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+esc(t.points)+" pkt</span></div>"
+   +'<div class="d">'+questionHTML(t)+"</div>"+(t.type==="proof"?"":'<div class="eph">Wynik</div><div class="ans">'+answerHTML(t)+"</div>")+'<div class="eph" style="margin-top:12px">Rozwiązanie</div><div class="ans">'+solutionHTML(t)+"</div>";
+  typeset(el)}
+function refreshForm(){const t=byId[EDIT.cur];if(!t)return;
+  $("efAH").textContent=EDIT_ANS_HINT[t.type]||"";$("efOpts").classList.toggle("dim",t.type!=="abcd");
+  const w=liveIssues(t);$("efW").innerHTML=w.length?w.map(x=>"<div>"+esc(x)+"</div>").join(""):'<div class="ok">Brak wykrytych problemów.</div>';
+  const fx=EDIT.drafts[t.id];$("efDiff").textContent=hasDiff(fx)?"zmienione pola: "+Object.keys(fx).filter(k=>k!=="_note").join(", "):"bez zmian";
+  renderPreview(t)}
+function selectTask(id){if(!byId[id])return;EDIT.cur=id;$("eMain").innerHTML=formHTML(byId[id]);$("eMain").scrollTop=0;refreshForm();
+  document.querySelectorAll("#eList .eit").forEach(b=>b.toggleAttribute("aria-current",b.dataset.eid===id))}
+function onFormInput(){clearTimeout(EDIT.timer);EDIT.timer=setTimeout(()=>{const id=EDIT.cur;if(!id||!$("efQ"))return;
+  const fx=pruneFix(id,formVals(id));if(fx)EDIT.drafts[id]=fx;else delete EDIT.drafts[id];
+  applyToTask(byId[id]);EDIT.touched.add(id);saveDrafts();refreshForm();
+  const b=document.querySelector('#eList .eit[data-eid="'+CSS.escape(id)+'"]');
+  if(b){const has=!!b.querySelector(".etg.ch"),now=hasDiff(EDIT.drafts[id]);if(has!==now){const tg=document.createElement("span");tg.className="etg ch";tg.textContent="zmienione";if(now)b.querySelector("b").after(tg);else b.querySelector(".etg.ch").remove()}}
+  updEditCount()},250)}
+function exportData(){const out={};TASKS.forEach(t=>{const fx=EDIT.drafts[t.id];if(hasDiff(fx))out[t.id]=fx});return out}
+function exportName(){const v=$("eNN").value.trim();if(!/^\d{1,3}$/.test(v))return null;return "fixes_"+v.padStart(2,"0")+".json"}
+function exportFile(){const data=exportData(),n=Object.keys(data).length;if(!n){eStatus("Brak zmian do eksportu.","er");return}
+  const name=exportName();if(!name){eStatus("Podaj numer pliku, np. "+String(EDIT_META.next_fix||11).padStart(2,"0")+".","er");$("eNN").focus();return}
+  const blob=new Blob([JSON.stringify(data,null,2)+"\n"],{type:"application/json"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  eStatus("Pobrano "+name+" ("+n+" "+plural(n)+"). Zapisz go w fixes/ i uruchom clean_tasks.py + build_site.py.","ok")}
+async function exportCopy(){const data=exportData(),n=Object.keys(data).length;if(!n){eStatus("Brak zmian do eksportu.","er");return}
+  try{await navigator.clipboard.writeText(JSON.stringify(data,null,2)+"\n");eStatus("Skopiowano JSON ("+n+" "+plural(n)+").","ok")}catch(e){eStatus("Nie udało się skopiować – użyj „Eksportuj plik”.","er")}}
+function clearDrafts(){const n=changedCount();if(!Object.keys(EDIT.drafts).length){eStatus("Brak zmian.");return}
+  if(!confirm("Usunąć wszystkie niewyeksportowane zmiany ("+n+" "+plural(n)+")?"))return;
+  const ids=Object.keys(EDIT.drafts);EDIT.drafts={};saveDrafts();ids.forEach(id=>{applyToTask(byId[id]);EDIT.touched.add(id)});
+  renderEList();if(EDIT.cur)selectTask(EDIT.cur);eStatus("Wyczyszczono zmiany.","ok")}
+function bindEditorShell(){
+  $("eSearch").addEventListener("input",e=>{clearTimeout(EDIT.st);EDIT.st=setTimeout(()=>{EDIT.q=e.target.value;renderEList()},200)});
+  $("eFlt").onchange=e=>{EDIT.flt=e.target.value;renderEList()};$("eSort").onchange=e=>{EDIT.sort=e.target.value;renderEList()};
+  $("eRep").onclick=()=>{EDIT.cur=null;$("eMain").innerHTML=reportsPanel();document.querySelectorAll("#eList .eit[aria-current]").forEach(b=>b.removeAttribute("aria-current"))};$("eLvl").onchange=e=>{EDIT.lvl=e.target.value;renderEList()};
+  $("eList").addEventListener("click",e=>{const b=e.target.closest("[data-eid]");if(b)selectTask(b.dataset.eid)});
+  $("eExp").onclick=exportFile;$("eCopy").onclick=exportCopy;$("eClr").onclick=clearDrafts;$("eClose").onclick=closeEditor;
+  $("eMain").addEventListener("input",onFormInput);$("eMain").addEventListener("change",onFormInput);
+  $("eMain").addEventListener("change",e=>{if(e.target.id!=="eRepFile"||!e.target.files[0])return;const f=e.target.files[0];e.target.value="";f.text().then(importReports).catch(()=>eStatus("Nie udało się odczytać pliku.","er"))});
+  $("eMain").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+    if(b.id==="eRepImp"){importReports($("eRepTxt").value);return}
+    if(b.id==="eRepShow"){showReportsView();return}
+    if(b.id==="eRepExp"){const a=readReports();if(!a.length){eStatus("Brak zgłoszeń do eksportu.","er");return}
+      const blob=new Blob([JSON.stringify({exported:new Date().toISOString(),reports:a},null,2)+"\n"],{type:"application/json"}),l=document.createElement("a");
+      l.href=URL.createObjectURL(blob);l.download="zgloszenia_"+new Date().toISOString().slice(0,10)+".json";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(l.href),2000);eStatus("Pobrano plik ze zgłoszeniami ("+a.length+").","ok");return}
+    if(b.dataset.rst||b.dataset.rdel){if(b.dataset.rdel&&!confirm("Usunąć to zgłoszenie?"))return;
+      b.dataset.rdel?deleteReport(b.dataset.rdel):setReportStatus(b.dataset.rst,b.dataset.to);
+      if(EDIT.cur)$("efR").innerHTML=reportsBlock(EDIT.cur);renderEList();return}
+    if(!EDIT.cur)return;
+    if(b.id==="efRev"){delete EDIT.drafts[EDIT.cur];saveDrafts();applyToTask(byId[EDIT.cur]);EDIT.touched.add(EDIT.cur);selectTask(EDIT.cur);renderEList();eStatus("Przywrócono wersję z bazy.","ok")}
+    if(b.id==="efPrevT"||b.id==="efNextT"){const L=EDIT.list||[],i=L.findIndex(t=>t.id===EDIT.cur),j=i<0?0:(i+(b.id==="efNextT"?1:-1)+L.length)%L.length;if(L[j]){selectTask(L[j].id);const it=document.querySelector('#eList .eit[data-eid="'+CSS.escape(L[j].id)+'"]');if(it)it.scrollIntoView({block:"nearest"})}}})}
+function enableEdit(render){if(EDIT.on)return;EDIT.on=true;loadDrafts();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
+  document.documentElement.classList.add("editing");updEditCount();if(render)applyFilters()}
+function openEditor(id){enableEdit(true);const ed=$("edt");
+  if(!ed.dataset.ready){ed.innerHTML=editorShell();ed.dataset.ready=1;bindEditorShell()}
+  ed.hidden=false;EDIT.open=true;document.body.style.overflow="hidden";
+  if(id){EDIT.q=id;$("eSearch").value=id;EDIT.flt="";$("eFlt").value=""}
+  renderEList();if(id)selectTask(id);else if(!EDIT.cur)$("eSearch").focus();updEditCount()}
+function closeEditor(){$("edt").hidden=true;EDIT.open=false;if($("study").hidden)document.body.style.overflow="";updEditCount();
+  /* odśwież karty zmienionych zadań widoczne na liście */
+  document.querySelectorAll("#list .card").forEach(c=>{if(!EDIT.touched.has(c.dataset.id))return;const w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;c.replaceWith(n);typeset(n)});
+  EDIT.touched.clear()}
+function initEditor(){
+  $("edFab").onclick=()=>openEditor();
+  document.addEventListener("keydown",e=>{
+    if(e.ctrlKey&&e.shiftKey&&!e.altKey&&(e.code==="KeyE"||String(e.key).toLowerCase()==="e")){e.preventDefault();EDIT.open?closeEditor():openEditor();return}
+    if(e.key==="Escape"&&EDIT.open&&$("rpBg").hidden)closeEditor()});
+  try{if(new URLSearchParams(location.search).get("edit")==="1")enableEdit(false)}catch(e){}}
+
+/* =====================================================================
+   10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-loadDone();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();applyFilters();initRemote();
+loadDone();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initEditor();applyFilters();initRemote();
 
