@@ -1,6 +1,6 @@
 # Scalanie zadań formuły 2015 i 2023
 
-**Status:** scalono 306 par z sekcji 1 (`fixes/merge_formuly.json`). Sekcje 2 i 3 nie zostały scalone.
+**Status:** scalono 312 par: 306 z sekcji 1 oraz 6 z sekcji 2 po poprawieniu błędów OCR (`fixes/fixes_35.json`): sierpień 2026 zad. 3, maj 2023 zad. 19, sierpień 2024 zad. 14, maj 2026 zad. 11, czerwiec 2024 zad. 29, rozszerzony czerwiec 2025 zad. 2. Pozostałe pary z sekcji 2 i 3 nie zostały scalone.
 
 Każde zadanie formuły 2015 porównano z zadaniami formuły 2023 z **tej samej sesji i poziomu**: treść (po normalizacji zapisu LaTeX, białych znaków i zwrotów bez znaczenia matematycznego, np. „Zapisz obliczenia.”, „w układzie współrzędnych (x,y)”, ⟨⟩ = []), opcje ABCD oraz wynik.
 
@@ -407,6 +407,8 @@ Nie wykryto (ani w 2015, ani w 2023).
 ## 5. Różnice metadanych w scalonych parach (obowiązuje wartość z formuły 2023)
 
 Punkty i typ zadania są zgodne we wszystkich parach. Różnice:
+
+> **Aktualizacja – trudność:** wiersze `difficulty` są już nieaktualne. Trudność ujednolicono jedną skalą dla obu formuł (opis: `fixes/README.md`, „Trudność”). Otwarte i dowody mają trudność z tabeli punktów, a przy rozbieżnej ocenie zadania zamkniętego obowiązuje niższa z dwóch, nie wartość z 2023.
 
 | zadanie (2023) | pole | 2015 | 2023 |
 |---|---|---|---|

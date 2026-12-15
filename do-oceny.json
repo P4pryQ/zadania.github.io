@@ -1,0 +1,26 @@
+{
+  "_opis": "Zgłoszenia wbudowane w stronę: edytor (?edit=1) dodaje je raz do listy zgłoszeń w przeglądarce. Usunięte lub załatwione nie wracają (pamięta je po polu id).",
+  "reports": [
+    {
+      "id": "trudnosc-p-2024majmaturapodstawowa-14.3",
+      "task": "p-2024majmaturapodstawowa-14.3",
+      "date": "2026-12-15T20:03:55Z",
+      "cat": "Trudność do ustalenia",
+      "desc": "Polecenie „Dla funkcji f prawdziwa jest równość” – trudność zależy od opcji i rysunku paraboli, których nie da się ocenić z samego tekstu. Teraz: średnie."
+    },
+    {
+      "id": "trudnosc-p-2026marzecprobnapodstawowa-28",
+      "task": "p-2026marzecprobnapodstawowa-28",
+      "date": "2026-12-15T20:03:55Z",
+      "cat": "Trudność do ustalenia",
+      "desc": "Kolorowanie „rysunku drwala” – liczba kroków zależy od tego, które obszary graniczą ze sobą (rysunek). Teraz: trudne – jedyne trudne zamknięte z formuły 2023; sprawdź, czy nie średnie."
+    },
+    {
+      "id": "trudnosc-p-2026marzecprobnapodstawowa-31",
+      "task": "p-2026marzecprobnapodstawowa-31",
+      "date": "2026-12-15T20:03:55Z",
+      "cat": "Trudność do ustalenia",
+      "desc": "Mediana z diagramu kołowego – trudność zależy od tego, czy procenty/liczby meczów są podane na diagramie. Teraz: średnie."
+    }
+  ]
+}

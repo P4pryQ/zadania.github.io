@@ -40,6 +40,10 @@ w osobnej linii: `[[FIG:<id-rysunku>]]`. `images.json` zostaje bez zmian.
 
 Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy); `fixes_13.json` – podstawowy, czerwiec 2026 (dodatkowy); `fixes_14.json` – podstawowy, maj 2026 (główny); `fixes_15.json` – podstawowy, sierpień 2025 (poprawkowy); `fixes_16.json` – podstawowy, czerwiec 2025 (dodatkowy); `fixes_17.json` – podstawowy, maj 2025 (główny); `fixes_18.json` – podstawowy, sierpień 2024 (poprawkowy); `fixes_19.json` – podstawowy, czerwiec 2024 (dodatkowy); `fixes_20.json` – podstawowy, maj 2024 (główny); `fixes_21.json` – podstawowy, sierpień 2023 (poprawkowy); `fixes_22.json` – podstawowy, czerwiec 2023 (dodatkowy); `fixes_23.json` – podstawowy, maj 2023 (główny); `fixes_24.json` – rozszerzony, czerwiec 2026 (dodatkowy); `fixes_25.json` – rozszerzony, maj 2026 (główny); `fixes_26.json` – rozszerzony, czerwiec 2025 (dodatkowy); `fixes_27.json` – rozszerzony, maj 2025 (główny); `fixes_28.json` – rozszerzony, czerwiec 2024 (dodatkowy); `fixes_29.json` – rozszerzony, maj 2024 (główny); `fixes_30.json` – rozszerzony, czerwiec 2023 (dodatkowy); `fixes_31.json` – rozszerzony, maj 2023 (główny).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
+`fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.
+`fixes_34.json` – 47 zadań otwartych, w których answer był zdaniem z zasad oceniania: sam wynik; przy okazji usunięte resztki arkusza i zasady oceniania z rozwiązań. `fixes_35.json` – błędy OCR w opcjach i treści (m.in. zgubione podstawy logarytmów i wykładniki), sprawdzone z arkuszami CKE.
+
+**Zadania prawda/fałsz (`type: "pf"`):** treść kończy się stwierdzeniami w osobnych liniach `1. …`, `2. …` (tyle, ile wartości w `answer`, np. `"F, P"`). Strona pokazuje je jako tabelę z przyciskami P/F; kontrola `pf_stwierdzenia` w `clean_tasks.py` pilnuje tego formatu, `otwarte_prawda_falsz` wyłapuje zadania „Oceń prawdziwość…” zapisane jako otwarte, a `odpowiedz_zdaniem` – wynik zapisany zdaniem zamiast samej wartości.
 
 ## Scalanie zadań wspólnych dla formuły 2015 i 2023
 
@@ -47,5 +51,42 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 `{"pairs": {"<id zadania 2015>": "<id zadania 2023>", ...}}`. `clean_tasks.py` po nałożeniu poprawek usuwa zadanie 2015
 jako osobny wpis, a zadanie 2023 (jego id, treść, rozwiązanie i postęp „Zrobione”) dostaje `"formulas": ["2015", "2023"]`
 oraz pole `also` z arkuszem, numerem, stroną i id wersji 2015. Takie zadanie widać w filtrze każdej z formuł.
-Usunięcie pary z pliku cofa scalenie. Różnice w metadanych (dział, temat, trudność) trafiają do `do-przegladu.json`
-(`merge_metadata_diffs`); obowiązują wartości z wersji 2023. Lista par i powody pominięć: `raport-scalania-formul.md`.
+Usunięcie pary z pliku cofa scalenie. Różnice w metadanych (dział, temat, punkty) trafiają do `do-przegladu.json`
+(`merge_metadata_diffs`); obowiązują wartości z wersji 2023. Wyjątek: trudność – przy rozbieżnych ocenach obowiązuje
+niższa z dwóch (patrz „Trudność”). Lista par i powody pominięć: `raport-scalania-formul.md`.
+
+## Trudność (`difficulty`) – jedna skala dla formuły 2015 i 2023
+
+Trudność opisuje typowe zadanie maturalne o tym poziomie i liczbie punktów, a nie odczucie autora partii poprawek.
+Dotąd partie 2023 (`fixes_01`–`fixes_10`) oceniały wyżej niż partie 2015. Dla tych samych zadań wyszło 102 rozbieżności,
+głównie „łatwe” w 2015 i „średnie” w 2023.
+
+1. **Otwarte i dowody – z tabeli punktów:**
+
+   | poziom | łatwe | średnie | trudne |
+   |---|---|---|---|
+   | podstawowy, otwarte | 1 pkt | 3 pkt | ≥ 4 pkt |
+   | podstawowy, dowód | – | 2–3 pkt | ≥ 4 pkt |
+   | rozszerzony (otwarte i dowody) | ≤ 2 pkt | 3–4 pkt | ≥ 5 pkt |
+
+   Otwarte za 2 pkt na poziomie podstawowym ocenia się z treści. **łatwe** to zadanie schematyczne: nierówność
+   kwadratowa, klasyczne prawdopodobieństwo, układ równań w zadaniu tekstowym, odczyt z wykresu lub diagramu.
+   **średnie** wymaga pomysłu albo połączenia kilku faktów.
+2. **Zamknięte (A–D) i P/F – z treści, wg liczby kroków:**
+   - **łatwe** – jedna lub dwie rutynowe czynności: wzór, definicja, odczyt z wykresu, proste przekształcenie.
+     Przykłady: log₅∛25, tg z danego cos, równanie okręgu ze środka i promienia, wzór na aₙ.
+   - **średnie** – trzy lub więcej kroków albo jeden nieoczywisty element. Przykłady: parametr z warunkiem,
+     kąty wpisane i środkowe w łańcuchu, kąt w bryle, dziedzina w równaniu wymiernym, zliczanie z warunkiem,
+     modelowanie funkcją kwadratową.
+   - **trudne** – wyjątkowo; kilka nieoczywistych kroków. Dla zadania zamkniętego za 1 pkt to rzadkość.
+3. **Zadanie wspólne dla obu formuł** ma jedną trudność: przy rozbieżnych ocenach niższą z dwóch.
+
+Ujednolicenie jest zapisane w zwykłych plikach poprawek (żadna reguła w `clean_tasks.py` niczego nie nadpisuje,
+więc trudność ustawiona później w edytorze, w kolejnym `fixes_NN.json`, zawsze wygrywa):
+- `fixes_36.json` – 100 zadań tylko z formuły 2023 ocenionych ponownie z treści (81 → łatwe, 19 → średnie),
+- `fixes_37.json` – 39 zadań otwartych i dowodów wg tabeli punktów oraz 86 zadań wspólnych (niższa z dwóch ocen).
+
+**Trudność do ustalenia ręcznie:** zadania, których trudności nie dało się ocenić z samego tekstu (zależy od rysunku),
+są w `do-oceny.json` w katalogu głównym. `build_site.py` wbudowuje je w stronę, a edytor (`?edit=1`) dodaje je raz
+do zgłoszeń z kategorią „Trudność do ustalenia”. Usunięte albo oznaczone jako załatwione już nie wracają.
+Następne takie zgłoszenia dopisuj do tego pliku (pole `id` musi być unikalne).

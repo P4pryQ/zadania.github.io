@@ -9,13 +9,30 @@
 | `src/styles.css` | style |
 | `src/app.js` | logika (filtry, tryb nauki, generator arkusza, zgłoszenia) |
 | `clean_tasks.py` | `tasks.json` + `fixes/` → `build/tasks.clean.json` oraz raport `do-przegladu.json` |
-| `build_site.py` | `src/` + `build/tasks.clean.json` + `images.json` → `index.html` |
+| `build_site.py` | `src/` + `build/tasks.clean.json` + `images.json` → `index.html` + `img/` |
+| `do-oceny.json` | zgłoszenia wbudowane w stronę (np. trudność do ustalenia) – edytor dodaje je raz do listy zgłoszeń |
 | `index.html` | gotowa strona (generowana – nie edytuj ręcznie) |
+| `img/` | rysunki zadań jako osobne pliki (generowane przez `build_site.py`, ładowane przy przewijaniu) – trzeba je wypchnąć razem z `index.html` |
 
 ```
 python clean_tasks.py
 python build_site.py
 ```
+
+## Funkcje dla ucznia
+
+- **Link do zadania** – przycisk „Kopiuj link” na karcie daje adres `…/#z=<id zadania>`; po otwarciu strona pokazuje tylko to zadanie (pasek „Pokaż wszystkie zadania” wraca do listy).
+- **Filtr „Arkusz”** – arkusze pogrupowane według poziomu, zadania w kolejności numerów. Zadanie scalone (formuła 2015 i 2023) należy do obu arkuszy; przy arkuszu 2015 karta pokazuje numer i stronę z tego arkusza.
+- **Arkusz na czas** – po wybraniu arkusza przycisk „Rozwiąż cały arkusz (3 h)”: zadania po kolei, spis numerów, licznik 180 min (stała `EXAM_MIN` w `src/app.js`). Odpowiedzi i czas są w localStorage (`cke_exam_v1`), więc można przerwać i wznowić; czas płynie od startu. Na końcu wynik w punktach: zamknięte i P/F liczone automatycznie, a przy otwartych i dowodach punkty można zmienić ręcznie.
+- **Lista do powtórki** – każde zadanie sprawdzone w trybie nauki lub w arkuszu zapisuje ostatni wynik (`cke_results_v1`). Błędne trafiają do statusu „do powtórki” i pod przycisk „Powtórz błędne (N)”; znikają po poprawnym rozwiązaniu albo po „Usuń z powtórki”.
+- **Postęp w działach** – panel pod paskiem postępu pokazuje dla każdego działu zrobione/wszystkie i skuteczność (ostatnia próba). Dział z co najmniej 3 sprawdzonymi zadaniami i skutecznością poniżej 60% jest oznaczony jako słaby.
+- **Sprawdzanie wyników otwartych** (`checkAnswer`):
+  - kilka rozwiązań w dowolnej kolejności („x=2 lub x=-3” = „-3; 2”);
+  - przedziały i ich sumy;
+  - ułamki, przecinek dziesiętny, pierwiastki;
+  - wzory funkcji i równania sprawdzane przez porównanie wartości („y=0,75x-0,75” = „y=3/4(x-1)”).
+
+  Kolejność ma znaczenie tylko tam, gdzie zmienia sens: części „1. …; 2. …” i różne niewiadome bez etykiet. Gdy wynik nie zostanie rozpoznany, przycisk „To samo, tylko inny zapis – zaliczam” zalicza zadanie i usuwa je z powtórki; działa to też w arkuszu na czas.
 
 ## Tryb edytora (dla właściciela)
 

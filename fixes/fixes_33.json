@@ -1,0 +1,152 @@
+{
+ "p-2023czerwiecmaturapodstawowa-22": {
+  "type": "pf",
+  "question": "W trapezie $ABCD$ o podstawach $AB$ i $CD$ przekątne przecinają się w punkcie $E$ (zobacz rysunek).\n[[FIG:turapodstawowaa-p21-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Trójkąt $ABE$ jest podobny do trójkąta $CDE$.\n2. Pole trójkąta $ACD$ jest równe polu trójkąta $BCD$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023grudzienprobnapodstawowa-10": {
+  "type": "pf",
+  "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=-\\frac{1}{6}x+\\frac{2}{3}$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Miejscem zerowym funkcji $f$ jest liczba 4.\n2. Punkt przecięcia wykresu funkcji $f$ z osią $Oy$ ma współrzędne $(0,-\\frac{1}{6})$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023grudzienprobnapodstawowa-14": {
+  "type": "pf",
+  "question": "Ciąg $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Suma $n$ początkowych wyrazów tego ciągu jest określona wzorem $S_{n}=4\\cdot (2^{n}-1)$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pierwszy wyraz ciągu $(a_{n})$ jest równy 4.\n2. Drugi wyraz ciągu $(a_{n})$ jest równy 12.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-15": {
+  "type": "pf",
+  "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=-3n+5$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Liczby 2, $(-1)$, $(-4)$ są trzema kolejnymi początkowymi wyrazami ciągu $(a_{n})$.\n2. $(a_{n})$ jest ciągiem arytmetycznym o różnicy równej 5.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-16": {
+  "type": "pf",
+  "question": "Dany jest trójkąt $ABC$, w którym $|AB|=6$, $|BC|=5$, $|AC|=10$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Cosinus kąta $ABC$ jest równy $(-0{,}65)$.\n2. Trójkąt $ABC$ jest rozwartokątny.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-30.1": {
+  "type": "pf",
+  "question": "W pewnej grupie 100 uczniów przeprowadzono sondaż dotyczący dziennego czasu korzystania z komputera. Wyniki sondażu przedstawia poniższy diagram. Na osi poziomej podano – wyrażony w godzinach – dzienny czas korzystania przez ucznia z komputera.\nNa osi pionowej przedstawiono liczbę uczniów, którzy dziennie korzystają z komputera przez określony czas.\n[[FIG:zckepodstawowaa-p202-0]]\nKolejne słupki odpowiadają czasom 1; 1,5; 2; 2,5; 3; 3,5; 4; 4,5 godziny; oś pionowa od 0 do 30, co 5.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Mediana dziennego czasu korzystania przez ucznia z komputera jest równa 2,25 godziny.\n2. Połowa z tej grupy uczniów korzysta dziennie z komputera przez mniej niż 2,5 godziny.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-17": {
+  "type": "pf",
+  "question": "Dany jest ciąg geometryczny $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$. Pierwszy wyraz tego ciągu jest równy 128, natomiast iloraz ciągu jest równy $(-\\frac{1}{2})$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Wyraz $a_{2023}$ jest liczbą ujemną.\n2. Różnica $a_{3}-a_{2}$ jest równa 96.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024czerwiecmaturapodstawowa-12": {
+  "type": "pf",
+  "question": "Funkcja $y=f(x)$ jest określona za pomocą tabeli\n$\\begin{array}{c|c|c|c|c|c} x & -2 & -1 & 0 & 1 & 2 \\\\ \\hline y & -1 & 0 & 1 & 0 & 3 \\end{array}$\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ ma dokładnie jedno miejsce zerowe.\n2. W kartezjańskim układzie współrzędnych $(x,y)$ wykres funkcji $f$ jest symetryczny względem osi $Oy$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024czerwiecmaturapodstawowa-15.2": {
+  "type": "pf",
+  "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-(x+1)^{2}+4$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Wykres funkcji $f$ przecina oś $Oy$ kartezjańskiego układu współrzędnych $(x,y)$ w punkcie o współrzędnych $(0,4)$.\n2. Miejsca zerowe funkcji $f$ są równe: $(-3)$ oraz 1.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024czerwiecmaturapodstawowa-16.2": {
+  "type": "pf",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=2\\cdot (-1)^{n+1}+5$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest malejący.\n2. Ciąg $(a_{n})$ jest geometryczny.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024czerwiecmaturapodstawowa-23.1": {
+  "type": "pf",
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $O$ o równaniu\n$(x-1)^{2}+(y+2)^{2}=5$\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Do okręgu $O$ należy punkt o współrzędnych $(-1,-3)$.\n2. Promień okręgu $O$ jest równy 5.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024grudzienprobnapodstawowa-11": {
+  "type": "pf",
+  "question": "Miejscem zerowym funkcji liniowej $f$ jest liczba 2, a punkt przecięcia wykresu funkcji $f$ z osią $Oy$ kartezjańskiego układu współrzędnych $(x,y)$ ma współrzędne $(0,4)$ (zobacz rysunek).\n[[FIG:obnapodstawowaa-p317-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Współczynnik kierunkowy prostej, która jest wykresem funkcji $f$, jest równy $(-2)$.\n2. Pole trójkąta ograniczonego osiami kartezjańskiego układu współrzędnych $(x,y)$ oraz wykresem funkcji $f$ jest równe 8.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024grudzienprobnapodstawowa-12.3": {
+  "type": "pf",
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ wykresem funkcji kwadratowej $f$ jest parabola, której wierzchołkiem jest punkt $(3,0)$. Ta parabola przechodzi przez punkt o współrzędnych $(0,-9)$.\nFunkcja kwadratowa $g$ jest określona za pomocą funkcji $f$ następująco: $g(x)=f(x)-1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $g$ ma jedno miejsce zerowe.\n2. W kartezjańskim układzie współrzędnych $(x,y)$ osią symetrii wykresu funkcji $g$ jest prosta o równaniu $x=3$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024grudzienprobnapodstawowa-13": {
+  "type": "pf",
+  "question": "Funkcja logarytmiczna $f$ jest określona wzorem $f(x)=\\log _{6}x$ dla każdej dodatniej liczby rzeczywistej $x$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Wartość funkcji $f$ dla argumentu 36 jest równa 6.\n2. Funkcja $f$ jest rosnąca.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024grudzienprobnapodstawowa-14": {
+  "type": "pf",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=3\\cdot (-1)^{n}+10$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest geometryczny.\n2. Suma ośmiu początkowych kolejnych wyrazów ciągu $(a_{n})$ jest równa 80.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-11.1": {
+  "type": "pf",
+  "question": "Pusta bańka na mleko o pojemności 10 litrów ma masę 6,5 kg.\nJeden litr mleka ma masę 1,03 kg.\nNiech $x$ oznacza liczbę litrów mleka w tej bańce, a $f(x)$ oznacza wyrażoną w kilogramach masę bańki wraz z mlekiem, gdzie $x\\in [0,10]$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ jest malejąca.\n2. Funkcja $f$ nie ma miejsc zerowych.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025czerwiecmaturapodstawowa-3": {
+  "type": "pf",
+  "question": "Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Iloczyn $2\\cdot \\log _{3}5$ jest równy $\\log _{3}25$.\n2. Suma $2+\\log _{3}5$ jest równa $\\log _{3}10$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025czerwiecmaturapodstawowa-14.2": {
+  "type": "pf",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=3n^{2}-3n$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest arytmetyczny.\n2. Wszystkie wyrazy ciągu $(a_{n})$ są liczbami parzystymi.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025czerwiecmaturapodstawowa-18": {
+  "type": "pf",
+  "question": "Dany jest trójkąt prostokątny o kątach ostrych $\\alpha$ oraz $\\beta$ (zobacz rysunek).\nSinus kąta $\\alpha$ jest równy $\\frac{4}{7}$.\n[[FIG:turapodstawowaa-p439-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Cosinus kąta $\\alpha$ jest równy $\\frac{3}{7}$.\n2. Cosinus kąta $\\beta$ jest równy $\\frac{4}{7}$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-14.2": {
+  "type": "pf",
+  "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=\\frac{1}{2}x^{2}+bx+c$, gdzie $b$ oraz $c$ są liczbami rzeczywistymi. Jednym z miejsc zerowych funkcji $f$ jest liczba 6.\nW kartezjańskim układzie współrzędnych $(x,y)$ prosta o równaniu $x=1$ jest osią symetrii wykresu funkcji $f$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Współczynnik $b$ we wzorze funkcji $f$ jest liczbą dodatnią.\n2. Współczynnik $c$ we wzorze funkcji $f$ jest liczbą dodatnią.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-23": {
+  "type": "pf",
+  "question": "Dany jest trapez $ABCD$ o podstawach $AB$ i $CD$ takich, że $|AB|=2\\cdot |CD|$.\nPrzekątne $AC$ i $BD$ przecinają się w punkcie $E$ (zobacz rysunek).\n[[FIG:kowapodstawowaa-p532-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pola trójkątów $BCE$ oraz $AED$ są równe.\n2. Pole trójkąta $ABE$ jest dwa razy większe od pola trójkąta $CDE$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-25": {
+  "type": "pf",
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $O$ o równaniu\n$O\\colon (x-1)^{2}+(y+3)^{2}=4$\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Okrąg $O$ nie ma punktów wspólnych z osią $Ox$ układu współrzędnych.\n2. Okrąg $O$ ma z osią $Oy$ układu współrzędnych dokładnie dwa punkty wspólne.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026czerwiecmaturapodstawowa-10": {
+  "type": "pf",
+  "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=3x-4$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ jest rosnąca.\n2. W kartezjańskim układzie współrzędnych $(x,y)$ wykres funkcji $f$ przecina oś $Oy$ w punkcie $(0,4)$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026czerwiecmaturapodstawowa-14.2": {
+  "type": "pf",
+  "question": "Ciąg $(a_{n})$ jest określony następująco:\n$\\begin{cases}a_{1}=2\\\\ a_{n+1}=a_{n}-6\\end{cases}$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest arytmetyczny.\n2. Ciąg $(a_{n})$ jest malejący.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026czerwiecmaturapodstawowa-26": {
+  "type": "pf",
+  "question": "Tworząca stożka o promieniu podstawy 3 ma długość 6.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pole powierzchni bocznej tego stożka jest dwukrotnie większe od pola jego podstawy.\n2. Kąt rozwarcia tego stożka ma miarę $60^{\\circ}$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026marzecprobnapodstawowa-9": {
+  "type": "pf",
+  "question": "Rozwiązaniem układu równań $\\begin{cases}20x+20y=1\\\\ 26x-26y=1\\end{cases}$ jest para liczb: $x=x_{0}$, $y=y_{0}$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Suma $x_{0}+y_{0}$ jest liczbą dodatnią.\n2. Iloczyn $x_{0}\\cdot y_{0}$ jest liczbą dodatnią.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026marzecprobnapodstawowa-10": {
+  "type": "pf",
+  "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=(k+2)x+(k-3)$, gdzie $k$ jest liczbą rzeczywistą.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ jest malejąca dla każdej liczby $k$ należącej do przedziału $(-\\infty ,2)$.\n2. W kartezjańskim układzie współrzędnych $(x,y)$ wykres funkcji $f$ przechodzi przez punkt $(0,1)$ dla $k=4$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026marzecprobnapodstawowa-11.1": {
+  "type": "pf",
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}x+5 & \\text{dla } x\\in [-4,-2)\\\\ x+3 & \\text{dla } x\\in [-2,1]\\\\ -2x+5 & \\text{dla } x\\in (1,3]\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:obnapodstawowaa-p628-0]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ jest rosnąca w przedziale $[-4,-2]$.\n2. Funkcja $f$ jest malejąca w przedziale $[1,3]$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026marzecprobnapodstawowa-27": {
+  "type": "pf",
+  "question": "Pole powierzchni całkowitej walca $C_{1}$ jest równe $12\\pi$, a objętość tego walca jest równa $4\\pi$.\nWalec $C_{2}$ jest podobny do walca $C_{1}$ w skali $k=2$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pole powierzchni całkowitej walca $C_{2}$ jest równe $48\\pi$.\n2. Objętość walca $C_{2}$ jest równa $32\\pi$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-13.1": {
+  "type": "pf",
+  "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=2(x-2)^{2}+4$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ ma dwa rzeczywiste miejsca zerowe.\n2. W kartezjańskim układzie współrzędnych $(x,y)$ osią symetrii wykresu funkcji $f$ jest prosta o równaniu $x=2$.",
+  "_note": "zadanie prawda/fałsz: typ pf, ponumerowane stwierdzenia, usunięte kratki „P F” i resztki arkusza"
+ }
+}

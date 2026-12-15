@@ -1,0 +1,60 @@
+{
+ "p-2026sierpienpoprawkowapodstawowa-3": {
+  "options": {
+   "A": "$\\log_{8}34$",
+   "B": "2",
+   "C": "3",
+   "D": "8"
+  },
+  "_note": "OCR zgubił podstawę logarytmu w opcji A (sprawdzone z arkuszem CKE)"
+ },
+ "p-2023majmaturapodstawowa-19": {
+  "options": {
+   "A": "$\\sin ^{2}\\alpha$",
+   "B": "$\\sin ^{6}\\alpha \\cdot \\cos ^{2}\\alpha$",
+   "C": "$\\sin^{4}\\alpha+1$",
+   "D": "$\\sin ^{2}\\alpha \\cdot (\\sin \\alpha +\\cos \\alpha )\\cdot (\\sin \\alpha -\\cos \\alpha )$"
+  },
+  "_note": "OCR zgubił wykładnik w opcji C (sprawdzone z arkuszem CKE)"
+ },
+ "p-2024sierpienpoprawkowastarapodstawowa-17": {
+  "options": {
+   "A": "$3$",
+   "B": "$9$",
+   "C": "$\\frac{52}{3}$",
+   "D": "$27$"
+  },
+  "_note": "opcja C to 52/3, nie pierwiastek 3. stopnia (sprawdzone na obrazie strony PDF)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-14.3": {
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "_note": "zadanie A–D z wykresami: opcje „rysunek A–D” zamiast pustych (wykresy z literami są w treści)"
+ },
+ "p-2023czerwiecmaturapodstawowa-14": {
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "_note": "zadanie A–D z wykresami: opcje „rysunek A–D” zamiast pustych (wykresy z literami są w treści)"
+ },
+ "p-2026majmaturapodstawowa-11": {
+  "question": "Na przedstawienie w pewnym teatrze sprzedawano bilety według poniższego cennika.\nCENNIK BILETÓW\nBilet normalny – $35$ zł\nBilet ulgowy – $25$ zł\nNa to przedstawienie sprzedano łącznie 200 biletów.\nPo opłaceniu kosztów związanych z organizacją przedstawienia w wysokości $25\\%$ wpływów ze sprzedaży biletów organizatorom pozostało 4665 zł.\nOblicz liczbę biletów ulgowych sprzedanych na to przedstawienie. Zapisz obliczenia.",
+  "_note": "tabela cennika rozsypana przez OCR"
+ },
+ "p-2024czerwiecmaturapodstawowa-29": {
+  "question": "Wszystkich liczb naturalnych czterocyfrowych parzystych, w których zapisie dziesiętnym występują tylko cyfry 2, 4, 7 (np. $7272$, $2222$, $7244$), jest",
+  "_note": "OCR zgubił przykłady liczb (sprawdzone z arkuszem CKE)"
+ },
+ "r-2025czerwiecmaturarozszerzona-2": {
+  "question": "Wykaż, że jeżeli $a=\\log _{2}14$ oraz $b=\\log_{\\sqrt{2}}27$, to $\\log _{7}54=\\frac{b+2}{2a-2}$.",
+  "_note": "OCR wyrzucił podstawę logarytmu √2 do osobnej linii; rozwiązanie 2023 rozsypane przez OCR – rozwiązanie z wersji 2015 (r-2025czerwiecmaturastararozszerzona-6)",
+  "solution": "Logarytm iloczynu (karta wzorów): $a=\\log_{2}2+\\log_{2}7=1+\\log_{2}7$, więc $\\log_{2}7=a-1$.\nZamiana podstawy: $b=\\frac{\\log_{2}27}{\\log_{2}\\sqrt{2}}=2\\log_{2}27=6\\log_{2}3$, więc $\\log_{2}3=\\frac{b}{6}$.\n$\\log_{7}54=\\frac{\\log_{2}54}{\\log_{2}7}=\\frac{1+3\\log_{2}3}{a-1}=\\frac{1+\\frac{b}{2}}{a-1}=\\frac{b+2}{2a-2}$, co należało wykazać."
+ }
+}

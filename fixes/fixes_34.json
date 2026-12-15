@@ -1,0 +1,219 @@
+{
+ "p-2023czerwiecmaturapodstawowa-8": {
+  "answer": "$\\left(0,\\frac{3}{2}\\right)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik (wynik z wersji 2015: p-2023czerwiecmaturastarapodstawowa-30)"
+ },
+ "p-2023czerwiecmaturapodstawowa-33": {
+  "answer": "$50$ m i $200$ m; $10\\,000$ m$^{2}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2023grudzienprobnapodstawowa-9": {
+  "answer": "$x=-\\sqrt{5}$, $x=-\\frac{3}{2}$, $x=\\sqrt{5}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2023grudzienprobnapodstawowa-30": {
+  "answer": "$3$ dm; $112{,}5$ dm$^{2}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "r-2023majmaturarozszerzona-1": {
+  "answer": "$m(t)=4\\cdot 0{,}81^{t}$; po $5$ dobach",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "r-2023majmaturarozszerzona-12.2": {
+  "answer": "$-4$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-33": {
+  "answer": "$24$ krzesła; $2064$ zł",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2024grudzienprobnapodstawowa-9": {
+  "answer": "$[-1,7]$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2024grudzienprobnapodstawowa-30": {
+  "answer": "$x=\\frac{24}{13}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "r-2024grudzienprobnarozszerzona-6": {
+  "answer": "$x=\\frac{2}{5}$ lub $x=\\frac{14}{3}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "r-2024grudzienprobnarozszerzona-13.2": {
+  "answer": "$C=\\left(8-2\\sqrt{2},\\,12-3\\sqrt{2}\\right)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2024majmaturapodstawowa-9": {
+  "answer": "$x=-\\sqrt{3}$, $x=\\sqrt{3}$, $x=2$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-7": {
+  "answer": "$x=-5$, $x=-\\sqrt{2}$, $x=\\sqrt{2}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2025majmaturapodstawowa-12.3": {
+  "answer": "$6$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2025majmaturapodstawowa-31": {
+  "answer": "$P(x)=-2x^{2}+22x+88$, $x\\in(0,11)$; $x=\\frac{11}{2}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-12.1": {
+  "answer": "1. $1$; 2. $0$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2026czerwiecmaturapodstawowa-8": {
+  "answer": "$x=-\\frac{3}{4}$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2026majmaturapodstawowa-12.1": {
+  "answer": "1. $1$; 2. $4$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "r-2026majmaturarozszerzona-5": {
+  "answer": "$(-\\infty,-5)\\cup(-1,3)\\cup(3,+\\infty)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2026marzecprobnapodstawowa-11.3": {
+  "answer": "1. $[-4,3]$; 2. $(2,3]$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-15": {
+  "answer": "$a_{1}=36$, $r=-6$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik"
+ },
+ "p-2025czerwiecmaturapodstawowa-9": {
+  "answer": "$(-2,-1)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik (wynik z wersji 2015: p-2025czerwiecmaturastarapodstawowa-26)"
+ },
+ "r-2025czerwiecmaturarozszerzona-5": {
+  "answer": "$m=2$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik (wynik z wersji 2015: r-2025czerwiecmaturastararozszerzona-8)"
+ },
+ "p-2025majmaturapodstawowa-10": {
+  "answer": "$\\left(\\frac{1}{3},\\frac{3}{2}\\right)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik (wynik z wersji 2015: p-2025majmaturastarapodstawowa-26)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-9": {
+  "answer": "$(-3,1)$",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik (wynik z wersji 2015: p-2025sierpienpoprawkowastarapodstawowa-26)"
+ },
+ "r-2024majmaturarozszerzona-4": {
+  "answer": "$a=\\frac{7}{2}$, $b=-5$",
+  "solution": "$f(x)=x^{2}-3+\\frac{2}{x}$, $f(2)=4-3+1=2$, więc $P=(2,2)$.\n$f'(x)=2x-\\frac{2}{x^{2}}$, $a=f'(2)=4-\\frac{1}{2}=\\frac{7}{2}$.\nStyczna przechodzi przez $P$: $2=\\frac{7}{2}\\cdot 2+b$, więc $b=-5$.\nOdpowiedź: $a=\\frac{7}{2}$, $b=-5$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie 2023 zawierało kryteria punktowania/rozsypane liczby – rozwiązanie z wersji 2015 (r-2024majmaturastararozszerzona-9)"
+ },
+ "r-2026czerwiecmaturarozszerzona-8": {
+  "answer": "$(1,3,9)$ lub $\\left(\\frac{1}{9},\\frac{7}{9},\\frac{49}{9}\\right)$",
+  "solution": "Warunki (karta wzorów – własności ciągów): $y^{2}=xz$; $2y=x+(z-4)$; $(y-1)^{2}=x(z-5)$.\nZ pierwszego i trzeciego: $y^{2}-2y+1=xz-5x=y^{2}-5x$, więc $y=\\frac{5x+1}{2}$.\nZ drugiego: $z=2y-x+4=4x+5$.\nPodstawiamy do $y^{2}=xz$: $\\frac{(5x+1)^{2}}{4}=x(4x+5)$, czyli $9x^{2}-10x+1=0$, $x=1$ lub $x=\\frac{1}{9}$.\n$x=1$: $y=3$, $z=9$. $x=\\frac{1}{9}$: $y=\\frac{7}{9}$, $z=\\frac{49}{9}$.\nOdpowiedź: $(x,y,z)=(1,3,9)$ lub $(x,y,z)=\\left(\\frac{1}{9},\\frac{7}{9},\\frac{49}{9}\\right)$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie 2023 zawierało kryteria punktowania/rozsypane liczby – rozwiązanie z wersji 2015 (r-2026czerwiecmaturastararozszerzona-11)"
+ },
+ "r-2024majmaturarozszerzona-6": {
+  "answer": "$11\\,040$",
+  "solution": "Liczby są pięciocyfrowe. Wybór cyfr: $\\binom{5}{3}$ nieparzystych i $\\binom{5}{2}$ parzystych; ustawienie: $5!$. Razem $10\\cdot 10\\cdot 120=12\\,000$ ciągów.\nOdrzucamy ciągi z zerem na początku: zero i jedna z $4$ pozostałych cyfr parzystych, $\\binom{5}{3}=10$ wyborów nieparzystych, pozostałe $4$ cyfry w dowolnej kolejności: $4\\cdot 10\\cdot 4!=960$.\n$12\\,000-960=11\\,040$.\nOdpowiedź: $11\\,040$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie 2023 zawierało kryteria punktowania/rozsypane liczby – rozwiązanie z wersji 2015 (r-2024majmaturastararozszerzona-8)"
+ },
+ "r-2026majmaturarozszerzona-10": {
+  "answer": "$m\\in(1,+\\infty)$",
+  "solution": "Współczynnik przy $x^{2}$ jest dodatni ($m^{2}>0$), więc parabola ma ramiona skierowane w górę. Oba miejsca zerowe leżą w $(-2,2)$ wtedy i tylko wtedy, gdy: $\\Delta>0$, $f(-2)>0$, $f(2)>0$ oraz $x_{w}\\in(-2,2)$.\n$\\Delta=4m^{2}-4m^{2}(1-m)=4m^{3}>0$, więc $m>0$.\n$f(2)=4m^{2}-5m+1=(4m-1)(m-1)>0$, więc $m<\\frac{1}{4}$ lub $m>1$.\n$f(-2)=4m^{2}+3m+1>0$ dla każdego $m$ (wyróżnik $9-16<0$).\nPierwsza współrzędna wierzchołka (karta wzorów): $x_{w}=\\frac{2m}{2m^{2}}=\\frac{1}{m}$; dla $m>0$ warunek $\\frac{1}{m}<2$ daje $m>\\frac{1}{2}$.\nCzęść wspólna: $m>1$.\nOdpowiedź: $m\\in(1,+\\infty)$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie 2023 zawierało kryteria punktowania/rozsypane liczby – rozwiązanie z wersji 2015 (r-2026majmaturastararozszerzona-13)"
+ },
+ "r-2023czerwiecmaturarozszerzona-2": {
+  "answer": "$n=9$",
+  "solution": "Liczba wszystkich sposobów ustawienia $n$ osób w kolejce jest równa $n$!.\nLiczbę wszystkich tych ciągów, w których Ania i jej dwóch znajomych zajmują trzy sąsiednie miejsca, możemy obliczyć, traktując Anię i jej dwóch znajomych jak „jedną osobę”.\nW rezultacie mamy ustawić ciąg złożony z $n-2$ osób, co można zrobić na $(n-2)$!\nsposobów. Na ustalonych trzech miejscach Anię i jej dwóch znajomych możemy ustawić na 3! sposobów, więc liczba wszystkich tych ciągów, w których Ania i jej dwóch znajomych zajmują trzy kolejne miejsca jest równa $(n-2)!\\cdot 3$!.\nZ warunków zadania wynika równanie\n$n!=12\\cdot (n-2)!\\cdot 3$!\nStąd, po podzieleniu obu stron tego równania przez $(n-2)$!, otrzymujemy:\n$n(n-1)=12\\cdot 6$\n$n^{2}-n-72=0$\n$(n-9)(n+8)=0$\nPonieważ $n\\ge 3$, więc $n=9$.\nOdpowiedź: $n=9$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; dopisane zakończenie rozwiązania"
+ },
+ "r-2023czerwiecmaturarozszerzona-13": {
+  "answer": "a) $V(h)=2(d^{2}h-h^{3})$, $h\\in(0,d)$; b) $h=\\frac{d}{\\sqrt{3}}$",
+  "question": "Rozważamy wszystkie graniastosłupy prawidłowe czworokątne $ABCDEFGH$, w których odcinek łączący punkt $O$ przecięcia przekątnych $AC$ i $BD$ podstawy $ABCD$ z dowolnym wierzchołkiem podstawy $EFGH$ ma długość $d$ (zobacz rysunek).\n[[FIG:urarozszerzonaa-p25-0]]\na) Wyznacz zależność objętości $V$ graniastosłupa od jego wysokości $h$. Podaj dziedzinę funkcji $V(h)$.\nb) Wyznacz wysokość tego z rozważanych graniastosłupów, którego objętość jest największa.\nZapisz obliczenia.",
+  "solution": "Oznaczmy przez $a$ długość krawędzi podstawy graniastosłupa, natomiast przez $h$ – wysokość tego graniastosłupa.\na)\nKorzystamy z twierdzenia Pitagorasa dla trójkąta $ODH$ i otrzymujemy:\n[[FIG:zonaodpowiedzik-p30-0]]\n$d^{2}=h^{2}+|OD|^{2}$\n$|OD|=\\sqrt{d^{2}-h^{2}}$\nPonieważ $|OD|=\\frac{1}{2}|BD|=\\frac{a\\sqrt{2}}{2}$, więc $\\frac{a\\sqrt{2}}{2}=\\sqrt{d^{2}-h^{2}}$.\nStąd $a=\\sqrt{2}\\cdot \\sqrt{d^{2}-h^{2}}$ i $h\\in (0,d)$.\nPole $P_{P}$ podstawy graniastosłupa jest równe $P_{P}=a^{2}=2(d^{2}-h^{2})$.\nWyznaczamy objętość graniastosłupa jako funkcję zmiennej $h$:\n$V(h)=2(d^{2}-h^{2})\\cdot h=2(d^{2}h-h^{3})$ dla $0<h<d$.\nb)\nWyznaczamy pochodną funkcji $V$:\n$V^{'}(h)=2(d^{2}-3h^{2})$\nObliczamy miejsce zerowe pochodnej funkcji $V$:\n$V^{'}(h)=0$\n$2(d^{2}-3h^{2})=0$ i $h\\in (0,d)$\n$h=\\frac{d}{\\sqrt{3}}$\nPonieważ $V^{'}(h)>0$ dla $h\\in (0,\\frac{d}{\\sqrt{3}})$ oraz $V^{'}(h)<0$ dla $h\\in (\\frac{d}{\\sqrt{3}},d)$, więc funkcja $V$\njest rosnąca w przedziale $(0,\\frac{d}{\\sqrt{3}}]$ oraz malejąca w przedziale $[\\frac{d}{\\sqrt{3}},d)$. Zatem funkcja $V$\nosiąga wartość największą dla $h=\\frac{d}{\\sqrt{3}}$ .\nSpośród rozważanych graniastosłupów największą objętość ma graniastosłup o wysokości $h=\\frac{d}{\\sqrt{3}}$ .",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; naprawiona urwana treść punktu a) i zgubiony wzór na pole podstawy"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-29": {
+  "question": "Rozważamy wszystkie równoległoboki o obwodzie równym 200 i kącie ostrym o mierze $30^{\\circ}$.\nPodaj wzór i dziedzinę funkcji opisującej zależność pola takiego równoległoboku od długości $x$ boku równoległoboku.\nOblicz wymiary tego z rozważanych równoległoboków, który ma największe pole, i oblicz to największe pole.\nZapisz obliczenia.",
+  "answer": "$P(x)=-\\frac{1}{2}x^{2}+50x$, $x\\in(0,100)$; romb o boku $50$; $P_{\\max}=1250$",
+  "solution": "Oznaczmy przez $a$ oraz $b$ długości boków równoległoboku o obwodzie równym 200 i kącie ostrym o mierze $30^{\\circ}$ (zobacz rysunek).\n[[FIG:wowaodpowiedzik-p185-0]]\nPonieważ $2a+2b=200$ oraz $a>0$ i $b>0$, więc $b=100-a$ i $a\\in (0,100)$.\nWyznaczamy pole $P$ równoległoboku jako funkcję jednej zmiennej $a$:\n$P=a\\cdot b\\cdot \\sin 30^{\\circ}$\n$P(a)=a\\cdot (100-a)\\cdot \\frac{1}{2}$\n$P(a)=-\\frac{1}{2}a^{2}+50a$\ndla $a\\in (0,100)$.\nWykresem funkcji $P(a)$ jest fragment paraboli skierowanej ramionami do dołu. Z własności funkcji kwadratowej wynika, że funkcja $P$ może osiągnąć wartość największą w punkcie odpowiadającym wierzchołkowi paraboli, tj. dla argumentu $a=-\\frac{50}{2\\cdot \\left(-\\frac{1}{2}\\right)}=50$. Ponieważ $50\\in (0,100)$, więc funkcja $P$ osiąga wartość największą dla argumentu $a=50$. Wtedy $b=100-a=100-50=50$ oraz $P(50)=50\\cdot (100-50)\\cdot \\frac{1}{2}=1250$.\nZ rozważanych równoległoboków największe pole – równe 1250 – ma ten, który jest rombem o boku długości 50.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; usunięte resztki arkusza i naprawiony wzór na wierzchołek"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.3": {
+  "answer": "$f(x)=-2(x-1)^{2}+8$",
+  "question": "Dana jest funkcja kwadratowa $f$, której fragment wykresu przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku obok. Wierzchołek paraboli, która jest wykresem funkcji $f$, oraz punkty przecięcia paraboli z osiami układu współrzędnych\n[[FIG:zckepodstawowaa-p182-0]]\nmają współrzędne całkowite.\nWyznacz wzór funkcji kwadratowej $f$ w postaci kanonicznej.\nZapisz obliczenia.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; usunięte resztki arkusza"
+ },
+ "r-2023przykladowyarkuszckerozszerzona-2": {
+  "answer": "$y=\\frac{3}{4}x-\\frac{3}{4}$",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x^{2}+3}{x-1}$ dla każdej liczby rzeczywistej $x\\ne 1$.\nWyznacz równanie stycznej do wykresu tej funkcji w punkcie $P=(-3,-3)$.\nZapisz obliczenia.",
+  "solution": "Wyznaczamy pochodną funkcji $f$:\n$f^{'}(x)=\\frac{2x\\cdot (x-1)-(x^{2}+3)\\cdot 1}{(x-1)^{2}}=\\frac{x^{2}-2x-3}{(x-1)^{2}}$\ndla każdego $x\\in \\mathbb{R}\\setminus\\{1\\}$.\nObliczamy współczynnik kierunkowy szukanej stycznej:\n$f^{'}(-3)=\\frac{(-3)^{2}-2\\cdot (-3)-3}{(-3-1)^{2}}=\\frac{9+6-3}{16}=\\frac{3}{4}$\nZatem równanie stycznej do wykresu funkcji $f$ w punkcie $P=(-3,-3)$ ma postać:\n$y=\\frac{3}{4}x+b$\nObliczamy współczynnik $b$. Ponieważ punkt $P$ leży na prostej stycznej, więc $-3=\\frac{3}{4}\\cdot (-3)+b$. Stąd $b=-\\frac{3}{4}$ .\nRównanie stycznej do wykresu funkcji $f$ w punkcie $P=(-3,-3)$ ma postać $y=\\frac{3}{4}x-\\frac{3}{4}$ .",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; usunięte resztki arkusza"
+ },
+ "r-2023przykladowyarkuszckerozszerzona-3": {
+  "answer": "$n\\ge 10$",
+  "solution": "Suma wszystkich wyrazów istnieje, więc $|q|<1$ i $a_{1}\\ne 0$. Ze wzorów na sumę: $a_{1}+a_{2}+a_{3}=a_{1}\\cdot\\frac{1-q^{3}}{1-q}=S\\cdot(1-q^{3})$.\n$7=8(1-q^{3})$, więc $q^{3}=\\frac{1}{8}$ i $q=\\frac{1}{2}$.\nZatem $S=\\frac{a_{1}}{1-\\frac{1}{2}}=2a_{1}$ oraz $S_{n}=a_{1}\\cdot\\frac{1-\\left(\\frac{1}{2}\\right)^{n}}{1-\\frac{1}{2}}=2a_{1}\\left[1-\\left(\\frac{1}{2}\\right)^{n}\\right]$.\nStąd $\\frac{S-S_{n}}{S_{n}}=\\frac{\\left(\\frac{1}{2}\\right)^{n}}{1-\\left(\\frac{1}{2}\\right)^{n}}$ – liczba dodatnia, więc wartość bezwzględną można opuścić.\n$\\frac{\\left(\\frac{1}{2}\\right)^{n}}{1-\\left(\\frac{1}{2}\\right)^{n}}<0{,}001\\ /\\cdot 2^{n}$, czyli $1<0{,}001(2^{n}-1)$, $2^{n}>1001$.\nPonieważ $2^{9}=512$ i $2^{10}=1024$, nierówność zachodzi dla $n\\ge 10$.\nOdpowiedź: wszystkie liczby naturalne $n\\ge 10$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie przepisane (rozsypane ułamki z PDF-a)"
+ },
+ "r-2023przykladowyarkuszckerozszerzona-7": {
+  "question": "Rozwiąż równanie\n$\\sin (3x)=2\\sin x$\nw zbiorze $[0,\\pi ]$.\nZapisz obliczenia.",
+  "answer": "$x\\in\\left\\{0,\\frac{\\pi}{6},\\frac{5\\pi}{6},\\pi\\right\\}$",
+  "solution": "Ze wzorów na sinus sumy oraz sinus i cosinus podwojonego kąta: $\\sin(3x)=\\sin(2x+x)=\\sin 2x\\cos x+\\cos 2x\\sin x=2\\sin x\\cos^{2}x+(1-2\\sin^{2}x)\\sin x$.\nZ jedynki trygonometrycznej $\\cos^{2}x=1-\\sin^{2}x$, więc $\\sin(3x)=3\\sin x-4\\sin^{3}x$.\nRównanie: $3\\sin x-4\\sin^{3}x=2\\sin x$, czyli $\\sin x\\,(1-4\\sin^{2}x)=0$.\n$\\sin x=0$ lub $\\sin x=\\frac{1}{2}$ lub $\\sin x=-\\frac{1}{2}$.\nW zbiorze $[0,\\pi]$: $\\sin x=0$ dla $x=0$ i $x=\\pi$; $\\sin x=\\frac{1}{2}$ dla $x=\\frac{\\pi}{6}$ i $x=\\frac{5\\pi}{6}$; $\\sin x=-\\frac{1}{2}$ nie ma rozwiązań.\nOdpowiedź: $x\\in\\left\\{0,\\frac{\\pi}{6},\\frac{5\\pi}{6},\\pi\\right\\}$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; usunięte resztki arkusza, rozwiązanie przepisane (zgubione ułamki)"
+ },
+ "r-2023przykladowyarkuszckerozszerzona-11": {
+  "question": "Egzamin składa się z 15 zadań zamkniętych. W każdym zadaniu podano cztery odpowiedzi, z których dokładnie jedna jest poprawna. Egzamin zalicza osoba, która poprawnie rozwiąże co najmniej 11 zadań. Pewien student nie przygotował się do egzaminu i w każdym zadaniu wybrał losowo jedną odpowiedź.\nPrzyjmij, że w każdym zadaniu wybór każdej z odpowiedzi przez studenta jest równo prawdopodobny.\nOblicz prawdopodobieństwo zdarzenia, że ten student zaliczył egzamin.\nZapisz obliczenia.",
+  "answer": "$\\frac{123841}{4^{15}}\\approx 0{,}00012$",
+  "solution": "Schemat Bernoullego: $n=15$ prób, sukces – poprawna odpowiedź, $p=\\frac{1}{4}$, $q=\\frac{3}{4}$.\nStudent zalicza egzamin, gdy liczba sukcesów $k\\in\\{11,12,13,14,15\\}$; te zdarzenia są parami rozłączne.\n$P=\\sum_{k=11}^{15}\\binom{15}{k}\\left(\\frac{1}{4}\\right)^{k}\\left(\\frac{3}{4}\\right)^{15-k}=\\frac{1}{4^{15}}\\left(\\binom{15}{11}3^{4}+\\binom{15}{12}3^{3}+\\binom{15}{13}3^{2}+\\binom{15}{14}\\cdot 3+1\\right)$\n$=\\frac{1365\\cdot 81+455\\cdot 27+105\\cdot 9+15\\cdot 3+1}{4^{15}}=\\frac{123841}{4^{15}}\\approx 0{,}00012$.\nOdpowiedź: $\\frac{123841}{4^{15}}=\\frac{123841}{1024^{3}}\\approx 0{,}00012$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; w źródle brakowało początku treści – odtworzony z rozwiązania CKE (15 zadań, 4 odpowiedzi, zaliczenie od 11 poprawnych); rozwiązanie przepisane"
+ },
+ "r-2024grudzienprobnarozszerzona-10": {
+  "answer": "$\\left(32,4,\\frac{1}{2}\\right)$",
+  "solution": "Niech $r$ oznacza różnicę ciągu $(a_{n})$. Z warunków zadania oraz ze wzoru na $n$-ty wyraz ciągu arytmetycznego otrzymujemy\n$a_{3}+a_{5}=10$\n$a_{1}+2r+a_{1}+4r=10$\n$a_{1}=5-3r$\nZ warunków zadania i z własności ciągu geometrycznego otrzymujemy\n$(a_{4}-1)^{2}=-\\frac{1}{8}a_{7}\\cdot (2a_{1}+4)$\n$(a_{1}+3r-1)^{2}=-\\frac{1}{8}(a_{1}+6r)(2a_{1}+4)$\nStąd i ze związku $a_{1}=5-3r$ dostajemy kolejno\n$(5-3r+3r-1)^{2}=-\\frac{1}{8}(5-3r+6r)(10-6r+4)$\n$16=-\\frac{1}{8}(3r+5)(14-6r)$\n$18r^{2}-12r-198=0$\n$r=-3 \\lor r=\\frac{11}{3}$\nDla $r=\\frac{11}{3}$ ciąg $(a_{n})$ jest rosnący, więc warunki zadania nie są spełnione.\nDla $r=-3$ ciąg $(a_{n})$ jest malejący, $a_{1}=14$ oraz $a_{3}+a_{5}=8+2=10$.\nWtedy $a_{4}=5$, $a_{7}=-4$, więc $\\left(2a_{1}+4,\\ a_{4}-1,\\ -\\frac{1}{8}a_{7}\\right)=\\left(32,4,\\frac{1}{2}\\right)$ – ciąg geometryczny o ilorazie $\\frac{1}{8}$.\nOdpowiedź: $\\left(32,4,\\frac{1}{2}\\right)$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; naprawione zakończenie rozwiązania"
+ },
+ "p-2024majmaturapodstawowa-31": {
+  "question": "W schronisku dla zwierząt, na płaskiej powierzchni, należy zbudować ogrodzenie z siatki wydzielające trzy identyczne wybiegi o wspólnych ścianach wewnętrznych.\nPodstawą każdego z tych trzech wybiegów jest prostokąt (jak pokazano na rysunku).\nDo wykonania tego ogrodzenia należy zużyć 36 metrów bieżących siatki.\nSchematyczny rysunek trzech wybiegów (widok z góry).\nLinią przerywaną zaznaczono siatkę.\n[[FIG:turapodstawowaa-p366-0]]\nOblicz wymiary $x$ oraz $y$ jednego wybiegu, przy których suma pól podstaw tych trzech wybiegów będzie największa. W obliczeniach pomiń szerokość wejścia na każdy z wybiegów. Zapisz obliczenia.",
+  "answer": "$x=4{,}5$ m, $y=3$ m",
+  "solution": "Przyjmijmy oznaczenia jak na rysunku w zadaniu. Długość siatki użytej do wykonania ogrodzenia – po uwzględnieniu warunków zadania – można zapisać równaniem\n$4x+6y=36$\nStąd wyznaczamy $y$: $y=6-\\frac{2}{3}x$.\nZ warunków zadania wynika, że\n$x>0$ i $y>0$\nNiech $P$ oznacza sumę pól podstaw trzech wybiegów.\nSuma pól podstaw trzech wybiegów jest równa polu prostokąta o bokach długości $x$ oraz $3y$.\nZatem\n$P=3xy$\nSumę pól podstaw trzech wybiegów zapisujemy jako funkcję jednej zmiennej $x$. W tym celu podstawiamy $y=6-\\frac{2}{3}x$ i otrzymujemy\n$P(x)=3x(6-\\frac{2}{3}x)=-2x^{2}+18x$\nWyznaczamy dziedzinę funkcji $P$. Wykorzystamy związek między wymiarami $x$ i $y$ oraz wykorzystamy warunki, jakie te wymiary spełniają\n$y=6-\\frac{2}{3}x>0$ oraz $x>0$\nZatem\n$x<9$ oraz $x>0$\nZmienna $x$ może przyjmować wartości z przedziału $(0,9)$.\nWykresem funkcji $P$ jest fragment paraboli skierowanej ramionami do dołu. Obliczamy pierwszą współrzędną wierzchołka paraboli:\n$p=-\\frac{18}{2\\cdot (-2)}=4,5\\in (0,9)$\nZatem funkcja $P$ przyjmuje wartość największą dla argumentu 4,5.\nObliczamy drugi wymiar, dla którego suma pól podstaw trzech wybiegów jest największa\n$y=6-\\frac{2}{3}\\cdot 4,5 =3$\nSuma pól podstaw trzech wybiegów jest największa, gdy: $x=4,5$ m oraz $y=3$ m.\nNajwiększa suma pól: $P(4{,}5)=-2\\cdot 4{,}5^{2}+18\\cdot 4{,}5=40{,}5$ m$^{2}$.\nOdpowiedź: $x=4{,}5$ m, $y=3$ m.",
+  "_note": "w polu answer i na końcu rozwiązania były ogólne zasady oceniania; sam wynik, rozwiązanie bez nich"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-30": {
+  "answer": "$x=4$, $y=8$; $96$",
+  "solution": "Ponieważ $x+y=12$, więc $y=12-x$.\nWyrażenie $2x^{2}+y^{2}$ zapisujemy jako funkcję $f$ jednej zmiennej $x$. W tym celu podstawiamy $y=12-x$ i otrzymujemy\n$f(x)=2x^{2}+(12-x)^{2}=2x^{2}+144-24x+x^{2}=3x^{2}-24x+144$\nWyznaczamy dziedzinę funkcji $f$. Z warunków zadania wynika, że\n$x\\ge 0$ i $y\\ge 0$\nZatem\n$x\\ge 0$ oraz $12-x\\ge 0$ $x\\ge 0$ oraz $x\\le 12$\nZmienna $x$ może przyjmować wartości z przedziału $[0,12]$.\nWykresem funkcji $f$ jest fragment paraboli skierowanej ramionami do góry.\nObliczamy pierwszą współrzędną wierzchołka paraboli:\n$p=-\\frac{-24}{2\\cdot 3}=4\\in [0,12]$\nZatem funkcja $f$ przyjmuje wartość najmniejszą dla argumentu 4.\nWobec tego wartość wyrażenia $2x^{2}+y^{2}$ jest najmniejsza dla $x=4$ oraz $y=12-4=8$.\nObliczamy najmniejszą wartość wyrażenia $2x^{2}+y^{2}$:\n$f(4)=3\\cdot 4^{2}-24\\cdot 4+144=96$\nOdpowiedź: $x=4$, $y=8$, najmniejsza wartość $96$.",
+  "_note": "rozwiązanie bez zasad oceniania dla osób z dyskalkulią; sam wynik"
+ },
+ "p-2025majmaturapodstawowa-15": {
+  "answer": "$m=\\frac{5}{2}$",
+  "solution": "Z własności ciągu arytmetycznego otrzymujemy:\n$\\frac{2m+11+5-m}{2}=m^{2}+3$\n$m+16=2m^{2}+6$\n$2m^{2}-m-10=0$\nObliczamy wyróżnik trójmianu $2m^{2}-m-10$:\n$\\Delta =(-1)^{2}-4\\cdot 2\\cdot (-10)=81$\nStąd\n$m_{1}=\\frac{-(-1)-\\sqrt{81}}{2\\cdot 2}=-2$\n$m_{2}=\\frac{-(-1)+\\sqrt{81}}{2\\cdot 2}=\\frac{5}{2}$\nDla $m=-2$ otrzymujemy ciąg $(7,7,7)$, który jest stały.\nDla $m=\\frac{5}{2}$ otrzymujemy ciąg $(16,\\frac{37}{4},\\frac{5}{2})$, który jest malejący.\nZatem ciąg $(2m+11, m^{2}+3, 5-m)$ jest malejącym ciągiem arytmetycznym, gdy $m=\\frac{5}{2}$ .",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; rozwiązanie ograniczone do sposobu I (dalsze sposoby rozsypane przez PDF)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-8": {
+  "answer": "$x=\\frac{4}{3}$",
+  "solution": "Przekształcamy równanie:\n$\\frac{3}{3x-7}=\\frac{5x}{x-8}$\n$3(x-8)=5x(3x-7)$\nRozwiązujemy otrzymane równanie kwadratowe:\n$3x-24=15x^{2}-35x$\n$15x^{2}-38x+24=0$\nObliczamy wyróżnik $\\Delta$ trójmianu kwadratowego $15x^{2}-38x+24$:\n$\\Delta =(-38)^{2}-4\\cdot 15\\cdot 24=1444-1440=4$\nStąd:\n$x_{1}=\\frac{-(-38)-\\sqrt{4}}{2\\cdot 15}=\\frac{6}{5}\\notin (\\frac{5}{4},+\\infty )$\n$x_{2}=\\frac{-(-38)+\\sqrt{4}}{2\\cdot 15}=\\frac{4}{3}\\in (\\frac{5}{4},+\\infty )$\nObie liczby są różne od $\\frac{7}{3}$ i od $8$, ale do przedziału $\\left(\\frac{5}{4},+\\infty\\right)$ należy tylko $\\frac{4}{3}$.\nOdpowiedź: $x=\\frac{4}{3}$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; naprawione zakończenie rozwiązania"
+ },
+ "p-2026czerwiecmaturapodstawowa-32": {
+  "answer": "$P(x)=x^{2}-2x+8$; $x=1$",
+  "solution": "Z warunków zadania wynika, że\n$|AD|=|DC|=4$\n$|CF|=x$\n$|EB|=2x$\n$|AE|=4-2x$\n$|BF|=4-x$\n(zobacz rysunek).\n[[FIG:wowaodpowiedzik-p525-0]]\nWówczas pola trójkątów $EBF$, $FCD$, $DAE$ w zależności od zmiennej $x$ są równe:\n$P_{EBF}=\\frac{1}{2}\\cdot 2x\\cdot (4-x)=4x-x^{2}$\n$P_{FCD}=\\frac{1}{2}\\cdot 4\\cdot x=2x$\n$P_{DAE}=\\frac{1}{2}\\cdot 4\\cdot (4-2x)=8-4x$\nPole $P$ trójkąta $DEF$ jest różnicą pola kwadratu $ABCD$ i sumy pól trójkątów $EBF$, $FCD$ oraz $DAE$. Zatem:\n$P(x)=4^{2}-(4x-x^{2}+2x+8-4x)$\n$P(x)=16-(-x^{2}+2x+8)$\n$P(x)=x^{2}-2x+8$\nWykresem funkcji $P$ jest fragment paraboli skierowanej ramionami do góry.\nObliczamy pierwszą współrzędną wierzchołka tej paraboli:\n$p=-\\frac{-2}{2\\cdot 1}=1\\in (0,2)$\nZatem funkcja $P$ przyjmuje wartość najmniejszą dla argumentu 1.\nPole trójkąta $DEF$ jest najmniejsze, gdy $|CF|=1$.\nNajmniejsze pole: $P(1)=7$.",
+  "_note": "w polu answer był fragment kryteriów punktowania; rozwiązanie bez zasad oceniania dla osób z dyskalkulią"
+ },
+ "r-2026czerwiecmaturarozszerzona-7": {
+  "answer": "$a_{n}=7\\cdot\\left(\\frac{1}{2}\\right)^{n-1}$",
+  "solution": "Niech $q$ oznacza iloraz ciągu geometrycznego $(a_{n})$. Ponieważ suma wszystkich wyrazów tego ciągu istnieje i jest równa 14, więc\n$\\frac{a_{1}}{1-q}=14 \\land |q|<1$\nStąd $a_{1}=14(1-q)$, gdzie $|q|<1$.\nCiąg sześcianów wyrazów ciągu $(a_{n})$ jest ciągiem geometrycznym o pierwszym wyrazie równym $a_{1}^{3}$ i ilorazie $q^{3}$. Ponieważ $|q|<1$, więc $|q^{3}|<1$. Zatem z warunków zadania otrzymujemy\n$\\frac{a_{1}^{3}}{1-q^{3}}=392$\nStąd i z zależności $a_{1}=14(1-q)$ otrzymujemy dalej:\n$\\frac{14^{3}\\cdot (1-q)^{3}}{1-q^{3}}=392$\n$\\frac{7(1-q)^{3}}{(1-q)(1+q+q^{2})}=1$\n$7(1-q)^{2}=1+q+q^{2} \\land q\\ne 1$\n$6q^{2}-15q+6=0 \\land q\\ne 1$\n$q=\\frac{1}{2} \\lor q=2$\nPo uwzględnieniu warunku $|q|<1$ otrzymujemy $q=\\frac{1}{2}$ . Zatem $a_{1}=14(1-q)=7$.\nWzór ogólny: $a_{n}=7\\cdot\\left(\\frac{1}{2}\\right)^{n-1}$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; zgubiony wykładnik n-1"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-30": {
+  "answer": "$P(r)=-4\\pi r^{2}+20\\pi r$, $r\\in(0,5)$; $r=\\frac{5}{2}$",
+  "solution": "Z warunków zadania otrzymujemy:\n$2r+H=10$\n$H=10-2r$\nPole $P$ powierzchni bocznej walca jest równe:\n$P=2\\pi rH$\nwięc wzór funkcji $P$ zmiennej $r$ ma postać:\n$P(r)=2\\pi r\\cdot (10-2r)$\n$P(r)=-4\\pi r^{2}+20\\pi r$\nWyznaczamy dziedzinę funkcji $P$. Z warunków zadania wynika, że:\n$r>0$ oraz $H=10-2r>0$\nZatem:\n$r>0$ oraz $r<5$\nZmienna $r$ może przyjmować wartości z przedziału $(0,5)$.\nPonieważ we wzorze funkcji $P$ współczynnik przy drugiej potędze zmiennej $r$ jest ujemny, wykresem funkcji $P$ jest fragment paraboli o ramionach skierowanych w dół.\nObliczamy pierwszą współrzędną wierzchołka tej paraboli:\n$p=\\frac{-20\\pi}{2\\cdot (-4\\pi )}=\\frac{5}{2}\\in (0,5)$\nZatem funkcja $P$ przyjmuje wartość największą dla argumentu $\\frac{5}{2}$ .\nOdpowiedź: $r=\\frac{5}{2}$.",
+  "_note": "w polu answer był fragment kryteriów punktowania; rozwiązanie bez zasad oceniania dla osób z dyskalkulią"
+ },
+ "p-2026majmaturapodstawowa-17": {
+  "question": "Ciąg geometryczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$.\nWyrazy trzeci i szósty tego ciągu spełniają warunek $a_{3}\\cdot a_{6}=18$.\nUzupełnij zdanie. Wpisz odpowiednią liczbę w wykropkowanym miejscu, aby zdanie było prawdziwe.\nIloczyn $a_{2}\\cdot a_{7}$ jest równy ……… .",
+  "answer": "$18$",
+  "solution": "Ze wzoru na $n$-ty wyraz ciągu geometrycznego: $a_{3}\\cdot a_{6}=a_{1}q^{2}\\cdot a_{1}q^{5}=a_{1}^{2}q^{7}$ oraz $a_{2}\\cdot a_{7}=a_{1}q\\cdot a_{1}q^{6}=a_{1}^{2}q^{7}$.\nZatem $a_{2}\\cdot a_{7}=a_{3}\\cdot a_{6}=18$.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; zgubione indeksy w treści, dopisane rozwiązanie"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-24": {
+  "answer": "$0$",
+  "solution": "Proste $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są równoległe, gdy $a_{1}=a_{2}$.\n$3-m=m+3$, więc $m=0$. Wtedy $k\\colon y=3x+5$ i $l\\colon y=3x-4$ – różne proste równoległe.",
+  "_note": "wynik zapisany zdaniem z zasad oceniania -> sam wynik; dopisane rozwiązanie"
+ }
+}

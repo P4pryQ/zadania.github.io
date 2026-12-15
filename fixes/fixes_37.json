@@ -1,0 +1,502 @@
+{
+ "p-2023czerwiecmaturapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-11": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-16": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-19": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-23": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-25": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-27": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-28": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-30": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023czerwiecmaturapodstawowa-31": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "r-2023czerwiecmaturarozszerzona-9": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023grudzienprobnapodstawowa-9": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023grudzienprobnapodstawowa-26": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023majmaturapodstawowa-14": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023majmaturapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023majmaturapodstawowa-19": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023majmaturapodstawowa-20": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023majmaturapodstawowa-22": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023majmaturapodstawowa-25": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.3": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-13.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-10": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-13": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-22": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-28": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-29.1": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-31": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-33": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024czerwiecmaturapodstawowa-3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024czerwiecmaturapodstawowa-7": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024czerwiecmaturapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024czerwiecmaturapodstawowa-27": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024czerwiecmaturapodstawowa-31": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024grudzienprobnapodstawowa-8": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024grudzienprobnapodstawowa-10": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024majmaturapodstawowa-9": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024majmaturapodstawowa-14.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024majmaturapodstawowa-19": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024majmaturapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024majmaturapodstawowa-25.1": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024majmaturapodstawowa-30": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "r-2024majmaturarozszerzona-8": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-7": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-13": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-16": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-17": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-19": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-25": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-26": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-28": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-30": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025czerwiecmaturapodstawowa-5": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025czerwiecmaturapodstawowa-9": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-10": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025czerwiecmaturapodstawowa-12": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-13": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025czerwiecmaturapodstawowa-20": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-25": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025czerwiecmaturapodstawowa-30": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturapodstawowa-2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-10": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-11": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturapodstawowa-13": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-15": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturapodstawowa-20": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-22": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025majmaturapodstawowa-25": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturapodstawowa-27": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-8": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-9": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-11": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-17": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-21.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-21.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-7": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-8": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026czerwiecmaturapodstawowa-15": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-16": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-17": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-18": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-19": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-22": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026czerwiecmaturapodstawowa-29": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturapodstawowa-32": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026majmaturapodstawowa-4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-10": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-15": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026majmaturapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-23": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026majmaturapodstawowa-33.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026marzecprobnapodstawowa-12": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026marzecprobnapodstawowa-14": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026marzecprobnapodstawowa-21": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-10": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-12": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-14.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-15": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-17": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-18": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-22.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-23.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (zadanie wspólne 2015/2023 – niższa z dwóch ocen)"
+ },
+ "p-2026czerwiecmaturastarapodstawowa-30": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025sierpienpoprawkowastarapodstawowa-32": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturastarapodstawowa-32": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2025majmaturastarapodstawowa-33": {
+  "difficulty": "trudne",
+  "_note": "trudność wg wspólnej skali: średnie → trudne (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024sierpienpoprawkowastarapodstawowa-31": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: łatwe → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2024majmaturastarapodstawowa-31": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: łatwe → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "p-2023majmaturastarapodstawowa-32": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: łatwe → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "r-2026czerwiecmaturastararozszerzona-5": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (tabela punktów (otwarte/dowody))"
+ },
+ "r-2025majmaturastararozszerzona-5": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (tabela punktów (otwarte/dowody))"
+ },
+ "r-2025majmaturastararozszerzona-7": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali: trudne → średnie (tabela punktów (otwarte/dowody))"
+ },
+ "r-2023majmaturastararozszerzona-5": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali: średnie → łatwe (tabela punktów (otwarte/dowody))"
+ }
+}

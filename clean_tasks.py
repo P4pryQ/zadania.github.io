@@ -64,6 +64,8 @@ TYPES = {"abcd", "pf", "open", "proof"}
 FIG_RE = re.compile(r"\[\[FIG:([^\]]+)\]\]")
 INLINE_ABCD = re.compile(r"(^|\s)A\.\s.*\sB\.\s.*\sC\.\s.*\sD\.\s", re.S)
 PF_RE = re.compile(r"^[PF](\s*,\s*[PF])*$")
+PF_TEXT = re.compile(r"Oceń prawdziwość")
+SENTENCE = re.compile(r"[a-ząęółśżźćń]{4,}\s+[a-ząęółśżźćń]{4,}", re.I)
 ANSWER_JUNK = re.compile(r"Arkusz pokazowy|zdając|otrzymuje|punkt|zasad\w* oceniania|poprawn\w* metod|rozwiązanie poprawne|\(odp\. ?[A-F]\)", re.I)
 
 CHECKS = {
@@ -73,6 +75,9 @@ CHECKS = {
     "abcd_zla_odpowiedz": "odpowiedź ABCD nie jest jedną literą A–D",
     "otwarte_z_abcd": "typ 'open', ale treść zawiera warianty A. B. C. D. (pewnie zamknięte)",
     "pf_zla_odpowiedz": "odpowiedź P/F nie ma postaci np. 'P, F'",
+    "odpowiedz_zdaniem": "zadanie otwarte: answer to zdanie (np. „Zatem rozwiązaniem jest …”) zamiast samego wyniku",
+    "otwarte_prawda_falsz": "typ 'open', ale treść to „Oceń prawdziwość…” (powinno być type 'pf')",
+    "pf_stwierdzenia": "zadanie P/F: treść nie kończy się ponumerowanymi stwierdzeniami „1. …”, „2. …” w liczbie równej liczbie odpowiedzi",
     "brak_odpowiedzi": "brak odpowiedzi (answer) w zadaniu innym niż dowód",
     "odpowiedz_z_komentarzem": "answer zawiera komentarz z zasad oceniania / dopisek zamiast samego wyniku",
     "dowod_z_odpowiedzia": "zadanie dowodowe ma niepuste answer (powinno być puste)",
@@ -192,6 +197,15 @@ def check(t, images):
         add("otwarte_z_abcd")
     if typ == "pf" and not PF_RE.match(ans):
         add("pf_zla_odpowiedz")
+    if typ == "open" and SENTENCE.search(re.sub(r"(?<!\\)\$[^$]*(?<!\\)\$", " ", ans)):
+        add("odpowiedz_zdaniem")
+    if typ == "open" and PF_TEXT.search(q):
+        add("otwarte_prawda_falsz")
+    if typ == "pf":
+        n = len(ans.split(","))
+        tail = [l.strip() for l in q.strip().split("\n")][-n:]
+        if len(tail) < n or any(not l.startswith(f"{k + 1}. ") for k, l in enumerate(tail)):
+            add("pf_stwierdzenia")
     if typ != "proof" and not ans:
         add("brak_odpowiedzi")
     if typ != "proof" and ans and (ANSWER_JUNK.search(ans) or len(ans) > 160):
@@ -251,9 +265,10 @@ def merge_formulas(clean, fixes):
         if src["level"] != dst["level"] or set(src["formulas"]) & set(dst["formulas"]):
             errors.append(f"{MERGE.name}: '{src_id}' i '{dst_id}' – inny poziom albo ta sama formuła")
             continue
-        for k in ("points", "section", "topic", "difficulty", "type"):
+        for k in ("points", "section", "topic", "type"):
             if src.get(k) != dst.get(k):
                 diffs.append((dst_id, src_id, k, src.get(k), dst.get(k)))
+        # trudności nie porównujemy: obowiązuje wartość zadania 2023 (ujednolicona w fixes_36/37, patrz fixes/README.md)
         if "formulas" not in fixes.get(dst_id, {}):
             dst["formulas"] = sorted(set(dst["formulas"]) | set(src["formulas"]))
         dst.setdefault("also", []).append({"id": src_id, "formula": "/".join(src["formulas"]), "sheet": src["sheet"],

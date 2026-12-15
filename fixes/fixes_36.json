@@ -1,0 +1,402 @@
+{
+ "p-2023czerwiecmaturapodstawowa-13.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023czerwiecmaturapodstawowa-29.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023grudzienprobnapodstawowa-3": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023grudzienprobnapodstawowa-4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-7": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-12": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-22": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023grudzienprobnapodstawowa-23": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023grudzienprobnapodstawowa-28": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023majmaturapodstawowa-1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023majmaturapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-5": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-6": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-7": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-13.1": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-24": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-26": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-27": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-14.3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → łatwe"
+ },
+ "p-2024czerwiecmaturapodstawowa-15.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024czerwiecmaturapodstawowa-23.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024czerwiecmaturapodstawowa-28": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-5": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2024grudzienprobnapodstawowa-6": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-9": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-12.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-17.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2024grudzienprobnapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-23": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2024grudzienprobnapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-25": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2024grudzienprobnapodstawowa-28": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024grudzienprobnapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024majmaturapodstawowa-20": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024majmaturapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024majmaturapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024sierpienpoprawkowapodstawowa-23": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025czerwiecmaturapodstawowa-22": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025czerwiecmaturapodstawowa-23": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025majmaturapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025majmaturapodstawowa-14.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025majmaturapodstawowa-18.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025majmaturapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-18": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-22.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-9": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-13.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-21": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-24": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-30": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-24.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-24.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026majmaturapodstawowa-25": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-31": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026marzecprobnapodstawowa-2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-7": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-15": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-16": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026marzecprobnapodstawowa-20": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026marzecprobnapodstawowa-23": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-25": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026marzecprobnapodstawowa-29": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-32.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-32.2": {
+  "difficulty": "średnie",
+  "_note": "trudność wg wspólnej skali 2015/2023: trudne → średnie"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-8": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-14.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-23.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-26": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-11.3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-11.4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-13.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024majmaturapodstawowa-14.4": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023grudzienprobnapodstawowa-29.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2024majmaturapodstawowa-18": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-12.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026czerwiecmaturapodstawowa-12.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-12.1": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-11.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-33.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-30": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-12.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026majmaturapodstawowa-12.2": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2026marzecprobnapodstawowa-11.3": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-12": {
+  "difficulty": "łatwe",
+  "_note": "trudność wg wspólnej skali 2015/2023: średnie → łatwe"
+ }
+}

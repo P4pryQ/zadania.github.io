@@ -5,13 +5,18 @@ Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSO
           src/styles.css, src/app.js
           build/tasks.clean.json  (wynik clean_tasks.py)
           images.json + fixes/img/*  (rysunki)
-Wyjście:  index.html  (jeden samodzielny plik dla GitHub Pages – nie edytuj go ręcznie)
+Wyjście:  index.html  (strona dla GitHub Pages – nie edytuj go ręcznie)
+          img/*      (rysunki jako osobne pliki, nazwa = skrót treści; ładowane leniwie, cache przeglądarki;
+                      folder jest generowany – nieużywane pliki są z niego usuwane)
 
 Użycie:   python clean_tasks.py && python build_site.py
           python build_site.py --tasks tasks.json   # budowa z surowych danych (bez fixes/)
 """
 import argparse
+import base64
+import hashlib
 import json
+import struct
 import re
 import sys
 from pathlib import Path
@@ -19,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 CLEAN = ROOT / "build" / "tasks.clean.json"
+IMG_OUT = ROOT / "img"
+EXT = {"image/png": "png", "image/jpeg": "jpg", "image/svg+xml": "svg"}
 FIG_RE = re.compile(r"\[\[FIG:([^\]]+)\]\]")
 
 
@@ -32,6 +39,46 @@ def embed(obj):
     # żeby treść zadań nigdy nie zamknęła znacznika <script>.
     s = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     return s.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+
+
+def image_size(data, ext):
+    """(szerokość, wysokość) z nagłówka PNG/JPEG – żeby strona nie skakała przy wczytywaniu rysunków."""
+    try:
+        if ext == "png" and data[:8] == b"\x89PNG\r\n\x1a\n":
+            return struct.unpack(">II", data[16:24])
+        if ext == "jpg":
+            i = 2
+            while i < len(data):
+                if data[i] != 0xFF:
+                    break
+                marker, seg = data[i + 1], struct.unpack(">H", data[i + 2:i + 4])[0]
+                if marker in (0xC0, 0xC1, 0xC2):
+                    h, w = struct.unpack(">HH", data[i + 5:i + 9])
+                    return w, h
+                i += 2 + seg
+    except struct.error:
+        pass
+    return None
+
+
+def write_images(images):
+    """Zapisuje rysunki (data URI) do img/<skrót>.<ext>; zwraca {id: [ścieżka, szer., wys.]}."""
+    IMG_OUT.mkdir(exist_ok=True)
+    out, keep = {}, set()
+    for fid, uri in sorted(images.items()):
+        head, b64 = uri.split(",", 1)
+        ext = EXT.get(head[5:].split(";")[0], "png")
+        data = base64.b64decode(b64)
+        name = hashlib.sha1(data).hexdigest()[:16] + "." + ext
+        path = IMG_OUT / name
+        if not path.exists() or path.read_bytes() != data:
+            path.write_bytes(data)
+        keep.add(name)
+        out[fid] = ["img/" + name, *(image_size(data, ext) or (0, 0))]
+    for p in IMG_OUT.iterdir():
+        if p.is_file() and p.name not in keep:
+            p.unlink()
+    return out
 
 
 def main():
@@ -62,12 +109,17 @@ def main():
 
     used = {f for t in tasks for f in FIG_RE.findall(json.dumps(t, ensure_ascii=False))}
     images = {k: v for k, v in images.items() if k in used}  # tylko rysunki używane przez zadania
+    images = write_images(images)                             # osobne pliki w img/ zamiast base64 w HTML
 
     # Dane dla trybu edytora (?edit=1): następny wolny numer fixes_NN.json i zadania z własnym plikiem fixes/<id>.json
     fix_nums = [int(m.group(1)) for p in (ROOT / "fixes").glob("fixes_*.json") if (m := re.fullmatch(r"fixes_(\d+)", p.stem))]
     task_ids = {t["id"] for t in tasks}
     single = sorted(p.stem for p in (ROOT / "fixes").glob("*.json") if p.stem in task_ids)
     meta = {"next_fix": max(fix_nums, default=0) + 1, "single_ids": single}
+    # do-oceny.json: zgłoszenia „od autora bazy” (np. trudność do ustalenia) – edytor dodaje je raz do listy zgłoszeń
+    seed = ROOT / "do-oceny.json"
+    if seed.exists():
+        meta["reports"] = [r for r in json.loads(read(seed)).get("reports", []) if r.get("task") in task_ids and r.get("id")]
 
     parts = {"STYLES": css, "TASKS_JSON": embed(tasks), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
     missing = [k for k in parts if "{{%s}}" % k not in template]
@@ -77,7 +129,8 @@ def main():
 
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         f.write(html)
-    print(f"Zapisano {args.out.name}: {len(tasks)} zadań, {len(images)} rysunków, {len(html.encode('utf-8')) / 1e6:.2f} MB")
+    img_mb = sum(p.stat().st_size for p in IMG_OUT.iterdir()) / 1e6
+    print(f"Zapisano {args.out.name}: {len(tasks)} zadań, {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
 
 
 if __name__ == "__main__":
