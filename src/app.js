@@ -900,8 +900,29 @@ function initBack(){if(!window.history||!history.pushState)return;
     if(anyOpen()){if(!closeTop()||anyOpen())history.pushState({ov:1},"")}})}
 
 /* =====================================================================
+   9e. LICZNIK DO MATURY – data w MATURA_DATE (zmień na kolejny rok po maturze)
+       - liczy pełne dni kalendarzowe w czasie lokalnym telefonu,
+       - bez zegara: przelicza się przy starcie i po powrocie do aplikacji (oszczędza baterię),
+       - w dniu matury: „Dziś matura – powodzenia!”, po maturze licznik znika.
+   ===================================================================== */
+const MATURA_DATE=[2027,5,5];   // rok, miesiąc (1–12), dzień – matura z matematyki, poziom podstawowy
+function pl3(n,few,many){const a=n%10,b=n%100;return a>=2&&a<=4&&(b<12||b>14)?few:many}
+function updCountdown(){const el=$("cd");if(!el)return;
+  const [y,m,d]=MATURA_DATE,now=new Date(),day=new Date(y,m-1,d),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const n=Math.round((day-today)/864e5);
+  if(n<0){el.hidden=true;return}
+  el.hidden=false;el.classList.toggle("today",n===0);el.classList.toggle("soon",n>0&&n<=30);
+  const ds=day.toLocaleDateString("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  if(n===0){$("cdN").textContent="🍀";$("cdT").textContent="Dziś matura z matematyki – powodzenia!";$("cdD").textContent=ds;return}
+  const w=Math.floor(n/7);
+  $("cdN").textContent=n;
+  $("cdT").textContent=(n===1?"dzień":"dni")+" do matury z matematyki"+(n===1?" – to już jutro!":"");
+  $("cdD").textContent=ds+(w>=1&&n>7?" · ok. "+w+" "+(w===1?"tydzień":pl3(w,"tygodnie","tygodni")):"")}
+function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
 

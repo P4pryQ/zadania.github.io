@@ -221,12 +221,19 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 /* pasek „Są nowe zadania” (nowa wersja aplikacji pobrana w tle) */
 .upd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd2);border-radius:12px;padding:8px 8px 8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:.9rem;width:max-content;max-width:calc(100% - 24px)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* licznik do matury */
+.cd{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 16px;margin:0 0 12px}
+.cd>b{font-size:2rem;line-height:1;font-weight:800;color:var(--ac);font-variant-numeric:tabular-nums;min-width:2ch;text-align:center}
+.cd>span{display:flex;flex-direction:column;gap:1px;font-weight:600;font-size:.95rem}.cd small{font-weight:400;font-size:.78rem;color:var(--mut)}
+.cd.soon>b{color:var(--bad)}.cd.today{background:var(--okbg);border-color:var(--ok)}.cd.today>b{font-size:1.7rem}
+@media print{.cd{display:none}}
 </style>
 </head>
 <body>
 <main>
 <h1>Zadania maturalne z matematyki</h1>
 <p class="sub">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne 2023–2026 · <span id="tot"></span></p>
+<div class="cd" id="cd" hidden role="timer" aria-live="off"><b id="cdN"></b><span><span id="cdT"></span><small id="cdD"></small></span></div>
 <p class="avail"><b>Wszystkie arkusze CKE z lat 2023–2026 w jednym miejscu.</b> Na stronie są zadania ze wszystkich arkuszy maturalnych CKE z matematyki z lat 2023–2026: główne, dodatkowe, poprawkowe, próbne i przykładowe, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodany arkusz: próbny arkusz CKE z 18 grudnia 2026 r., poziom podstawowy – dodany na stronę 20 grudnia 2026 r. Wybierz arkusz w filtrze „Arkusz”, aby rozwiązać go w całości.</p>
 <p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie.</p>
 
@@ -1187,10 +1194,31 @@ function initBack(){if(!window.history||!history.pushState)return;
     if(anyOpen()){if(!closeTop()||anyOpen())history.pushState({ov:1},"")}})}
 
 /* =====================================================================
+   9e. LICZNIK DO MATURY – data w MATURA_DATE (zmień na kolejny rok po maturze)
+       - liczy pełne dni kalendarzowe w czasie lokalnym telefonu,
+       - bez zegara: przelicza się przy starcie i po powrocie do aplikacji (oszczędza baterię),
+       - w dniu matury: „Dziś matura – powodzenia!”, po maturze licznik znika.
+   ===================================================================== */
+const MATURA_DATE=[2027,5,5];   // rok, miesiąc (1–12), dzień – matura z matematyki, poziom podstawowy
+function pl3(n,few,many){const a=n%10,b=n%100;return a>=2&&a<=4&&(b<12||b>14)?few:many}
+function updCountdown(){const el=$("cd");if(!el)return;
+  const [y,m,d]=MATURA_DATE,now=new Date(),day=new Date(y,m-1,d),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const n=Math.round((day-today)/864e5);
+  if(n<0){el.hidden=true;return}
+  el.hidden=false;el.classList.toggle("today",n===0);el.classList.toggle("soon",n>0&&n<=30);
+  const ds=day.toLocaleDateString("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  if(n===0){$("cdN").textContent="🍀";$("cdT").textContent="Dziś matura z matematyki – powodzenia!";$("cdD").textContent=ds;return}
+  const w=Math.floor(n/7);
+  $("cdN").textContent=n;
+  $("cdT").textContent=(n===1?"dzień":"dni")+" do matury z matematyki"+(n===1?" – to już jutro!":"");
+  $("cdD").textContent=ds+(w>=1&&n>7?" · ok. "+w+" "+(w===1?"tydzień":pl3(w,"tygodnie","tygodni")):"")}
+function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
 
 </script>
 </body>

@@ -34,6 +34,10 @@ python build_site.py
 
   Kolejność ma znaczenie tylko tam, gdzie zmienia sens: części „1. …; 2. …” i różne niewiadome bez etykiet. Gdy wynik nie zostanie rozpoznany, przycisk „To samo, tylko inny zapis – zaliczam” zalicza zadanie i usuwa je z powtórki; działa to też w arkuszu na czas.
 
+## Licznik do matury
+
+Pod tytułem strony jest licznik dni do matury z matematyki. Datę ustawia stała `MATURA_DATE` w `src/app.js` (teraz `[2027,5,5]`). Na 30 dni przed maturą liczba robi się czerwona, w dniu matury licznik pokazuje „Dziś matura – powodzenia!”, a następnego dnia znika. **Po maturze ustaw datę na kolejny rok** i przebuduj stronę. Licznik nie ma zegara: przelicza się przy otwarciu strony i po powrocie do aplikacji.
+
 ## Aplikacja na telefon (PWA)
 
 Sekcja „Aplikacja na telefon” nad filtrami ma przyciski **Pobierz na Androida** i **Pobierz na iPhone'a / iPada**. Strona jest aplikacją PWA, więc nie trzeba jej wrzucać do Google Play ani App Store:

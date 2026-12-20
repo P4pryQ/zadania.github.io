@@ -2,3 +2,7 @@ build/
 __pycache__/
 zgloszenia_*.json
 *.pdf
+
+# notatki robocze – nie publikować (repozytorium jest publiczne)
+prompt.txt
+raport-scalania-formul.md
