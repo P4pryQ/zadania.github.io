@@ -789,8 +789,16 @@ function initEditor(){
   try{if(new URLSearchParams(location.search).get("edit")==="1")enableEdit(false)}catch(e){}}
 
 /* =====================================================================
+   9b. KONTAKT W STOPCE – adres nie występuje w HTML-u (ochrona przed botami zbierającymi e-maile):
+       zapisany jako kody znaków (+3, od końca), składany dopiero po kliknięciu.
+   ===================================================================== */
+const MAIL_CODES=[112,114,102,49,111,108,100,112,106,67,53,58,51,110,124,117,115,100,115];
+function bindMail(){const b=$("mailBtn");if(!b)return;b.onclick=()=>{const m=MAIL_CODES.slice().reverse().map(c=>String.fromCharCode(c-3)).join(""),a=document.createElement("a");
+  a.href="mailto:"+m;a.textContent=m;b.replaceWith(a);a.focus()}}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initEditor();if(!applyHash())applyFilters();initRemote();
 

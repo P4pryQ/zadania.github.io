@@ -1,0 +1,847 @@
+{
+  "p-2026grudzienprobnapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "1",
+    "page": 3,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\sqrt{\\frac{1}{9}+\\frac{1}{16}}$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{5}$",
+      "B": "$\\frac{1}{7}$",
+      "C": "$\\frac{5}{12}$",
+      "D": "$\\frac{7}{12}$"
+    },
+    "answer": "C",
+    "solution": "$\\frac{1}{9}+\\frac{1}{16}=\\frac{16+9}{144}=\\frac{25}{144}$, więc $\\sqrt{\\frac{25}{144}}=\\frac{5}{12}$.\n(Pułapka: $\\sqrt{a+b}\\ne \\sqrt{a}+\\sqrt{b}$, czyli wynik to nie $\\frac{1}{3}+\\frac{1}{4}=\\frac{7}{12}$.)\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "2",
+    "page": 3,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left|2-|1-7|\\right|$ jest równa",
+    "options": {
+      "A": "$4$",
+      "B": "$6$",
+      "C": "$8$",
+      "D": "$10$"
+    },
+    "answer": "A",
+    "solution": "$|1-7|=|-6|=6$, więc $\\left|2-6\\right|=|-4|=4$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "3",
+    "page": 4,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\frac{4^{9}\\cdot 6^{9}\\cdot 3^{10}}{8^{9}}$ jest równa",
+    "options": {
+      "A": "$3^{18}$",
+      "B": "$3^{19}$",
+      "C": "$3^{90}$",
+      "D": "$3^{180}$"
+    },
+    "answer": "B",
+    "solution": "$\\frac{4^{9}\\cdot 6^{9}}{8^{9}}=\\left(\\frac{4\\cdot 6}{8}\\right)^{9}=3^{9}$, więc liczba jest równa $3^{9}\\cdot 3^{10}=3^{19}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "4",
+    "page": 4,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Jeżeli $\\log_{2}3=m$, to liczba $\\log_{2}12$ jest równa",
+    "options": {
+      "A": "$3m$",
+      "B": "$4m$",
+      "C": "$m+2$",
+      "D": "$m+4$"
+    },
+    "answer": "C",
+    "solution": "$\\log_{2}12=\\log_{2}(4\\cdot 3)=\\log_{2}4+\\log_{2}3=2+m$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "5",
+    "page": 5,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $x$ wartość wyrażenia $9x^{2}-(x-1)^{2}$ jest równa wartości wyrażenia",
+    "options": {
+      "A": "$(2x-1)(4x-1)$",
+      "B": "$(2x-1)(4x+1)$",
+      "C": "$(2x+1)(4x-1)$",
+      "D": "$(2x+1)(4x+1)$"
+    },
+    "answer": "C",
+    "solution": "Ze wzoru na różnicę kwadratów: $9x^{2}-(x-1)^{2}=(3x)^{2}-(x-1)^{2}=\\left(3x-(x-1)\\right)\\left(3x+(x-1)\\right)=(2x+1)(4x-1)$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "6",
+    "page": 6,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $x$ różnej od $(-3)$, $0$ oraz $1$ wartość wyrażenia $\\frac{x^{2}+6x+9}{x^{2}-x}:\\frac{2x+6}{x}$ jest równa wartości wyrażenia",
+    "options": {
+      "A": "$\\frac{1}{2x-2}$",
+      "B": "$\\frac{x+3}{2x-2}$",
+      "C": "$\\frac{x+9}{2x}$",
+      "D": "$\\frac{6x+9}{2x+6}$"
+    },
+    "answer": "B",
+    "solution": "Rozkładamy liczniki i mianowniki: $x^{2}+6x+9=(x+3)^{2}$, $x^{2}-x=x(x-1)$, $2x+6=2(x+3)$.\n$\\frac{(x+3)^{2}}{x(x-1)}:\\frac{2(x+3)}{x}=\\frac{(x+3)^{2}}{x(x-1)}\\cdot \\frac{x}{2(x+3)}=\\frac{x+3}{2(x-1)}=\\frac{x+3}{2x-2}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "7",
+    "page": 7,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono interpretację geometryczną jednego z poniższych układów równań A–D.\n[[FIG:p-2026grudzienprobnapodstawowa-f7]]\nUkładem równań, którego interpretację geometryczną przedstawiono na rysunku, jest",
+    "options": {
+      "A": "$\\begin{cases}x-y=1\\\\ x=2\\end{cases}$",
+      "B": "$\\begin{cases}-x+y=1\\\\ x=2\\end{cases}$",
+      "C": "$\\begin{cases}x-y=1\\\\ y=2\\end{cases}$",
+      "D": "$\\begin{cases}-x+y=1\\\\ y=2\\end{cases}$"
+    },
+    "answer": "B",
+    "solution": "Prosta pionowa przechodzi przez punkt $(2,0)$, więc ma równanie $x=2$.\nProsta ukośna przechodzi przez punkty $(-1,0)$ i $(0,1)$, więc ma równanie $y=x+1$, czyli $-x+y=1$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "8",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "Funkcja $f$ zmiennej $x$ jest określona za pomocą tabeli.\n$\\begin{array}{c|c|c|c|c|c|c|c} x & 0 & 2 & 4 & 6 & 8 & 10 & 12 \\\\ \\hline f(x) & -3 & 0 & 4 & 5 & 7 & 8 & 10 \\end{array}$\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Funkcja $f$ ma dwa miejsca zerowe.\n2. Funkcja $f$ jest rosnąca.",
+    "options": null,
+    "answer": "F, P",
+    "solution": "Dziedziną funkcji są tylko liczby z tabeli. Wartość $0$ funkcja przyjmuje tylko dla $x=2$, więc ma jedno miejsce zerowe – stwierdzenie 1. fałszywe.\nWiększym argumentom odpowiadają coraz większe wartości: $-3<0<4<5<7<8<10$, więc funkcja jest rosnąca – stwierdzenie 2. prawdziwe.\nOdpowiedź: F, P.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "9",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=2x-7$.\nW kartezjańskim układzie współrzędnych $(x,y)$ wykres funkcji $f$ przechodzi przez punkt $P=(3k+1,\\ k)$, gdzie $k$ jest pewną liczbą rzeczywistą.\nLiczba $k$ jest równa",
+    "options": {
+      "A": "$(-8)$",
+      "B": "$\\left(-\\frac{5}{7}\\right)$",
+      "C": "$1$",
+      "D": "$\\frac{6}{5}$"
+    },
+    "answer": "C",
+    "solution": "Punkt leży na wykresie, więc $f(3k+1)=k$: $2(3k+1)-7=k$, czyli $6k-5=k$, stąd $5k=5$ i $k=1$.\nSprawdzenie: $P=(4,1)$ oraz $f(4)=8-7=1$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "10",
+    "page": 9,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-2(x-7)^{2}+4$.\nZbiorem wartości funkcji $f$ jest przedział",
+    "options": {
+      "A": "$(-\\infty ,4]$",
+      "B": "$(-\\infty ,7]$",
+      "C": "$[4,+\\infty )$",
+      "D": "$[7,+\\infty )$"
+    },
+    "answer": "A",
+    "solution": "Wzór jest w postaci kanonicznej $f(x)=a(x-p)^{2}+q$, gdzie $a=-2<0$, $p=7$, $q=4$.\nRamiona paraboli są skierowane w dół, więc największą wartością jest $q=4$. Zbiór wartości: $(-\\infty ,4]$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "11",
+    "page": 9,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Podczas ładowania pewnego kondensatora ładunek $Q$ znajdujący się na tym kondensatorze zmienia się w czasie zgodnie z zależnością\n$Q(t)=300-100\\cdot 2^{-0{,}1t}$ dla $t\\ge 0$\ngdzie:\n$t$ – czas (w sekundach), liczony od chwili $t=0$,\n$Q$ – ładunek (w milikulombach) na kondensatorze w chwili $t$.\nŁadunek (w milikulombach) na tym kondensatorze w chwili $t=20$ s jest równy",
+    "options": {
+      "A": "$200$",
+      "B": "$225$",
+      "C": "$250$",
+      "D": "$275$"
+    },
+    "answer": "D",
+    "solution": "$Q(20)=300-100\\cdot 2^{-0{,}1\\cdot 20}=300-100\\cdot 2^{-2}=300-100\\cdot \\frac{1}{4}=300-25=275$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "12",
+    "page": 10,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Trzywyrazowy ciąg $(2m,\\ m,\\ 2)$ jest geometryczny, gdy liczba $m$ jest równa",
+    "options": {
+      "A": "$0$",
+      "B": "$\\frac{1}{2}$",
+      "C": "$2$",
+      "D": "$4$"
+    },
+    "answer": "D",
+    "solution": "Warunek ciągu geometrycznego: $m^{2}=2m\\cdot 2$, czyli $m^{2}-4m=0$, $m(m-4)=0$, więc $m=0$ lub $m=4$.\nDla $m=0$ otrzymujemy ciąg $(0,0,2)$, który nie jest geometryczny (po zerze nie może wystąpić wyraz niezerowy).\nDla $m=4$: $(8,4,2)$ – ciąg geometryczny o ilorazie $\\frac{1}{2}$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "13",
+    "page": 10,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$ jest określony następująco:\n$\\begin{cases}a_{1}=2\\\\ a_{2}=3\\\\ a_{n+2}=n\\cdot a_{n}\\cdot a_{n+1}\\end{cases}$\ndla każdej liczby naturalnej $n\\ge 1$.\nCzwarty wyraz ciągu $(a_{n})$ jest równy",
+    "options": {
+      "A": "$5$",
+      "B": "$36$",
+      "C": "$216$",
+      "D": "$139\\,968$"
+    },
+    "answer": "B",
+    "solution": "Dla $n=1$: $a_{3}=1\\cdot a_{1}\\cdot a_{2}=1\\cdot 2\\cdot 3=6$.\nDla $n=2$: $a_{4}=2\\cdot a_{2}\\cdot a_{3}=2\\cdot 3\\cdot 6=36$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "14",
+    "page": 11,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry i spełnia warunek $4\\sin^{2}\\alpha +4\\cos^{2}\\alpha =\\frac{\\sin \\alpha}{2\\cos \\alpha}$.\nTangens kąta $\\alpha$ jest równy",
+    "options": {
+      "A": "$\\frac{1}{2}$",
+      "B": "$2$",
+      "C": "$4$",
+      "D": "$8$"
+    },
+    "answer": "D",
+    "solution": "Z jedynki trygonometrycznej: $4\\sin^{2}\\alpha +4\\cos^{2}\\alpha =4(\\sin^{2}\\alpha +\\cos^{2}\\alpha )=4$.\nPrawa strona to $\\frac{1}{2}\\cdot \\frac{\\sin \\alpha}{\\cos \\alpha}=\\frac{1}{2}\\operatorname{tg}\\alpha$.\nZatem $\\frac{1}{2}\\operatorname{tg}\\alpha =4$, czyli $\\operatorname{tg}\\alpha =8$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "15",
+    "page": 11,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "W okręgu $\\mathcal{O}$ kąt środkowy $\\alpha$ oraz kąt wpisany $\\beta$ są oparte na tym samym łuku.\nSuma miar kątów $\\alpha$ oraz $\\beta$ jest równa $135^{\\circ}$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Kąt $\\alpha$ jest prosty.\n2. Kąt $\\beta$ ma miarę $45^{\\circ}$.",
+    "options": null,
+    "answer": "P, P",
+    "solution": "Kąt środkowy oparty na tym samym łuku co kąt wpisany jest od niego dwa razy większy: $\\alpha =2\\beta$.\nStąd $2\\beta +\\beta =135^{\\circ}$, czyli $\\beta =45^{\\circ}$ i $\\alpha =90^{\\circ}$.\nOba stwierdzenia są prawdziwe.\nOdpowiedź: P, P.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "16",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pole trójkąta równoramiennego jest równe $36$.\nKąt między ramionami tego trójkąta ma miarę $30^{\\circ}$.\nDługość ramienia tego trójkąta jest równa",
+    "options": {
+      "A": "$6$",
+      "B": "$6\\sqrt{2}$",
+      "C": "$12$",
+      "D": "$12\\sqrt{2}$"
+    },
+    "answer": "C",
+    "solution": "Pole trójkąta z dwóch boków i kąta między nimi: $P=\\frac{1}{2}a\\cdot a\\cdot \\sin 30^{\\circ}=\\frac{1}{2}a^{2}\\cdot \\frac{1}{2}=\\frac{a^{2}}{4}$.\n$\\frac{a^{2}}{4}=36$, więc $a^{2}=144$ i $a=12$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "17",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Trapez $\\mathcal{T}_{1}$, o polu równym $10$ i obwodzie równym $20$, jest podobny do trapezu $\\mathcal{T}_{2}$.\nPole trapezu $\\mathcal{T}_{2}$ jest równe $90$.\nObwód trapezu $\\mathcal{T}_{2}$ jest równy",
+    "options": {
+      "A": "$60$",
+      "B": "$100$",
+      "C": "$180$",
+      "D": "$1620$"
+    },
+    "answer": "A",
+    "solution": "Stosunek pól figur podobnych jest równy kwadratowi skali: $k^{2}=\\frac{90}{10}=9$, więc $k=3$.\nObwody mają się jak skala: $3\\cdot 20=60$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-18.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "18.1",
+    "page": 13,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $\\mathcal{O}$ o równaniu\n$x^{2}+(y-1)^{2}=12$\nDługość okręgu $\\mathcal{O}$ jest równa",
+    "options": {
+      "A": "$4\\sqrt{3}\\pi$",
+      "B": "$12\\pi$",
+      "C": "$24\\pi$",
+      "D": "$144\\pi$"
+    },
+    "answer": "A",
+    "solution": "Promień okręgu: $r^{2}=12$, więc $r=\\sqrt{12}=2\\sqrt{3}$.\nDługość okręgu: $L=2\\pi r=2\\pi \\cdot 2\\sqrt{3}=4\\sqrt{3}\\pi$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-18.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "18.2",
+    "page": 13,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dany jest okrąg $\\mathcal{O}$ o równaniu\n$x^{2}+(y-1)^{2}=12$\nOkrąg $\\mathcal{K}$ jest obrazem okręgu $\\mathcal{O}$ w symetrii osiowej względem osi $Ox$ układu współrzędnych.\nOkrąg $\\mathcal{K}$ jest określony równaniem",
+    "options": {
+      "A": "$x^{2}+(y-1)^{2}=12$",
+      "B": "$x^{2}+(y+1)^{2}=12$",
+      "C": "$(x-1)^{2}+y^{2}=12$",
+      "D": "$(x+1)^{2}+y^{2}=12$"
+    },
+    "answer": "B",
+    "solution": "Środek okręgu $\\mathcal{O}$ to $S=(0,1)$, promień $r=\\sqrt{12}$.\nW symetrii względem osi $Ox$ punkt $(x,y)$ przechodzi na $(x,-y)$, więc środek okręgu $\\mathcal{K}$ to $(0,-1)$, a promień się nie zmienia.\nRównanie: $x^{2}+(y+1)^{2}=12$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "19",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ punkty $A=(-2,-4)$ oraz $B=(5,y_{B})$ leżą na prostej $l$.\nWspółczynnik kierunkowy prostej $l$ jest równy $3$, gdy",
+    "options": {
+      "A": "$y_{B}=-20$",
+      "B": "$y_{B}=10$",
+      "C": "$y_{B}=15$",
+      "D": "$y_{B}=17$"
+    },
+    "answer": "D",
+    "solution": "Współczynnik kierunkowy prostej przez $A$ i $B$: $a=\\frac{y_{B}-(-4)}{5-(-2)}=\\frac{y_{B}+4}{7}$.\n$\\frac{y_{B}+4}{7}=3$, więc $y_{B}+4=21$ i $y_{B}=17$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "20",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Tworząca stożka o promieniu podstawy $1$ ma długość $2$.\nPowierzchnia boczna tego stożka po rozłożeniu na płaszczyźnie jest wycinkiem koła o kącie środkowym o mierze",
+    "options": {
+      "A": "$60^{\\circ}$",
+      "B": "$90^{\\circ}$",
+      "C": "$120^{\\circ}$",
+      "D": "$180^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Po rozłożeniu powierzchnia boczna jest wycinkiem koła o promieniu $l=2$ (tworząca). Długość łuku tego wycinka jest równa obwodowi podstawy: $2\\pi \\cdot 1=2\\pi$.\nCały okrąg o promieniu $2$ ma długość $4\\pi$, więc wycinek to $\\frac{2\\pi}{4\\pi}=\\frac{1}{2}$ koła, czyli kąt środkowy $\\frac{1}{2}\\cdot 360^{\\circ}=180^{\\circ}$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "21",
+    "page": 15,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Odcinek $AB$ jest wysokością walca i ma długość $h$, a odcinek $AS$ jest promieniem podstawy walca. Miara kąta $ASB$ jest równa $45^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2026grudzienprobnapodstawowa-f21]]\nPole powierzchni całkowitej tego walca jest równe",
+    "options": {
+      "A": "$4\\pi h^{2}$",
+      "B": "$4\\pi h^{3}$",
+      "C": "$4\\sqrt{2}\\pi h^{2}$",
+      "D": "$4\\sqrt{2}\\pi h^{3}$"
+    },
+    "answer": "A",
+    "solution": "Trójkąt $ASB$ jest prostokątny (kąt prosty przy $A$) i ma kąt $45^{\\circ}$, więc jest równoramienny: $r=|AS|=|AB|=h$.\n$P_{c}=2\\pi r^{2}+2\\pi rh=2\\pi h^{2}+2\\pi h^{2}=4\\pi h^{2}$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "22",
+    "page": 16,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wszystkich liczb naturalnych trzycyfrowych parzystych, w których zapisie dziesiętnym cyfry setek i jedności są równe, jest",
+    "options": {
+      "A": "$40$",
+      "B": "$50$",
+      "C": "$160$",
+      "D": "$200$"
+    },
+    "answer": "A",
+    "solution": "Liczba ma postać $\\overline{aba}$. Cyfra jedności $a$ musi być parzysta, a jako cyfra setek nie może być zerem, więc $a\\in \\{2,4,6,8\\}$ – 4 możliwości.\nCyfra dziesiątek $b$ – dowolna: 10 możliwości.\nZ reguły mnożenia: $4\\cdot 10=40$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "23",
+    "page": 16,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Doświadczenie losowe polega na trzykrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego do sześciu oczek.\nZdarzenie $A$ polega na tym, że w trzecim rzucie otrzymamy parzystą liczbę oczek.\nPrawdopodobieństwo zdarzenia $A$ jest równe",
+    "options": {
+      "A": "$\\frac{1}{2}$",
+      "B": "$\\frac{1}{6}$",
+      "C": "$\\frac{1}{12}$",
+      "D": "$\\frac{1}{72}$"
+    },
+    "answer": "A",
+    "solution": "$|\\Omega |=6^{3}=216$. Zdarzenie $A$: pierwsze dwa rzuty dowolne, w trzecim 2, 4 lub 6 oczek: $|A|=6\\cdot 6\\cdot 3=108$.\n$P(A)=\\frac{108}{216}=\\frac{1}{2}$ (wyniki dwóch pierwszych rzutów nie mają znaczenia).\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "24",
+    "page": 17,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "Na diagramie przedstawiono wyniki sprawdzianu z matematyki w pewnej klasie maturalnej. Na osi poziomej podano oceny, które uzyskali uczniowie tej klasy, a na osi pionowej podano liczbę uczniów, którzy otrzymali daną ocenę.\n[[FIG:p-2026grudzienprobnapodstawowa-f24]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Dominanta ocen uzyskanych z tego sprawdzianu przez uczniów tej klasy jest równa $6$.\n2. Prawdopodobieństwo zdarzenia polegającego na tym, że wybrany losowo uczeń z tej klasy otrzymał z tego sprawdzianu szóstkę, jest równe $\\frac{1}{7}$.",
+    "options": null,
+    "answer": "F, P",
+    "solution": "Z diagramu: ocena 1 – 3 uczniów, 2 – 5, 3 – 5, 4 – 5, 5 – 6, 6 – 4.\nNajczęściej występuje ocena 5 (6 uczniów), więc dominanta jest równa 5, a nie 6 – stwierdzenie 1. fałszywe.\nLiczba uczniów: $3+5+5+5+6+4=28$. Szóstkę otrzymało 4 uczniów: $P=\\frac{4}{28}=\\frac{1}{7}$ – stwierdzenie 2. prawdziwe.\nOdpowiedź: F, P.",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "25",
+    "page": 22,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby całkowitej $k$, która przy dzieleniu przez $5$ daje resztę $4$, liczba $2k^{2}+8$ jest podzielna przez $10$.",
+    "options": null,
+    "answer": "",
+    "solution": "Liczba całkowita $k$, która przy dzieleniu przez 5 daje resztę 4, ma postać $k=5n+4$, gdzie $n$ jest liczbą całkowitą.\n$2k^{2}+8=2(5n+4)^{2}+8=2(25n^{2}+40n+16)+8=50n^{2}+80n+32+8=50n^{2}+80n+40=10(5n^{2}+8n+4)$\nLiczba $5n^{2}+8n+4$ jest całkowita, więc liczba $2k^{2}+8$ jest podzielna przez 10. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "26",
+    "page": 24,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$3(x^{2}-5)(4x^{2}-20x+25)=0$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$x=-\\sqrt{5}$ lub $x=\\sqrt{5}$ lub $x=\\frac{5}{2}$",
+    "solution": "Iloczyn jest równy zero, jeśli przynajmniej jeden z czynników jest równy zero ($3\\ne 0$). Zatem:\n$x^{2}-5=0$ lub $4x^{2}-20x+25=0$\nStosujemy wzór na różnicę kwadratów oraz wzór na kwadrat różnicy:\n$(x-\\sqrt{5})(x+\\sqrt{5})=0$ lub $(2x-5)^{2}=0$\nPierwsze równanie ma dwa rozwiązania: $x=-\\sqrt{5}$, $x=\\sqrt{5}$; drugie – jedno: $x=\\frac{5}{2}$.\nRozwiązania równania: $x=-\\sqrt{5}$, $x=\\sqrt{5}$, $x=\\frac{5}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "27",
+    "page": 25,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Uzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Zbiorem wszystkich rozwiązań nierówności $\\frac{1-3x}{2}>\\frac{x-4}{3}$ jest przedział ……………… .\n2. Zbiorem wszystkich rozwiązań nierówności $x^{2}\\le 9$ jest przedział ……………… .",
+    "options": null,
+    "answer": "1. $(-\\infty ,1)$; 2. $[-3,3]$",
+    "solution": "1. Mnożymy obie strony przez 6: $3(1-3x)>2(x-4)$, czyli $3-9x>2x-8$, stąd $11>11x$ i $x<1$. Zbiór rozwiązań: $(-\\infty ,1)$.\n2. $x^{2}-9\\le 0$, czyli $(x-3)(x+3)\\le 0$. Parabola $y=x^{2}-9$ ma ramiona skierowane w górę i miejsca zerowe $-3$ oraz $3$, więc $x\\in [-3,3]$.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "28",
+    "page": 26,
+    "points": 3,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Funkcje $f$ oraz $h$ są określone następująco:\n$f(x)=\\begin{cases}-\\frac{5}{3}x-\\frac{10}{3} & \\text{dla } x\\in [-5,1]\\\\ \\frac{5}{2}x-\\frac{15}{2} & \\text{dla } x\\in (1,3)\\end{cases}$\n$h(x)=f(x-3)$ dla $x\\in [-2,6)$\nWykres funkcji $f$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:p-2026grudzienprobnapodstawowa-f28]]\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Największa wartość funkcji $f$ jest równa ……… .\n2. Funkcja $f$ przyjmuje wartość $4$ dla argumentu ……… .\n3. Miejscem zerowym funkcji $h$ jest liczba ……… .",
+    "options": null,
+    "answer": "1. $5$; 2. $-\\frac{22}{5}$; 3. $1$",
+    "solution": "1. Z wykresu: największa wartość to $f(-5)=-\\frac{5}{3}\\cdot (-5)-\\frac{10}{3}=\\frac{25-10}{3}=5$ (w punkcie $x=3$ wykres ma „pustą” kropkę, a tam $f$ dąży tylko do $0$).\n2. Na $[-5,1]$: $-\\frac{5}{3}x-\\frac{10}{3}=4$, czyli $-5x-10=12$ i $x=-\\frac{22}{5}\\in [-5,1]$.\nNa $(1,3)$: $\\frac{5}{2}x-\\frac{15}{2}=4$ daje $x=\\frac{23}{5}\\notin (1,3)$ – odpada. Zatem $x=-\\frac{22}{5}$.\n3. Wykres $h$ to wykres $f$ przesunięty o 3 w prawo. Miejsca zerowe $f$: $x=-2$ (z $-\\frac{5}{3}x-\\frac{10}{3}=0$); $x=3$ nie należy do dziedziny.\nZatem $h(x)=0$ dla $x-3=-2$, czyli $x=1$.",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "29",
+    "page": 28,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-2x^{2}+bx+c$, gdzie $b$ oraz $c$ są pewnymi liczbami rzeczywistymi.\nZbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości dodatnie, jest przedział $(-2,8)$.\nOblicz współczynniki $b$ oraz $c$. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$b=12$, $c=32$",
+    "solution": "Współczynnik przy $x^{2}$ jest ujemny, więc $f(x)>0$ dokładnie między miejscami zerowymi. Zatem miejscami zerowymi są $-2$ i $8$.\nPostać iloczynowa: $f(x)=-2(x+2)(x-8)=-2(x^{2}-6x-16)=-2x^{2}+12x+32$.\nStąd $b=12$ oraz $c=32$.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "30",
+    "page": 30,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Pewien ciąg arytmetyczny ma dokładnie $100$ wyrazów, a suma wszystkich jego wyrazów jest równa $21\\,000$. Ostatni wyraz tego ciągu jest $34$ razy większy od pierwszego wyrazu tego ciągu.\nOblicz pierwszy wyraz tego ciągu. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$a_{1}=12$",
+    "solution": "Z warunków zadania: $a_{100}=34a_{1}$ oraz $S_{100}=\\frac{a_{1}+a_{100}}{2}\\cdot 100=21\\,000$.\n$\\frac{a_{1}+34a_{1}}{2}\\cdot 100=21\\,000$\n$50\\cdot 35a_{1}=21\\,000$\n$1750a_{1}=21\\,000$\n$a_{1}=12$",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "31",
+    "page": 32,
+    "points": 4,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wierzchołki trapezu $ABCD$ o polu równym $90$ leżą na dodatnich półosiach kartezjańskiego układu współrzędnych $(x,y)$ (zobacz rysunek). Końce krótszej podstawy $CD$ trapezu leżą na prostej o równaniu $y=-\\frac{1}{3}x+2$.\n[[FIG:p-2026grudzienprobnapodstawowa-f31]]\nOblicz współrzędne wierzchołków trapezu $ABCD$ oraz wysokość tego trapezu. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$A=(24,0)$, $B=(0,8)$, $C=(0,2)$, $D=(6,0)$, $h=\\frac{9\\sqrt{10}}{5}$",
+    "solution": "Punkty przecięcia prostej $y=-\\frac{1}{3}x+2$ z osiami: $C=(0,2)$ oraz $D=(6,0)$ (z $0=-\\frac{1}{3}x+2$).\nPodstawa $AB$ jest równoległa do $CD$, więc leży na prostej $y=-\\frac{1}{3}x+b$, gdzie $b>2$. Wtedy $B=(0,b)$ i $A=(3b,0)$.\nTrapez to trójkąt $AOB$ bez trójkąta $DOC$:\n$P=\\frac{1}{2}\\cdot 3b\\cdot b-\\frac{1}{2}\\cdot 6\\cdot 2=\\frac{3}{2}b^{2}-6=90$\n$b^{2}=64$, więc $b=8$ (bo $b>0$). Zatem $A=(24,0)$, $B=(0,8)$.\nWysokość trapezu to odległość między prostymi równoległymi $x+3y-6=0$ i $x+3y-24=0$, np. odległość punktu $D=(6,0)$ od prostej $AB$:\n$h=\\frac{|6+3\\cdot 0-24|}{\\sqrt{1^{2}+3^{2}}}=\\frac{18}{\\sqrt{10}}=\\frac{9\\sqrt{10}}{5}$\nSprawdzenie: $|AB|=\\sqrt{24^{2}+8^{2}}=8\\sqrt{10}$, $|CD|=\\sqrt{6^{2}+2^{2}}=2\\sqrt{10}$, $P=\\frac{8\\sqrt{10}+2\\sqrt{10}}{2}\\cdot \\frac{18}{\\sqrt{10}}=5\\cdot 18=90$.",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "32",
+    "page": 34,
+    "points": 3,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Wysokość ostrosłupa prawidłowego czworokątnego jest równa $12$.\nŚciana boczna tego ostrosłupa jest nachylona do płaszczyzny podstawy pod takim kątem $\\alpha$, że $\\cos \\alpha =\\frac{\\sqrt{7}}{4}$.\nOblicz objętość tego ostrosłupa. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$V=1792$",
+    "solution": "Niech $a$ – krawędź podstawy, $O$ – środek podstawy, $E$ – środek krawędzi podstawy, $S$ – wierzchołek. Kąt $\\alpha$ to kąt $SEO$, $|SO|=12$, $|OE|=\\frac{a}{2}$.\n$\\sin \\alpha =\\sqrt{1-\\frac{7}{16}}=\\frac{3}{4}$, więc $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha}{\\cos \\alpha}=\\frac{3}{\\sqrt{7}}$.\nW trójkącie prostokątnym $SOE$: $\\operatorname{tg}\\alpha =\\frac{|SO|}{|OE|}$, więc $|OE|=\\frac{12}{\\frac{3}{\\sqrt{7}}}=4\\sqrt{7}$.\nStąd $a=8\\sqrt{7}$ i $a^{2}=448$.\n$V=\\frac{1}{3}\\cdot a^{2}\\cdot H=\\frac{1}{3}\\cdot 448\\cdot 12=1792$",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "33",
+    "page": 36,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Sześciowyrazowy ciąg $(-11,\\ 0,\\ x,\\ 2x+1,\\ 3x,\\ 100)$ jest rosnący.\nMediana wyrazów tego ciągu jest równa $5$.\nOblicz liczbę $x$ oraz średnią arytmetyczną wszystkich wyrazów tego ciągu. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$x=3$; $18$",
+    "solution": "Ciąg jest rosnący, więc wyrazy są uporządkowane. Mediana sześciu liczb to średnia trzeciej i czwartej:\n$\\frac{x+(2x+1)}{2}=5$, czyli $3x+1=10$ i $x=3$.\nDla $x=3$ ciąg to $(-11,0,3,7,9,100)$ – jest rosnący.\nŚrednia arytmetyczna: $\\frac{-11+0+3+7+9+100}{6}=\\frac{108}{6}=18$.",
+    "has_figure": false,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  },
+  "p-2026grudzienprobnapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2026 (próbny CKE)",
+    "number": "34",
+    "page": 38,
+    "points": 3,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest kwadrat $ABCD$ o boku długości $12$.\nRozważamy wszystkie trójkąty $KLM$ spełniające jednocześnie następujące warunki:\n– punkty $K$, $L$ oraz $M$ leżą na bokach – odpowiednio – $AD$, $BC$ oraz $CD$ kwadratu $ABCD$\n– $|DM|=2\\cdot |AK|$ oraz $|CL|=3\\cdot |AK|$ (zobacz rysunek).\nOznaczmy długość odcinka $AK$ przez $x$, gdzie $x\\in (0,4)$.\nNiech $P(x)$ oznacza pole trójkąta $KLM$ w zależności od $x$.\n[[FIG:p-2026grudzienprobnapodstawowa-f34]]\nWyznacz wzór funkcji $P$ zmiennej $x$, gdzie $x\\in (0,4)$. Oblicz długość $x$ odcinka $AK$, dla której pole trójkąta $KLM$ jest najmniejsze. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$P(x)=4x^{2}-18x+72$; $x=\\frac{9}{4}$",
+    "solution": "$|AK|=x$, $|KD|=12-x$, $|DM|=2x$, $|MC|=12-2x$, $|CL|=3x$, $|LB|=12-3x$.\nPole trójkąta $KLM$ to pole kwadratu bez trójkątów $KDM$, $MCL$ i trapezu $ABLK$:\n$P_{KDM}=\\frac{1}{2}(12-x)\\cdot 2x=12x-x^{2}$\n$P_{MCL}=\\frac{1}{2}(12-2x)\\cdot 3x=18x-3x^{2}$\n$P_{ABLK}=\\frac{1}{2}(x+12-3x)\\cdot 12=72-12x$\n$P(x)=144-(12x-x^{2})-(18x-3x^{2})-(72-12x)=4x^{2}-18x+72$ dla $x\\in (0,4)$.\nParabola ma ramiona skierowane w górę, więc najmniejszą wartość przyjmuje w wierzchołku: $x_{w}=\\frac{18}{2\\cdot 4}=\\frac{9}{4}\\in (0,4)$.\nPole jest najmniejsze dla $x=\\frac{9}{4}$ (wynosi wtedy $P\\left(\\frac{9}{4}\\right)=\\frac{207}{4}$).",
+    "has_figure": true,
+    "_note": "CKE, materiał weryfikujący, 18 grudnia 2026 (MMAP-P0-100-2612); odpowiedzi z zasad oceniania CKE, sprawdzone"
+  }
+}
