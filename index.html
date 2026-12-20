@@ -6,6 +6,14 @@
 <title>Zadania maturalne z matematyki – formuła 2023</title>
 <meta name="claude:search" content="Baza zadań z matury z matematyki (formuła 2023): poziom podstawowy i rozszerzony, arkusze 2023–2026. Filtry, sortowanie, zaznaczanie zrobionych zadań, tryb nauki (zamknięte, otwarte, dowody), zgłaszanie błędów.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2c5bd9">
+<link rel="icon" type="image/png" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matura mat.">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--tx:#1f1f1c;--mut:#6a6962;--bd:#e3e1d9;--bd2:#d3d0c5;--ac:#2c5bd9;--acbg:#e9eefc;--ok:#2e7d4f;--okbg:#e7f3ec;--bad:#b3392f;--badbg:#fbeceb}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171716;--card:#222221;--tx:#ecebe6;--mut:#a5a49c;--bd:#353430;--bd2:#4a4944;--ac:#8aa8ff;--acbg:#262f55;--ok:#6fd19a;--okbg:#1d3a2b;--bad:#f2a19b;--badbg:#44221f}}
@@ -152,7 +160,13 @@ main{padding-top:76px}
 .study::before{content:"";position:fixed;top:0;left:0;right:0;height:calc(env(safe-area-inset-top,0px) + 66px);background:var(--bg);z-index:3}
 .xhd{top:-10px}
 }
-@media print{.wzory{display:none}}
+@media print{.wzory,.appb{display:none}}
+/* aplikacja na telefon (PWA) */
+.appb{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:0 0 12px}.appb[hidden]{display:none}
+.appt{display:flex;align-items:center;gap:12px;flex:1 1 300px;min-width:0}.appt img{border-radius:11px;flex:none}.appt b{display:block;font-size:.95rem}.appt span{display:block;font-size:.8rem;color:var(--mut)}
+.appbtn{display:flex;gap:8px;flex-wrap:wrap;flex:1 1 240px;justify-content:flex-end}.appbtn button{flex:1 1 auto}
+.apps{margin:0 0 10px;padding-left:1.4em;font-size:.92rem;line-height:1.6}.apps li{margin-bottom:4px}.appn{font-size:.82rem;color:var(--mut);margin:8px 0}.appok{color:var(--ok);font-weight:600}
+.shr{display:inline-block;border:1.5px solid currentColor;border-radius:4px;padding:0 4px;font-size:.8em;line-height:1.3}
 </style>
 </head>
 <body>
@@ -163,6 +177,8 @@ main{padding-top:76px}
 <p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie.</p>
 
 
+<section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Te same zadania w wygodnej aplikacji: otwiera się z ikony na ekranie głównym, działa bez internetu, a zrobione zadania, wyniki i arkusze zapisują się w telefonie.</span></div></div>
+<div class="appbtn"><button class="pri" id="appAnd" type="button">Pobierz na Androida</button><button class="pri" id="appIos" type="button">Pobierz na iPhone'a / iPada</button></div></section>
 <section class="bar" aria-label="Filtry">
 <div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button id="rst">Resetuj filtry</button></div>
 <div class="grp">
@@ -194,6 +210,10 @@ main{padding-top:76px}
 <label for="rpDesc">Krótki opis problemu</label><textarea id="rpDesc" maxlength="2000" placeholder="Co jest nie tak? Jak powinno wyglądać?"></textarea>
 <div class="btns"><button class="pri" id="rpSend">Wyślij zgłoszenie</button><button id="rpCopy">Kopiuj tekst zgłoszenia</button><button id="rpCancel">Anuluj</button></div>
 <div class="st" id="rpSt" role="status"></div></div></div>
+
+<div class="mbg" id="appBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="appT">
+<h3 id="appT">Zainstaluj aplikację</h3><div id="appSteps"></div>
+<div class="btns"><button class="pri" id="appInst" hidden>Zainstaluj teraz</button><button id="appClose">Zamknij</button></div></div></div>
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 
@@ -1010,10 +1030,51 @@ function bindMail(){const b=$("mailBtn");if(!b)return;b.onclick=()=>{const m=MAI
   a.href="mailto:"+m;a.textContent=m;b.replaceWith(a);a.focus()}}
 
 /* =====================================================================
+   9c. APLIKACJA NA TELEFON (PWA): manifest.webmanifest + sw.js (generowany przez build_site.py)
+       - Android (Chrome, Edge, Samsung Internet): systemowe okno „Zainstaluj” (beforeinstallprompt),
+         a gdy przeglądarka go nie daje – instrukcja z menu ⋮,
+       - iPhone/iPad: Safari nie ma przycisku instalacji – instrukcja „Udostępnij → Do ekranu początkowego”,
+       - w zainstalowanej aplikacji sekcja jest ukryta, a pamięć oznaczona jako trwała,
+         żeby system nie skasował postępu (localStorage) przy porządkowaniu miejsca.
+   ===================================================================== */
+let installEvt=null;
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const isAndroid=/Android/i.test(navigator.userAgent);
+const isStandalone=()=>(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+function keepStorage(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}}
+function initApp(){
+  const box=$("appBox"),bg=$("appBg"),inst=$("appInst");
+  if("serviceWorker" in navigator&&/^https:|^http:\/\/(localhost|127\.)/.test(location.href))
+{const reg=()=>navigator.serviceWorker.register("sw.js").catch(()=>{});
+    if(document.readyState==="complete")reg();else window.addEventListener("load",reg)}
+  if(isStandalone()){box.hidden=true;keepStorage();return}
+  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
+  window.addEventListener("appinstalled",()=>{installEvt=null;keepStorage();box.hidden=true;close()});
+  const url=location.origin+location.pathname;
+  const close=()=>{bg.hidden=true;document.removeEventListener("keydown",onKey)};
+  const onKey=e=>{if(e.key==="Escape")close()};
+  const open=(title,html,canInstall)=>{$("appT").textContent=title;$("appSteps").innerHTML=html;inst.hidden=!canInstall;bg.hidden=false;
+    document.addEventListener("keydown",onKey);(canInstall?inst:$("appClose")).focus()};
+  const other=(dev)=>'<p class="appn">Ta strona jest otwarta na innym urządzeniu. Otwórz na '+dev+' adres <b>'+esc(url)+'</b> i tam naciśnij ten sam przycisk.</p>';
+  const note='<p class="appn">Aplikacja to ta sama strona, dopasowana do telefonu: pełny ekran bez paska adresu, ikona na ekranie głównym i działanie bez internetu (zadania i rysunki są zapisane w telefonie). Nowe zadania pobiera sama, gdy jest internet. Zrobione zadania, wyniki i rozpoczęte arkusze zapisują się w aplikacji.</p>';
+  inst.onclick=async()=>{if(!installEvt)return;installEvt.prompt();const r=await installEvt.userChoice.catch(()=>({}));installEvt=null;inst.hidden=true;
+    if(r.outcome==="accepted"){keepStorage();$("appSteps").innerHTML='<p class="appok">Gotowe! Ikona „Matura mat.” jest na ekranie głównym.</p>'}};
+  $("appAnd").onclick=()=>{
+    if(installEvt&&isAndroid){inst.onclick();return}           // od razu systemowe okno instalacji
+    open("Aplikacja na Androida",(isAndroid?"":other("telefonie z Androidem"))
+      +'<ol class="apps"><li>Otwórz tę stronę w <b>Chrome</b> (albo Edge / Samsung Internet).</li><li>Naciśnij menu <b>⋮</b> w prawym górnym rogu.</li><li>Wybierz <b>„Zainstaluj aplikację”</b> (lub „Dodaj do ekranu głównego”) i potwierdź.</li><li>Aplikacja <b>„Matura mat.”</b> pojawi się na ekranie głównym i w liście aplikacji.</li></ol>'
+      +note+(installEvt?'<p class="appn">Możesz też od razu zainstalować aplikację na tym urządzeniu:</p>':""),!!installEvt)};
+  $("appIos").onclick=()=>{
+    open("Aplikacja na iPhone'a / iPada",(isIOS?"":other("iPhonie lub iPadzie"))
+      +'<ol class="apps"><li>Otwórz tę stronę w <b>Safari</b>.</li><li>Naciśnij <b>Udostępnij</b> <span class="shr" aria-hidden="true">⬆︎</span> (kwadrat ze strzałką – na dole ekranu, na iPadzie u góry).</li><li>Przewiń w dół i wybierz <b>„Do ekranu początkowego”</b>.</li><li>Naciśnij <b>„Dodaj”</b> – ikona <b>„Matura mat.”</b> pojawi się na ekranie początkowym.</li></ol>'
+      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej. Najlepiej od razu korzystać z aplikacji.</p>',false)};
+  $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initApp();initEditor();if(!applyHash())applyFilters();initRemote();
 
 </script>
 </body>

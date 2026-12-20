@@ -6,6 +6,14 @@
 <title>Zadania maturalne z matematyki – formuła 2023</title>
 <meta name="claude:search" content="Baza zadań z matury z matematyki (formuła 2023): poziom podstawowy i rozszerzony, arkusze 2023–2026. Filtry, sortowanie, zaznaczanie zrobionych zadań, tryb nauki (zamknięte, otwarte, dowody), zgłaszanie błędów.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2c5bd9">
+<link rel="icon" type="image/png" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matura mat.">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
 {{STYLES}}</style>
 </head>
@@ -17,6 +25,8 @@
 <p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie.</p>
 
 
+<section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Te same zadania w wygodnej aplikacji: otwiera się z ikony na ekranie głównym, działa bez internetu, a zrobione zadania, wyniki i arkusze zapisują się w telefonie.</span></div></div>
+<div class="appbtn"><button class="pri" id="appAnd" type="button">Pobierz na Androida</button><button class="pri" id="appIos" type="button">Pobierz na iPhone'a / iPada</button></div></section>
 <section class="bar" aria-label="Filtry">
 <div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button id="rst">Resetuj filtry</button></div>
 <div class="grp">
@@ -48,6 +58,10 @@
 <label for="rpDesc">Krótki opis problemu</label><textarea id="rpDesc" maxlength="2000" placeholder="Co jest nie tak? Jak powinno wyglądać?"></textarea>
 <div class="btns"><button class="pri" id="rpSend">Wyślij zgłoszenie</button><button id="rpCopy">Kopiuj tekst zgłoszenia</button><button id="rpCancel">Anuluj</button></div>
 <div class="st" id="rpSt" role="status"></div></div></div>
+
+<div class="mbg" id="appBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="appT">
+<h3 id="appT">Zainstaluj aplikację</h3><div id="appSteps"></div>
+<div class="btns"><button class="pri" id="appInst" hidden>Zainstaluj teraz</button><button id="appClose">Zamknij</button></div></div></div>
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 

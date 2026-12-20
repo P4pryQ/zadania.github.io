@@ -81,6 +81,24 @@ def write_images(images):
     return out
 
 
+MATHJAX = "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"
+
+
+def write_sw(html):
+    """sw.js (aplikacja na telefon / offline) z src/sw.js: wersja = skrót strony i rysunków, lista plików do zapisania w telefonie."""
+    files = ["./", "manifest.webmanifest", "wybrane_wzory_matematyczne.pdf", MATHJAX]
+    files += sorted("icons/" + p.name for p in (ROOT / "icons").glob("*.png"))
+    files += sorted("img/" + p.name for p in IMG_OUT.iterdir() if p.is_file())
+    h = hashlib.sha1(html.encode("utf-8"))
+    for name in files:
+        h.update(name.encode())
+    for p in [SRC / "sw.js", ROOT / "manifest.webmanifest"]:
+        h.update(p.read_bytes())
+    sw = read(SRC / "sw.js").replace("{{VERSION}}", h.hexdigest()[:12]).replace("{{PRECACHE}}", json.dumps(files, indent=0))
+    with open(ROOT / "sw.js", "w", encoding="utf-8", newline="") as f:
+        f.write(sw)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tasks", type=Path, default=CLEAN, help="plik zadań (domyślnie build/tasks.clean.json)")
@@ -129,6 +147,7 @@ def main():
 
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         f.write(html)
+    write_sw(html)
     img_mb = sum(p.stat().st_size for p in IMG_OUT.iterdir()) / 1e6
     print(f"Zapisano {args.out.name}: {len(tasks)} zadań, {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
 

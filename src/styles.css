@@ -143,4 +143,10 @@ main{padding-top:76px}
 .study::before{content:"";position:fixed;top:0;left:0;right:0;height:calc(env(safe-area-inset-top,0px) + 66px);background:var(--bg);z-index:3}
 .xhd{top:-10px}
 }
-@media print{.wzory{display:none}}
+@media print{.wzory,.appb{display:none}}
+/* aplikacja na telefon (PWA) */
+.appb{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:0 0 12px}.appb[hidden]{display:none}
+.appt{display:flex;align-items:center;gap:12px;flex:1 1 300px;min-width:0}.appt img{border-radius:11px;flex:none}.appt b{display:block;font-size:.95rem}.appt span{display:block;font-size:.8rem;color:var(--mut)}
+.appbtn{display:flex;gap:8px;flex-wrap:wrap;flex:1 1 240px;justify-content:flex-end}.appbtn button{flex:1 1 auto}
+.apps{margin:0 0 10px;padding-left:1.4em;font-size:.92rem;line-height:1.6}.apps li{margin-bottom:4px}.appn{font-size:.82rem;color:var(--mut);margin:8px 0}.appok{color:var(--ok);font-weight:600}
+.shr{display:inline-block;border:1.5px solid currentColor;border-radius:4px;padding:0 4px;font-size:.8em;line-height:1.3}

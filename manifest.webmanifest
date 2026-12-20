@@ -1,0 +1,19 @@
+{
+  "name": "Zadania maturalne z matematyki",
+  "short_name": "Matura mat.",
+  "description": "Zadania z matur CKE z matematyki 2023–2026: tryb nauki, arkusze na czas, postęp zapisany w telefonie.",
+  "lang": "pl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5f1",
+  "theme_color": "#2c5bd9",
+  "categories": ["education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

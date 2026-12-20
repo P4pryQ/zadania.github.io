@@ -800,8 +800,49 @@ function bindMail(){const b=$("mailBtn");if(!b)return;b.onclick=()=>{const m=MAI
   a.href="mailto:"+m;a.textContent=m;b.replaceWith(a);a.focus()}}
 
 /* =====================================================================
+   9c. APLIKACJA NA TELEFON (PWA): manifest.webmanifest + sw.js (generowany przez build_site.py)
+       - Android (Chrome, Edge, Samsung Internet): systemowe okno „Zainstaluj” (beforeinstallprompt),
+         a gdy przeglądarka go nie daje – instrukcja z menu ⋮,
+       - iPhone/iPad: Safari nie ma przycisku instalacji – instrukcja „Udostępnij → Do ekranu początkowego”,
+       - w zainstalowanej aplikacji sekcja jest ukryta, a pamięć oznaczona jako trwała,
+         żeby system nie skasował postępu (localStorage) przy porządkowaniu miejsca.
+   ===================================================================== */
+let installEvt=null;
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const isAndroid=/Android/i.test(navigator.userAgent);
+const isStandalone=()=>(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+function keepStorage(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}}
+function initApp(){
+  const box=$("appBox"),bg=$("appBg"),inst=$("appInst");
+  if("serviceWorker" in navigator&&/^https:|^http:\/\/(localhost|127\.)/.test(location.href))
+{const reg=()=>navigator.serviceWorker.register("sw.js").catch(()=>{});
+    if(document.readyState==="complete")reg();else window.addEventListener("load",reg)}
+  if(isStandalone()){box.hidden=true;keepStorage();return}
+  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
+  window.addEventListener("appinstalled",()=>{installEvt=null;keepStorage();box.hidden=true;close()});
+  const url=location.origin+location.pathname;
+  const close=()=>{bg.hidden=true;document.removeEventListener("keydown",onKey)};
+  const onKey=e=>{if(e.key==="Escape")close()};
+  const open=(title,html,canInstall)=>{$("appT").textContent=title;$("appSteps").innerHTML=html;inst.hidden=!canInstall;bg.hidden=false;
+    document.addEventListener("keydown",onKey);(canInstall?inst:$("appClose")).focus()};
+  const other=(dev)=>'<p class="appn">Ta strona jest otwarta na innym urządzeniu. Otwórz na '+dev+' adres <b>'+esc(url)+'</b> i tam naciśnij ten sam przycisk.</p>';
+  const note='<p class="appn">Aplikacja to ta sama strona, dopasowana do telefonu: pełny ekran bez paska adresu, ikona na ekranie głównym i działanie bez internetu (zadania i rysunki są zapisane w telefonie). Nowe zadania pobiera sama, gdy jest internet. Zrobione zadania, wyniki i rozpoczęte arkusze zapisują się w aplikacji.</p>';
+  inst.onclick=async()=>{if(!installEvt)return;installEvt.prompt();const r=await installEvt.userChoice.catch(()=>({}));installEvt=null;inst.hidden=true;
+    if(r.outcome==="accepted"){keepStorage();$("appSteps").innerHTML='<p class="appok">Gotowe! Ikona „Matura mat.” jest na ekranie głównym.</p>'}};
+  $("appAnd").onclick=()=>{
+    if(installEvt&&isAndroid){inst.onclick();return}           // od razu systemowe okno instalacji
+    open("Aplikacja na Androida",(isAndroid?"":other("telefonie z Androidem"))
+      +'<ol class="apps"><li>Otwórz tę stronę w <b>Chrome</b> (albo Edge / Samsung Internet).</li><li>Naciśnij menu <b>⋮</b> w prawym górnym rogu.</li><li>Wybierz <b>„Zainstaluj aplikację”</b> (lub „Dodaj do ekranu głównego”) i potwierdź.</li><li>Aplikacja <b>„Matura mat.”</b> pojawi się na ekranie głównym i w liście aplikacji.</li></ol>'
+      +note+(installEvt?'<p class="appn">Możesz też od razu zainstalować aplikację na tym urządzeniu:</p>':""),!!installEvt)};
+  $("appIos").onclick=()=>{
+    open("Aplikacja na iPhone'a / iPada",(isIOS?"":other("iPhonie lub iPadzie"))
+      +'<ol class="apps"><li>Otwórz tę stronę w <b>Safari</b>.</li><li>Naciśnij <b>Udostępnij</b> <span class="shr" aria-hidden="true">⬆︎</span> (kwadrat ze strzałką – na dole ekranu, na iPadzie u góry).</li><li>Przewiń w dół i wybierz <b>„Do ekranu początkowego”</b>.</li><li>Naciśnij <b>„Dodaj”</b> – ikona <b>„Matura mat.”</b> pojawi się na ekranie początkowym.</li></ol>'
+      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej. Najlepiej od razu korzystać z aplikacji.</p>',false)};
+  $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initApp();initEditor();if(!applyHash())applyFilters();initRemote();
 

@@ -34,6 +34,23 @@ python build_site.py
 
   Kolejność ma znaczenie tylko tam, gdzie zmienia sens: części „1. …; 2. …” i różne niewiadome bez etykiet. Gdy wynik nie zostanie rozpoznany, przycisk „To samo, tylko inny zapis – zaliczam” zalicza zadanie i usuwa je z powtórki; działa to też w arkuszu na czas.
 
+## Aplikacja na telefon (PWA)
+
+Sekcja „Aplikacja na telefon” nad filtrami ma przyciski **Pobierz na Androida** i **Pobierz na iPhone'a / iPada**. Strona jest aplikacją PWA, więc nie trzeba jej wrzucać do Google Play ani App Store:
+- Android (Chrome / Edge / Samsung Internet): przycisk od razu otwiera systemowe okno „Zainstaluj”. Gdy przeglądarka go nie daje, pokazuje instrukcję z menu ⋮.
+- iPhone / iPad: pokazuje instrukcję Safari „Udostępnij → Do ekranu początkowego”, bo Apple nie pozwala zainstalować aplikacji jednym przyciskiem.
+
+Aplikacja otwiera się na pełnym ekranie i działa bez internetu. Postęp (zrobione, wyniki, arkusze) zapisuje się w localStorage aplikacji, a pamięć jest oznaczona jako trwała. W zainstalowanej aplikacji sekcja z przyciskami jest ukryta.
+
+| Plik | Rola |
+|---|---|
+| `manifest.webmanifest` | nazwa, ikony i kolory aplikacji |
+| `icons/` | ikony (192, 512, maskable, apple-touch-icon, favicon) |
+| `src/sw.js` | szablon service workera |
+| `sw.js` | generowany przez `build_site.py`: wersja cache to skrót strony, a lista plików do pracy offline obejmuje stronę, `img/`, kartę wzorów i MathJax |
+
+Po każdej przebudowie `sw.js` dostaje nową wersję, więc aplikacja sama pobiera nowe zadania przy następnym uruchomieniu z internetem. Wypchnij `sw.js` razem z `index.html`.
+
 ## Tryb edytora (dla właściciela)
 
 Otwórz stronę z `?edit=1` (np. `index.html?edit=1`) albo naciśnij **Ctrl+Shift+E**. Edytor ma wyszukiwarkę (ID, treść, arkusz) i filtry
