@@ -227,6 +227,9 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 .cd>span{display:flex;flex-direction:column;gap:1px;font-weight:600;font-size:.95rem}.cd small{font-weight:400;font-size:.78rem;color:var(--mut)}
 .cd.soon>b{color:var(--bad)}.cd.today{background:var(--okbg);border-color:var(--ok)}.cd.today>b{font-size:1.7rem}
 @media print{.cd{display:none}}
+.cd>span{min-width:0}
+@media (max-width:380px){.cd{gap:10px;padding:8px 12px}.cd>b{font-size:1.75rem}.cd>span{font-size:.9rem}}
+@media (max-width:340px){.cdx,.cdw{display:none}}
 </style>
 </head>
 <body>
@@ -1206,12 +1209,15 @@ function updCountdown(){const el=$("cd");if(!el)return;
   const n=Math.round((day-today)/864e5);
   if(n<0){el.hidden=true;return}
   el.hidden=false;el.classList.toggle("today",n===0);el.classList.toggle("soon",n>0&&n<=30);
-  const ds=day.toLocaleDateString("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
-  if(n===0){$("cdN").textContent="🍀";$("cdT").textContent="Dziś matura z matematyki – powodzenia!";$("cdD").textContent=ds;return}
+  // części w <span> chowane na wąskich ekranach (CSS .cdx, .cdw, .cdk), żeby licznik mieścił się w 2 liniach
+  const wd=day.toLocaleDateString("pl-PL",{weekday:"long"}),dm=day.toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"});
+  const date='<span class="cdw">'+wd+", </span>"+dm;
+  if(n===0){$("cdN").textContent="🍀";$("cdT").innerHTML='Dziś matura<span class="cdx"> z matematyki</span> – powodzenia!';$("cdD").innerHTML=date;return}
   const w=Math.floor(n/7);
   $("cdN").textContent=n;
-  $("cdT").textContent=(n===1?"dzień":"dni")+" do matury z matematyki"+(n===1?" – to już jutro!":"");
-  $("cdD").textContent=ds+(w>=1&&n>7?" · ok. "+w+" "+(w===1?"tydzień":pl3(w,"tygodnie","tygodni")):"")}
+  $("cdT").innerHTML=(n===1?"dzień":"dni")+' do matury<span class="cdx"> z matematyki</span>'+(n===1?" – jutro!":"");
+  $("cdD").innerHTML=date+(w>=1&&n>7?'<span class="cdk"> · ok. '+w+" "+(w===1?"tydzień":pl3(w,"tygodnie","tygodni"))+"</span>":"");
+  $("cd").setAttribute("aria-label",n+" "+(n===1?"dzień":"dni")+" do matury z matematyki, "+wd+", "+dm)}
 function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
 
 /* =====================================================================
