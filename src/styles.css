@@ -6,7 +6,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-appl
 main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
 h1{font-size:1.45rem;margin:6px 0 2px}.sub{color:var(--mut);font-size:.88rem;margin:0 0 12px}.avail{font-size:.86rem;background:var(--acbg);border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:8px;padding:8px 12px;margin:0 0 12px}.note{font-size:.8rem;color:var(--mut);margin:0 0 14px}
 button,select,input[type=search],input[type=number],input[type=text],textarea{font:inherit;font-size:.88rem;color:var(--tx);background:var(--card);border:1px solid var(--bd2);border-radius:8px;padding:7px 10px;min-height:36px}
-button{cursor:pointer}button:hover:not(:disabled){border-color:var(--ac)}button:disabled{opacity:.5;cursor:default}
+button{cursor:pointer}@media (hover:hover){button:hover:not(:disabled){border-color:var(--ac)}}button:disabled{opacity:.5;cursor:default}
 .pri{background:var(--ac);color:#fff;border-color:var(--ac);font-weight:600}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pri{color:#10142a}}
 :root[data-theme="dark"] .pri{color:#10142a}
@@ -150,3 +150,56 @@ main{padding-top:76px}
 .appbtn{display:flex;gap:8px;flex-wrap:wrap;flex:1 1 240px;justify-content:flex-end}.appbtn button{flex:1 1 auto}
 .apps{margin:0 0 10px;padding-left:1.4em;font-size:.92rem;line-height:1.6}.apps li{margin-bottom:4px}.appn{font-size:.82rem;color:var(--mut);margin:8px 0}.appok{color:var(--ok);font-weight:600}
 .shr{display:inline-block;border:1.5px solid currentColor;border-radius:4px;padding:0 4px;font-size:.8em;line-height:1.3}
+/* ===== telefon ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,a,summary,select,label,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.study,.modal{overscroll-behavior:contain}
+.ftog{display:none}
+main,.ftr{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+/* dotyk: pola min. 16 px (iOS nie powiększa wtedy strony), cele min. 44 px */
+@media (pointer:coarse){
+button,select,input[type=search],input[type=number],input[type=text],textarea{font-size:16px;min-height:44px}
+.seg button{min-height:42px;font-size:.92rem}
+.lnk{min-height:40px;padding:8px 10px;font-size:.85rem}
+.chk{min-height:40px;padding:4px 6px}.chk input{width:22px;height:22px}
+summary{padding:6px 0}details{padding:6px 12px}
+.rd{min-height:40px}.secr{min-height:44px;font-size:.86rem}
+.learn input[type=checkbox]{width:22px;height:22px;vertical-align:middle}
+.mb button{min-height:42px;min-width:44px;font-size:1rem}
+.xnav button{min-height:40px;min-width:44px}
+.pfr>button,.pft button{min-height:42px}
+.optb{min-height:52px;padding:12px 14px}
+}
+@media (max-width:640px){
+main{padding-top:64px;padding-bottom:24px}
+h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
+.avail,.note{font-size:.8rem}
+.wzory{padding:7px 14px;font-size:.88rem;border-width:1.5px;top:calc(env(safe-area-inset-top,0px) + 10px)}
+.study{padding:calc(env(safe-area-inset-top,0px) + 60px) 10px calc(env(safe-area-inset-bottom,0px) + 24px)}
+.study::before{height:calc(env(safe-area-inset-top,0px) + 54px)}
+.card{padding:14px 14px 8px;border-radius:10px}
+.d{margin:14px 0 16px}
+/* filtry schowane pod przyciskiem */
+.ftog{display:flex;align-items:center;justify-content:center;gap:2px;width:100%;margin-top:8px;font-weight:600;color:var(--ac)}
+.ftog::after{content:"▾";margin-left:6px;transition:transform .15s}.bar.open .ftog::after{transform:rotate(180deg)}
+.ftog span{font-weight:400;color:var(--mut)}
+.fmore{display:none}.bar.open .fmore{display:block}
+.r1 input[type=search]{flex:1 1 100%}.r1 select{flex:1 1 0;min-width:0}.r1 #rst{flex:none}
+.grp{flex-direction:column;gap:10px}.g{flex-direction:column;align-items:stretch;gap:4px}
+.seg{display:flex;width:100%}.seg button{flex:1 1 0;padding:5px 4px;line-height:1.2}
+.sel label{flex:1 1 calc(50% - 4px)}
+.learn>button{flex:1 1 100%}
+/* tryb nauki / arkusz: przyciski akcji przyklejone do dołu ekranu */
+.study .card>.btns,#sFb .btns{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom,0px));z-index:2;background:var(--card);margin:10px -14px 0;padding:10px 14px calc(env(safe-area-inset-bottom,0px) + 10px);border-top:1px solid var(--bd)}
+.study .card>.btns>button,#sFb .btns>button{flex:1 1 0}
+.xhd{gap:6px}.xhd>b{flex:1 1 100%;font-size:.84rem}
+.xnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -10px 10px;padding:2px 10px 6px}.xnav::-webkit-scrollbar{display:none}.xnav button{flex:none}
+.appbtn button{flex:1 1 100%}
+}
+/* zainstalowana aplikacja: bez tekstów dla odwiedzających stronę */
+@media (display-mode:standalone){.avail,.note,.appb{display:none}.ftr{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 28px)}}
+/* oszczędzanie baterii: przeglądarka nie rysuje kart poza ekranem (rozmiar zapamiętuje po pierwszym wyświetleniu) */
+#list .card{content-visibility:auto;contain-intrinsic-size:auto 520px}
+/* pasek „Są nowe zadania” (nowa wersja aplikacji pobrana w tle) */
+.upd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd2);border-radius:12px;padding:8px 8px 8px 14px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:.9rem;width:max-content;max-width:calc(100% - 24px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

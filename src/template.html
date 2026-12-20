@@ -7,7 +7,8 @@
 <meta name="claude:search" content="Baza zadań z matury z matematyki (formuła 2023): poziom podstawowy i rozszerzony, arkusze 2023–2026. Filtry, sortowanie, zaznaczanie zrobionych zadań, tryb nauki (zamknięte, otwarte, dowody), zgłaszanie błędów.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#2c5bd9">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171716" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="icons/favicon-48.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -29,6 +30,8 @@
 <div class="appbtn"><button class="pri" id="appAnd" type="button">Pobierz na Androida</button><button class="pri" id="appIos" type="button">Pobierz na iPhone'a / iPada</button></div></section>
 <section class="bar" aria-label="Filtry">
 <div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button id="rst">Resetuj filtry</button></div>
+<button type="button" class="ftog" id="fTog" aria-expanded="false" aria-controls="fMore">Filtry<span></span></button>
+<div class="fmore" id="fMore">
 <div class="grp">
 <div class="g"><b>Formuła</b><div class="seg" id="fF"></div></div>
 <div class="g"><b>Poziom</b><div class="seg" id="fL"></div></div>
@@ -37,6 +40,7 @@
 <div class="g"><b>Status</b><div class="seg" id="fS"></div></div>
 </div>
 <div class="sel"><label>Arkusz<select id="fA"></select></label><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label><label>Rysunek<select id="fG"><option value="">dowolnie</option><option value="1">z rysunkiem</option><option value="0">bez rysunku</option></select></label></div>
+</div>
 <div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span><button type="button" class="rd" id="rstDone" title="Usuwa oznaczenie „Zrobione” ze wszystkich zadań (zapis w tej przeglądarce)">Resetuj zrobione</button></span></div>
 <div class="pbar"><i id="pb"></i></div>
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>

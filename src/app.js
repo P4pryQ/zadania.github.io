@@ -66,7 +66,22 @@ function rich(s){return cleanLines(s).map(l=>{
   if(eq&&TALL_MATH.test(l)&&!/\\displaystyle/.test(l))l="$\\displaystyle "+l.slice(1);
   return '<div class="ln'+(eq?" eq":"")+'">'+esc(l)+"</div>";}).join("")}
 const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
-function typeset(el,n){n=n||0;if(window.MathJax&&MathJax.typesetPromise){MathJax.typesetPromise([el]).catch(()=>{})}else if(n<40){setTimeout(()=>typeset(el,n+1),500)}}
+/* MathJax (najcięższa praca dla procesora):
+   - przebiegi w kolejce, nigdy kilka naraz,
+   - przed podmianą treści zwalniamy zapamiętane wzory (typesetClear) – inaczej pamięć rośnie z każdym filtrem i zadaniem,
+   - karty na liście są przeliczane dopiero, gdy zbliżają się do ekranu (lazyTypeset). */
+let mjQueue=Promise.resolve();
+function typeset(el,n){n=n||0;const els=Array.isArray(el)?el:[el];if(!els.length)return;
+  if(window.MathJax&&MathJax.typesetPromise){mjQueue=mjQueue.then(()=>MathJax.typesetPromise(els.filter(e=>e.isConnected))).catch(()=>{})}
+  else if(n<40){setTimeout(()=>typeset(els,n+1),500)}}
+function clearMath(el){try{if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el])}catch(e){}}
+function setHTML(el,h){clearMath(el);el.innerHTML=h}
+let mjIO=null,mjBatch=[],mjTimer=null;
+function lazyTypeset(cards){
+  if(!("IntersectionObserver" in window)){typeset(cards);return}
+  if(!mjIO)mjIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){mjIO.unobserve(e.target);mjBatch.push(e.target)}});
+    clearTimeout(mjTimer);mjTimer=setTimeout(()=>{const b=mjBatch;mjBatch=[];typeset(b)},60)},{rootMargin:"800px 0px"});
+  cards.forEach(c=>mjIO.observe(c))}
 function plural(n){return n===1?"zadanie":(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?"zadania":"zadań"}
 function optionsHTML(t){return t.options?'<div class="opts">'+["A","B","C","D"].map(k=>'<div class="opt"><b>'+k+'.</b><span>'+esc(t.options[k])+"</span></div>").join("")+"</div>":""}
 /* zadania prawda/fałsz: treść kończy się stwierdzeniami „1. …”, „2. …” (tyle, ile odpowiedzi w answer) */
@@ -304,7 +319,7 @@ function compare(a,b){let r=0;const s=F.sort;
   else if(s==="dz")r=a.section.localeCompare(b.section,"pl")||a.topic.localeCompare(b.topic,"pl");else if(s==="rnd")r=rndKeys[a.i]-rndKeys[b.i];
   return r||a.level.localeCompare(b.level)||a.sheetKey-b.sheetKey||a.numKey-b.numKey||a.i-b.i}
 function applyFilters(){if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
-  filtered=TASKS.filter(matches).sort(compare);shown=0;$("list").innerHTML="";renderControls();showMore();$("oneBar").hidden=!F.only;
+  filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only;
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);$("sN").max=filtered.length||1;updateProgress()}
 function cardHTML(t){
   const dn=isDone(t.id),tabs=[],src=(F.sheet&&SHEETS[F.sheet].items.get(t.id))||{sheet:t.sheet,number:t.number,page:t.page},rv=inReview(t.id);
@@ -317,14 +332,14 @@ function cardHTML(t){
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
-  else{const w=document.createElement("div");w.innerHTML=sl.map(cardHTML).join("");$("list").appendChild(w);typeset(w)}
+  else{const w=document.createElement("div");w.innerHTML=sl.map(cardHTML).join("");$("list").appendChild(w);lazyTypeset([...w.children])}
   shown+=sl.length;const b=$("more");b.hidden=shown>=filtered.length;b.textContent="Pokaż więcej ("+Math.min(PAGE_SIZE,filtered.length-shown)+" z "+(filtered.length-shown)+" pozostałych)"}
 function bindList(){
   $("more").onclick=showMore;
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
   $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);c.classList.toggle("dn",e.target.checked);updateProgress()});
   $("list").addEventListener("click",e=>{const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
-    const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;saveResults()}if(F.status==="do powtórki")applyFilters();else{const c=ur.closest(".card"),w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;c.replaceWith(n);typeset(n);updateProgress()}return}
+    const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;saveResults()}if(F.status==="do powtórki")applyFilters();else{const c=ur.closest(".card"),w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;clearMath(c);c.replaceWith(n);typeset(n);updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
   $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fA").onchange=e=>{F.sheet=e.target.value;applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};$("fG").onchange=e=>{F.figure=e.target.value;applyFilters()};
@@ -392,13 +407,14 @@ function renderStudy(){
    +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
-  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
+  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
-  h+='<div id="sFb"></div></div>';$("studyBody").innerHTML=h;typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn");if(inp)inp.focus()}
+  h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn");if(inp&&!TOUCH)inp.focus()}
 function finishItem(ok,fbHTML){
   const t=S.list[S.i];S.answered=true;S.res.push({t,ok});recordResult(t.id,ok);
+  document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);
   $("sFb").innerHTML='<div class="fb '+(ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
-   +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button></div>";typeset($("sFb"));$("sNext").focus()}
+   +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button></div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
 function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();
   document.querySelectorAll(".optb").forEach(b=>{b.disabled=true;if(b.dataset.opt===good)b.classList.add("good");else if(b.dataset.opt===k)b.classList.add("bad")});
   finishItem(k===good,k===good?"Dobrze! Poprawna odpowiedź: <b>"+good+"</b>.":"Niepoprawnie. Poprawna odpowiedź: <b>"+good+"</b>.")}
@@ -421,7 +437,7 @@ function renderSummary(){
   else{h+="<h3>Do powtórki</h3>";bad.forEach(r=>{const t=r.t;
     h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+"</span></div></div><div class=\"d\">"+rich(t.question)+optionsHTML(t)+"</div>"
      +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details></div>"})}
-  $("studyBody").innerHTML=h;typeset($("studyBody"));$("study").scrollTop=0}
+  setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function bindStudy(){
   $("sGo").onclick=studyStart;
   $("rvGo").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
@@ -442,6 +458,8 @@ function bindStudy(){
     if(b.id==="sNext"){S.i++;renderStudy();return}
     if(b.id==="sAgain"){startStudy(shuffled(S.res.filter(r=>!r.ok).map(r=>r.t)));return}
     if(b.id==="sMark"){S.res.filter(r=>r.ok).forEach(r=>setDone(r.t.id,true));b.textContent="Zapisano jako zrobione";b.disabled=true;updateProgress()}});
+  document.addEventListener("visibilitychange",()=>{if(!X||X.done||$("study").hidden)return;
+    clearInterval(xTimer);xTimer=null;if(!document.hidden){tickExam();if(X&&!X.done)xTimer=setInterval(tickExam,1000)}});
   $("studyBody").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="sIn"&&S&&!S.answered){e.preventDefault();checkOpen(false)}})}
 
 /* =====================================================================
@@ -479,12 +497,13 @@ function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=x
    +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd")h+=["A","B","C","D"].map(k=>'<button class="optb'+(a===k?" sel":"")+'" data-xo="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("");
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
-  else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>";
+  else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>";
   else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="5" placeholder="Miejsce na notatki (nieobowiązkowe). Dowód ocenisz sam po zakończeniu, porównując z rozwiązaniem.">'+esc(a||"")+"</textarea>";
   h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":"Zakończ i sprawdź")+"</button></div></div>";
-  $("studyBody").innerHTML=h;
+  setHTML($("studyBody"),h);
   if(t.type==="pf"&&Array.isArray(a))document.querySelectorAll("[data-xpf]").forEach((r,k)=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===a[k])));
-  typeset($("studyBody"));$("study").scrollTop=0}
+  typeset($("studyBody"));$("study").scrollTop=0;
+  const cur=document.querySelector('.xnav [aria-current="true"]');if(cur){const nv=cur.parentNode;nv.scrollLeft=cur.offsetLeft-nv.clientWidth/2+cur.offsetWidth/2}}
 function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!=="proof").length;
   if(!b.dataset.arm){b.dataset.arm=1;b.textContent=n?"Na pewno? Bez odpowiedzi: "+n:"Na pewno zakończyć?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent=b.id==="xEnd"?"Zakończ i sprawdź":"Zakończ i sprawdź";b.classList.remove("dng")}},4000);return}
   finishExam(false)}
@@ -530,7 +549,7 @@ function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end|
      +(t.type==="proof"?"":'<div class="xa"><b>Poprawna:</b> '+answerHTML(t)+"</div>")
      +(t.type==="open"&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
      +'<details><summary>Treść i rozwiązanie</summary><div class="d">'+questionHTML(t,"data-none")+'</div><div class="ans">'+solutionHTML(t)+"</div></details></div>"});
-  $("studyBody").innerHTML=h;typeset($("studyBody"));$("study").scrollTop=0}
+  setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function resultClick(b){
   if(b.dataset.xsame){const id=b.dataset.xsame;setExamPts(id,byId[id].points);const s=document.querySelector('[data-xp="'+CSS.escape(id)+'"]');if(s)s.value=byId[id].points;b.closest(".ovr").textContent="Zaliczone – inny zapis tego samego wyniku.";return}
   if(b.id==="xClose"){store.del(EXAM_KEY);closeStudy();updExamBtn();return}
@@ -810,13 +829,21 @@ function bindMail(){const b=$("mailBtn");if(!b)return;b.onclick=()=>{const m=MAI
 let installEvt=null;
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const isAndroid=/Android/i.test(navigator.userAgent);
+const TOUCH=!!(window.matchMedia&&matchMedia("(pointer:coarse)").matches);
 const isStandalone=()=>(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+/* Strona startuje z pamięci telefonu (bez pobierania 1,4 MB przy każdym otwarciu). Nowa wersja przychodzi razem z nowym sw.js:
+   instaluje się w tle, a gdy jest gotowa, pokazujemy pasek „Odśwież”. */
+function initSW(){const sw=navigator.serviceWorker,had=!!sw.controller;let last=Date.now(),reg=null;
+  const go=()=>sw.register("sw.js").then(r=>{reg=r}).catch(()=>{});
+  if(document.readyState==="complete")go();else window.addEventListener("load",go);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&reg&&Date.now()-last>36e5){last=Date.now();reg.update().catch(()=>{})}});
+  sw.addEventListener("controllerchange",()=>{if(!had||$("updBar"))return;
+    const b=document.createElement("div");b.id="updBar";b.className="upd";b.innerHTML='Są nowe zadania. <button class="pri" type="button">Odśwież</button><button type="button" aria-label="Zamknij">✕</button>';
+    b.querySelector(".pri").onclick=()=>location.reload();b.lastChild.onclick=()=>b.remove();document.body.appendChild(b)})}
 function keepStorage(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}}
 function initApp(){
   const box=$("appBox"),bg=$("appBg"),inst=$("appInst");
-  if("serviceWorker" in navigator&&/^https:|^http:\/\/(localhost|127\.)/.test(location.href))
-{const reg=()=>navigator.serviceWorker.register("sw.js").catch(()=>{});
-    if(document.readyState==="complete")reg();else window.addEventListener("load",reg)}
+  if("serviceWorker" in navigator&&(location.protocol==="https:"||/[?&]sw=1/.test(location.search)))initSW();
   if(isStandalone()){box.hidden=true;keepStorage();return}
   window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
   window.addEventListener("appinstalled",()=>{installEvt=null;keepStorage();box.hidden=true;close()});
@@ -841,8 +868,40 @@ function initApp(){
   $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
 
 /* =====================================================================
+   9d. TELEFON: zwijane filtry i przycisk „Wstecz”
+       - na wąskim ekranie przyciski filtrów są schowane pod „Filtry” (z liczbą włączonych),
+       - otwarcie trybu nauki / arkusza / okna dodaje wpis w historii, więc „Wstecz” na Androidzie
+         (i gest cofania) zamyka je, zamiast wychodzić z aplikacji.
+   ===================================================================== */
+function activeFilters(){let n=0;document.querySelectorAll("#fMore .seg").forEach(g=>{const b=g.querySelector('[aria-pressed="true"]');if(b&&b!==g.firstElementChild)n++});
+  document.querySelectorAll("#fMore select").forEach(e=>{if(e.selectedIndex>0)n++});return n}
+function updFilterToggle(){const b=$("fTog");if(b){const n=activeFilters();b.querySelector("span").textContent=n?" · włączone: "+n:""}}
+function bindFilterToggle(){const b=$("fTog"),bar=document.querySelector(".bar");if(!b)return;
+  b.onclick=()=>{const o=bar.classList.toggle("open");b.setAttribute("aria-expanded",o)};
+  new MutationObserver(updFilterToggle).observe($("fMore"),{subtree:true,attributes:true,attributeFilter:["aria-pressed"],childList:true});
+  $("fMore").addEventListener("change",updFilterToggle);updFilterToggle()}
+const OVERLAYS=["study","rpBg","appBg"];
+const anyOpen=()=>OVERLAYS.some(id=>!$(id).hidden);
+function closeTop(){
+  if(!$("rpBg").hidden){closeReport();return true}
+  if(!$("appBg").hidden){$("appClose").click();return true}
+  if(!$("study").hidden){
+    if(X&&!X.done){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn();return true}  // jak „Przerwij”
+    if(S&&S.i<S.list.length&&S.res.length&&!confirm("Zakończyć naukę? Sprawdzone zadania są już zapisane."))return false;
+    closeStudy();if(X===null)updExamBtn();return true}
+  return true}
+function initBack(){if(!window.history||!history.pushState)return;
+  let busy=false;
+  const sync=()=>{if(busy)return;const ov=history.state&&history.state.ov;
+    if(anyOpen()&&!ov)history.pushState({ov:1},"");
+    else if(!anyOpen()&&ov){busy=true;history.back()}};
+  const mo=new MutationObserver(()=>setTimeout(sync,0));OVERLAYS.forEach(id=>mo.observe($(id),{attributes:true,attributeFilter:["hidden"]}));
+  window.addEventListener("popstate",()=>{if(busy){busy=false;return}
+    if(anyOpen()){if(!closeTop()||anyOpen())history.pushState({ov:1},"")}})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initApp();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
 

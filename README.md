@@ -40,6 +40,8 @@ Sekcja „Aplikacja na telefon” nad filtrami ma przyciski **Pobierz na Android
 - Android (Chrome / Edge / Samsung Internet): przycisk od razu otwiera systemowe okno „Zainstaluj”. Gdy przeglądarka go nie daje, pokazuje instrukcję z menu ⋮.
 - iPhone / iPad: pokazuje instrukcję Safari „Udostępnij → Do ekranu początkowego”, bo Apple nie pozwala zainstalować aplikacji jednym przyciskiem.
 
+Na telefonie filtry są schowane pod przyciskiem „Filtry” (z liczbą włączonych). Przyciski mają co najmniej 44 px, a pola tekstowe 16 px, żeby iOS nie powiększał strony. W trybie nauki i arkuszu przyciski „Sprawdź / Dalej” są przyklejone do dołu ekranu. Przycisk „Wstecz” (Android) zamyka tryb nauki, arkusz (jak „Przerwij”) lub okno, zamiast wychodzić z aplikacji.
+
 Aplikacja otwiera się na pełnym ekranie i działa bez internetu. Postęp (zrobione, wyniki, arkusze) zapisuje się w localStorage aplikacji, a pamięć jest oznaczona jako trwała. W zainstalowanej aplikacji sekcja z przyciskami jest ukryta.
 
 | Plik | Rola |
@@ -49,7 +51,14 @@ Aplikacja otwiera się na pełnym ekranie i działa bez internetu. Postęp (zrob
 | `src/sw.js` | szablon service workera |
 | `sw.js` | generowany przez `build_site.py`: wersja cache to skrót strony, a lista plików do pracy offline obejmuje stronę, `img/`, kartę wzorów i MathJax |
 
-Po każdej przebudowie `sw.js` dostaje nową wersję, więc aplikacja sama pobiera nowe zadania przy następnym uruchomieniu z internetem. Wypchnij `sw.js` razem z `index.html`.
+Po każdej przebudowie `sw.js` dostaje nową wersję. Wypchnij `sw.js` razem z `index.html`: bez nowego `sw.js` aplikacje w telefonach nie zobaczą zmian.
+
+### Oszczędzanie baterii, internetu i pamięci
+- **Start z pamięci telefonu.** Strona nie jest pobierana przy każdym otwarciu. Przeglądarka sprawdza tylko `sw.js` (kilkanaście kB), a po powrocie do aplikacji najwyżej raz na godzinę.
+- **Aktualizacja pobiera tylko stronę, manifest i `sw.js`.** Rysunki (nazwa to skrót treści), karta wzorów i MathJax są kopiowane z poprzedniej wersji. Gdy nowa wersja jest gotowa, pojawia się pasek „Są nowe zadania · Odśwież”. Zmiana treści PDF bez zmiany jego nazwy nie dotrze do telefonów, więc nową kartę wzorów zapisz pod nową nazwą.
+- **MathJax przelicza wzory tylko w kartach blisko ekranu** i po kolei (kolejka, nigdy kilka przebiegów naraz). Przed podmianą treści zwalnia zapamiętane wzory (`typesetClear`). Wcześniej po 10 zmianach filtra w pamięci było ~4500 wzorów, teraz tylko widoczne.
+- Karty poza ekranem nie są rysowane (`content-visibility:auto`). Zegar arkusza nie tyka, gdy aplikacja jest w tle: czas i tak liczy się od startu.
+- Lokalnie (`http://localhost`) service worker działa tylko z `?sw=1`, żeby podczas pracy nad stroną nie pokazywać starej kopii z pamięci.
 
 ## Tryb edytora (dla właściciela)
 
