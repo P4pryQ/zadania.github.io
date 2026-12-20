@@ -62,7 +62,10 @@ function rich(s){return cleanLines(s).map(l=>{
   const m=l.match(/^\[\[FIG:([^\]]+)\]\]$/);
   if(m) return imgHTML(IMAGES[m[1]]);
   const eq=/^\$[^$]*\$$/.test(l);
+  /* wzór w osobnej linii z ułamkiem/granicą/symbolem Newtona/sumą/całką – w trybie wyświetlanym (większy, czytelniejszy) */
+  if(eq&&TALL_MATH.test(l)&&!/\\displaystyle/.test(l))l="$\\displaystyle "+l.slice(1);
   return '<div class="ln'+(eq?" eq":"")+'">'+esc(l)+"</div>";}).join("")}
+const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
 function typeset(el,n){n=n||0;if(window.MathJax&&MathJax.typesetPromise){MathJax.typesetPromise([el]).catch(()=>{})}else if(n<40){setTimeout(()=>typeset(el,n+1),500)}}
 function plural(n){return n===1?"zadanie":(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?"zadania":"zadań"}
 function optionsHTML(t){return t.options?'<div class="opts">'+["A","B","C","D"].map(k=>'<div class="opt"><b>'+k+'.</b><span>'+esc(t.options[k])+"</span></div>").join("")+"</div>":""}
@@ -103,7 +106,7 @@ function normAns(s){
   if(!/[()\[\]]/.test(s)) s=s.replace(/(\d),(\d)/g,"$1.$2");
   s=s.replace(/(\d|\))(zł|cm\^?2?|dm\^?2?|mm|m\^?2?|kg|mg|g|jednostek|stopni)+$/,"$1");
   s=s.replace(/[a-ząęółśżźćń]{3,}/g,w=>MATH_WORDS.has(w)?w:"");
-  s=s.replace(/^[a-z](_\w+)?(\([a-z]\))?(=|in)(?=.)/,"");
+  s=s.replace(/^[a-z](_\w+)?(\([a-z]\))?(=|in)(?=.)/,"").replace(/^(\|[a-z]{1,3}\||[a-z]{2,3})(_\w+)?=(?=.)/,"");
   return s}
 function numVal(s){
   if(!/^[0-9a-z+\-*\/().^]+$/.test(s)) return null;
@@ -171,8 +174,8 @@ function answerItems(raw){
   out.push(cur);
   return out.map(x=>x.trim()).filter(Boolean).map(x=>{
     const en=x.match(/^(\d+\.|[a-d]\))\s+/);if(en)x=x.slice(en[0].length);
-    const lb=x.match(/^\\?([a-z](?:_\{?\w+\}?)?(?:\([a-z]\))?)\s*=(?!=)/i);
-    return{pos:!!en,lab:lb?lb[1].replace(/[{}]/g,"").toLowerCase():null,val:x}})}
+    const lb=x.match(/^\\?(\|?[a-z]{1,3}\|?(?:_\{?\w+\}?)?(?:\([a-z]\))?)\s*=(?!=)/i);
+    return{pos:!!en,lab:lb?lb[1].replace(/[{}|_]/g,"").toLowerCase():null,val:x}})}
 function sameOne(u,c){if(sameAnswer(u,c))return true;const a=normAns(u),b=normAns(c);return!!a&&(sameIntervals(a,b)||sameExpr(a,b))}
 /* główne porównanie wyniku wpisanego przez ucznia z wynikiem z bazy */
 function checkAnswer(user,correct){

@@ -1,0 +1,254 @@
+{
+  "p-2024grudzienprobnapodstawowa-8": {
+    "answer": "$x=-6$",
+    "_note": "poprawiony wynik: wynik był śmieciem z OCR („x + 3x”); x=1 odpada (dziedzina)"
+  },
+  "r-2024grudzienprobnarozszerzona-8": {
+    "answer": "$2$",
+    "_note": "poprawiony wynik: wynik „1/n” był fragmentem wzoru; granica = 2"
+  },
+  "r-2024czerwiecmaturarozszerzona-13.2": {
+    "answer": "$R=4$, $V=8\\sqrt{3}$",
+    "_note": "poprawiony wynik: wynik był fragmentem rozwiązania alternatywnego"
+  },
+  "r-2024majmaturarozszerzona-2": {
+    "answer": "$-\\infty$",
+    "_note": "poprawiony wynik: było „(−∞)” bez domknięcia"
+  },
+  "r-2026majmaturarozszerzona-1": {
+    "answer": "$\\frac{1}{3}$",
+    "_note": "poprawiony wynik: usunięty śmieć „. n+2”"
+  },
+  "p-2026marzecprobnapodstawowa-14": {
+    "answer": "$x=-3$ lub $x=3$",
+    "_note": "poprawiony wynik: było „x²=9” – krok pośredni"
+  },
+  "r-2025czerwiecmaturarozszerzona-3": {
+    "answer": "$368\\,586$",
+    "_note": "poprawiony wynik: było 368 559 – tylko liczby z iloczynem cyfr 0; trzeba dodać 21 (iloczyn 4) i 6 (iloczyn 2)"
+  },
+  "p-2023majmaturapodstawowa-26": {
+    "answer": "$V=108$, $P_{c}=108+72\\sqrt{3}$",
+    "_note": "poprawiony wynik: brakowało objętości: H=3, a=6√3, V=⅓·108·3=108"
+  },
+  "p-2024czerwiecmaturapodstawowa-24": {
+    "answer": "$P=\\left(\\frac{9}{4},0\\right)$, $|AP|=\\frac{5\\sqrt{41}}{4}$",
+    "_note": "poprawiony wynik: brakowało współrzędnych P"
+  },
+  "r-2024czerwiecmaturarozszerzona-3": {
+    "answer": "$x_{0}=7$, $y=-x+12$",
+    "_note": "poprawiony wynik: brakowało x₀"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-26": {
+    "answer": "$V=48$, $P_{c}=56\\sqrt{3}$",
+    "_note": "poprawiony wynik: brakowało objętości: a=4, H=4√3, V=4√3·4√3=48"
+  },
+  "p-2026czerwiecmaturapodstawowa-27": {
+    "answer": "$V=18\\sqrt{3}\\pi$, $P_{c}=18\\pi+12\\sqrt{3}\\pi$",
+    "_note": "poprawiony wynik: brakowało objętości: r=3, H=2√3"
+  },
+  "r-2024majmaturarozszerzona-13.2": {
+    "answer": "$a=8\\sqrt{3}$, $P=96\\sqrt{3}+1728$",
+    "_note": "poprawiony wynik: brakowało a; był łańcuch obliczeń"
+  },
+  "r-2025czerwiecmaturarozszerzona-12.2": {
+    "answer": "$a=4$, $V=16$",
+    "_note": "poprawiony wynik: brakowało a; był łańcuch obliczeń"
+  },
+  "p-2024grudzienprobnapodstawowa-30": {
+    "answer": "$P(x)=-26x^{2}+96x$, $x\\in(0,3)$; $x=\\frac{24}{13}$",
+    "_note": "poprawiony wynik: brakowało wzoru i dziedziny P"
+  },
+  "p-2023czerwiecmaturapodstawowa-15.2": {
+    "answer": "$\\sqrt{\\frac{3}{5}}$",
+    "_note": "poprawiony wynik: pusty pierwiastek „\\sqrt{}” z OCR"
+  },
+  "r-2023czerwiecmaturarozszerzona-3": {
+    "answer": "$0{,}97$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024grudzienprobnarozszerzona-5": {
+    "answer": "$0{,}49$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024majmaturarozszerzona-3": {
+    "answer": "$0{,}996$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2025czerwiecmaturarozszerzona-1": {
+    "answer": "$0{,}984$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023majmaturarozszerzona-2": {
+    "answer": "$P(A)=\\frac{1}{64}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023majmaturarozszerzona-6": {
+    "answer": "$x=\\frac{7}{12}\\pi+k\\pi$ lub $x=\\frac{11}{12}\\pi+k\\pi$, $k\\in\\mathbb{Z}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023majmaturarozszerzona-7": {
+    "answer": "$\\sqrt{6}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023majmaturarozszerzona-8": {
+    "answer": "$16\\sqrt{3}+10$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024czerwiecmaturarozszerzona-10": {
+    "answer": "$P=\\left(\\frac{\\sqrt{3}}{2}+3\\sqrt{2}\\right)a^{2}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024czerwiecmaturarozszerzona-11": {
+    "answer": "$|BC|=2\\sqrt{13}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2024grudzienprobnapodstawowa-19": {
+    "answer": "$22{,}14$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024grudzienprobnarozszerzona-3": {
+    "answer": "$V=18\\sqrt{2}\\pi$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024grudzienprobnarozszerzona-12": {
+    "answer": "$2$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2025czerwiecmaturapodstawowa-13": {
+    "answer": "$f(x)=3(x+1)^{2}-12$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2025czerwiecmaturapodstawowa-24": {
+    "answer": "$V=27$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2025czerwiecmaturarozszerzona-10": {
+    "answer": "$6$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2025majmaturapodstawowa-12.1": {
+    "answer": "$f(x)=-\\frac{1}{3}(x-3)^{2}+6$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2025majmaturarozszerzona-10": {
+    "answer": "$P_{b}=918$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2026czerwiecmaturarozszerzona-9": {
+    "answer": "$20$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2026czerwiecmaturarozszerzona-12": {
+    "answer": "$\\frac{63\\sqrt{3}}{8}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2026czerwiecmaturarozszerzona-13.2": {
+    "answer": "$y=-2x+4$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2026majmaturarozszerzona-6": {
+    "answer": "$-1\\,026\\,168$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026marzecprobnapodstawowa-12": {
+    "answer": "$54$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-31": {
+    "answer": "$P(A)=\\frac{3}{10}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023czerwiecmaturarozszerzona-1": {
+    "answer": "$2023$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023czerwiecmaturarozszerzona-7": {
+    "answer": "$x=6$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023przykladowyarkuszckerozszerzona-1": {
+    "answer": "$\\log_{4}49=ab$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2023przykladowyarkuszckerozszerzona-10": {
+    "answer": "$k=\\frac{\\sqrt{2}}{36}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2024czerwiecmaturapodstawowa-14": {
+    "answer": "$f(x)=2x^{2}-12x+18$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2024czerwiecmaturapodstawowa-22": {
+    "answer": "$|BP|=\\frac{12\\sqrt{5}}{5}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2024majmaturarozszerzona-1": {
+    "answer": "$59^{\\circ}$",
+    "_note": "poprawiony wynik: w °C"
+  },
+  "r-2024majmaturarozszerzona-7": {
+    "answer": "$x=5$, $y=20$, $z=80$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2024sierpienpoprawkowapodstawowa-21": {
+    "answer": "$B=(6,2)$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2025czerwiecmaturarozszerzona-11": {
+    "answer": "$(x+1)^{2}+(y+2)^{2}=5$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2025majmaturarozszerzona-3": {
+    "answer": "$\\alpha=45^{\\circ}$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026czerwiecmaturapodstawowa-22": {
+    "answer": "$S=(11,18)$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026majmaturapodstawowa-22": {
+    "answer": "$27$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026czerwiecmaturapodstawowa-12.1": {
+    "answer": "1. $3$; 2. $2$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026czerwiecmaturapodstawowa-12.2": {
+    "answer": "1. $[-5,4)$; 2. $\\left[-\\frac{7}{2},3\\right]$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "p-2026sierpienpoprawkowapodstawowa-11": {
+    "answer": "1. $[-3,1]$; 2. $(-2,4)$; 3. $(-5,-3]$",
+    "_note": "poprawiony wynik: sam wynik końcowy zamiast obliczeń/zdania"
+  },
+  "r-2026czerwiecmaturastararozszerzona-5": {
+    "answer": "$428$",
+    "_note": "poprawiony wynik: zadanie kodowane: granica 17/7 = 2,428…"
+  },
+  "r-2026majmaturastararozszerzona-5": {
+    "answer": "$828$",
+    "_note": "poprawiony wynik: zadanie kodowane: a₁₀ = 2√2 = 2,828…"
+  },
+  "r-2025czerwiecmaturastararozszerzona-5": {
+    "answer": "$606$",
+    "_note": "poprawiony wynik: zadanie kodowane: 20/33 = 0,606…"
+  },
+  "r-2025majmaturastararozszerzona-5": {
+    "answer": "$147$",
+    "_note": "poprawiony wynik: zadanie kodowane: d ≈ 14,79"
+  },
+  "r-2024czerwiecmaturastararozszerzona-5": {
+    "answer": "$433$",
+    "_note": "poprawiony wynik: zadanie kodowane: 5√3/2 = 4,330…"
+  },
+  "r-2023czerwiecmaturastararozszerzona-5": {
+    "answer": "$133$",
+    "_note": "poprawiony wynik: zadanie kodowane: 4/3 = 1,333…"
+  },
+  "r-2023majmaturastararozszerzona-5": {
+    "answer": "$285$",
+    "_note": "poprawiony wynik: zadanie kodowane: 2/7 = 0,2857…"
+  }
+}

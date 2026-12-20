@@ -66,6 +66,17 @@ INLINE_ABCD = re.compile(r"(^|\s)A\.\s.*\sB\.\s.*\sC\.\s.*\sD\.\s", re.S)
 PF_RE = re.compile(r"^[PF](\s*,\s*[PF])*$")
 PF_TEXT = re.compile(r"Oceń prawdziwość")
 SENTENCE = re.compile(r"[a-ząęółśżźćń]{4,}\s+[a-ząęółśżźćń]{4,}", re.I)
+MATH_SEG = re.compile(r"(?<!\\)\$([^$]*)(?<!\\)\$")
+BROKEN_ROOT = re.compile(r"\\sqrt\{\}|\\sqrt\[2\]")
+PART_NO_SEMI = re.compile(r"[^;\s]\s+[2-9]\.\s")
+# ślady zepsutego OCR wzorów w rozwiązaniu: osierocone liczniki/mianowniki w osobnych liniach („111”, „2”),
+# puste nawiasy i pierwiastki, rozbite układy równań „$\{$”, sklejone ułamki, resztki stopek arkusza
+SOL_BROKEN = re.compile(
+    r"(?m)^\s*\d+\s*$"
+    r"|\\sqrt\{\}|\\sqrt\[2\]|\(\)|\\frac\{\}|\{\}|==|=\)|\(\+|\+\+|(?<![\^_]\{)[-+]\}|\(\^|_\{n\}l_|l_\{\\to"
+    r"|\$\\\{\$|\$\\\{ "
+    r"|\$\\frac\{[^{}]*\}\{[^{}]*\}\\frac\{[^{}]*\}\{[^{}]*\}\$"
+    r"|Komunikat o wymaganiach|Arkusz pokazowy|Kolejne zadania|Wypełnia|Maks\. liczba|podstawy programowej|nerówności między")
 ANSWER_JUNK = re.compile(r"Arkusz pokazowy|zdając|otrzymuje|punkt|zasad\w* oceniania|poprawn\w* metod|rozwiązanie poprawne|\(odp\. ?[A-F]\)", re.I)
 
 CHECKS = {
@@ -80,8 +91,11 @@ CHECKS = {
     "pf_stwierdzenia": "zadanie P/F: treść nie kończy się ponumerowanymi stwierdzeniami „1. …”, „2. …” w liczbie równej liczbie odpowiedzi",
     "brak_odpowiedzi": "brak odpowiedzi (answer) w zadaniu innym niż dowód",
     "odpowiedz_z_komentarzem": "answer zawiera komentarz z zasad oceniania / dopisek zamiast samego wyniku",
+    "odpowiedz_z_obliczeniami": "zadanie otwarte: answer to łańcuch obliczeń (wzór zaczyna się od „=” albo ma kilka „=”) lub zepsuty pierwiastek z OCR zamiast samego wyniku",
+    "czesci_bez_srednika": "zadanie otwarte: części „1. …”, „2. …” nie są rozdzielone średnikiem (strona nie rozdzieli ich przy sprawdzaniu)",
     "dowod_z_odpowiedzia": "zadanie dowodowe ma niepuste answer (powinno być puste)",
     "brak_rozwiazania": "brak rozwiązania (solution)",
+    "rozwiazanie_zepsute_wzory": "rozwiązanie ma ślady zepsutego OCR wzorów (liczniki/mianowniki w osobnych liniach, puste \\sqrt{} lub (), rozbity układ $\\{$, resztki stopki arkusza)",
     "brak_rysunku": "odwołanie [[FIG:…]] do rysunku, którego nie ma w images.json",
     "has_figure_niezgodne": "has_figure nie zgadza się z obecnością [[FIG:…]] w treści",
     "nieparzyste_dolary": "nieparzysta liczba znaków $ (niedomknięty wzór LaTeX)",
@@ -210,10 +224,16 @@ def check(t, images):
         add("brak_odpowiedzi")
     if typ != "proof" and ans and (ANSWER_JUNK.search(ans) or len(ans) > 160):
         add("odpowiedz_z_komentarzem")
+    if typ == "open" and (any(m.lstrip().startswith("=") or m.count("=") >= 2 for m in MATH_SEG.findall(ans)) or BROKEN_ROOT.search(ans)):
+        add("odpowiedz_z_obliczeniami")
+    if typ == "open" and PART_NO_SEMI.search(ans):
+        add("czesci_bez_srednika")
     if typ == "proof" and ans:
         add("dowod_z_odpowiedzia")
     if not (t.get("solution") or "").strip():
         add("brak_rozwiazania")
+    if SOL_BROKEN.search(t.get("solution") or ""):
+        add("rozwiazanie_zepsute_wzory")
     texts = [q, t.get("answer") or "", t.get("solution") or ""]
     if isinstance(opts, dict):
         texts += [str(v or "") for v in opts.values()]
