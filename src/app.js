@@ -715,7 +715,14 @@ const AI_STATUS={pelne:"rozwiązanie pełne",bledne:"jest błąd",niedokonczone:
 let aiBusy=false;
 function aiDevice(){let d=store.get(AI_DEV_KEY);if(!d||!/^[a-z0-9-]{8,64}$/i.test(d)){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,12));store.set(AI_DEV_KEY,d)}return d}
 const aiText=s=>String(s||"").replace(/\[\[FIG:[^\]]+\]\]/g,"(rysunek)");
-function aiItem(t,result,work){return{id:t.id,level:t.level,proof:t.type==="proof",question:aiText(t.question),points:t.points,answer:t.type==="proof"?"(dowód)":aiText(t.answer),solution:aiText(t.solution),result:String(result||""),work:String(work||"")}}
+/* ile wymaganych wartości z klucza (np. „b=12, c=32”) uczeń podał poprawnie w wyniku – twarde minimum punktów
+   w pośredniku (lżejszy model potrafi przeoczyć sam wynik, gdy pole obliczeń jest puste) */
+function partialHits(user,correct){const C=answerItems(correct);if(C.length<2||!String(user||"").trim())return null;
+  const U=answerItems(user),used=new Set();let k=0;
+  C.forEach(c=>{const j=U.findIndex((u,i)=>!used.has(i)&&(!u.lab||!c.lab||u.lab===c.lab)&&(u.lab||c.lab?true:U.length===C.length)&&sameOne(u.val,c.val));if(j>=0){used.add(j);k++}});
+  return{k,n:C.length}}
+function aiItem(t,result,work){const h=t.type==="open"?partialHits(result,t.answer):null;
+  return{id:t.id,level:t.level,proof:t.type==="proof",hitK:h?h.k:0,hitN:h?h.n:0,question:aiText(t.question),points:t.points,answer:t.type==="proof"?"(dowód)":aiText(t.answer),solution:aiText(t.solution),result:String(result||""),work:String(work||"")}}
 /* skrót treści zapytania (FNV-1a): ponowienie tego samego zapytania w ciągu 15 min pośrednik zwraca z pamięci,
    bez zużywania limitu – np. gdy telefon zgubił zasięg albo system uśpił aplikację w trakcie oceny */
 function aiReqId(mode,items){const s=mode+JSON.stringify(items);let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)+"-"+s.length.toString(36)}
@@ -744,9 +751,10 @@ async function aiStudy(b){if(aiBusy||!S)return;const t=S.list[S.i],w=$("sWork"),
   try{const d=await aiFetch("study",[aiItem(t,res,work)]),o=d.oceny[0];if(!S||S.list[S.i]!==t)return;
     if(w)w.disabled=true;const full=o.punkty>=t.points,left=d.zostalo&&d.zostalo.study!=null?'<div class="aim">Pozostało dziś ocen AI na tym urządzeniu: '+d.zostalo.study+"</div>":"";
     if(t.type==="proof"&&!S.answered){finishItem(full,aiHTML(o,t.points)+left);return}
-    const box=$("sAiBox");if(box)box.outerHTML=aiHTML(o,t.points)+left;
+    const box=$("sAiBox");let node=null;
+    if(box){node=document.createElement("div");node.className="aiw";node.innerHTML=aiHTML(o,t.points)+left;box.replaceWith(node)}
     if(full){const r=S.res[S.res.length-1];if(r&&r.t===t&&!r.ok){r.ok=true;recordResult(t.id,true,true);const fb=document.querySelector("#sFb .fb");if(fb)fb.className="fb good"}}
-    typeset($("sFb"))}
+    if(node)typeset(node)}   // wzory składane tylko w nowej ocenie (rozwiązanie wyżej jest już złożone)
   catch(e){b.disabled=false;b.textContent="Spróbuj ponownie";msg(e.message)}
   finally{aiBusy=false}}
 /* arkusz: które zadania wysłać (niezaliczone otwarte – bez luk – i dowody, z wpisaną treścią) */
