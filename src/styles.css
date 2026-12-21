@@ -122,6 +122,7 @@ details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:7px 12
 /* arkusz na czas */
 .xhd{position:sticky;top:-14px;background:var(--bg);z-index:2;padding:6px 0;flex-wrap:wrap}.xhd .esp{flex:1}
 .xt{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem;border:1px solid var(--bd2);border-radius:8px;padding:2px 10px}.xt.low{color:var(--bad);border-color:var(--bad)}
+#xPause[aria-pressed="true"]{border-color:var(--bad);color:var(--bad)}.xpz{text-align:center}.xpz .btns{justify-content:center}
 .xnav{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px}.xnav button{min-width:38px;min-height:30px;padding:2px 6px;font-size:.8rem}
 .xnav button.an{background:var(--okbg);border-color:var(--ok)}.xnav button[aria-current="true"]{outline:2px solid var(--ac);outline-offset:1px;font-weight:700}
 .optb.sel{border-color:var(--ac);background:var(--acbg)}.pfr>button{min-width:44px}.pfr>button[aria-pressed="true"]{background:var(--acbg);color:var(--ac);font-weight:700;border-color:var(--ac)}

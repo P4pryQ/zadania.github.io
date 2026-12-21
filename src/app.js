@@ -466,6 +466,8 @@ function bindStudy(){
    7b. ARKUSZ NA CZAS (cały arkusz po kolei, licznik 3 h, wynik w punktach)
       - stan zapisywany w localStorage (EXAM_KEY): można przerwać i wznowić,
         czas liczy się od startu (jak na egzaminie, także gdy strona jest zamknięta),
+        przycisk „Pauza” zatrzymuje licznik (X.paused = chwila zatrzymania; po wznowieniu
+        start przesuwa się o długość pauzy, a X.pz sumuje pauzy do podsumowania),
       - zamknięte i P/F oceniane automatycznie, otwarte: porównanie wyniku
         (z przyciskiem „inny zapis – zaliczam” i ręcznym wyborem punktów), dowody: samoocena.
    ===================================================================== */
@@ -473,13 +475,15 @@ let X=null,xTimer=null;
 function saveExam(){if(X)store.set(EXAM_KEY,JSON.stringify(X));else store.del(EXAM_KEY)}
 function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&SHEETS[x.k]&&Array.isArray(x.ids)){x.ids=x.ids.filter(id=>byId[id]&&SHEETS[x.k].items.has(id));x.i=Math.min(x.i||0,x.ids.length-1);return x.ids.length?x:null}}catch(e){}return null}
 function stopExam(){clearInterval(xTimer);xTimer=null;X=null}
-const examLeft=()=>X.start+X.dur-Date.now();
+const examLeft=(x=X)=>x.start+x.dur-(x.paused||Date.now());   // przy pauzie czas stoi
+function unpauseExam(){if(!X.paused)return;const d=Math.max(0,Date.now()-X.paused);X.start+=d;X.pz=(X.pz||0)+d;delete X.paused}
+function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();renderExam()}
 function fmtTime(ms){const s=Math.max(0,Math.floor(ms/1000));return Math.floor(s/3600)+":"+String(Math.floor(s/60)%60).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 const xItem=id=>SHEETS[X.k].items.get(id);
 function updExamBtn(){const b=$("xGo"),sh=F.sheet&&SHEETS[F.sheet];b.disabled=!sh;
   $("xInfo").textContent=sh?sh.sheet+" · poziom "+sh.level+" · "+sh.items.size+" zad. · "+[...sh.items.keys()].reduce((a,id)=>a+byId[id].points,0)+" pkt":"wybierz arkusz w filtrze „Arkusz” powyżej";
   const x=loadExam(),r=$("xRes");r.hidden=!x;
-  if(x)r.textContent=x.done?"Wynik arkusza: "+SHEETS[x.k].sheet:"Wznów: "+SHEETS[x.k].sheet+" (zostało "+fmtTime(x.start+x.dur-Date.now())+")"}
+  if(x)r.textContent=x.done?"Wynik arkusza: "+SHEETS[x.k].sheet:"Wznów: "+SHEETS[x.k].sheet+" (zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":"")+")"}
 function startExam(k){const ids=[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
   X={k,ids,ans:{},start:Date.now(),dur:EXAM_MIN*60000,i:0,done:false,pts:{},auto:{}};saveExam();openExam()}
 function openExam(){S=null;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
@@ -487,11 +491,13 @@ function openExam(){S=null;$("study").hidden=false;document.body.style.overflow=
   if(X.done){renderExamResult();return}
   renderExam();xTimer=setInterval(tickExam,1000)}
 function tickExam(){if(!X||X.done){clearInterval(xTimer);return}const l=examLeft(),el=$("xT");
-  if(el){el.textContent=fmtTime(l);el.classList.toggle("low",l<15*60000)}if(l<=0)finishExam(true)}
+  if(el){el.textContent=fmtTime(l);el.classList.toggle("low",l<15*60000&&!X.paused)}if(l<=0)finishExam(true)}
 const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.every(Boolean):!!(a&&String(a).trim())};
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
 function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t);
-  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span><span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button><button class="pri" id="xEnd">Zakończ i sprawdź</button></div>';
+  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span><button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+'</button><span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button><button class="pri" id="xEnd">Zakończ i sprawdź</button></div>';
+  if(X.paused){h+='<div class="card xpz"><p><b>Czas zatrzymany.</b></p><p class="xmeta">Zadania są ukryte na czas pauzy. Odpowiedzi są zapisane.</p><div class="btns"><button class="pri" id="xPause2">▶ Wznów czas</button></div></div>';
+    setHTML($("studyBody"),h);$("study").scrollTop=0;return}
   h+='<div class="xnav" aria-label="Spis zadań">'+X.ids.map((id,j)=>'<button data-xj="'+j+'" class="'+(xAnswered(id)?"an":"")+'"'+(j===X.i?' aria-current="true"':"")+">"+esc(xItem(id).number)+"</button>").join("")+"</div>";
   h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"
    +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
@@ -509,6 +515,8 @@ function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!==
   finishExam(false)}
 function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(X.done){resultClick(b);return}
+  if(b.id==="xPause"||b.id==="xPause2"){togglePause();return}
+  if(X.paused&&b.id!=="xEnd"&&b.id!=="xExit")return;
   const t=byId[X.ids[X.i]];
   if(b.dataset.xo){X.ans[t.id]=b.dataset.xo;saveExam();document.querySelectorAll("[data-xo]").forEach(x=>x.classList.toggle("sel",x===b));markNav();return}
   const pr=b.closest("[data-xpf]");if(pr&&b.dataset.v){pr.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -519,7 +527,7 @@ function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.id==="xNext"){if(X.i+1<X.ids.length){X.i++;saveExam();renderExam()}else confirmEnd(b);return}
   if(b.id==="xEnd"){confirmEnd(b);return}
   if(b.id==="xExit"){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn()}}
-function finishExam(timeUp){clearInterval(xTimer);X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};
+function finishExam(timeUp){clearInterval(xTimer);unpauseExam();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id];let ok=null;
     if(t.type==="abcd")ok=a===t.answer.trim();
     else if(t.type==="pf"){const w=t.answer.split(",").map(v=>v.trim());ok=Array.isArray(a)&&w.every((v,k)=>a[k]===v)}
@@ -540,7 +548,7 @@ function yourAnswerHTML(t,a){
 function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">Zamknij</button></div>'
    +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span></div>"
-   +'<p class="xmeta">Czas: '+fmtTime(used)+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
+   +'<p class="xmeta">Czas: '+fmtTime(used)+(X.pz?" (bez pauz; pauzy łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
    +'<div class="btns" style="margin:0 0 14px"><button class="pri" id="xRev">Powtórz błędne w trybie nauki</button></div>';
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],pt=X.pts[id]||0,au=X.auto[id];
     const sel='<select data-xp="'+esc(id)+'" aria-label="Punkty za zadanie">'+Array.from({length:t.points+1},(_,k)=>'<option value="'+k+'"'+(k===pt?" selected":"")+">"+k+"</option>").join("")+"</select> / "+t.points+" pkt";
