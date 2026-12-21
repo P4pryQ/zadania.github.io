@@ -8,10 +8,10 @@ compatibility_date = "2026-12-01"
 [vars]
 # adresy stron, z których pośrednik przyjmuje zapytania (po przecinku)
 ALLOWED_ORIGINS = "https://p4pryq.github.io,http://localhost:8000,http://127.0.0.1:8000"
-# modele Gemini: główny (lepiej znajduje błędy, mały darmowy limit dzienny)
-# i zapasowy (większy limit) – używany, gdy główny zwróci limit 429
-MODEL_MAIN = "gemini-flash-latest"
-MODEL_FALLBACK = "gemini-flash-lite-latest"
+# modele Gemini: mocniejszy (lepiej znajduje błędy, mały darmowy limit) – rozszerzenie i dowody;
+# lżejszy (duży limit) – podstawa oraz zapas, gdy mocniejszy wyczerpie limit lub jest przeciążony
+MODEL_STRONG = "gemini-flash-latest"
+MODEL_LIGHT = "gemini-flash-lite-latest"
 # limity (liczone na dobę UTC)
 LIMIT_DEVICE_STUDY = "10"   # oceny w trybie nauki na urządzenie
 LIMIT_DEVICE_EXAM = "2"     # ocenione arkusze na urządzenie

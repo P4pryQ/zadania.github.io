@@ -93,7 +93,11 @@ function blankScore(t,vals){const b=blankParts(t);
 const blankHint=bl=>'<p class="xmeta">Wpisz odpowiedzi w wykropkowanych miejscach w treści'+(bl.letters?" (litery)":"")+(bl.any?", w dowolnej kolejności":"")+".</p>";
 const partHTML=(bl,x)=>bl.letters?"<b>"+esc(x)+"</b>":esc(x.indexOf("$")>=0?x:"$"+x+"$");
 let lastBlk=null;
-function curField(def){const f=lastBlk&&lastBlk.isConnected?lastBlk:document.querySelector("#studyBody .blk");return f||def}
+/* pole, do którego wpisują przyciski matematyczne: ostatnio używane (wynik, luka, rozwiązanie, dowód),
+   a gdy żadnego nie użyto – pierwsze aktywne; zablokowane pola (po „Sprawdź”) są pomijane */
+const MATH_FIELDS="#studyBody .blk,#sIn,#sWork,#xIn,#xWork";
+function curField(){const ok=f=>f&&f.isConnected&&!f.disabled;if(ok(lastBlk))return lastBlk;
+  return[...document.querySelectorAll(MATH_FIELDS)].find(ok)||null}
 const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
 /* MathJax (najcięższa praca dla procesora):
    - przebiegi w kolejce, nigdy kilka naraz,
@@ -438,7 +442,7 @@ function renderStudy(){
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
   else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><textarea class="sinp swk" id="sWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – AI oceni je, wskaże błąd albo poprowadzi dalej" autocapitalize="off" spellcheck="false"></textarea><div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="proof"){h+='<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea><div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
+  else if(t.type==="proof"){h+='<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML){
@@ -459,7 +463,7 @@ function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb)}
 function checkOpen(skip){if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
-  $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
+  $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip").forEach(b=>b.disabled=true);   // przyciski matematyczne dalej działają w polu rozwiązania
   let fb=ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
   fb+='<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
   if(!ok&&!skip)fb+='<div class="ovr">Twój wynik: <b>'+esc(v||"(pusto)")+'</b>. Jeśli to ta sama wartość, tylko zapisana inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
@@ -475,7 +479,7 @@ function renderSummary(){
     h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+"</span></div></div><div class=\"d\">"+rich(t.question)+optionsHTML(t)+"</div>"
      +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details></div>"})}
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
-function bindStudy(){initHist();addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
+function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.addEventListener("visibilitychange",aiRetryNet);addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
   addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>SHEETS[x.k].level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
   $("sGo").onclick=studyStart;
   $("rvGo").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
@@ -494,7 +498,7 @@ function bindStudy(){initHist();addEventListener("storage",e=>{if(e.key===HIST_K
     if(b.closest("[data-pf]")&&!S.answered){const g=b.closest("[data-pf]");g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));return}
     if(b.id==="sCheck"&&!S.answered){S.list[S.i].type==="pf"?checkPf():checkOpen(false);return}
     if(b.id==="sSkip"&&!S.answered){checkOpen(true);return}
-    if(b.dataset.ins!==undefined&&!S.answered){insertMath(+b.dataset.ins,curField("sIn"));return}
+    if(b.dataset.ins!==undefined){const f=curField();if(f)insertMath(+b.dataset.ins,f);return}
     if(b.dataset.self!==undefined&&!S.answered){const ok=b.dataset.self==="1";document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.");return}
     if(b.id==="sOverride"){const r=S.res[S.res.length-1];r.ok=true;recordResult(r.t.id,true,true);const fb=document.querySelector("#sFb .fb");fb.className="fb good";b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku.";return}
     if(b.id==="sAi"){aiStudy(b);return}
@@ -512,7 +516,9 @@ function bindStudy(){initHist();addEventListener("storage",e=>{if(e.key===HIST_K
     if(e.target.id==="sIn"&&S&&!S.answered){e.preventDefault();checkOpen(false);return}
     if(e.target.classList.contains("blk")){e.preventDefault();const ins=[...document.querySelectorAll("#studyBody .blk")],n=ins[ins.indexOf(e.target)+1];   // Enter: następna luka, w ostatniej – Sprawdź
       if(n)n.focus();else if(S&&!S.answered)checkOpen(false);else e.target.blur()}});
-  $("studyBody").addEventListener("focusin",e=>{if(e.target.classList.contains("blk"))lastBlk=e.target})}
+  $("studyBody").addEventListener("focusin",e=>{if(e.target.matches(MATH_FIELDS))lastBlk=e.target});
+  /* przycisk matematyczny nie zabiera fokusu z pola – na telefonie klawiatura nie chowa się przy każdym stuknięciu */
+  $("studyBody").addEventListener("pointerdown",e=>{if(e.target.closest("[data-ins],[data-xins]")&&document.activeElement&&document.activeElement.matches(MATH_FIELDS))e.preventDefault()})}
 
 /* =====================================================================
    7b. ARKUSZ NA CZAS (cały arkusz po kolei, licznik 3 h, wynik w punktach)
@@ -572,7 +578,7 @@ function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=x
   else if(t.type==="open"&&bl)h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
   else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"
     +'<textarea class="sinp swk" id="xWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – po zakończeniu arkusza oceni je AI" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>";
-  else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+"</textarea>";
+  else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>";
   h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":"Zakończ i sprawdź")+"</button></div></div>";
   setHTML($("studyBody"),h);
   if(t.type==="pf"&&Array.isArray(a))document.querySelectorAll("[data-xpf]").forEach((r,k)=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===a[k])));
@@ -591,7 +597,9 @@ function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.dataset.xo){X.ans[t.id]=b.dataset.xo;saveExam();document.querySelectorAll("[data-xo]").forEach(x=>x.classList.toggle("sel",x===b));markNav();return}
   const pr=b.closest("[data-xpf]");if(pr&&b.dataset.v){pr.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
     X.ans[t.id]=[...document.querySelectorAll("[data-xpf]")].map(r=>{const q=r.querySelector('[aria-pressed="true"]');return q?q.dataset.v:""});saveExam();markNav();return}
-  if(b.dataset.xins!==undefined){if(blankParts(t)){insertMath(+b.dataset.xins,curField("xIn"));X.ans[t.id]=blankVals()}else{insertMath(+b.dataset.xins,"xIn");X.ans[t.id]=$("xIn").value}saveExam();markNav();return}
+  if(b.dataset.xins!==undefined){const f=curField();if(!f)return;insertMath(+b.dataset.xins,f);
+    if(f.id==="xWork")(X.work||(X.work={}))[t.id]=f.value;else X.ans[t.id]=blankParts(t)?blankVals():$("xIn").value;
+    saveExam();markNav();return}
   if(b.dataset.xj!==undefined){X.i=+b.dataset.xj;saveExam();renderExam();return}
   if(b.id==="xPrev"){X.i--;saveExam();renderExam();return}
   if(b.id==="xNext"){if(X.i+1<X.ids.length){X.i++;saveExam();renderExam()}else confirmEnd(b);return}
@@ -707,15 +715,19 @@ const AI_STATUS={pelne:"rozwiązanie pełne",bledne:"jest błąd",niedokonczone:
 let aiBusy=false;
 function aiDevice(){let d=store.get(AI_DEV_KEY);if(!d||!/^[a-z0-9-]{8,64}$/i.test(d)){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,12));store.set(AI_DEV_KEY,d)}return d}
 const aiText=s=>String(s||"").replace(/\[\[FIG:[^\]]+\]\]/g,"(rysunek)");
-function aiItem(t,result,work){return{id:t.id,question:aiText(t.question),points:t.points,answer:t.type==="proof"?"(dowód)":aiText(t.answer),solution:aiText(t.solution),result:String(result||""),work:String(work||"")}}
+function aiItem(t,result,work){return{id:t.id,level:t.level,proof:t.type==="proof",question:aiText(t.question),points:t.points,answer:t.type==="proof"?"(dowód)":aiText(t.answer),solution:aiText(t.solution),result:String(result||""),work:String(work||"")}}
+/* skrót treści zapytania (FNV-1a): ponowienie tego samego zapytania w ciągu 15 min pośrednik zwraca z pamięci,
+   bez zużywania limitu – np. gdy telefon zgubił zasięg albo system uśpił aplikację w trakcie oceny */
+function aiReqId(mode,items){const s=mode+JSON.stringify(items);let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)+"-"+s.length.toString(36)}
 async function aiFetch(mode,items){
-  if(navigator.onLine===false)throw new Error("Brak internetu – ocena AI wymaga połączenia.");
+  const net=m=>{const e=new Error(m);e.net=true;return e};   // błąd sieci – po odzyskaniu zasięgu można ponowić automatycznie
+  if(navigator.onLine===false)throw net("Brak internetu – ocena AI wymaga połączenia.");
   const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),90000);
-  try{const r=await fetch(AI_URL+"/ocen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({device:aiDevice(),mode,items}),signal:ac.signal});
+  try{const r=await fetch(AI_URL+"/ocen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({device:aiDevice(),mode,req:aiReqId(mode,items),items}),signal:ac.signal});
     let d={};try{d=await r.json()}catch(e){}
     if(!r.ok||!Array.isArray(d.oceny))throw new Error(d.error||"Ocena AI jest chwilowo niedostępna. Spróbuj za chwilę.");
     return d}
-  catch(e){throw new Error(e.name==="AbortError"?"Ocena AI trwa zbyt długo – spróbuj ponownie.":e instanceof TypeError?"Nie udało się połączyć z oceną AI.":e.message)}
+  catch(e){throw e.name==="AbortError"?net("Ocena AI trwa zbyt długo – spróbuj ponownie."):e instanceof TypeError?net("Nie udało się połączyć z oceną AI – sprawdź internet."):e}
   finally{clearTimeout(tm)}}
 /* wynik oceny: punkty, status, cytat z błędem, wyjaśnienie, dalsze kroki (wzory LaTeX przez MathJax) */
 function aiHTML(o,max){const lines=s=>String(s||"").split("\n").map(l=>l.trim()).filter(Boolean).map(l=>'<div class="ln">'+esc(l)+"</div>").join("");
@@ -726,15 +738,16 @@ function aiHTML(o,max){const lines=s=>String(s||"").split("\n").map(l=>l.trim())
     +'<div class="aim">Ocena AI może się mylić – w razie wątpliwości porównaj z rozwiązaniem.</div></div>'}
 function aiBarHTML(any){return'<div class="aibar" id="sAiBox"><button id="sAi">Oceń z AI</button><span class="xmeta">'+(any?"AI oceni wpisane rozwiązanie, wskaże błąd albo poprowadzi dalej.":"Wpisz swoje obliczenia w polu „Twoje rozwiązanie” powyżej, a AI je oceni.")+"</span></div>"}
 async function aiStudy(b){if(aiBusy||!S)return;const t=S.list[S.i],w=$("sWork"),work=w?w.value.trim():"",res=$("sIn")?$("sIn").value.trim():"";
-  if(!work&&!res){alert("Wpisz najpierw swoje rozwiązanie (albo chociaż wynik).");if(w){w.disabled=false;w.focus()}return}
-  aiBusy=true;b.disabled=true;const old=b.textContent;b.textContent="Oceniam…";
+  const msg=m=>{let el=$("sAiMsg");if(!el){el=document.createElement("div");el.id="sAiMsg";el.className="aimsg";el.setAttribute("role","status");b.insertAdjacentElement("afterend",el)}el.textContent=m};
+  if(!work&&!res){msg("Wpisz najpierw swoje rozwiązanie (albo chociaż wynik).");if(w){w.disabled=false;w.focus()}return}
+  aiBusy=true;b.disabled=true;const old=b.textContent;b.textContent="Oceniam…";msg("");
   try{const d=await aiFetch("study",[aiItem(t,res,work)]),o=d.oceny[0];if(!S||S.list[S.i]!==t)return;
     if(w)w.disabled=true;const full=o.punkty>=t.points,left=d.zostalo&&d.zostalo.study!=null?'<div class="aim">Pozostało dziś ocen AI na tym urządzeniu: '+d.zostalo.study+"</div>":"";
     if(t.type==="proof"&&!S.answered){finishItem(full,aiHTML(o,t.points)+left);return}
     const box=$("sAiBox");if(box)box.outerHTML=aiHTML(o,t.points)+left;
     if(full){const r=S.res[S.res.length-1];if(r&&r.t===t&&!r.ok){r.ok=true;recordResult(t.id,true,true);const fb=document.querySelector("#sFb .fb");if(fb)fb.className="fb good"}}
     typeset($("sFb"))}
-  catch(e){b.disabled=false;b.textContent=old;alert(e.message)}
+  catch(e){b.disabled=false;b.textContent="Spróbuj ponownie";msg(e.message)}
   finally{aiBusy=false}}
 /* arkusz: które zadania wysłać (niezaliczone otwarte – bez luk – i dowody, z wpisaną treścią) */
 function aiExamItems(){return X.ids.filter(id=>{const t=byId[id];if(X.ai&&X.ai[id])return false;
@@ -749,10 +762,23 @@ async function aiExam(manual){if(aiBusy||!X||!X.done)return;const ids=aiExamItem
   aiBusy=true;if(st)st.innerHTML='<div class="aibar"><span class="xmeta">Ocena AI: '+ids.length+" "+(ids.length===1?"zadanie":plural(ids.length))+"… (zwykle kilkanaście sekund)</span></div>";
   try{const d=await aiFetch("exam",ids.map(id=>byId[id].type==="proof"?aiItem(byId[id],"",x.ans[id]):aiItem(byId[id],x.ans[id],x.work&&x.work[id])));
     x.ai=x.ai||{};d.oceny.forEach(o=>{if(!byId[o.id]||ids.indexOf(o.id)<0)return;x.ai[o.id]=o;x.pts[o.id]=o.punkty;recordResult(o.id,o.punkty>=byId[o.id].points,true)});
-    delete x.aiErr}
-  catch(e){x.aiErr=e.message}
+    delete x.aiErr;delete x.aiNet}
+  catch(e){x.aiErr=e.message;x.aiNet=!!e.net}
   finally{aiBusy=false}
-  if(X!==x)return;saveExam();const y=$("study").scrollTop;renderExamResult();$("study").scrollTop=y}
+  if(X!==x)return;saveExam();aiApplyExam(ids)}
+/* po ocenie odświeżamy tylko ocenione karty, sumę i pasek stanu (bez przebudowy i ponownego składu MathJax całego wyniku) */
+function aiApplyExam(ids){const st=$("xAiSt");if(!st){renderExamResult();return}st.innerHTML=aiExamStatus();
+  const nodes=[];ids.forEach(id=>{const o=X.ai&&X.ai[id],t=byId[id];if(!o)return;
+    const c=document.querySelector('.xr[data-xr="'+CSS.escape(id)+'"]');if(!c)return;
+    const w=c.querySelector(".aiw");if(w){clearMath(w);w.innerHTML=aiHTML(o,t.points);nodes.push(w)}
+    const sel=c.querySelector("select[data-xp]");if(sel)sel.value=String(X.pts[id]||0);
+    const pt=X.pts[id]||0;c.classList.toggle("ok",pt>=t.points);c.classList.toggle("bad",pt<t.points);
+    const src=c.querySelector(".src");if(src)src.textContent=pt>=t.points?"dobrze":pt>0?"częściowo":"źle";
+    if(pt>=t.points){const ov=c.querySelector(".ovr");if(ov)ov.remove()}});
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(SHEETS[X.k].level,Math.round(100*p/m));
+  if(nodes.length)typeset(nodes)}
+/* telefon odzyskał zasięg / wrócono do aplikacji – ponów ocenę arkusza, która nie doszła z powodu sieci */
+function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&&navigator.onLine!==false&&$("xAiSt"))aiExam(true)}
 
 /* =====================================================================
    8. POWRÓT NA GÓRĘ (filtry chowają się przy przewijaniu w dół)
