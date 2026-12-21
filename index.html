@@ -1468,17 +1468,19 @@ function updCountdown(){const el=$("cd");if(!el)return;
 function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
 
 /* =====================================================================
-   9b. POWIĘKSZONY UŁAMEK (dymek)
-      - najechanie myszą na ułamek (MathJax SVG: <g data-mml-node="mfrac">) pokazuje nad nim
-        dymek z tym ułamkiem ok. 2,6× większym; na telefonie – dotknięcie ułamka,
-      - przy ułamkach w ułamkach powiększany jest cały zewnętrzny ułamek,
+   9b. POWIĘKSZONY UŁAMEK / POTĘGA / INDEKS / PIERWIASTEK (dymek)
+      - najechanie myszą na ułamek, potęgę, indeks dolny (aₙ, log₂) lub pierwiastek stopnia n
+        (MathJax SVG: <g data-mml-node="mfrac|msup|msubsup|msub|mroot">) pokazuje
+        nad nim dymek z tym wyrażeniem ok. 2,6× większym; na telefonie – dotknięcie,
+      - przy zagnieżdżeniu (ułamek w potędze, potęga w ułamku) powiększane jest całe zewnętrzne wyrażenie,
       - dymek to kopia SVG wzoru przycięta (viewBox) do prostokąta ułamka – bez ponownego składu MathJax,
       - chowa się po zjechaniu z ułamka, dotknięciu gdzie indziej, przewinięciu lub zmianie rozmiaru okna.
    ===================================================================== */
 const FRAC_ZOOM = 2.6;                         // ile razy większy jest ułamek w dymku
+const ZOOM_SEL=["mfrac","msup","msubsup","msub","mroot"].map(n=>'g[data-mml-node="'+n+'"]').join();   // ułamki, potęgi, indeksy dolne (też podstawa logarytmu), pierwiastki stopnia n
 let fracTip=null,fracCur=null,fracRaf=0;
 function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)return null;
-  for(const g of c.querySelectorAll('g[data-mml-node="mfrac"]')){const r=g.getBoundingClientRect();   // kolejność dokumentu: najpierw zewnętrzne
+  for(const g of c.querySelectorAll(ZOOM_SEL)){const r=g.getBoundingClientRect();   // kolejność dokumentu: najpierw zewnętrzne
     if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)return g}return null}
 function showFrac(g){if(g===fracCur)return;const c=g.closest("mjx-container"),svg=c&&c.querySelector("svg"),vb=svg&&svg.viewBox.baseVal;
   const r=g.getBoundingClientRect(),s=svg?svg.getBoundingClientRect():null,pad=1;if(!vb||!vb.width||!s.width||!r.width){hideFrac();return}
