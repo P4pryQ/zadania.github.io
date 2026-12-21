@@ -477,7 +477,8 @@ function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&SH
 function stopExam(){clearInterval(xTimer);xTimer=null;X=null}
 const examLeft=(x=X)=>x.start+x.dur-(x.paused||Date.now());   // przy pauzie czas stoi
 function unpauseExam(){if(!X.paused)return;const d=Math.max(0,Date.now()-X.paused);X.start+=d;X.pz=(X.pz||0)+d;delete X.paused}
-function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();renderExam()}
+function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();   // zadania zostają widoczne – zmienia się tylko przycisk i licznik
+  const b=$("xPause");if(b){b.setAttribute("aria-pressed",!!X.paused);b.title=X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu";b.textContent=X.paused?"▶ Wznów czas":"⏸ Pauza"}tickExam()}
 function fmtTime(ms){const s=Math.max(0,Math.floor(ms/1000));return Math.floor(s/3600)+":"+String(Math.floor(s/60)%60).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 const xItem=id=>SHEETS[X.k].items.get(id);
 function updExamBtn(){const b=$("xGo"),sh=F.sheet&&SHEETS[F.sheet];b.disabled=!sh;
@@ -496,8 +497,6 @@ const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.eve
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
 function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t);
   let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span><button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+'</button><span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button><button class="pri" id="xEnd">Zakończ i sprawdź</button></div>';
-  if(X.paused){h+='<div class="card xpz"><p><b>Czas zatrzymany.</b></p><p class="xmeta">Zadania są ukryte na czas pauzy. Odpowiedzi są zapisane.</p><div class="btns"><button class="pri" id="xPause2">▶ Wznów czas</button></div></div>';
-    setHTML($("studyBody"),h);$("study").scrollTop=0;return}
   h+='<div class="xnav" aria-label="Spis zadań">'+X.ids.map((id,j)=>'<button data-xj="'+j+'" class="'+(xAnswered(id)?"an":"")+'"'+(j===X.i?' aria-current="true"':"")+">"+esc(xItem(id).number)+"</button>").join("")+"</div>";
   h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"
    +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
@@ -515,8 +514,7 @@ function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!==
   finishExam(false)}
 function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(X.done){resultClick(b);return}
-  if(b.id==="xPause"||b.id==="xPause2"){togglePause();return}
-  if(X.paused&&b.id!=="xEnd"&&b.id!=="xExit")return;
+  if(b.id==="xPause"){togglePause();return}
   const t=byId[X.ids[X.i]];
   if(b.dataset.xo){X.ans[t.id]=b.dataset.xo;saveExam();document.querySelectorAll("[data-xo]").forEach(x=>x.classList.toggle("sel",x===b));markNav();return}
   const pr=b.closest("[data-xpf]");if(pr&&b.dataset.v){pr.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
