@@ -1473,21 +1473,31 @@ function initCountdown(){updCountdown();document.addEventListener("visibilitycha
         (MathJax SVG: <g data-mml-node="mfrac|msup|msubsup|msub|mroot">) pokazuje
         nad nim dymek z tym wyrażeniem ok. 2,6× większym; na telefonie – dotknięcie,
       - przy zagnieżdżeniu (ułamek w potędze, potęga w ułamku) powiększane jest całe zewnętrzne wyrażenie,
-      - dymek to kopia SVG wzoru przycięta (viewBox) do prostokąta ułamka – bez ponownego składu MathJax,
+      - dymek to kopia SAMEGO powiększanego fragmentu SVG (viewBox przycięty do jego prostokąta) – bez ponownego składu MathJax,
+        trafienie szukane w górę drzewa od dotkniętego znaku (prostokąty mierzone tylko przy trafieniu w tło wzoru),
       - chowa się po zjechaniu z ułamka, dotknięciu gdzie indziej, przewinięciu lub zmianie rozmiaru okna.
    ===================================================================== */
 const FRAC_ZOOM = 2.6;                         // ile razy większy jest ułamek w dymku
 const ZOOM_SEL=["mfrac","msup","msubsup","msub","mroot"].map(n=>'g[data-mml-node="'+n+'"]').join();   // ułamki, potęgi, indeksy dolne (też podstawa logarytmu), pierwiastki stopnia n
 let fracTip=null,fracCur=null,fracRaf=0;
 function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)return null;
+  // zwykle palec/kursor trafia w znak wzoru – wystarczy przejść w górę drzewa (bez mierzenia prostokątów);
+  // najdalszy pasujący przodek = zewnętrzne wyrażenie
+  let best=null;for(let n=t;n&&n!==c;n=n.parentNode)if(n.matches&&n.matches(ZOOM_SEL))best=n;if(best)return best;
+  if(t.tagName!=="svg"&&t!==c)return null;      // trafienie w znak spoza ułamka/potęgi – nic do powiększenia
   for(const g of c.querySelectorAll(ZOOM_SEL)){const r=g.getBoundingClientRect();   // kolejność dokumentu: najpierw zewnętrzne
     if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)return g}return null}
 function showFrac(g){if(g===fracCur)return;const c=g.closest("mjx-container"),svg=c&&c.querySelector("svg"),vb=svg&&svg.viewBox.baseVal;
   const r=g.getBoundingClientRect(),s=svg?svg.getBoundingClientRect():null,pad=1;if(!vb||!vb.width||!s.width||!r.width){hideFrac();return}
   const w=r.width+2*pad,h=r.height+2*pad,k=Math.min(FRAC_ZOOM,(innerWidth-40)/w);if(k<1.2){hideFrac();return}
-  const kx=vb.width/s.width,ky=vb.height/s.height,cl=svg.cloneNode(true);
+  const kx=vb.width/s.width,ky=vb.height/s.height,NS="http://www.w3.org/2000/svg";
+  // kopiowany jest tylko powiększany fragment (nie cały wzór): nowy <svg> + przekształcenie rodzica fragmentu
+  // (fontCache:"none" – znaki są ścieżkami wewnątrz fragmentu, nie potrzeba <defs>)
+  const m=svg.getScreenCTM().inverse().multiply(g.parentNode.getScreenCTM()),cl=document.createElementNS(NS,"svg"),wrap=document.createElementNS(NS,"g");
+  wrap.setAttribute("transform","matrix("+[m.a,m.b,m.c,m.d,m.e,m.f].join(" ")+")");wrap.setAttribute("fill","currentColor");wrap.setAttribute("stroke","currentColor");wrap.setAttribute("stroke-width","0");
+  wrap.appendChild(g.cloneNode(true));cl.appendChild(wrap);
   cl.setAttribute("viewBox",[vb.x+(r.left-s.left-pad)*kx,vb.y+(r.top-s.top-pad)*ky,w*kx,h*ky].join(" "));
-  cl.setAttribute("width",w*k);cl.setAttribute("height",h*k);cl.removeAttribute("style");cl.setAttribute("aria-hidden","true");
+  cl.setAttribute("width",w*k);cl.setAttribute("height",h*k);cl.setAttribute("aria-hidden","true");
   if(!fracTip){fracTip=document.createElement("div");fracTip.className="ftip";fracTip.setAttribute("aria-hidden","true");document.body.appendChild(fracTip)}
   fracTip.replaceChildren(cl);fracTip.hidden=false;if(!fracCur)addEventListener("scroll",onFracScroll,{capture:true,passive:true});fracCur=g;
   const tw=fracTip.offsetWidth,th=fracTip.offsetHeight;let x=r.left+r.width/2-tw/2,y=r.top-th-10;if(y<8)y=r.bottom+10;
