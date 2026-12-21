@@ -27,6 +27,7 @@ python build_site.py
 - **Kilka luk w zadaniu** – w trybie nauki i w arkuszu na czas zadanie otwarte z kilkoma wykropkowanymi miejscami (odpowiedź `1. …; 2. …`, `1) …` albo litery `C, F`, tyle części, ile luk w treści) ma osobne pole w miejscu każdej luki (`blankParts` w `src/app.js`). Każda luka jest sprawdzana osobno; w arkuszu punkty są za każdą dobrą lukę. Litery wybierane w jednym zdaniu („… oraz …”) można wpisać w dowolnej kolejności. Enter przechodzi do następnej luki.
 - **Powiększanie ułamków** – najechanie myszą na ułamek we wzorze (na telefonie: dotknięcie) pokazuje dymek z tym ułamkiem ok. 2,6× większym (stała `FRAC_ZOOM` w `src/app.js`). Dymek to przycięta kopia SVG z MathJax, chowa się po zjechaniu z ułamka lub przewinięciu.
 - **Historia arkuszy** – przycisk „Historia arkuszy” przy arkuszu na czas. Każdy ukończony arkusz zapisuje się w localStorage (`cke_exam_hist_v1`): data, % i punkty, zdany / niezdany (podstawa: próg 30 %, stała `PASS_PCT`; rozszerzenie bez progu). „Zobacz zadania” otwiera wynik z odpowiedziami (dobre / złe, można poprawić punkty). Na górze trend % kolejnych arkuszy, osobno dla poziomu podstawowego i rozszerzonego (dymek z wynikiem po najechaniu lub dotknięciu punktu).
+- **Ocena AI zadań otwartych** – w trybie nauki i w arkuszu przy zadaniu otwartym jest pole „Twoje rozwiązanie” (obliczenia, do których udało się dojść), a przy dowodzie pole na dowód. W trybie nauki przycisk „Oceń z AI” pojawia się po niezaliczonym wyniku (przy dowodzie od razu). W arkuszu po „Zakończ i sprawdź” wszystkie niezaliczone zadania otwarte (bez luk) i dowody z treścią idą do AI w jednym zapytaniu. AI proponuje punkty (lista punktów działa dalej), wskazuje prawdopodobny błąd i pokazuje poprawne rozwiązanie od tego miejsca albo prowadzi do końca. Ocena zapisuje się w wyniku i w historii. Szczegóły pośrednika: sekcja „Ocena AI (Cloudflare + Gemini)”.
 - **Lista do powtórki** – każde zadanie sprawdzone w trybie nauki lub w arkuszu zapisuje ostatni wynik (`cke_results_v1`). Błędne trafiają do statusu „do powtórki” i pod przycisk „Powtórz błędne (N)”; znikają po poprawnym rozwiązaniu albo po „Usuń z powtórki”.
 - **Postęp w działach** – panel pod paskiem postępu pokazuje dla każdego działu zrobione/wszystkie i skuteczność (ostatnia próba). Dział z co najmniej 3 sprawdzonymi zadaniami i skutecznością poniżej 60% jest oznaczony jako słaby.
 - **Sprawdzanie wyników otwartych** (`checkAnswer`):
@@ -84,3 +85,18 @@ z przyciskami „Oznacz jako załatwione” i „Usuń”. Strona nie ma serwera
 
 Zgłoszenia są zapisane w localStorage tej przeglądarki. „Eksportuj zgłoszenia (JSON)” robi kopię zapasową
 (`zgloszenia_*.json` jest w `.gitignore`, bo opisy nie powinny być publiczne).
+
+## Ocena AI (Cloudflare + Gemini)
+
+Strona wysyła zadania do pośrednika `ai-worker/` (Cloudflare Worker, adres w stałej `AI_URL` w `src/app.js`), a ten do Gemini API. Klucz Gemini jest tylko w sekretach Cloudflare – nigdy w repozytorium.
+
+| Plik | Co robi |
+|------|---------|
+| `ai-worker/src/index.js` | `POST /ocen` (ocena), `GET /limity`, polecenie dla AI, limity (Durable Object) |
+| `ai-worker/wrangler.toml` | modele (`MODEL_MAIN`, `MODEL_FALLBACK`), limity dzienne, dozwolone adresy strony |
+
+- Model główny `gemini-flash-latest`; gdy zwróci limit, przeciążenie albo nie odpowie w 25 s – `gemini-flash-lite-latest`.
+- Limity (doba UTC): 10 ocen w trybie nauki i 2 arkusze na urządzenie, 40 na adres IP, 450 łącznie, 12 na minutę dla wszystkich, odstęp 5 s. Limity Gemini projektu: Flash 5 / min i 20 / dzień, Flash-Lite 15 / min i 500 / dzień – po limicie Flash pośrednik omija go przez 10 min.
+- Wdrożenie zmian: w `ai-worker/` – `npm install` (raz), `npx wrangler deploy`.
+- Klucz: lokalnie plik `ai-worker/.dev.vars` (`GEMINI_API_KEY=…`, w `.gitignore`); w Cloudflare `npx wrangler secret bulk .dev.vars` (albo `npx wrangler secret put GEMINI_API_KEY`).
+- Test lokalny: `npx wrangler dev` (adres `http://localhost:8787`, lista modeli: `/modele`); logi produkcji: `npx wrangler tail`.

@@ -1,0 +1,31 @@
+# Pośrednik oceny AI (Cloudflare Worker -> Gemini API)
+# Klucz Gemini NIE jest w tym pliku: produkcja – `npx wrangler secret put GEMINI_API_KEY`,
+# lokalnie – plik .dev.vars (jest w .gitignore).
+name = "matura-ai"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# adresy stron, z których pośrednik przyjmuje zapytania (po przecinku)
+ALLOWED_ORIGINS = "https://p4pryq.github.io,http://localhost:8000,http://127.0.0.1:8000"
+# modele Gemini: główny (lepiej znajduje błędy, mały darmowy limit dzienny)
+# i zapasowy (większy limit) – używany, gdy główny zwróci limit 429
+MODEL_MAIN = "gemini-flash-latest"
+MODEL_FALLBACK = "gemini-flash-lite-latest"
+# limity (liczone na dobę UTC)
+LIMIT_DEVICE_STUDY = "10"   # oceny w trybie nauki na urządzenie
+LIMIT_DEVICE_EXAM = "2"     # ocenione arkusze na urządzenie
+LIMIT_IP = "40"             # wszystkie zapytania z jednego adresu IP (np. szkolna sieć)
+LIMIT_GLOBAL = "450"        # wszystkie zapytania łącznie – zapas poniżej dziennego limitu Flash-Lite (500)
+LIMIT_PER_MINUTE = "12"     # wszystkie zapytania na minutę – zapas poniżej limitu Flash-Lite (15 / min)
+# limity Gemini dla projektu strony (AI Studio): Flash 5 / min, 20 / dzień; Flash-Lite 15 / min, 500 / dzień
+MIN_GAP_SECONDS = "5"       # odstęp między zapytaniami z jednego urządzenia
+
+# liczniki limitów: jeden Durable Object (SQLite – dostępny w darmowym planie)
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]
