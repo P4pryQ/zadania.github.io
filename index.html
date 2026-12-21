@@ -50,6 +50,15 @@ button{cursor:pointer}@media (hover:hover){button:hover:not(:disabled){border-co
 .opts{margin:.6em 0 0;display:grid;gap:12px}.opt{display:flex;gap:10px;align-items:center;line-height:2}.opt b{min-width:1.4em}.opt span{overflow:visible;max-width:100%;min-width:0}
 mjx-container[jax="SVG"]{font-size:118%;max-width:100%;overflow:visible;padding:.15em 0;margin:0 .05em}
 mjx-container[jax="SVG"]>svg{overflow:visible}
+@media (any-hover:hover){mjx-container g[data-mml-node="mfrac"]{cursor:zoom-in}}
+.hz{display:inline-block;font-size:.78rem;font-weight:600;border:1px solid var(--bd2);border-radius:999px;padding:1px 10px;margin-left:6px;color:var(--mut);vertical-align:middle}.hz.ok{color:var(--ok);background:var(--okbg);border-color:var(--ok)}.hz.bad{color:var(--bad);background:var(--badbg);border-color:var(--bad)}
+.hth{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}.hch{position:relative;overflow:hidden}.hch svg{display:block}
+.hch .tg{stroke:var(--bd);stroke-width:1}.hch .tp{stroke:var(--mut);stroke-width:1;stroke-dasharray:4 4}.hch .tl{fill:var(--mut);font-size:11px}.hch .tv{fill:var(--tx);font-size:12px;font-weight:700}
+.hch .tln{fill:none;stroke:var(--ac);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.hch .tdt{fill:var(--ac);stroke:var(--card);stroke-width:2}.hch .tdt.on{r:6}.hch .thit{fill:transparent;cursor:pointer}
+.ttip{position:absolute;pointer-events:none;background:var(--card);color:var(--tx);border:1px solid var(--bd2);border-radius:8px;padding:5px 9px;font-size:.78rem;line-height:1.35;box-shadow:0 4px 14px rgba(0,0,0,.15);white-space:nowrap}.ttip[hidden]{display:none}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.hrm{flex:1 1 220px;display:flex;flex-direction:column}.hrr{display:flex;align-items:baseline;gap:8px}.hpct{font-size:1.3rem;font-weight:700;font-variant-numeric:tabular-nums}.hrow .btns{margin:0 0 6px}
+.blk{display:inline-block;width:8.5em;max-width:100%;min-height:32px;padding:3px 8px;margin:2px 3px;vertical-align:baseline;font-size:.95rem}.blk.let{width:3.4em;text-align:center;text-transform:uppercase;font-weight:700}.blk.good{border-color:var(--ok);background:var(--okbg)}.blk.bad{border-color:var(--bad);background:var(--badbg)}
+.ftip{position:fixed;z-index:60;pointer-events:none;background:var(--card);color:var(--tx);border:1px solid var(--bd2);border-radius:10px;padding:8px 12px;box-shadow:0 6px 22px rgba(0,0,0,.2)}.ftip[hidden]{display:none}.ftip svg{display:block;overflow:hidden}
 .eq mjx-container[jax="SVG"],.ln.eq{font-size:125%}
 .eq{overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.4em 0;scrollbar-width:thin}
 .ln{line-height:2}.d .ln{margin-bottom:.55em}
@@ -140,7 +149,7 @@ details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:7px 12
 /* arkusz na czas */
 .xhd{position:sticky;top:-14px;background:var(--bg);z-index:2;padding:6px 0;flex-wrap:wrap}.xhd .esp{flex:1}
 .xt{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.05rem;border:1px solid var(--bd2);border-radius:8px;padding:2px 10px}.xt.low{color:var(--bad);border-color:var(--bad)}
-#xPause[aria-pressed="true"]{border-color:var(--bad);color:var(--bad)}
+#xPause[aria-pressed="true"]{border-color:var(--bad);color:var(--bad)}.xpz{text-align:center}.xpz .btns{justify-content:center}.xpz .btns button{display:flex;flex-direction:column;align-items:center;line-height:1.25}.xpz small{font-weight:400;font-size:.76rem;opacity:.85}
 .xnav{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px}.xnav button{min-width:38px;min-height:30px;padding:2px 6px;font-size:.8rem}
 .xnav button.an{background:var(--okbg);border-color:var(--ok)}.xnav button[aria-current="true"]{outline:2px solid var(--ac);outline-offset:1px;font-weight:700}
 .optb.sel{border-color:var(--ac);background:var(--acbg)}.pfr>button{min-width:44px}.pfr>button[aria-pressed="true"]{background:var(--acbg);color:var(--ac);font-weight:700;border-color:var(--ac)}
@@ -261,7 +270,7 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 <div class="pbar"><i id="pb"></i></div>
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>
 <div class="learn"><b>Tryb nauki:</b> wylosuj <input type="number" id="sN" min="1" value="10" aria-label="Liczba zadań"> zadań z filtrów <label><input type="checkbox" id="sU"> tylko niezrobione</label> <button class="pri" id="sGo">Rozpocznij naukę</button> <button id="rvGo" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle">Powtórz błędne (0)</button></div>
-<div class="learn"><b>Arkusz na czas:</b> <span id="xInfo" class="xinfo">wybierz arkusz w filtrze „Arkusz” powyżej</span> <button class="pri" id="xGo" disabled>Rozwiąż cały arkusz (3 h)</button> <button id="xRes" hidden></button></div>
+<div class="learn"><b>Arkusz na czas:</b> <span id="xInfo" class="xinfo">wybierz arkusz w filtrze „Arkusz” powyżej</span> <button class="pri" id="xGo" disabled>Rozwiąż cały arkusz (3 h)</button> <button id="xRes" hidden></button> <button id="hGo" title="Ukończone arkusze: wynik, data, zdany / niezdany i trend">Historia arkuszy</button></div>
 </section>
 
 <div class="one" id="oneBar" hidden>Pokazano zadanie z linku. <button id="oneAll">Pokaż wszystkie zadania</button></div>
@@ -308,6 +317,8 @@ const LEGACY_DONE_KEYS = ["matura_done_v1"];   // stare klucze – przenoszone j
 const PREFS_KEY = "cke_done_prefs_v1";         // localStorage: filtr „Status” i „tylko niezrobione”
 const RES_KEY = "cke_results_v1";              // localStorage: {id: {ok:1|0, n:liczba prób, t:czas}} – ostatni wynik w nauce/arkuszu
 const EXAM_KEY = "cke_exam_v1";                // localStorage: rozpoczęty arkusz na czas (odpowiedzi, start, czas)
+const HIST_KEY = "cke_exam_hist_v1";           // localStorage: historia ukończonych arkuszy (kopie stanu arkusza z wynikiem)
+const PASS_PCT = 30;                           // próg zdania matury podstawowej (%); rozszerzona – bez progu
 const EXAM_MIN = 180;                          // czas arkusza na czas w minutach (jak na egzaminie: 3 h)
 const REPORT_CATEGORIES = ["Błędny wzór / potęga / ułamek","Błędna odpowiedź lub rozwiązanie","Śmieci z PDF-a / formatowanie","Zły dział lub brak rysunku","Inne"];
 const TYPE_LABEL = {abcd:"zamknięte",pf:"zamknięte",open:"otwarte",proof:"dowód"};
@@ -356,13 +367,38 @@ function cleanLines(s){return String(s||"").split("\n").map(l=>l.trim()).filter(
 /* rysunek: [ścieżka, szerokość, wysokość] (img/…, ładowany przy przewinięciu) albo dawny data URI */
 function imgHTML(im){if(!im)return"";const a=Array.isArray(im)?im:[im,0,0];
   return'<img class="fi" src="'+esc(a[0])+'" alt="rysunek do zadania" loading="lazy" decoding="async"'+(a[1]?' width="'+a[1]+'" height="'+a[2]+'"':"")+">"}
-function rich(s){return cleanLines(s).map(l=>{
+function rich(s,blk){let k=0;return cleanLines(s).map(l=>{
   const m=l.match(/^\[\[FIG:([^\]]+)\]\]$/);
   if(m) return imgHTML(IMAGES[m[1]]);
   const eq=/^\$[^$]*\$$/.test(l);
   /* wzór w osobnej linii z ułamkiem/granicą/symbolem Newtona/sumą/całką – w trybie wyświetlanym (większy, czytelniejszy) */
   if(eq&&TALL_MATH.test(l)&&!/\\displaystyle/.test(l))l="$\\displaystyle "+l.slice(1);
-  return '<div class="ln'+(eq?" eq":"")+'">'+esc(l)+"</div>";}).join("")}
+  /* blk(k) – HTML k-tej luki („……”) poza wzorami $…$ (pola do wpisania w trybie nauki i arkuszu) */
+  return '<div class="ln'+(eq?" eq":"")+'">'+(blk&&!eq?l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?esc(x):esc(x).replace(BLANK_RE,()=>blk(k++))).join(""):esc(l))+"</div>";}).join("")}
+/* zadania z kilkoma wykropkowanymi miejscami: osobne pole w miejscu każdej luki
+   - odpowiedź „1. …; 2. …”, „1) …; 2) …” albo litery „C, F”, liczba części = liczba luk w treści (inaczej zwykłe jedno pole),
+   - litery wpisywane w jednym zdaniu („… oraz …”) – w dowolnej kolejności, pozostałe – po kolei. */
+const BLANK_RE=/(?:…|\.{3,})[….]*/g;
+const blankCache=new Map();
+function blankParts(t){if(!t||t.type!=="open")return null;if(blankCache.has(t.id))return blankCache.get(t.id);
+  const a=String(t.answer||"").trim();let p=null,r=null;
+  if(/^1[.)]\s/.test(a))p=a.split(/;\s*(?=\d+[.)]\s)/).map(x=>x.replace(/^\d+[.)]\s+/,"").trim());
+  else if(/^[A-F](\s*,\s*[A-F])+$/.test(a))p=a.split(",").map(x=>x.trim());
+  if(p&&p.length>1&&p.every(Boolean)){
+    const per=cleanLines(t.question).map(l=>/^\$[^$]*\$$/.test(l)||/^\[\[FIG:/.test(l)?0:l.split(/(\$[^$]*\$)/).filter((x,i)=>!(i%2)).reduce((n,x)=>n+(x.match(BLANK_RE)||[]).length,0)),
+      n=per.reduce((x,y)=>x+y,0),letters=p.every(x=>/^[A-F]$/.test(x));
+    if(n===p.length)r={parts:p,letters,any:letters&&per.some(x=>x===n)}}
+  blankCache.set(t.id,r);return r}
+function blankHTML(bl,k,v){return'<input type="text" class="blk'+(bl.letters?" let":"")+'" data-b="'+k+'" aria-label="Odpowiedź w miejscu '+(k+1)+'" value="'+esc(v||"")+'" autocomplete="off" autocapitalize="'+(bl.letters?"characters":"off")+'" autocorrect="off" spellcheck="false" enterkeyhint="next">'}
+const blankVals=()=>[...document.querySelectorAll("#studyBody .blk")].map(i=>i.value);
+/* które luki wypełniono dobrze (tablica true/false) */
+function blankScore(t,vals){const b=blankParts(t);
+  if(b.any){const want=new Set(b.parts),seen=new Set();return b.parts.map((_,k)=>{const v=String(vals[k]||"").toUpperCase().replace(/[^A-F]/g,"");const g=v.length===1&&want.has(v)&&!seen.has(v);seen.add(v);return g})}
+  return b.parts.map((c,k)=>checkAnswer(String(vals[k]||""),c))}
+const blankHint=bl=>'<p class="xmeta">Wpisz odpowiedzi w wykropkowanych miejscach w treści'+(bl.letters?" (litery)":"")+(bl.any?", w dowolnej kolejności":"")+".</p>";
+const partHTML=(bl,x)=>bl.letters?"<b>"+esc(x)+"</b>":esc(x.indexOf("$")>=0?x:"$"+x+"$");
+let lastBlk=null;
+function curField(def){const f=lastBlk&&lastBlk.isConnected?lastBlk:document.querySelector("#studyBody .blk");return f||def}
 const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
 /* MathJax (najcięższa praca dla procesora):
    - przebiegi w kolejce, nigdy kilka naraz,
@@ -692,22 +728,23 @@ function bindReport(){
    ===================================================================== */
 let S=null;
 function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startStudy(list){stopExam();S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
-function closeStudy(){stopExam();$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
+function startStudy(list){stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
+function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
 function studyStart(){let pool=filtered.slice();if($("sU").checked)pool=pool.filter(t=>!isDone(t.id));
   if(!pool.length){alert("Brak zadań do nauki dla tych filtrów.");return}
   const n=Math.max(1,Math.min(pool.length,parseInt($("sN").value)||10));startStudy(shuffled(pool).slice(0,n))}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
 function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
-  const t=S.list[S.i];S.answered=false;
+  const t=S.list[S.i],bl=blankParts(t);S.answered=false;
   let h=head()+'<div class="card"><div class="bds" style="margin:0 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span></div>"
-   +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
+   +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
+  else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
-  h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn");if(inp&&!TOUCH)inp.focus()}
+  h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML){
   const t=S.list[S.i];S.answered=true;S.res.push({t,ok});recordResult(t.id,ok);
   document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);
@@ -720,13 +757,18 @@ function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim())
   if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}
   const ok=got.every((v,i)=>v===want[i]);document.querySelectorAll("#sCheck").forEach(b=>b.disabled=true);document.querySelectorAll("tr[data-pf]").forEach((r,k)=>{r.classList.add(got[k]===want[k]?"good":"bad");r.querySelectorAll("button").forEach(x=>x.disabled=true)});
   finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t)+".")}
-function checkOpen(skip){const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
+function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,ok=!skip&&c===good.length;
+  ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
+  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+bl.parts.map((x,k)=>"<b>"+(k+1)+".</b> "+partHTML(bl,x)).join(" · ")+(bl.any?" (w dowolnej kolejności)":"");
+  if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
+  finishItem(ok,fb)}
+function checkOpen(skip){if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
   $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
   let fb=ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
   fb+='<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
   if(!ok&&!skip)fb+='<div class="ovr">Twój wynik: <b>'+esc(v||"(pusto)")+'</b>. Jeśli to ta sama wartość, tylko zapisana inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb)}
-function insertMath(i,id){const inp=$(id||"sIn"),b=MATH_BUTTONS[i],s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+b[1]+inp.value.slice(e);const p=s+b[1].length-b[2];inp.focus();inp.setSelectionRange(p,p)}
+function insertMath(i,id){const inp=id&&id.nodeType?id:$(id||"sIn"),b=MATH_BUTTONS[i],s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+b[1]+inp.value.slice(e);const p=s+b[1].length-b[2];inp.focus();inp.setSelectionRange(p,p)}
 function renderSummary(){
   const good=S.res.filter(r=>r.ok).length,bad=S.res.filter(r=>!r.ok);
   let h='<div class="shd"><b>Podsumowanie</b><button id="sExit">Zamknij</button></div><div class="sum">Dobrze zrobione: '+good+" / "+S.res.length+"</div>";
@@ -736,70 +778,99 @@ function renderSummary(){
     h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+"</span></div></div><div class=\"d\">"+rich(t.question)+optionsHTML(t)+"</div>"
      +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details></div>"})}
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
-function bindStudy(){
+function bindStudy(){initHist();addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
+  addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>SHEETS[x.k].level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
   $("sGo").onclick=studyStart;
   $("rvGo").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
   $("xGo").onclick=()=>{if(!F.sheet)return;const old=loadExam();
     if(old&&!old.done&&!confirm("Masz rozpoczęty arkusz „"+SHEETS[old.k].sheet+"”. Zacząć nowy? Poprzednie odpowiedzi przepadną."))return;startExam(F.sheet)};
   $("xRes").onclick=()=>{X=loadExam();if(X)openExam();else updExamBtn()};
-  $("studyBody").addEventListener("input",e=>{if(X&&!X.done&&e.target.id==="xIn"){X.ans[X.ids[X.i]]=e.target.value;saveExam();markNav()}});
+  $("studyBody").addEventListener("input",e=>{if(!X||X.done)return;
+    if(e.target.id==="xIn"){X.ans[X.ids[X.i]]=e.target.value;saveExamSoon();markNav()}
+    else if(e.target.classList.contains("blk")){X.ans[X.ids[X.i]]=blankVals();saveExamSoon();markNav()}});
   $("studyBody").addEventListener("change",e=>{if(X&&X.done&&e.target.dataset.xp)setExamPts(e.target.dataset.xp,+e.target.value)});
-  $("studyBody").addEventListener("click",e=>{if(X){examClick(e);return}if(!S)return;const b=e.target.closest("button");if(!b)return;
+  $("hGo").onclick=renderHistory;
+  $("studyBody").addEventListener("click",e=>{if(X){examClick(e);return}if(HV){histClick(e);return}if(!S)return;const b=e.target.closest("button");if(!b)return;
     if(b.id==="sExit"){closeStudy();return}
     if(b.dataset.opt&&!S.answered){checkAbcd(b.dataset.opt);return}
     if(b.closest("[data-pf]")&&!S.answered){const g=b.closest("[data-pf]");g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));return}
     if(b.id==="sCheck"&&!S.answered){S.list[S.i].type==="pf"?checkPf():checkOpen(false);return}
     if(b.id==="sSkip"&&!S.answered){checkOpen(true);return}
-    if(b.dataset.ins!==undefined&&!S.answered){insertMath(+b.dataset.ins);return}
+    if(b.dataset.ins!==undefined&&!S.answered){insertMath(+b.dataset.ins,curField("sIn"));return}
     if(b.dataset.self!==undefined&&!S.answered){const ok=b.dataset.self==="1";document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.");return}
     if(b.id==="sOverride"){const r=S.res[S.res.length-1];r.ok=true;recordResult(r.t.id,true,true);const fb=document.querySelector("#sFb .fb");fb.className="fb good";b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku.";return}
     if(b.id==="sNext"){S.i++;renderStudy();return}
     if(b.id==="sAgain"){startStudy(shuffled(S.res.filter(r=>!r.ok).map(r=>r.t)));return}
     if(b.id==="sMark"){S.res.filter(r=>r.ok).forEach(r=>setDone(r.t.id,true));b.textContent="Zapisano jako zrobione";b.disabled=true;updateProgress()}});
+  /* zmiana karty w czasie arkusza: zapamiętujemy chwilę wyjścia (X.away), po powrocie pytamy, czy czas miał lecieć */
   document.addEventListener("visibilitychange",()=>{if(!X||X.done||$("study").hidden)return;
-    clearInterval(xTimer);xTimer=null;if(!document.hidden){tickExam();if(X&&!X.done)xTimer=setInterval(tickExam,1000)}});
-  $("studyBody").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="sIn"&&S&&!S.answered){e.preventDefault();checkOpen(false)}})}
+    clearInterval(xTimer);xTimer=null;
+    if(document.hidden){if(!X.paused&&!X.away)X.away=Date.now();if(X.away||saveT)saveExam();return}
+    if(X.away){if(Date.now()-X.away<AWAY_MIN){delete X.away;saveExam()}else renderExam()}
+    tickExam();runTimer()});
+  addEventListener("pagehide",()=>{if(X&&saveT)saveExam()});   // zamknięcie strony – dopisz odłożony zapis
+  $("studyBody").addEventListener("keydown",e=>{if(e.key!=="Enter")return;
+    if(e.target.id==="sIn"&&S&&!S.answered){e.preventDefault();checkOpen(false);return}
+    if(e.target.classList.contains("blk")){e.preventDefault();const ins=[...document.querySelectorAll("#studyBody .blk")],n=ins[ins.indexOf(e.target)+1];   // Enter: następna luka, w ostatniej – Sprawdź
+      if(n)n.focus();else if(S&&!S.answered)checkOpen(false);else e.target.blur()}});
+  $("studyBody").addEventListener("focusin",e=>{if(e.target.classList.contains("blk"))lastBlk=e.target})}
 
 /* =====================================================================
    7b. ARKUSZ NA CZAS (cały arkusz po kolei, licznik 3 h, wynik w punktach)
       - stan zapisywany w localStorage (EXAM_KEY): można przerwać i wznowić,
         czas liczy się od startu (jak na egzaminie, także gdy strona jest zamknięta),
         przycisk „Pauza” zatrzymuje licznik (X.paused = chwila zatrzymania; po wznowieniu
-        start przesuwa się o długość pauzy, a X.pz sumuje pauzy do podsumowania),
+        start przesuwa się o długość pauzy, a X.pz sumuje pauzy do podsumowania); w czasie pauzy zadania są ukryte,
+      - po powrocie na kartę (X.away = chwila wyjścia) pytanie: czas leciał czy przywrócić czas sprzed wyjścia
+        (do odpowiedzi licznik stoi; nieobecność krótsza niż AWAY_MIN liczy się normalnie),
       - zamknięte i P/F oceniane automatycznie, otwarte: porównanie wyniku
         (z przyciskiem „inny zapis – zaliczam” i ręcznym wyborem punktów), dowody: samoocena.
    ===================================================================== */
 let X=null,xTimer=null;
-function saveExam(){if(X)store.set(EXAM_KEY,JSON.stringify(X));else store.del(EXAM_KEY)}
+let saveT=0;
+function saveExamSoon(){clearTimeout(saveT);saveT=setTimeout(saveExam,600)}   // pisanie w polu: zapis po chwili przerwy
+function saveExam(){clearTimeout(saveT);saveT=0;if(!X){store.del(EXAM_KEY);return}if(!X.hist)store.set(EXAM_KEY,JSON.stringify(X));if(X.done&&X.hid)histPut(X)}   // ukończony arkusz trafia też do historii
 function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&SHEETS[x.k]&&Array.isArray(x.ids)){x.ids=x.ids.filter(id=>byId[id]&&SHEETS[x.k].items.has(id));x.i=Math.min(x.i||0,x.ids.length-1);return x.ids.length?x:null}}catch(e){}return null}
-function stopExam(){clearInterval(xTimer);xTimer=null;X=null}
-const examLeft=(x=X)=>x.start+x.dur-(x.paused||Date.now());   // przy pauzie czas stoi
+function stopExam(){if(saveT&&X)saveExam();clearInterval(xTimer);xTimer=null;X=null}
+const AWAY_MIN = 3000;                         // ms: krótsze wyjście z karty nie wywołuje pytania
+const examLeft=(x=X)=>x.start+x.dur-(x.paused||x.away||Date.now());   // przy pauzie i do odpowiedzi po powrocie na kartę czas stoi
 function unpauseExam(){if(!X.paused)return;const d=Math.max(0,Date.now()-X.paused);X.start+=d;X.pz=(X.pz||0)+d;delete X.paused}
-function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();   // zadania zostają widoczne – zmienia się tylko przycisk i licznik
-  const b=$("xPause");if(b){b.setAttribute("aria-pressed",!!X.paused);b.title=X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu";b.textContent=X.paused?"▶ Wznów czas":"⏸ Pauza"}tickExam()}
+function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();renderExam();runTimer()}
+function awayAnswer(restore){const d=Math.max(0,Date.now()-X.away);delete X.away;if(restore){X.start+=d;X.pz=(X.pz||0)+d}saveExam();
+  if(examLeft()<=0){finishExam(true);return}renderExam();runTimer()}
 function fmtTime(ms){const s=Math.max(0,Math.floor(ms/1000));return Math.floor(s/3600)+":"+String(Math.floor(s/60)%60).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 const xItem=id=>SHEETS[X.k].items.get(id);
 function updExamBtn(){const b=$("xGo"),sh=F.sheet&&SHEETS[F.sheet];b.disabled=!sh;
   $("xInfo").textContent=sh?sh.sheet+" · poziom "+sh.level+" · "+sh.items.size+" zad. · "+[...sh.items.keys()].reduce((a,id)=>a+byId[id].points,0)+" pkt":"wybierz arkusz w filtrze „Arkusz” powyżej";
+  const nh=loadHist().length;$("hGo").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");
   const x=loadExam(),r=$("xRes");r.hidden=!x;
   if(x)r.textContent=x.done?"Wynik arkusza: "+SHEETS[x.k].sheet:"Wznów: "+SHEETS[x.k].sheet+" (zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":"")+")"}
 function startExam(k){const ids=[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
   X={k,ids,ans:{},start:Date.now(),dur:EXAM_MIN*60000,i:0,done:false,pts:{},auto:{}};saveExam();openExam()}
-function openExam(){S=null;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
+function openExam(){S=null;HV=false;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
   if(!X.done&&examLeft()<=0){finishExam(true);return}
   if(X.done){renderExamResult();return}
-  renderExam();xTimer=setInterval(tickExam,1000)}
-function tickExam(){if(!X||X.done){clearInterval(xTimer);return}const l=examLeft(),el=$("xT");
-  if(el){el.textContent=fmtTime(l);el.classList.toggle("low",l<15*60000&&!X.paused)}if(l<=0)finishExam(true)}
+  renderExam();runTimer()}
+/* licznik co sekundę tylko, gdy czas płynie i karta jest widoczna (pauza, pytanie po powrocie, ukryta karta – bez timera) */
+function runTimer(){clearInterval(xTimer);xTimer=null;if(X&&!X.done&&!X.paused&&!X.away&&!document.hidden)xTimer=setInterval(tickExam,1000)}
+function tickExam(){if(!X||X.done){clearInterval(xTimer);xTimer=null;return}const l=examLeft(),el=$("xT");
+  if(el){const v=fmtTime(l);if(el.textContent!==v)el.textContent=v;el.classList.toggle("low",l<15*60000&&!X.paused&&!X.away)}if(l<=0)finishExam(true)}
 const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.every(Boolean):!!(a&&String(a).trim())};
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
-function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t);
-  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span><button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+'</button><span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button><button class="pri" id="xEnd">Zakończ i sprawdź</button></div>';
+function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:a?[a]:[];
+  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span>'+(X.away?"":'<button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ i sprawdź</button>')+"</div>";
+  if(X.away){const d=Date.now()-X.away,run=X.start+X.dur-Date.now();
+    h+='<div class="card xpz"><p><b>Karta z arkuszem była nieaktywna przez '+fmtTime(d)+'.</b></p><p class="xmeta">Czy w tym czasie zegar miał odliczać czas? Do wyboru licznik stoi, a zadania są ukryte.</p>'
+     +'<div class="btns"><button class="pri" id="xAwayBack">Przywróć czas sprzed wyjścia<small>zostanie '+fmtTime(examLeft())+'</small></button><button id="xAwayRun">Czas leciał<small>'+(run>0?"zostanie "+fmtTime(run):"czas minął – arkusz się zakończy")+"</small></button></div></div>";
+    setHTML($("studyBody"),h);$("study").scrollTop=0;return}
+  if(X.paused){h+='<div class="card xpz"><p><b>Czas zatrzymany.</b></p><p class="xmeta">Zadania są ukryte na czas pauzy. Odpowiedzi są zapisane.</p><div class="btns"><button class="pri" id="xPause2">▶ Wznów czas</button></div></div>';
+    setHTML($("studyBody"),h);$("study").scrollTop=0;return}
   h+='<div class="xnav" aria-label="Spis zadań">'+X.ids.map((id,j)=>'<button data-xj="'+j+'" class="'+(xAnswered(id)?"an":"")+'"'+(j===X.i?' aria-current="true"':"")+">"+esc(xItem(id).number)+"</button>").join("")+"</div>";
   h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"
-   +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
+   +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question,bl?k=>blankHTML(bl,k,av[k]):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd")h+=["A","B","C","D"].map(k=>'<button class="optb'+(a===k?" sel":"")+'" data-xo="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("");
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
+  else if(t.type==="open"&&bl)h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
   else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>";
   else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="5" placeholder="Miejsce na notatki (nieobowiązkowe). Dowód ocenisz sam po zakończeniu, porównując z rozwiązaniem.">'+esc(a||"")+"</textarea>";
   h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":"Zakończ i sprawdź")+"</button></div></div>";
@@ -812,43 +883,48 @@ function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!==
   finishExam(false)}
 function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(X.done){resultClick(b);return}
-  if(b.id==="xPause"){togglePause();return}
+  if(b.id==="xAwayBack"||b.id==="xAwayRun"){if(X.away)awayAnswer(b.id==="xAwayBack");return}
+  if(X.away&&b.id!=="xExit")return;
+  if(b.id==="xPause"||b.id==="xPause2"){togglePause();return}
+  if(X.paused&&b.id!=="xEnd"&&b.id!=="xExit")return;
   const t=byId[X.ids[X.i]];
   if(b.dataset.xo){X.ans[t.id]=b.dataset.xo;saveExam();document.querySelectorAll("[data-xo]").forEach(x=>x.classList.toggle("sel",x===b));markNav();return}
   const pr=b.closest("[data-xpf]");if(pr&&b.dataset.v){pr.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
     X.ans[t.id]=[...document.querySelectorAll("[data-xpf]")].map(r=>{const q=r.querySelector('[aria-pressed="true"]');return q?q.dataset.v:""});saveExam();markNav();return}
-  if(b.dataset.xins!==undefined){insertMath(+b.dataset.xins,"xIn");X.ans[t.id]=$("xIn").value;saveExam();markNav();return}
+  if(b.dataset.xins!==undefined){if(blankParts(t)){insertMath(+b.dataset.xins,curField("xIn"));X.ans[t.id]=blankVals()}else{insertMath(+b.dataset.xins,"xIn");X.ans[t.id]=$("xIn").value}saveExam();markNav();return}
   if(b.dataset.xj!==undefined){X.i=+b.dataset.xj;saveExam();renderExam();return}
   if(b.id==="xPrev"){X.i--;saveExam();renderExam();return}
   if(b.id==="xNext"){if(X.i+1<X.ids.length){X.i++;saveExam();renderExam()}else confirmEnd(b);return}
   if(b.id==="xEnd"){confirmEnd(b);return}
   if(b.id==="xExit"){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn()}}
-function finishExam(timeUp){clearInterval(xTimer);unpauseExam();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};
-  X.ids.forEach(id=>{const t=byId[id],a=X.ans[id];let ok=null;
-    if(t.type==="abcd")ok=a===t.answer.trim();
+function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if(!X.hid)X.hid=Date.now();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};
+  X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],bl=blankParts(t);let ok=null,part=0;
+    if(t.type==="open"&&bl&&Array.isArray(a)){const g=blankScore(t,a);part=g.filter(Boolean).length/g.length;ok=part===1}   // luki: punkty za każdą dobrą
+    else if(t.type==="abcd")ok=a===t.answer.trim();
     else if(t.type==="pf"){const w=t.answer.split(",").map(v=>v.trim());ok=Array.isArray(a)&&w.every((v,k)=>a[k]===v)}
     else if(t.type==="open")ok=!!(a&&checkAnswer(a,t.answer));
-    X.auto[id]=ok;X.pts[id]=ok?t.points:0;
+    X.auto[id]=ok;X.pts[id]=ok?t.points:Math.floor(t.points*part+1e-9);
     if(ok!==null&&(ok||xAnswered(id)||t.type!=="proof"))recordResult(id,ok)});
   saveExam();$("study").hidden=false;document.body.style.overflow="hidden";renderExamResult()}
 function examTotals(){let p=0,m=0;X.ids.forEach(id=>{p+=X.pts[id]||0;m+=byId[id].points});return[p,m]}
 function setExamPts(id,v){const t=byId[id];X.pts[id]=v;saveExam();recordResult(id,v>=t.points,X.auto[id]!==null);
-  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(SHEETS[X.k].level,Math.round(100*p/m));
   const c=document.querySelector('.xr[data-xr="'+CSS.escape(id)+'"]');if(c){c.classList.toggle("ok",v>=t.points);c.classList.toggle("bad",v<t.points)}}
 function yourAnswerHTML(t,a){
   if(t.type==="proof")return a&&String(a).trim()?esc(a):'<span class="muted">dowód – oceń sam, porównując z rozwiązaniem</span>';
   if(a==null||(Array.isArray(a)?!a.some(Boolean):!String(a).trim()))return'<span class="muted">brak odpowiedzi</span>';
   if(t.type==="abcd")return"<b>"+esc(a)+".</b> "+(t.options&&t.options[a]?esc(t.options[a]):"");
   if(t.type==="pf")return a.map((v,k)=>"<b>"+(k+1)+".</b> "+(PF_NAME[v]||"—")).join(" · ");
+  if(Array.isArray(a))return a.map((v,k)=>"<b>"+(k+1)+".</b> "+(String(v||"").trim()?esc(v):'<span class="muted">—</span>')).join(" · ");
   return esc(a)}
 function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
-  let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">Zamknij</button></div>'
-   +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span></div>"
-   +'<p class="xmeta">Czas: '+fmtTime(used)+(X.pz?" (bez pauz; pauzy łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
+  let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
+   +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span> <span id=\"xPass\">"+passHTML(sh.level,Math.round(100*p/m))+"</span></div>"
+   +'<p class="xmeta">Data: '+esc(fmtDate(X.end||X.hid||Date.now()))+'. Czas: '+fmtTime(used)+(X.pz?" (bez pauz; zatrzymany łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
    +'<div class="btns" style="margin:0 0 14px"><button class="pri" id="xRev">Powtórz błędne w trybie nauki</button></div>';
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],pt=X.pts[id]||0,au=X.auto[id];
     const sel='<select data-xp="'+esc(id)+'" aria-label="Punkty za zadanie">'+Array.from({length:t.points+1},(_,k)=>'<option value="'+k+'"'+(k===pt?" selected":"")+">"+k+"</option>").join("")+"</select> / "+t.points+" pkt";
-    h+='<div class="card xr '+(pt>=t.points?"ok":"bad")+'" data-xr="'+esc(id)+'"><div class="ch"><div><span class="nr">Zadanie '+esc(xItem(id).number)+'</span><span class="src">'+(au===null?"do samooceny":au?"dobrze":"źle")+'</span></div><label class="xpts">'+sel+"</label></div>"
+    h+='<div class="card xr '+(pt>=t.points?"ok":"bad")+'" data-xr="'+esc(id)+'"><div class="ch"><div><span class="nr">Zadanie '+esc(xItem(id).number)+'</span><span class="src">'+(au===null?"do samooceny":au?"dobrze":pt>0?"częściowo":"źle")+'</span></div><label class="xpts">'+sel+"</label></div>"
      +'<div class="xa"><b>Twoja odpowiedź:</b> '+yourAnswerHTML(t,a)+"</div>"
      +(t.type==="proof"?"":'<div class="xa"><b>Poprawna:</b> '+answerHTML(t)+"</div>")
      +(t.type==="open"&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
@@ -856,8 +932,66 @@ function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end|
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function resultClick(b){
   if(b.dataset.xsame){const id=b.dataset.xsame;setExamPts(id,byId[id].points);const s=document.querySelector('[data-xp="'+CSS.escape(id)+'"]');if(s)s.value=byId[id].points;b.closest(".ovr").textContent="Zaliczone – inny zapis tego samego wyniku.";return}
-  if(b.id==="xClose"){store.del(EXAM_KEY);closeStudy();updExamBtn();return}
-  if(b.id==="xRev"){const l=X.ids.filter(id=>(X.pts[id]||0)<byId[id].points).map(id=>byId[id]);store.del(EXAM_KEY);updExamBtn();if(l.length)startStudy(l);else{closeStudy()}}}
+  if(b.id==="xClose"){if(X.hist){renderHistory();return}store.del(EXAM_KEY);closeStudy();updExamBtn();return}
+  if(b.id==="xRev"){const l=X.ids.filter(id=>(X.pts[id]||0)<byId[id].points).map(id=>byId[id]);if(!X.hist)store.del(EXAM_KEY);updExamBtn();if(l.length)startStudy(l);else{closeStudy()}}}
+
+/* =====================================================================
+   7c. HISTORIA ARKUSZY (ukończone arkusze na czas)
+      - każdy ukończony arkusz to kopia stanu X z polem hid (chwila zakończenia) w HIST_KEY;
+        zmiana punktów w wyniku (także otwartym z historii) aktualizuje wpis,
+      - lista: data, arkusz, % i punkty, zdany / niezdany (podstawa: ≥ PASS_PCT %), rozszerzenie bez progu,
+      - „Zobacz zadania” otwiera zwykły ekran wyniku (X.hist = true – nie rusza bieżącego arkusza),
+      - trend % osobno dla poziomu podstawowego i rozszerzonego (wykres SVG, dymek przy punkcie).
+   ===================================================================== */
+let HV=false;                                  // ekran historii otwarty
+let histMem=null;                              // historia w pamięci – localStorage czytany raz (przycisk odświeża się przy każdym filtrze)
+function rawHist(){if(histMem)return histMem;try{const a=JSON.parse(store.get(HIST_KEY)||"[]");histMem=Array.isArray(a)?a.filter(e=>e&&e.hid):[]}catch(e){histMem=[]}return histMem}
+function histWrite(a){histMem=a;store.set(HIST_KEY,JSON.stringify(a))}
+function loadHist(){return rawHist().filter(e=>SHEETS[e.k]&&Array.isArray(e.ids)&&e.ids.some(id=>byId[id]))}
+function histPut(x){const a=rawHist().slice(),c=JSON.parse(JSON.stringify(x));["hist","i","paused","away"].forEach(k=>delete c[k]);const i=a.findIndex(e=>e.hid===c.hid);if(i>=0)a[i]=c;else a.push(c);histWrite(a)}
+function histDel(hid){histWrite(rawHist().filter(e=>e.hid!==hid))}
+function examPct(x){let p=0,m=0;x.ids.forEach(id=>{if(byId[id]){p+=(x.pts&&x.pts[id])||0;m+=byId[id].points}});return{p,m,pct:m?Math.round(100*p/m):0}}
+function passHTML(level,pct){return level==="podstawowy"?(pct>=PASS_PCT?'<span class="hz ok">✓ zdany</span>':'<span class="hz bad">✗ niezdany</span>'):'<span class="hz">bez progu</span>'}
+/* arkusz ukończony przed dodaniem historii (wynik jeszcze w EXAM_KEY) – dopisz go raz */
+function initHist(){const x=loadExam();if(x&&x.done&&!x.hid){x.hid=x.end||Date.now();store.set(EXAM_KEY,JSON.stringify(x));histPut(x)}}
+const dShort=d=>new Date(d).toLocaleDateString("pl-PL",{day:"2-digit",month:"2-digit"});
+function renderHistory(){stopExam();S=null;HV=true;$("study").hidden=false;document.body.style.overflow="hidden";
+  const a=loadHist().sort((x,y)=>y.hid-x.hid);
+  let h='<div class="shd"><b>Historia arkuszy</b><button id="hClose">Zamknij</button></div>';
+  if(!a.length)h+='<p class="xmeta">Nie ma jeszcze ukończonych arkuszy. Po zakończeniu arkusza na czas jego wynik zapisze się tutaj.</p>';
+  else{["podstawowy","rozszerzony"].forEach(lv=>{const n=a.filter(x=>SHEETS[x.k].level===lv).length;if(!n)return;
+      h+='<div class="card htr"><div class="hth"><b>Trend · poziom '+lv+'</b><span class="xmeta">'+n+" "+(n===1?"arkusz":pl3(n,"arkusze","arkuszy"))+" · "+(lv==="podstawowy"?"próg zdania "+PASS_PCT+"%":"bez progu zdania")+'</span></div><div class="hch" data-lv="'+lv+'"></div></div>'});
+    h+=a.map(x=>{const sh=SHEETS[x.k],r=examPct(x),end=x.end||x.hid;
+      return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(fmtDate(end))+" · czas "+fmtTime(end-x.start)+(x.timeUp?" (czas minął)":"")+'</span></div>'
+        +'<div class="hrr"><span class="hpct">'+r.pct+'%</span><span class="xmeta">'+r.p+" / "+r.m+" pkt</span>"+passHTML(sh.level,r.pct)+"</div>"
+        +'<div class="btns"><button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button><button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
+  setHTML($("studyBody"),h);$("study").scrollTop=0;
+  document.querySelectorAll("#studyBody .hch").forEach(el=>drawTrend(el,a.filter(x=>SHEETS[x.k].level===el.dataset.lv).reverse(),el.dataset.lv))}
+/* wykres trendu: oś Y 0–100 %, punkty w kolejności rozwiązania, linia progu dla podstawy, wartość przy ostatnim punkcie */
+function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientWidth||600),H=180,L=38,R=18,T=18,B=26,iw=W-L-R,ih=H-T-B,Y=v=>T+ih*(1-v/100);
+  const P=e.map((x,i)=>{const r=examPct(x);return{x:L+(e.length===1?iw/2:iw*i/(e.length-1)),y:Y(r.pct),r,e:x}});
+  let s='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+" "+H+'" role="img" aria-label="Wynik procentowy kolejnych arkuszy, poziom '+lv+'">';
+  [0,50,100].forEach(v=>{s+='<line class="tg" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'"/><text class="tl" x="'+(L-7)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v+"%</text>"});
+  if(lv==="podstawowy")s+='<line class="tp" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(PASS_PCT)+'" y2="'+Y(PASS_PCT)+'"/><text class="tl" x="'+(L+4)+'" y="'+(Y(PASS_PCT)-5)+'">próg '+PASS_PCT+"%</text>";
+  if(P.length>1)s+='<polyline class="tln" points="'+P.map(p=>p.x.toFixed(1)+","+p.y.toFixed(1)).join(" ")+'"/>';
+  P.forEach(p=>{s+='<circle class="tdt" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="4.5"/>'});
+  const lp=P[P.length-1];s+='<text class="tv" x="'+lp.x.toFixed(1)+'" y="'+(lp.y<T+16?lp.y+20:lp.y-11).toFixed(1)+'" text-anchor="'+(P.length>1?"end":"middle")+'">'+lp.r.pct+"%</text>";
+  s+='<text class="tl" x="'+P[0].x.toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(P.length>1?"start":"middle")+'">'+dShort(P[0].e.end||P[0].e.hid)+"</text>";
+  if(P.length>1)s+='<text class="tl" x="'+lp.x.toFixed(1)+'" y="'+(H-6)+'" text-anchor="end">'+dShort(lp.e.end||lp.e.hid)+"</text>";
+  P.forEach((p,i)=>{s+='<circle class="thit" data-i="'+i+'" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="14"/>'});   // pole trafienia większe niż punkt
+  el.innerHTML=s+'</svg><div class="ttip" hidden></div>';
+  const tip=el.querySelector(".ttip"),show=i=>{const p=P[i],sh=SHEETS[p.e.k];
+    tip.innerHTML="<b>"+p.r.pct+"%</b> · "+p.r.p+" / "+p.r.m+" pkt<br>"+esc(sh.sheet)+"<br>"+esc(fmtDate(p.e.end||p.e.hid));tip.hidden=false;
+    el.querySelectorAll(".tdt").forEach((c,k)=>c.classList.toggle("on",k===i));
+    const w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(p.x-w/2,W-w))+"px";tip.style.top=Math.max(0,p.y-tip.offsetHeight-12)+"px"},
+    hide=()=>{tip.hidden=true;el.querySelectorAll(".tdt.on").forEach(c=>c.classList.remove("on"))};
+  el.onpointerover=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i)};
+  el.onpointerout=ev=>{if(ev.pointerType==="mouse"&&ev.target.closest(".thit"))hide()};
+  el.onclick=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i);else hide()}}
+function histClick(e){const b=e.target.closest("button");if(!b)return;
+  if(b.id==="hClose"){closeStudy();updExamBtn();return}
+  if(b.dataset.hopen){let x=loadHist().find(v=>String(v.hid)===b.dataset.hopen);if(!x)return;x=JSON.parse(JSON.stringify(x));x.ids=x.ids.filter(id=>byId[id]);x.pts=x.pts||{};x.auto=x.auto||{};x.ans=x.ans||{};x.hist=true;X=x;renderExamResult();return}
+  if(b.dataset.hdel){if(!confirm("Usunąć ten arkusz z historii? Tego nie da się cofnąć."))return;histDel(+b.dataset.hdel);renderHistory();updExamBtn()}}
 
 /* =====================================================================
    8. POWRÓT NA GÓRĘ (filtry chowają się przy przewijaniu w dół)
@@ -1228,10 +1362,46 @@ function updCountdown(){const el=$("cd");if(!el)return;
 function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
 
 /* =====================================================================
+   9b. POWIĘKSZONY UŁAMEK (dymek)
+      - najechanie myszą na ułamek (MathJax SVG: <g data-mml-node="mfrac">) pokazuje nad nim
+        dymek z tym ułamkiem ok. 2,6× większym; na telefonie – dotknięcie ułamka,
+      - przy ułamkach w ułamkach powiększany jest cały zewnętrzny ułamek,
+      - dymek to kopia SVG wzoru przycięta (viewBox) do prostokąta ułamka – bez ponownego składu MathJax,
+      - chowa się po zjechaniu z ułamka, dotknięciu gdzie indziej, przewinięciu lub zmianie rozmiaru okna.
+   ===================================================================== */
+const FRAC_ZOOM = 2.6;                         // ile razy większy jest ułamek w dymku
+let fracTip=null,fracCur=null,fracRaf=0;
+function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)return null;
+  for(const g of c.querySelectorAll('g[data-mml-node="mfrac"]')){const r=g.getBoundingClientRect();   // kolejność dokumentu: najpierw zewnętrzne
+    if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)return g}return null}
+function showFrac(g){if(g===fracCur)return;const c=g.closest("mjx-container"),svg=c&&c.querySelector("svg"),vb=svg&&svg.viewBox.baseVal;
+  const r=g.getBoundingClientRect(),s=svg?svg.getBoundingClientRect():null,pad=1;if(!vb||!vb.width||!s.width||!r.width){hideFrac();return}
+  const w=r.width+2*pad,h=r.height+2*pad,k=Math.min(FRAC_ZOOM,(innerWidth-40)/w);if(k<1.2){hideFrac();return}
+  const kx=vb.width/s.width,ky=vb.height/s.height,cl=svg.cloneNode(true);
+  cl.setAttribute("viewBox",[vb.x+(r.left-s.left-pad)*kx,vb.y+(r.top-s.top-pad)*ky,w*kx,h*ky].join(" "));
+  cl.setAttribute("width",w*k);cl.setAttribute("height",h*k);cl.removeAttribute("style");cl.setAttribute("aria-hidden","true");
+  if(!fracTip){fracTip=document.createElement("div");fracTip.className="ftip";fracTip.setAttribute("aria-hidden","true");document.body.appendChild(fracTip)}
+  fracTip.replaceChildren(cl);fracTip.hidden=false;if(!fracCur)addEventListener("scroll",onFracScroll,{capture:true,passive:true});fracCur=g;
+  const tw=fracTip.offsetWidth,th=fracTip.offsetHeight;let x=r.left+r.width/2-tw/2,y=r.top-th-10;if(y<8)y=r.bottom+10;
+  fracTip.style.left=Math.max(8,Math.min(x,innerWidth-tw-8))+"px";fracTip.style.top=Math.max(8,y)+"px"}
+function hideFrac(){if(fracTip){fracTip.hidden=true;fracTip.replaceChildren()}if(fracCur)removeEventListener("scroll",onFracScroll,{capture:true});fracCur=null}   // kopia SVG zwalniana od razu
+/* telefon: brak nasłuchu ruchu myszy; dymek po stuknięciu (click – nie przy rozpoczęciu przewijania),
+   nasłuch przewijania tylko wtedy, gdy dymek jest widoczny */
+const onFracScroll=()=>hideFrac();
+function bindFracZoom(){let pt="mouse";
+  if(matchMedia("(any-hover:hover)").matches){
+    document.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||fracRaf)return;const t=e.target,x=e.clientX,y=e.clientY;
+      fracRaf=requestAnimationFrame(()=>{fracRaf=0;const g=fracAt(t,x,y);if(g)showFrac(g);else if(fracCur)hideFrac()})},{passive:true});
+    document.addEventListener("mouseleave",hideFrac)}
+  document.addEventListener("pointerdown",e=>{pt=e.pointerType},{passive:true});
+  document.addEventListener("click",e=>{if(pt==="mouse")return;const g=fracAt(e.target,e.clientX,e.clientY);if(g)showFrac(g);else if(fracCur)hideFrac()});
+  addEventListener("resize",()=>{if(fracCur)hideFrac()})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
 
 </script>
 </body>
