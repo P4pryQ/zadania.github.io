@@ -1,0 +1,22 @@
+{
+  "r-2023majmaturarozszerzona-10": {
+    "question": "Określamy kwadraty $K_{1}$ , $K_{2}$ , $K_{3}$ , … następująco:\n$\\bullet K_{1}$ jest kwadratem o boku długości $a$ $\\bullet K_{2}$ jest kwadratem, którego każdy wierzchołek leży na innym boku kwadratu $K_{1}$ i dzieli ten bok w stosunku $1:3$\n$\\bullet K_{3}$ jest kwadratem, którego każdy wierzchołek leży na innym boku kwadratu $K_{2}$ i dzieli ten bok w stosunku $1:3$\ni ogólnie, dla każdej liczby naturalnej $n\\ge 2$, $\\bullet K_{n}$ jest kwadratem, którego każdy wierzchołek leży na innym boku kwadratu $K_{n-1}$ i dzieli ten bok w stosunku $1:3$.\nObwody wszystkich kwadratów określonych powyżej tworzą nieskończony ciąg geometryczny.\nNa rysunku przedstawiono kwadraty utworzone w sposób opisany powyżej.\n[[FIG:urarozszerzonaa-p87-0]]\nOblicz sumę wszystkich wyrazów tego nieskończonego ciągu. Zapisz obliczenia.",
+    "_note": "podpunkty: złączone zdania urwane w połowie linii"
+  },
+  "p-2023sierpienpoprawkowapodstawowa-33": {
+    "question": "Zakład stolarski produkuje krzesła, które sprzedaje po 196 złotych za sztukę. Właściciel, na podstawie analizy rzeczywistych wpływów i wydatków, stwierdził, że:\n$\\bullet$ przychód $P$ (w złotych) ze sprzedaży $x$ krzeseł można opisać funkcją $P(x)=196x$ $\\bullet$ koszt $K$ (w złotych) produkcji $x$ krzeseł dziennie można opisać funkcją $K(x)=4x^{2}+4x+240$\nDziennie w zakładzie można wyprodukować co najwyżej 30 krzeseł.\nOblicz, ile krzeseł powinien dziennie sprzedawać zakład, aby zysk ze sprzedaży krzeseł wyprodukowanych przez ten zakład w ciągu jednego dnia był możliwie największy. Oblicz ten największy zysk.\nZapisz obliczenia.\nWskazówka: przyjmij, że zysk jest różnicą przychodu i kosztów.",
+    "_note": "podpunkty: złączone zdania urwane w połowie linii"
+  },
+  "r-2024grudzienprobnarozszerzona-13.1": {
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{12x-84}{x-8}$ dla każdego $x\\in (-\\infty ,8)$.\nW kartezjańskim układzie współrzędnych $(x,y)$ rozważamy wszystkie czworokąty $OBCD$, w których:\n$\\bullet$ wierzchołek $O$ ma współrzędne $(0,0)$ $\\bullet$ wierzchołki $B$ oraz $D$ są punktami przecięcia wykresu funkcji $f$ z osią – odpowiednio – $Ox$ i $Oy$\n$\\bullet$ wierzchołek $C$ ma obie współrzędne dodatnie i leży na wykresie funkcji $f$\n(zobacz rysunek).\n[[FIG:bnarozszerzonaa-p224-0]]\nWykaż, że pole $P$ czworokąta $OBCD$ w zależności od pierwszej współrzędnej $x$ punktu $C$ jest określone wzorem\n$P(x)=\\frac{21}{4}\\cdot \\frac{x^{2}-56}{x-8}$",
+    "_note": "podpunkty: złączone zdania urwane w połowie linii"
+  },
+  "r-2024grudzienprobnarozszerzona-13.2": {
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{12x-84}{x-8}$ dla każdego $x\\in (-\\infty ,8)$.\nW kartezjańskim układzie współrzędnych $(x,y)$ rozważamy wszystkie czworokąty $OBCD$, w których:\n$\\bullet$ wierzchołek $O$ ma współrzędne $(0,0)$ $\\bullet$ wierzchołki $B$ oraz $D$ są punktami przecięcia wykresu funkcji $f$ z osią – odpowiednio – $Ox$ i $Oy$\n$\\bullet$ wierzchołek $C$ ma obie współrzędne dodatnie i leży na wykresie funkcji $f$\n(zobacz rysunek).\n[[FIG:bnarozszerzonaa-p224-0]]\nPole $P$ czworokąta $OBCD$ w zależności od pierwszej współrzędnej $x$ punktu $C$ jest określone wzorem\n$P(x)=\\frac{21}{4}\\cdot \\frac{x^{2}-56}{x-8}$\ndla $x\\in (0,7)$.\nOblicz współrzędne wierzchołka $C$, dla których pole czworokąta $OBCD$ jest największe. Zapisz obliczenia.",
+    "_note": "podpunkty: złączone zdania urwane w połowie linii"
+  },
+  "p-2025sierpienpoprawkowapodstawowa-31": {
+    "question": "Hotel ma do dyspozycji gości 80 pokoi jednoosobowych.\nWłaściciel hotelu przeanalizował wpływ ceny za dobę hotelową na liczbę wynajętych pokoi i stwierdził, że:\n$\\bullet$ przy wyjściowej cenie wynoszącej 120 zł za jedną dobę hotelową wszystkie pokoje są wynajęte\n$\\bullet$ każdy wzrost ceny za dobę hotelową o 5 zł skutkuje spadkiem liczby wynajmowanych pokoi o 1.\nPrzyjmijmy, że dobowy przychód $P$ hotelu z wynajmowania pokoi, w zależności od podwyżki ceny wyjściowej za dobę hotelową o $5x$ złotych, opisuje funkcja\n$P(x)=(80-x)(120+5x)$\ngdzie $x$ jest liczbą całkowitą spełniającą warunki $x\\ge 0$ i $x\\le 80$.\nOblicz, jaka powinna być cena wynajęcia jednoosobowego pokoju (za dobę hotelową), aby dobowy przychód hotelu z wynajmowania pokoi był największy. Zapisz obliczenia.",
+    "_note": "podpunkty: złączone zdania urwane w połowie linii"
+  }
+}

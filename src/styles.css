@@ -47,7 +47,7 @@ mjx-container[jax="SVG"]>svg{overflow:visible}
 .ftip{position:fixed;z-index:60;pointer-events:none;background:var(--card);color:var(--tx);border:1px solid var(--bd2);border-radius:10px;padding:8px 12px;box-shadow:0 6px 22px rgba(0,0,0,.2)}.ftip[hidden]{display:none}.ftip svg{display:block;overflow:hidden}
 .eq mjx-container[jax="SVG"],.ln.eq{font-size:125%}
 .eq{overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.4em 0;scrollbar-width:thin}
-.ln{line-height:2}.d .ln{margin-bottom:.55em}
+.ln{line-height:2}.d .ln{margin-bottom:.55em}.ln.li{padding-left:1.3em}.ln.li::before{content:"•";display:inline-block;width:.95em;margin-left:-.95em}
 .fi{display:block;max-width:100%;height:auto;margin:10px 0;background:#fff;border-radius:6px;border:1px solid var(--bd)}
 details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:7px 12px}summary{cursor:pointer;color:var(--ac);font-size:.88rem;font-weight:600}
 .ans{margin-top:10px;font-size:.93rem;line-height:1.65;max-width:78ch}.muted{color:var(--mut);font-style:italic}

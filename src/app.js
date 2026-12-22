@@ -62,14 +62,20 @@ function cleanLines(s){return String(s||"").split("\n").map(l=>l.trim()).filter(
 /* rysunek: [ścieżka, szerokość, wysokość] (img/…, ładowany przy przewinięciu) albo dawny data URI */
 function imgHTML(im){if(!im)return"";const a=Array.isArray(im)?im:[im,0,0];
   return'<img class="fi" src="'+esc(a[0])+'" alt="rysunek do zadania" loading="lazy" decoding="async"'+(a[1]?' width="'+a[1]+'" height="'+a[2]+'"':"")+">"}
-function rich(s,blk){let k=0;return cleanLines(s).map(l=>{
+/* podpunkty z kropką: w danych „$\bullet$ tekst” albo „$\bullet K_{1}$ tekst”, często kilka w jednej linii –
+   każdy podpunkt dostaje własną linię zaczynającą się od „• ” (kropka jest wtedy poza wzorem) */
+function splitBullets(l){if(!/\\bullet|•/.test(l))return[l];
+  return l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?x.replace(/^\$\s*\\bullet(?![a-zA-Z])\s*([^$]*)\$$/,(_,r)=>"\n• "+(r.trim()?"$"+r.trim()+"$":"")):x.replace(/•\s*/g,"\n• ")).join("")
+    .split("\n").map(x=>x.trim()).filter(x=>x&&x!=="•")}
+function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).map(l=>{
+  const li=l.startsWith("• ");if(li)l=l.slice(2).trim();
   const m=l.match(/^\[\[FIG:([^\]]+)\]\]$/);
   if(m) return imgHTML(IMAGES[m[1]]);
-  const eq=/^\$[^$]*\$$/.test(l);
+  const eq=!li&&/^\$[^$]*\$$/.test(l);
   /* wzór w osobnej linii z ułamkiem/granicą/symbolem Newtona/sumą/całką – w trybie wyświetlanym (większy, czytelniejszy) */
   if(eq&&TALL_MATH.test(l)&&!/\\displaystyle/.test(l))l="$\\displaystyle "+l.slice(1);
   /* blk(k) – HTML k-tej luki („……”) poza wzorami $…$ (pola do wpisania w trybie nauki i arkuszu) */
-  return '<div class="ln'+(eq?" eq":"")+'">'+(blk&&!eq?l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?esc(x):esc(x).replace(BLANK_RE,()=>blk(k++))).join(""):esc(l))+"</div>";}).join("")}
+  return '<div class="ln'+(eq?" eq":"")+(li?" li":"")+'">'+(blk&&!eq?l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?esc(x):esc(x).replace(BLANK_RE,()=>blk(k++))).join(""):esc(l))+"</div>";}).join("")}
 /* zadania z kilkoma wykropkowanymi miejscami: osobne pole w miejscu każdej luki
    - odpowiedź „1. …; 2. …”, „1) …; 2) …” albo litery „C, F”, liczba części = liczba luk w treści (inaczej zwykłe jedno pole),
    - litery wpisywane w jednym zdaniu („… oraz …”) – w dowolnej kolejności, pozostałe – po kolei. */
