@@ -95,6 +95,7 @@ CHECKS = {
     "czesci_bez_srednika": "zadanie otwarte: części „1. …”, „2. …” nie są rozdzielone średnikiem (strona nie rozdzieli ich przy sprawdzaniu)",
     "dowod_z_odpowiedzia": "zadanie dowodowe ma niepuste answer (powinno być puste)",
     "brak_rozwiazania": "brak rozwiązania (solution)",
+    "zasady_oceniania": "w treści lub rozwiązaniu zostały zasady oceniania dla egzaminatora (schemat punktów, „zdający otrzymuje…”, dyskalkulia, tabelka punktów)",
     "rozwiazanie_zepsute_wzory": "rozwiązanie ma ślady zepsutego OCR wzorów (liczniki/mianowniki w osobnych liniach, puste \\sqrt{} lub (), rozbity układ $\\{$, resztki stopki arkusza)",
     "brak_rysunku": "odwołanie [[FIG:…]] do rysunku, którego nie ma w images.json",
     "has_figure_niezgodne": "has_figure nie zgadza się z obecnością [[FIG:…]] w treści",
@@ -191,6 +192,9 @@ def math_segments(s):
     return parts[1::2]
 
 
+GRADING = re.compile(r"dyskalkuli|zasad\w* oceniania|schemat oceniania|zdając(?:y|ego|emu)\b|^\d pkt –|Maks\. liczba pkt", re.I | re.M)
+
+
 def check(t, images):
     issues = []
     add = issues.append
@@ -234,6 +238,8 @@ def check(t, images):
         add("brak_rozwiazania")
     if SOL_BROKEN.search(t.get("solution") or ""):
         add("rozwiazanie_zepsute_wzory")
+    if GRADING.search(q + "\n" + (t.get("solution") or "")):
+        add("zasady_oceniania")
     texts = [q, t.get("answer") or "", t.get("solution") or ""]
     if isinstance(opts, dict):
         texts += [str(v or "") for v in opts.values()]

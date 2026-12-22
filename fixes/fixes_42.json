@@ -1,0 +1,26 @@
+{
+  "p-2025sierpienpoprawkowapodstawowa-31": {
+    "solution": "Sposób I\nWykresem funkcji $P(x)=(80-x)(120+5x)$, gdzie $x$ jest liczbą całkowitą z przedziału $[0,80]$, jest zbiór punktów leżących na paraboli o wierzchołku w punkcie $W=(p,q)$ i ramionach skierowanych w dół.\nObliczamy miejsca zerowe funkcji kwadratowej $f(x)=(80-x)(120+5x)$:\n$(80-x)(120+5x)=0$\n$x_{1}=80$ lub $x_{2}=-24$\nStąd:\n$p=\\frac{x_{1}+x_{2}}{2}=\\frac{80+(-24)}{2}=28\\in \\{0,1,2,\\ldots ,80\\}$\nTo oznacza, że dobowy przychód hotelu będzie największy, gdy $x=28$.\nObliczamy cenę wynajęcia pokoju, dla której przychód hotelu będzie największy:\n$120+5x=120+5\\cdot 28=260$ zł\nSposób II\nWykresem funkcji $P(x)=(80-x)(120+5x)$, gdzie $x$ jest liczbą całkowitą z przedziału $[0,80]$, jest zbiór punktów leżących na paraboli o wierzchołku w punkcie $W=(p,q)$ i ramionach skierowanych w dół.\nPrzekształcamy wzór funkcji $P$ do postaci ogólnej:\n$P(x)=9600+400x-120x-5x^{2}=-5x^{2}+280x+9600$\nObliczamy pierwszą współrzędną wierzchołka paraboli:\n$p=\\frac{-280}{2\\cdot (-5)}=28\\in \\{0,1,2,\\ldots ,80\\}$\nTo oznacza, że dobowy przychód hotelu będzie największy przy podwyżce ceny za dobę hotelową o $5\\cdot 28=140$ złotych.\nWtedy cena wynajęcia pokoju jest równa $120+140=260$ złotych.",
+    "_note": "usunięte zasady oceniania"
+  },
+  "r-2023czerwiecmaturarozszerzona-4": {
+    "solution": "Obliczamy odciętą $x_{0}$ punktu $P$:\n$18=2x_{0}^{3}-4x_{0}^{2}+9x_{0}$\n$2x_{0}^{3}-4x_{0}^{2}+9x_{0}-18=0$\n$2x_{0}^{2}(x_{0}-2)+9(x_{0}-2)=0$\n$(2x_{0}^{2}+9)(x_{0}-2)=0$\n$2x_{0}^{2}+9=0$ lub $x_{0}-2=0$\nPonieważ $2x_{0}^{2}+9>0$ dla każdej liczby rzeczywistej $x_{0}$, więc $x_{0}=2$.\nWyznaczamy pochodną funkcji $f$:\n$f'(x)=6x^{2}-8x+9$\nWyznaczamy równanie kierunkowe $y=ax+b$ stycznej do wykresu funkcji $f$ w punkcie $P$. Obliczamy współczynnik kierunkowy $a$ w równaniu stycznej:\n$a=f'(2)=17$\nObliczamy współczynnik $b$ w równaniu stycznej:\n$18=17\\cdot 2+b$\n$b=-16$\nStyczna ma równanie $y=17x-16$.",
+    "_note": "usunięte zasady oceniania; obrazki z samym tekstem przepisane na LaTeX"
+  },
+  "r-2023majmaturarozszerzona-3": {
+    "solution": "Obliczamy odciętą $x_{0}$ punktu $P$:\n$3=\\frac{3x_{0}^{2}-2x_{0}}{x_{0}^{2}+2x_{0}+8}$\n$3x_{0}^{2}+6x_{0}+24=3x_{0}^{2}-2x_{0}$\n$x_{0}=-3$\nWyznaczamy pochodną funkcji $f$:\n$f'(x)=\\frac{(6x-2)(x^{2}+2x+8)-(3x^{2}-2x)(2x+2)}{(x^{2}+2x+8)^{2}}$\n$f'(x)=\\frac{8x^{2}+48x-16}{(x^{2}+2x+8)^{2}}$\nWyznaczamy równanie kierunkowe $y=ax+b$ stycznej do wykresu funkcji $f$ w punkcie $P$. Obliczamy współczynnik kierunkowy $a$ w równaniu stycznej:\n$a=f'(-3)=-\\frac{8}{11}$\nObliczamy współczynnik $b$ w równaniu stycznej:\n$3=-\\frac{8}{11}\\cdot (-3)+b$\n$b=\\frac{9}{11}$\nStyczna ma równanie $y=-\\frac{8}{11}x+\\frac{9}{11}$.",
+    "_note": "usunięte zasady oceniania; obrazki z samym tekstem przepisane na LaTeX"
+  },
+  "r-2024czerwiecmaturarozszerzona-3": {
+    "solution": "Obliczamy odciętą $x_{0}$ punktu $P$:\n$5=\\frac{2x_{0}+1}{x_{0}-4}$\n$5x_{0}-20=2x_{0}+1$\n$x_{0}=7$\nWyznaczamy pochodną funkcji $f$:\n$f'(x)=\\frac{2(x-4)-(2x+1)\\cdot 1}{(x-4)^{2}}$\n$f'(x)=\\frac{-9}{(x-4)^{2}}$\nWyznaczamy równanie kierunkowe $y=ax+b$ stycznej do wykresu funkcji $f$ w punkcie $P$. Obliczamy współczynnik kierunkowy $a$ w równaniu stycznej:\n$a=f'(7)=-1$\nObliczamy współczynnik $b$ w równaniu stycznej:\n$5=-1\\cdot 7+b$\n$b=12$\nStyczna ma równanie $y=-x+12$.",
+    "_note": "usunięte zasady oceniania; obrazki z samym tekstem przepisane na LaTeX"
+  },
+  "p-2023przykladowyarkuszckepodstawowa-18": {
+    "question": "Odcinki $AD$ i $BC$ przecinają się w punkcie $O$. W trójkątach $ABO$ i $ODC$ zachodzą związki: $|AO|=5$, $|BO|=3$, $|OC|=10$, $|\\measuredangle OAB|=|\\measuredangle OCD|$ (zobacz rysunek).\n[[FIG:zckepodstawowaa-p191-0]]\nOblicz długość boku $OD$ trójkąta $ODC$.\nZapisz obliczenia.",
+    "_note": "usunięta stopka z tabelki egzaminatora"
+  },
+  "r-2023przykladowyarkuszckerozszerzona-9": {
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ punkt $A=(9,12)$ jest wierzchołkiem trójkąta $ABC$. Prosta $k$ o równaniu $y=\\frac{1}{2}x$ zawiera dwusieczną kąta $ABC$ tego trójkąta.\nOkrąg $O$ o równaniu $(x-8)^{2}+(y-4)^{2}=16$ jest wpisany w ten trójkąt.\nOblicz współrzędne punktu styczności prostej przechodzącej przez wierzchołki $B$ i $C$ tego trójkąta z okręgiem $O$.\nZapisz obliczenia.",
+    "_note": "usunięta stopka z tabelki egzaminatora"
+  }
+}
