@@ -1,0 +1,337 @@
+{
+  "r-2020kwiecienprobnarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Niech $L=\\log _{\\sqrt{2}}2\\cdot \\log _{2}\\sqrt{3}\\cdot \\log _{\\sqrt{3}}4$. Wtedy",
+    "options": {
+      "A": "$L=1$",
+      "B": "$L=2$",
+      "C": "$L=3$",
+      "D": "$L=4$"
+    },
+    "answer": "D",
+    "solution": "Obliczamy pierwszy czynnik. Ponieważ $(\\sqrt{2})^{2}=2$, to\n$\\log _{\\sqrt{2}}2=2$\nIloczyn dwóch pozostałych czynników upraszczamy, zamieniając w trzecim z nich podstawę logarytmu na $2$:\n$\\log _{\\sqrt{3}}4=\\frac{\\log _{2}4}{\\log _{2}\\sqrt{3}}$\n$=\\frac{2}{\\log _{2}\\sqrt{3}}$\n$\\log _{2}\\sqrt{3}\\cdot \\frac{2}{\\log _{2}\\sqrt{3}}=2$\nZatem\n$L=2\\cdot 2=4$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Okrąg o równaniu $(x-3)^{2}+(y+7)^{2}=625$ jest styczny do okręgu o środku $S=(12,5)$ i promieniu $r$. Wynika stąd, że",
+    "options": {
+      "A": "$r=5$",
+      "B": "$r=15$",
+      "C": "$r=10$",
+      "D": "$r=20$"
+    },
+    "answer": "C",
+    "solution": "Pierwszy okrąg ma środek $(3,-7)$ i promień $\\sqrt{625}=25$. Obliczamy odległość środków obu okręgów:\n$d=\\sqrt{(12-3)^{2}+(5+7)^{2}}$\n$=\\sqrt{81+144}=\\sqrt{225}$\n$=15$\nOkręgi są styczne zewnętrznie, gdy $d=25+r$, albo wewnętrznie, gdy $d=|25-r|$.\nRówność $15=25+r$ jest niemożliwa, bo $r>0$. Okręgi są więc styczne wewnętrznie:\n$|25-r|=15$\n$r=10$ lub $r=40$\nWśród odpowiedzi jest tylko $r=10$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\sqrt{(1-\\sqrt{2})^{2}}+\\sqrt{(2-\\sqrt{2})^{2}}$ jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$-1$",
+      "C": "$3-2\\sqrt{2}$",
+      "D": "$2\\sqrt{2}+1$"
+    },
+    "answer": "A",
+    "solution": "Dla każdej liczby $a$ zachodzi równość $\\sqrt{a^{2}}=|a|$, więc podana liczba jest równa\n$|1-\\sqrt{2}|+|2-\\sqrt{2}|$\nPonieważ $\\sqrt{2}\\approx 1{,}41$, pierwsza liczba pod wartością bezwzględną jest ujemna, a druga dodatnia:\n$|1-\\sqrt{2}|=\\sqrt{2}-1$\n$|2-\\sqrt{2}|=2-\\sqrt{2}$\nDodajemy:\n$\\sqrt{2}-1+2-\\sqrt{2}=1$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wartość bezwzględna",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Spośród poniższych nierówności wskaż tę, którą spełniają dokładnie trzy liczby całkowite.",
+    "options": {
+      "A": "$\\left|\\frac{3}{4}x+5\\right|<2$",
+      "B": "$\\left|\\frac{4}{3}x+5\\right|<2$",
+      "C": "$\\left|\\frac{3}{5}x+4\\right|<2$",
+      "D": "$\\left|\\frac{4}{5}x+3\\right|<2$"
+    },
+    "answer": "B",
+    "solution": "Nierówność $|a|<2$ oznacza, że $-2<a<2$. Rozwiązujemy po kolei wszystkie nierówności i liczymy liczby całkowite.\nNierówność A:\n$-7<\\frac{3}{4}x<-3$\n$-\\frac{28}{3}<x<-4$\nLiczby całkowite: $-9$, $-8$, $-7$, $-6$, $-5$, czyli pięć.\nNierówność B:\n$-7<\\frac{4}{3}x<-3$\n$-\\frac{21}{4}<x<-\\frac{9}{4}$\nLiczby całkowite: $-5$, $-4$, $-3$, czyli trzy.\nNierówność C:\n$-6<\\frac{3}{5}x<-2$\n$-10<x<-\\frac{10}{3}$\nLiczby całkowite: od $-9$ do $-4$, czyli sześć.\nNierówność D:\n$-5<\\frac{4}{5}x<-1$\n$-\\frac{25}{4}<x<-\\frac{5}{4}$\nLiczby całkowite: od $-6$ do $-2$, czyli pięć.\nDokładnie trzy liczby całkowite spełniają nierówność B.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i styczna",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Oblicz współczynnik kierunkowy stycznej do wykresu funkcji $f(x)=\\frac{x^{2}}{x-1}$, określonej dla każdej liczby rzeczywistej $x\\ne 1$, poprowadzonej w punkcie $A=\\left(6,\\frac{36}{5}\\right)$ tego wykresu.\nWpisz kolejno cyfrę jedności, pierwszą i drugą cyfrę po przecinku skończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+    "options": null,
+    "answer": "$096$",
+    "solution": "Współczynnik kierunkowy stycznej jest równy wartości pochodnej w punkcie styczności, czyli $f'(6)$.\nObliczamy pochodną ilorazu:\n$f'(x)=\\frac{2x(x-1)-x^{2}\\cdot 1}{(x-1)^{2}}$\n$f'(x)=\\frac{x^{2}-2x}{(x-1)^{2}}$\nPodstawiamy $x=6$:\n$f'(6)=\\frac{36-12}{25}=\\frac{24}{25}$\n$=0{,}96$\nOdpowiedź: współczynnik kierunkowy jest równy $0{,}96$; cyfry do wpisania: $0$, $9$, $6$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "trudne",
+    "type": "proof",
+    "question": "W trójkącie $ABC$ kąt $BAC$ jest dwa razy większy od kąta $ABC$. Wykaż, że prawdziwa jest równość $|BC|^{2}-|AC|^{2}=|AB|\\cdot |AC|$.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy: $|BC|=a$, $|AC|=b$, $|AB|=c$ oraz $|\\measuredangle ABC|=\\alpha$. Wtedy $|\\measuredangle BAC|=2\\alpha$. Mamy wykazać, że $a^{2}-b^{2}=bc$.\nKrok 1. Prowadzimy dwusieczną kąta $BAC$. Niech $D$ będzie punktem, w którym przecina ona bok $BC$. Dwusieczna dzieli kąt na połowy, więc\n$|\\measuredangle BAD|=|\\measuredangle DAC|=\\alpha$\nTrójkąt $ABD$ ma przy wierzchołkach $A$ i $B$ równe kąty o mierze $\\alpha$, więc jest równoramienny: $|AD|=|BD|$.\nOznaczmy $|CD|=x$. Wtedy $|AD|=|BD|=a-x$.\nKrok 2. Porównujemy trójkąty $DAC$ i $ABC$. Mają wspólny kąt przy wierzchołku $C$, a ponadto\n$|\\measuredangle DAC|=|\\measuredangle ABC|=\\alpha$\nTrójkąty są więc podobne (cecha kąt–kąt). Boki leżące naprzeciw równych kątów są proporcjonalne:\n$\\frac{|CD|}{|AC|}=\\frac{|AC|}{|BC|}=\\frac{|AD|}{|AB|}$\n$\\frac{x}{b}=\\frac{b}{a}=\\frac{a-x}{c}$\nKrok 3. Z pierwszej równości otrzymujemy\n$ax=b^{2}$\nZ drugiej równości otrzymujemy\n$a(a-x)=bc$\n$a^{2}-ax=bc$\nPodstawiamy $ax=b^{2}$:\n$a^{2}-b^{2}=bc$\nZatem $|BC|^{2}-|AC|^{2}=|AB|\\cdot |AC|$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Inne dowody",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Udowodnij, że dla dowolnego kąta $\\alpha \\in \\left(0,\\frac{\\pi }{2}\\right)$ prawdziwa jest nierówność\n$\\sin \\left(\\frac{\\pi }{12}-\\alpha \\right)$ $\\cdot \\cos \\left(\\frac{\\pi }{12}+\\alpha \\right)<\\frac{1}{4}$.",
+    "options": null,
+    "answer": "",
+    "solution": "Zamieniamy iloczyn na sumę. Ze wzorów na sinus sumy i różnicy kątów wynika, że\n$\\sin (x+y)+\\sin (x-y)$\n$=2\\sin x\\cos y$\nPrzyjmujemy $x=\\frac{\\pi }{12}-\\alpha$ i $y=\\frac{\\pi }{12}+\\alpha$. Wtedy\n$x+y=\\frac{\\pi }{6}$ oraz $x-y=-2\\alpha$\nLewa strona nierówności jest więc równa\n$\\frac{1}{2}\\left(\\sin \\frac{\\pi }{6}+\\sin (-2\\alpha )\\right)$\n$=\\frac{1}{2}\\left(\\frac{1}{2}-\\sin 2\\alpha \\right)$\n$=\\frac{1}{4}-\\frac{1}{2}\\sin 2\\alpha$\nZ założenia $\\alpha \\in \\left(0,\\frac{\\pi }{2}\\right)$, więc $2\\alpha \\in (0,\\pi )$. W tym przedziale sinus jest dodatni, czyli $\\sin 2\\alpha >0$. Zatem\n$\\frac{1}{4}-\\frac{1}{2}\\sin 2\\alpha <\\frac{1}{4}$\nTo należało udowodnić.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "8",
+    "page": 7,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że równanie $x^{8}+x^{2}=2(x^{4}+x-1)$ ma tylko jedno rozwiązanie rzeczywiste $x=1$.",
+    "options": null,
+    "answer": "",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$x^{8}+x^{2}-2x^{4}-2x+2=0$\nZapisujemy $2=1+1$ i grupujemy wyrazy:\n$(x^{8}-2x^{4}+1)$\n$+(x^{2}-2x+1)=0$\nW obu nawiasach jest wzór na kwadrat różnicy:\n$(x^{4}-1)^{2}+(x-1)^{2}=0$\nKwadraty liczb rzeczywistych są nieujemne. Ich suma jest równa zero tylko wtedy, gdy oba są równe zero, czyli gdy jednocześnie\n$x^{4}-1=0$ i $x-1=0$\nZ drugiego równania $x=1$. Ta liczba spełnia też pierwsze równanie, bo $1^{4}-1=0$.\nRównanie ma więc tylko jedno rozwiązanie rzeczywiste $x=1$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "9",
+    "page": 8,
+    "points": 4,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Ze zbioru wszystkich liczb naturalnych ośmiocyfrowych, w których zapisie dziesiętnym występują tylko cyfry ze zbioru $\\{0,1,3,5,7,9\\}$, losujemy jedną. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma cyfr wylosowanej liczby jest równa $3$.",
+    "options": null,
+    "answer": "$\\frac{22}{5\\cdot 6^{7}}=\\frac{11}{699\\,840}$",
+    "solution": "Liczymy wszystkie możliwe liczby. Pierwszą cyfrą nie może być $0$, więc można ją wybrać na $5$ sposobów. Każdą z pozostałych siedmiu cyfr można wybrać na $6$ sposobów:\n$|\\Omega |=5\\cdot 6^{7}$\nLiczymy liczby o sumie cyfr równej $3$. Są dwa przypadki.\nPrzypadek 1: jedna cyfra $3$ i siedem zer. Pierwszą cyfrą musi być $3$. Taka liczba jest jedna.\nPrzypadek 2: trzy jedynki i pięć zer. Pierwszą cyfrą musi być $1$. Dwie pozostałe jedynki ustawiamy na dwóch z siedmiu miejsc:\n$\\binom{7}{2}=\\frac{7\\cdot 6}{2}=21$\nRazem:\n$|A|=1+21=22$\nObliczamy prawdopodobieństwo:\n$P(A)=\\frac{22}{5\\cdot 6^{7}}$\n$=\\frac{22}{1\\,399\\,680}=\\frac{11}{699\\,840}$\nOdpowiedź: $P(A)=\\frac{22}{5\\cdot 6^{7}}=\\frac{11}{699\\,840}$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "10",
+    "page": 9,
+    "points": 4,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest rosnący ciąg geometryczny $(a,aq,aq^{2})$, którego wszystkie wyrazy i iloraz są liczbami całkowitymi nieparzystymi. Jeśli największy wyraz ciągu zmniejszymy o $4$, to otrzymamy ciąg arytmetyczny. Oblicz wyraz $aq$ tego ciągu.",
+    "options": null,
+    "answer": "$aq=3$",
+    "solution": "Ciąg jest rosnący, więc największym wyrazem jest $aq^{2}$. Ciąg $(a,aq,aq^{2}-4)$ jest arytmetyczny, więc podwojony środkowy wyraz jest równy sumie wyrazów skrajnych:\n$2aq=a+aq^{2}-4$\n$aq^{2}-2aq+a=4$\n$a(q^{2}-2q+1)=4$\n$a(q-1)^{2}=4$\nLiczba $(q-1)^{2}$ jest dodatnia, więc $a$ też jest dodatnie. Liczba $a$ jest całkowita, nieparzysta i jest dzielnikiem liczby $4$. Jedyną taką liczbą jest $a=1$. Wtedy\n$(q-1)^{2}=4$\n$q-1=2$ lub $q-1=-2$\n$q=3$ lub $q=-1$\nDla $q=-1$ otrzymujemy ciąg $(1,-1,1)$, który nie jest rosnący. Zatem $q=3$, a ciąg to $(1,3,9)$.\nSprawdzenie: ciąg $(1,3,5)$ jest arytmetyczny.\nOdpowiedź: $aq=3$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "11",
+    "page": 10,
+    "points": 4,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest nieskończony ciąg okręgów $(o_{n})$ o równaniach $x^{2}+y^{2}=2^{11-n}$, $n\\ge 1$. Niech $P_{k}$ będzie pierścieniem ograniczonym zewnętrznym okręgiem $o_{2k-1}$ i wewnętrznym okręgiem $o_{2k}$. Oblicz sumę pól wszystkich pierścieni $P_{k}$, gdzie $k\\ge 1$.",
+    "options": null,
+    "answer": "$\\frac{2048\\pi }{3}$",
+    "solution": "W równaniu okręgu $x^{2}+y^{2}=R^{2}$ po prawej stronie stoi kwadrat promienia. Koło ograniczone okręgiem $o_{n}$ ma więc pole $\\pi \\cdot 2^{11-n}$.\nPole pierścienia $P_{k}$ to różnica pól dwóch kół. Zewnętrzny okrąg ma numer $n=2k-1$, a wewnętrzny $n=2k$:\n$S_{k}=\\pi \\cdot 2^{12-2k}-\\pi \\cdot 2^{11-2k}$\nPonieważ $2^{12-2k}=2\\cdot 2^{11-2k}$, to\n$S_{k}=\\pi \\cdot 2^{11-2k}$\nPierwsze pole jest równe\n$S_{1}=2^{9}\\pi =512\\pi$\nSprawdzamy, czy pola tworzą ciąg geometryczny:\n$\\frac{S_{k+1}}{S_{k}}=\\frac{2^{11-2(k+1)}}{2^{11-2k}}=2^{-2}$\n$=\\frac{1}{4}$\nIloraz jest stały i równy $q=\\frac{1}{4}$. Ponieważ $|q|<1$, suma wszystkich pól istnieje i jest równa\n$\\frac{S_{1}}{1-q}=\\frac{512\\pi }{1-\\frac{1}{4}}$\n$=512\\pi \\cdot \\frac{4}{3}=\\frac{2048\\pi }{3}$\nOdpowiedź: suma pól wszystkich pierścieni jest równa $\\frac{2048\\pi }{3}$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "12",
+    "page": 11,
+    "points": 5,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Trapez prostokątny $ABCD$ o podstawach $AB$ i $CD$ jest opisany na okręgu. Ramię $BC$ ma długość $10$, a ramię $AD$ jest wysokością trapezu. Podstawa $AB$ jest $2$ razy dłuższa od podstawy $CD$. Oblicz pole tego trapezu.",
+    "options": null,
+    "answer": "$72$",
+    "solution": "Oznaczmy $|CD|=b$ i $|AD|=h$. Wtedy $|AB|=2b$.\nTrapez jest opisany na okręgu, więc sumy długości przeciwległych boków są równe:\n$|AB|+|CD|$\n$=|AD|+|BC|$\n$3b=h+10$\n$h=3b-10$\nProwadzimy wysokość $CE$ trapezu na podstawę $AB$. Wtedy $|EB|=2b-b=b$ i $|CE|=h$. Z twierdzenia Pitagorasa w trójkącie $BCE$:\n$b^{2}+h^{2}=100$\n$b^{2}+(3b-10)^{2}=100$\n$b^{2}+9b^{2}-60b+100=100$\n$10b^{2}-60b=0$\n$10b(b-6)=0$\nDługość jest dodatnia, więc $b=6$. Stąd\n$|AB|=12$, $|CD|=6$ i $h=3\\cdot 6-10=8$\nPole trapezu:\n$P=\\frac{12+6}{2}\\cdot 8=72$\nOdpowiedź: pole trapezu jest równe $72$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "13",
+    "page": 13,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Wierzchołki $A$ i $B$ trójkąta prostokątnego $ABC$ leżą na osi $Oy$ układu współrzędnych. Okrąg wpisany w ten trójkąt jest styczny do boków $AB$, $BC$ i $CA$ w punktach – odpowiednio – $P=(0,10)$, $Q=(8,6)$ i $R=(9,13)$. Oblicz współrzędne wierzchołków $A$, $B$ i $C$ tego trójkąta.",
+    "options": null,
+    "answer": "$A=(0,25)$, $B=(0,0)$, $C=(12,9)$",
+    "solution": "Odcinki stycznych poprowadzonych z jednego punktu do okręgu mają równe długości.\nSzukamy punktu $B$. Leży on na osi $Oy$, więc $B=(0,b)$. Z tego wierzchołka wychodzą boki $AB$ i $BC$, styczne do okręgu w punktach $P$ i $Q$. Zatem $|BP|^{2}=|BQ|^{2}$:\n$(b-10)^{2}=8^{2}+(b-6)^{2}$\n$b^{2}-20b+100$\n$=64+b^{2}-12b+36$\n$-8b=0$\n$b=0$\nZatem $B=(0,0)$.\nSzukamy punktu $A=(0,a)$. Z tego wierzchołka wychodzą boki $AB$ i $CA$, styczne do okręgu w punktach $P$ i $R$. Zatem $|AP|^{2}=|AR|^{2}$:\n$(a-10)^{2}=9^{2}+(a-13)^{2}$\n$a^{2}-20a+100$\n$=81+a^{2}-26a+169$\n$6a=150$\n$a=25$\nZatem $A=(0,25)$.\nPunkt $C$ to punkt przecięcia prostych $BQ$ i $AR$.\nProsta $BQ$ przechodzi przez punkty $(0,0)$ i $(8,6)$, więc ma równanie $y=\\frac{3}{4}x$.\nProsta $AR$ przechodzi przez punkty $(0,25)$ i $(9,13)$. Jej współczynnik kierunkowy to $\\frac{13-25}{9}=-\\frac{4}{3}$, więc ma równanie $y=-\\frac{4}{3}x+25$.\nPorównujemy prawe strony i mnożymy przez $12$:\n$\\frac{3}{4}x=-\\frac{4}{3}x+25$\n$9x=-16x+300$\n$25x=300$\n$x=12$\nWtedy $y=\\frac{3}{4}\\cdot 12=9$, więc $C=(12,9)$.\nSprawdzenie: $\\frac{3}{4}\\cdot \\left(-\\frac{4}{3}\\right)=-1$, więc proste $BQ$ i $AR$ są prostopadłe i trójkąt ma kąt prosty przy wierzchołku $C$.\nOdpowiedź: $A=(0,25)$, $B=(0,0)$, $C=(12,9)$.\nUwaga: w kluczu CKE punkty $A$ i $B$ są zapisane odwrotnie. Z treści zadania wynika jednak, że punkt $Q$ leży na boku $BC$, a punkt $R$ na boku $CA$, więc poprawne są współrzędne podane wyżej.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "14",
+    "page": 15,
+    "points": 6,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$x^{2}-3mx$ $+(m+1)(2m-1)=0$\nma dwa różne rozwiązania $x_{1}$, $x_{2}$ spełniające warunki: $x_{1}\\cdot x_{2}\\ne 0$ oraz $0<\\frac{1}{x_{1}}+\\frac{1}{x_{2}}\\le \\frac{2}{3}$.",
+    "options": null,
+    "answer": "$m\\in \\left\\langle -\\frac{1}{4},0\\right)$ $\\cup (2,+\\infty )$",
+    "solution": "Warunek 1: dwa różne rozwiązania, czyli $\\Delta >0$.\n$\\Delta =9m^{2}-4(2m^{2}+m-1)$\n$=m^{2}-4m+4$\n$=(m-2)^{2}$\nWyróżnik jest dodatni dla każdego $m\\ne 2$.\nWarunek 2: $x_{1}\\cdot x_{2}\\ne 0$. Ze wzoru Viète’a $x_{1}x_{2}=(m+1)(2m-1)$, więc $m\\ne -1$ i $m\\ne \\frac{1}{2}$.\nWarunek 3: podwójna nierówność. Sprowadzamy sumę odwrotności do wspólnego mianownika i korzystamy ze wzorów Viète’a, w których $x_{1}+x_{2}=3m$:\n$\\frac{1}{x_{1}}+\\frac{1}{x_{2}}=\\frac{x_{1}+x_{2}}{x_{1}x_{2}}$\n$=\\frac{3m}{(m+1)(2m-1)}$\nPierwsza nierówność:\n$\\frac{3m}{(m+1)(2m-1)}>0$\n$3m(m+1)(2m-1)>0$\nMiejsca zerowe to $-1$, $0$, $\\frac{1}{2}$, wszystkie jednokrotne. Zatem\n$m\\in (-1,0)\\cup \\left(\\frac{1}{2},+\\infty \\right)$\nDruga nierówność:\n$\\frac{3m}{(m+1)(2m-1)}\\le \\frac{2}{3}$\nPrzenosimy wszystko na lewą stronę:\n$\\frac{3m}{(m+1)(2m-1)}-\\frac{2}{3}\\le 0$\nSprowadzamy do wspólnego mianownika $3(m+1)(2m-1)$. Licznik jest wtedy równy\n$9m-2(m+1)(2m-1)$\n$=-4m^{2}+7m+2$\nwięc nierówność ma postać\n$\\frac{-4m^{2}+7m+2}{3(m+1)(2m-1)}\\le 0$\nMnożymy obie strony przez $-3$, więc zmieniamy znak nierówności:\n$\\frac{4m^{2}-7m-2}{(m+1)(2m-1)}\\ge 0$\nPierwiastki licznika to $-\\frac{1}{4}$ i $2$, więc dla $m\\ne -1$ i $m\\ne \\frac{1}{2}$:\n$4\\left(m+\\frac{1}{4}\\right)(m-2)$\n$\\cdot (m+1)(2m-1)\\ge 0$\nMiejsca zerowe po kolei: $-1$, $-\\frac{1}{4}$, $\\frac{1}{2}$, $2$, wszystkie jednokrotne. Współczynnik przy $m^{4}$ jest dodatni, więc wykres zaczynamy z prawej strony od góry. Po odrzuceniu liczb $-1$ i $\\frac{1}{2}$ rozwiązaniem jest suma przedziałów\n$(-\\infty ,-1)$, $\\left\\langle -\\frac{1}{4},\\frac{1}{2}\\right)$ i $\\langle 2,+\\infty )$\nCzęść wspólna obu nierówności to\n$\\left\\langle -\\frac{1}{4},0\\right)\\cup \\langle 2,+\\infty )$\nZ warunku 1 odrzucamy jeszcze $m=2$.\nOdpowiedź: $m\\in \\left\\langle -\\frac{1}{4},0\\right)\\cup (2,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020kwiecienprobnarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "15",
+    "page": 17,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie możliwe drewniane szkielety o kształcie przedstawionym na rysunku, wykonane z listewek. Każda z tych listewek ma kształt prostopadłościanu o podstawie kwadratu o boku długości $x$. Wymiary szkieletu zaznaczono na rysunku.\n[[FIG:r-2020kwiecienprobnarozszerzona-f15]]\na) Wyznacz objętość $V$ drewna potrzebnego do budowy szkieletu jako funkcję zmiennej $x$.\nb) Wyznacz dziedzinę funkcji $V$.\nc) Oblicz tę wartość $x$, dla której zbudowany szkielet jest możliwie najcięższy, czyli kiedy funkcja $V$ osiąga wartość największą. Oblicz tę największą objętość.",
+    "options": null,
+    "answer": "a) $V(x)=8x^{2}(11-3x)$\nb) $x\\in \\left(0,\\frac{5}{2}\\right\\rangle$\nc) $x=\\frac{22}{9}$, $V=\\frac{42\\,592}{243}$",
+    "solution": "a) Dzielimy szkielet na części, które się nie nakładają: $8$ sześcianów o krawędzi $x$ w narożach oraz $12$ listewek między nimi. Każda listewka jest krótsza od wymiaru szkieletu o $2x$, bo na jej końcach są dwa sześciany.\nCztery listewki wzdłuż wymiaru $10-2x$ mają długość\n$10-2x-2x=10-4x$\nOsiem listewek wzdłuż wymiarów równych $6$ ma długość $6-2x$.\nPodstawa każdej listewki ma pole $x^{2}$. Dodajemy objętości:\n$V(x)=8x^{3}+4x^{2}(10-4x)$\n$+8x^{2}(6-2x)$\n$=8x^{3}+40x^{2}-16x^{3}$\n$+48x^{2}-16x^{3}$\n$=88x^{2}-24x^{3}$\n$V(x)=8x^{2}(11-3x)$\nb) Długość $x$ jest dodatnia, a długości listewek nie mogą być ujemne:\n$10-4x\\ge 0$, więc $x\\le \\frac{5}{2}$\n$6-2x\\ge 0$, więc $x\\le 3$\nDziedziną funkcji $V$ jest przedział $\\left(0,\\frac{5}{2}\\right\\rangle$.\nc) Obliczamy pochodną funkcji $V(x)=88x^{2}-24x^{3}$:\n$V'(x)=176x-72x^{2}$\n$=8x(22-9x)$\nW dziedzinie $x>0$, więc pochodna jest równa zero tylko dla $x=\\frac{22}{9}$. Ta liczba należy do dziedziny, bo $\\frac{22}{9}\\approx 2{,}44<2{,}5$.\nDla $x\\in \\left(0,\\frac{22}{9}\\right)$ jest $V'(x)>0$, więc funkcja rośnie. Dla $x\\in \\left(\\frac{22}{9},\\frac{5}{2}\\right)$ jest $V'(x)<0$, więc funkcja maleje. Największą wartość funkcja przyjmuje zatem dla $x=\\frac{22}{9}$.\nObliczamy tę wartość:\n$V\\left(\\frac{22}{9}\\right)$\n$=8\\cdot \\frac{484}{81}\\cdot \\left(11-\\frac{22}{3}\\right)$\n$=8\\cdot \\frac{484}{81}\\cdot \\frac{11}{3}=\\frac{42\\,592}{243}$\nOdpowiedź:\na) $V(x)=8x^{2}(11-3x)$\nb) $x\\in \\left(0,\\frac{5}{2}\\right\\rangle$\nc) szkielet jest najcięższy dla $x=\\frac{22}{9}$, a największa objętość jest równa $\\frac{42\\,592}{243}\\approx 175{,}3$.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, próbny egzamin maturalny, poziom rozszerzony (MMA-R1, formuła od 2015); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

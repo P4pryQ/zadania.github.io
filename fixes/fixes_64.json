@@ -1,0 +1,337 @@
+{
+  "r-2021czerwiecmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $\\left((\\sqrt{3}-1)^{2}-(\\sqrt{3}+1)^{2}\\right)^{3}$ jest równa",
+    "options": {
+      "A": "$512$",
+      "B": "$0$",
+      "C": "$-24\\sqrt{3}$",
+      "D": "$-192\\sqrt{3}$"
+    },
+    "answer": "D",
+    "solution": "Obliczamy kwadraty ze wzorów skróconego mnożenia:\n$(\\sqrt{3}-1)^{2}=3-2\\sqrt{3}+1$\n$(\\sqrt{3}+1)^{2}=3+2\\sqrt{3}+1$\nOdejmujemy drugi wynik od pierwszego:\n$4-2\\sqrt{3}-(4+2\\sqrt{3})$\n$=-4\\sqrt{3}$\nPodnosimy do trzeciej potęgi:\n$(-4\\sqrt{3})^{3}=-64\\cdot 3\\sqrt{3}$\n$=-192\\sqrt{3}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Granice $\\lim _{n\\to \\infty }\\frac{an^{2}+bn+4}{n+1}$ i $\\lim _{n\\to \\infty }\\frac{n+1}{an^{2}+bn+4}$ są równe. Stąd wynika, że",
+    "options": {
+      "A": "$a=0$ i $b=0$",
+      "B": "$|a|=1$ i $b=0$",
+      "C": "$|a|=1$ i $|b|=1$",
+      "D": "$a=0$ i $|b|=1$"
+    },
+    "answer": "D",
+    "solution": "Rozpatrujemy dwa przypadki.\nPrzypadek 1: $a\\ne 0$. W pierwszym ułamku licznik ma wyższy stopień niż mianownik, więc granica jest nieskończona. W drugim ułamku jest odwrotnie, więc granica jest równa $0$. Granice nie są równe.\nPrzypadek 2: $a=0$. Dzielimy licznik i mianownik przez $n$:\n$\\lim _{n\\to \\infty }\\frac{bn+4}{n+1}=\\lim _{n\\to \\infty }\\frac{b+\\frac{4}{n}}{1+\\frac{1}{n}}$\n$=b$\nDrugi ułamek jest odwrotnością pierwszego. Dla $b=0$ pierwsza granica jest równa $0$, a druga jest nieskończona, więc nie są równe. Dla $b\\ne 0$ druga granica jest równa $\\frac{1}{b}$.\nGranice są równe, gdy\n$b=\\frac{1}{b}$\n$b^{2}=1$\n$|b|=1$\nZatem $a=0$ i $|b|=1$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wektory $\\vec{a}=[m-2,m+2]$ oraz $\\vec{b}=\\left[m^{1{,}5},2^{1{,}5}\\right]$ mają równe długości wtedy i tylko wtedy, gdy",
+    "options": {
+      "A": "$m=0$ lub $m=4$",
+      "B": "$m=0$ lub $m=2$",
+      "C": "$m=2$",
+      "D": "$m=2$ lub $m=4$"
+    },
+    "answer": "B",
+    "solution": "Kwadrat długości wektora to suma kwadratów jego współrzędnych. Długości są nieujemne, więc są równe wtedy, gdy równe są ich kwadraty.\n$|\\vec{a}|^{2}=(m-2)^{2}+(m+2)^{2}$\n$=2m^{2}+8$\nPodnosząc potęgę do kwadratu, mnożymy wykładniki: $\\left(m^{1{,}5}\\right)^{2}=m^{3}$ i $\\left(2^{1{,}5}\\right)^{2}=2^{3}$. Zatem\n$|\\vec{b}|^{2}=m^{3}+8$\nPorównujemy:\n$m^{3}+8=2m^{2}+8$\n$m^{3}-2m^{2}=0$\n$m^{2}(m-2)=0$\n$m=0$ lub $m=2$\nObie liczby są nieujemne, więc potęga $m^{1{,}5}$ jest dla nich określona.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu pewnej funkcji $f$ określonej dla każdej liczby rzeczywistej $x$. Jeden z podanych poniżej wzorów jest wzorem tej funkcji. Wskaż wzór funkcji $f$.\n[[FIG:r-2021czerwiecmaturarozszerzona-f4]]",
+    "options": {
+      "A": "$f(x)=2\\sin (2x)$",
+      "B": "$f(x)=2\\pi \\cdot \\sin (2x)$",
+      "C": "$f(x)=2\\sin \\left(\\frac{x}{2}\\right)$",
+      "D": "$f(x)=2\\pi \\cdot \\sin \\left(\\frac{x}{2}\\right)$"
+    },
+    "answer": "D",
+    "solution": "Największa wartość odczytana z wykresu to $2\\pi$. Funkcja sinus ma największą wartość $1$, więc przed sinusem musi stać liczba $2\\pi$. Zostają wzory B i D.\nZ wykresu odczytujemy też, że $f(\\pi )=2\\pi$. Sprawdzamy oba wzory.\nWzór B:\n$2\\pi \\cdot \\sin (2\\pi )=0$\nWzór D:\n$2\\pi \\cdot \\sin \\frac{\\pi }{2}=2\\pi$\nPasuje tylko wzór D.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Wynikiem dzielenia wielomianu $5x^{3}-7x^{2}-4x-4$ przez dwumian $x-2$ jest trójmian kwadratowy postaci $ax^{2}+bx+c$.\nWpisz kolejno – od lewej do prawej – wartości współczynników $a$, $b$ oraz $c$.",
+    "options": null,
+    "answer": "$532$",
+    "solution": "Dzielimy według schematu Hornera dla liczby $2$. Współczynniki wielomianu to $5$, $-7$, $-4$, $-4$.\nPierwszy współczynnik przepisujemy, a każdy następny otrzymujemy, mnożąc poprzedni wynik przez $2$ i dodając kolejny współczynnik:\n$a=5$\n$b=2\\cdot 5-7=3$\n$c=2\\cdot 3-4=2$\nReszta jest równa zero:\n$2\\cdot 2-4=0$\nWynikiem dzielenia jest trójmian $5x^{2}+3x+2$.\nSprawdzamy, mnożąc:\n$(x-2)(5x^{2}+3x+2)$\n$=5x^{3}+3x^{2}+2x$\n$-10x^{2}-6x-4$\n$=5x^{3}-7x^{2}-4x-4$\nOdpowiedź: $a=5$, $b=3$, $c=2$; cyfry do wpisania: $5$, $3$, $2$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Niech $\\log _{2}9=c$. Wykaż, że $\\log _{3}54=\\frac{3c+2}{c}$.",
+    "options": null,
+    "answer": "",
+    "solution": "Rozkładamy liczbę $54$ na czynniki: $54=27\\cdot 2$. Zatem\n$\\log _{3}54=\\log _{3}27+\\log _{3}2$\n$\\log _{3}54=3+\\log _{3}2$\nTeraz przekształcamy podaną równość:\n$c=\\log _{2}9=\\log _{2}3^{2}$\n$=2\\log _{2}3$\n$\\log _{2}3=\\frac{c}{2}$\nZamieniamy podstawę logarytmu na $2$:\n$\\log _{3}2=\\frac{\\log _{2}2}{\\log _{2}3}=1:\\frac{c}{2}$\n$=\\frac{2}{c}$\nLiczba $c=\\log _{2}9$ jest dodatnia, więc dzielenie przez $c$ jest poprawne. Podstawiamy:\n$\\log _{3}54=3+\\frac{2}{c}=\\frac{3c+2}{c}$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Dany jest trójkąt $ABC$. Na boku $AB$ tego trójkąta obrano punkty $D$, $E$ i $F$ tak, że $|AD|=|DE|=|EF|=2|FB|$. Na bokach $AC$ i $BC$ obrano – odpowiednio – punkty $G$ i $H$ tak, że $DG\\parallel EC$ oraz $FH\\parallel EC$ (zobacz rysunek). Wykaż, że jeżeli pole trójkąta $FBH$ jest równe $S$, to pole trójkąta $ADG$ jest równe $3S$.\n[[FIG:r-2021czerwiecmaturarozszerzona-f7]]",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy $|FB|=y$. Wtedy $|AD|=|DE|=|EF|=2y$, więc\n$|EB|=2y+y=3y$\n$|AE|=2y+2y=4y$\nKrok 1. Odcinek $FH$ jest równoległy do $EC$, więc trójkąty $FBH$ i $EBC$ są podobne. Skala podobieństwa większego trójkąta do mniejszego jest równa\n$\\frac{|EB|}{|FB|}=\\frac{3y}{y}=3$\nStosunek pól jest równy kwadratowi skali, więc\n$P_{EBC}=9S$\nKrok 2. Trójkąty $AEC$ i $EBC$ mają tę samą wysokość poprowadzoną z wierzchołka $C$. Ich pola są więc w takim stosunku jak podstawy:\n$\\frac{P_{AEC}}{P_{EBC}}=\\frac{|AE|}{|EB|}=\\frac{4y}{3y}=\\frac{4}{3}$\n$P_{AEC}=\\frac{4}{3}\\cdot 9S=12S$\nKrok 3. Odcinek $DG$ jest równoległy do $EC$, więc trójkąty $ADG$ i $AEC$ są podobne. Skala podobieństwa mniejszego trójkąta do większego jest równa\n$\\frac{|AD|}{|AE|}=\\frac{2y}{4y}=\\frac{1}{2}$\nZatem\n$P_{ADG}=\\left(\\frac{1}{2}\\right)^{2}\\cdot 12S=3S$\nTo należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie $2\\cos ^{2}x-\\cos x=\\sin (2x)-\\sin x$ w przedziale $\\langle 0,2\\pi \\rangle$.",
+    "options": null,
+    "answer": "$x=\\frac{\\pi }{4}$ lub $x=\\frac{\\pi }{3}$ lub $x=\\frac{5\\pi }{4}$ lub $x=\\frac{5\\pi }{3}$",
+    "solution": "Korzystamy ze wzoru $\\sin 2x=2\\sin x\\cos x$:\n$2\\cos ^{2}x-\\cos x$\n$=2\\sin x\\cos x-\\sin x$\nPo lewej stronie wyłączamy $\\cos x$, a po prawej $\\sin x$:\n$\\cos x(2\\cos x-1)$\n$=\\sin x(2\\cos x-1)$\nPrzenosimy wszystko na lewą stronę i wyłączamy wspólny nawias:\n$(2\\cos x-1)$\n$\\cdot (\\cos x-\\sin x)=0$\nIloczyn jest równy zero, gdy jeden z czynników jest równy zero.\nPrzypadek 1:\n$\\cos x=\\frac{1}{2}$\nW przedziale $\\langle 0,2\\pi \\rangle$: $x=\\frac{\\pi }{3}$ lub $x=2\\pi -\\frac{\\pi }{3}=\\frac{5\\pi }{3}$.\nPrzypadek 2:\n$\\cos x=\\sin x$\nW przedziale $\\langle 0,2\\pi \\rangle$: $x=\\frac{\\pi }{4}$ lub $x=\\frac{\\pi }{4}+\\pi =\\frac{5\\pi }{4}$.\nOdpowiedź: $x=\\frac{\\pi }{4}$ lub $x=\\frac{\\pi }{3}$ lub $x=\\frac{5\\pi }{4}$ lub $x=\\frac{5\\pi }{3}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "9",
+    "page": 10,
+    "points": 4,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dane są prosta $k$ o równaniu $x-2y=0$ i prosta $l$ o równaniu $2x+y-1=0$. Punkt $P$ leży na prostej o równaniu $y=x+4$. Odległość punktu $P$ od prostej $k$ jest dwa razy większa niż odległość punktu $P$ od prostej $l$. Oblicz współrzędne punktu $P$.",
+    "options": null,
+    "answer": "$P=(-2,2)$ lub $P=\\left(\\frac{2}{5},\\frac{22}{5}\\right)$",
+    "solution": "Punkt $P$ leży na prostej $y=x+4$, więc $P=(x,x+4)$.\nOdległość punktu $P$ od prostej $k$:\n$d_{k}=\\frac{|x-2(x+4)|}{\\sqrt{1+4}}$\n$=\\frac{|-x-8|}{\\sqrt{5}}$\n$d_{k}=\\frac{|x+8|}{\\sqrt{5}}$\nOdległość punktu $P$ od prostej $l$:\n$d_{l}=\\frac{|2x+(x+4)-1|}{\\sqrt{4+1}}$\n$=\\frac{|3x+3|}{\\sqrt{5}}$\nZ treści zadania $d_{k}=2d_{l}$. Mnożymy obie strony przez $\\sqrt{5}$:\n$|x+8|=2|3x+3|$\n$|x+8|=|6x+6|$\nWartości bezwzględne są równe, gdy liczby są równe albo przeciwne.\nPrzypadek 1:\n$x+8=6x+6$\n$5x=2$\n$x=\\frac{2}{5}$\nWtedy $y=\\frac{2}{5}+4=\\frac{22}{5}$.\nPrzypadek 2:\n$x+8=-6x-6$\n$7x=-14$\n$x=-2$\nWtedy $y=-2+4=2$.\nOdpowiedź: $P=(-2,2)$ lub $P=\\left(\\frac{2}{5},\\frac{22}{5}\\right)$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "10",
+    "page": 12,
+    "points": 4,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $2$. Punkt $S$ jest środkiem krawędzi $DH$ (zobacz rysunek). Oblicz miarę najmniejszego kąta wewnętrznego trójkąta $CFS$.\n[[FIG:r-2021czerwiecmaturarozszerzona-f10]]",
+    "options": null,
+    "answer": "$45^{\\circ}$",
+    "solution": "Obliczamy długości boków trójkąta $CFS$.\nOdcinek $CF$ jest przekątną kwadratu o boku $2$:\n$|CF|=2\\sqrt{2}$\nTrójkąt $CDS$ jest prostokątny, a $|DS|=1$:\n$|CS|=\\sqrt{2^{2}+1^{2}}=\\sqrt{5}$\nOdcinek $FH$ jest przekątną górnej ściany, więc $|FH|=2\\sqrt{2}$. Trójkąt $FHS$ jest prostokątny, a $|HS|=1$:\n$|FS|=\\sqrt{(2\\sqrt{2})^{2}+1^{2}}$\n$=\\sqrt{9}=3$\nNajmniejszy kąt trójkąta leży naprzeciw najkrótszego boku. Ponieważ $\\sqrt{5}<\\sqrt{8}<\\sqrt{9}$, najkrótszy jest bok $CS$. Szukany kąt to kąt $CFS$. Oznaczmy jego miarę przez $\\alpha$.\nZ twierdzenia cosinusów:\n$|CS|^{2}=|CF|^{2}+|FS|^{2}$\n$-2\\cdot |CF|\\cdot |FS|\\cdot \\cos \\alpha$\n$5=8+9$\n$-2\\cdot 2\\sqrt{2}\\cdot 3\\cdot \\cos \\alpha$\n$12\\sqrt{2}\\cos \\alpha =12$\n$\\cos \\alpha =\\frac{1}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$\n$\\alpha =45^{\\circ}$\nOdpowiedź: najmniejszy kąt trójkąta $CFS$ ma miarę $45^{\\circ}$.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "11",
+    "page": 14,
+    "points": 4,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W pewnym telewizyjnym programie bierze udział trzech sportowców i pewna liczba aktorów. W trakcie tego programu uczestnicy siadają na fotelach w rzędzie, naprzeciw prowadzącego (liczba foteli jest równa liczbie uczestników). Prawdopodobieństwo zdarzenia polegającego na tym, że cała trójka sportowców będzie siedziała obok siebie przy losowym wyborze miejsc jest równe $\\frac{1}{15}$. Oblicz, ilu aktorów bierze udział w tym programie.",
+    "options": null,
+    "answer": "$7$",
+    "solution": "Oznaczmy przez $n$ liczbę aktorów. Wszystkich uczestników jest $n+3$, więc mogą usiąść na\n$|\\Omega |=(n+3)!$\nsposobów.\nLiczymy ustawienia, w których trzej sportowcy siedzą obok siebie. Traktujemy ich jak jeden blok. Blok i $n$ aktorów to razem $n+1$ elementów, które ustawiamy na $(n+1)!$ sposobów. Sportowcy w bloku mogą usiąść na $3!=6$ sposobów:\n$|A|=6\\cdot (n+1)!$\nPrawdopodobieństwo:\n$P(A)=\\frac{6\\cdot (n+1)!}{(n+3)!}$\n$=\\frac{6}{(n+2)(n+3)}$\nZ treści zadania:\n$\\frac{6}{(n+2)(n+3)}=\\frac{1}{15}$\n$(n+2)(n+3)=90$\n$n^{2}+5n-84=0$\n$\\Delta =25+336$\n$=361=19^{2}$\n$n=\\frac{-5-19}{2}=-12$ lub $n=\\frac{-5+19}{2}=7$\nLiczba aktorów nie może być ujemna, więc $n=7$.\nOdpowiedź: w programie bierze udział $7$ aktorów.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "12",
+    "page": 16,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$(x-3)$ $\\left(x^{2}+(m-1)x-6m^{2}+2m\\right)=0$\nma dokładnie dwa rozwiązania.",
+    "options": null,
+    "answer": "$m=-\\frac{2}{3}$ lub $m=\\frac{1}{5}$ lub $m=\\frac{3}{2}$",
+    "solution": "Iloczyn jest równy zero, gdy $x-3=0$ albo gdy trójmian w drugim nawiasie jest równy zero. Jednym rozwiązaniem jest więc zawsze $x=3$.\nSzukamy pierwiastków trójmianu. Obliczamy wyróżnik:\n$\\Delta =(m-1)^{2}$\n$-4(-6m^{2}+2m)$\n$=m^{2}-2m+1$\n$+24m^{2}-8m$\n$=25m^{2}-10m+1$\n$=(5m-1)^{2}$\nWyróżnik jest nieujemny dla każdego $m$. Pierwiastki trójmianu:\n$x_{1}=\\frac{1-m-(5m-1)}{2}$\n$=1-3m$\n$x_{2}=\\frac{1-m+(5m-1)}{2}$\n$=2m$\nRozwiązaniami równania są więc liczby $3$, $1-3m$ i $2m$. Dokładnie dwa różne rozwiązania są wtedy, gdy dokładnie dwie z tych liczb są równe.\nPrzypadek 1: $1-3m=2m$.\n$5m=1$\n$m=\\frac{1}{5}$\nRozwiązania to $3$ i $\\frac{2}{5}$, czyli są dwa.\nPrzypadek 2: $1-3m=3$.\n$3m=-2$\n$m=-\\frac{2}{3}$\nTrzecia liczba to $2m=-\\frac{4}{3}$, więc rozwiązania są dwa.\nPrzypadek 3: $2m=3$.\n$m=\\frac{3}{2}$\nTrzecia liczba to $1-3m=-\\frac{7}{2}$, więc rozwiązania są dwa.\nOdpowiedź: $m=-\\frac{2}{3}$ lub $m=\\frac{1}{5}$ lub $m=\\frac{3}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "13",
+    "page": 18,
+    "points": 5,
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i styczna",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dana jest funkcja $f$ określona wzorem $f(x)=\\frac{x^{3}+k}{x}$ dla każdej liczby rzeczywistej $x\\ne 0$. Oblicz wartość $k$, dla której prosta o równaniu $y=-x$ jest styczna do wykresu funkcji $f$.",
+    "options": null,
+    "answer": "$k=-\\frac{4}{27}$",
+    "solution": "Zapisujemy wzór funkcji w wygodniejszej postaci:\n$f(x)=x^{2}+\\frac{k}{x}$\nObliczamy pochodną:\n$f'(x)=2x-\\frac{k}{x^{2}}$\nNiech $p$ będzie pierwszą współrzędną punktu styczności, $p\\ne 0$. Prosta $y=-x$ ma współczynnik kierunkowy $-1$, więc $f'(p)=-1$:\n$2p-\\frac{k}{p^{2}}=-1$\n$k=2p^{3}+p^{2}$\nPunkt styczności leży też na prostej $y=-x$, więc $f(p)=-p$:\n$p^{2}+\\frac{k}{p}=-p$\nPodstawiamy wyznaczone $k$:\n$p^{2}+2p^{2}+p=-p$\n$3p^{2}+2p=0$\n$p(3p+2)=0$\nPonieważ $p\\ne 0$, to $p=-\\frac{2}{3}$. Obliczamy $k$:\n$k=2\\cdot \\left(-\\frac{8}{27}\\right)+\\frac{4}{9}$\n$=-\\frac{16}{27}+\\frac{12}{27}=-\\frac{4}{27}$\nOdpowiedź: $k=-\\frac{4}{27}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "14",
+    "page": 20,
+    "points": 5,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Na okręgu jest opisany czworokąt $ABCD$. Bok $AD$ tego czworokąta jest dwa razy dłuższy od boku $AB$, a przekątna $BD$ ma długość równą $6$. Ponadto spełnione są następujące warunki:\n$\\cos (\\measuredangle ADB)=\\frac{7}{8}$, $|\\measuredangle BCD|=90^{\\circ}$ oraz $|AB|>\\sqrt{15}$.\nOblicz długość boku $BC$ tego czworokąta.",
+    "options": null,
+    "answer": "$|BC|=\\sqrt{14}-2$",
+    "solution": "Oznaczmy $|AB|=a$. Wtedy $|AD|=2a$. Z twierdzenia cosinusów w trójkącie $ABD$:\n$|AB|^{2}=|AD|^{2}+|BD|^{2}$\n$-2\\cdot |AD|\\cdot |BD|$\n$\\cdot \\cos (\\measuredangle ADB)$\nPodstawiamy dane:\n$a^{2}=4a^{2}+36$\n$-2\\cdot 2a\\cdot 6\\cdot \\frac{7}{8}$\n$a^{2}=4a^{2}+36-21a$\n$3a^{2}-21a+36=0$\n$a^{2}-7a+12=0$\n$(a-3)(a-4)=0$\n$a=3$ lub $a=4$\nZ warunku $|AB|>\\sqrt{15}$ odrzucamy $a=3$, bo $3=\\sqrt{9}<\\sqrt{15}$. Liczba $4=\\sqrt{16}$ spełnia ten warunek. Zatem $|AB|=4$ i $|AD|=8$.\nCzworokąt jest opisany na okręgu, więc sumy długości przeciwległych boków są równe:\n$|AB|+|CD|$\n$=|AD|+|BC|$\n$4+|CD|=8+|BC|$\nOznaczmy $|BC|=x$. Wtedy $|CD|=x+4$. Trójkąt $BCD$ jest prostokątny, a jego przeciwprostokątna to $BD$:\n$x^{2}+(x+4)^{2}=36$\n$2x^{2}+8x-20=0$\n$x^{2}+4x-10=0$\n$\\Delta =16+40=56$\n$x=\\frac{-4-2\\sqrt{14}}{2}=-2-\\sqrt{14}$ lub $x=\\frac{-4+2\\sqrt{14}}{2}=\\sqrt{14}-2$\nDługość boku jest dodatnia, więc $x=\\sqrt{14}-2$.\nOdpowiedź: $|BC|=\\sqrt{14}-2$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021czerwiecmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "15",
+    "page": 22,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie trójkąty prostokątne $ABC$ o przeciwprostokątnej $AB$ i obwodzie równym $4$. Niech $x=|AC|$.\na) Wykaż, że pole $P$ trójkąta $ABC$ jako funkcja zmiennej $x$ jest określone wzorem $P(x)=\\frac{x(4-2x)}{4-x}$.\nb) Wyznacz dziedzinę funkcji $P$.\nc) Oblicz długości boków tego z rozpatrywanych trójkątów, który ma największe pole. Oblicz to największe pole.",
+    "options": null,
+    "answer": "b) $x\\in (0,2)$\nc) $|AC|=4-2\\sqrt{2}$, $|BC|=4-2\\sqrt{2}$, $|AB|=4\\sqrt{2}-4$, $P=12-8\\sqrt{2}$",
+    "solution": "a) Oznaczmy $|BC|=y$. Obwód jest równy $4$, więc $|AB|=4-x-y$. Z twierdzenia Pitagorasa:\n$x^{2}+y^{2}=(4-x-y)^{2}$\nRozwijamy prawą stronę:\n$x^{2}+y^{2}=16+x^{2}+y^{2}$\n$-8x-8y+2xy$\n$8y-2xy=16-8x$\n$y(8-2x)=16-8x$\nPrzyprostokątna jest krótsza od obwodu, więc $x<4$ i możemy podzielić przez $8-2x$:\n$y=\\frac{16-8x}{8-2x}=\\frac{8-4x}{4-x}$\nPole trójkąta prostokątnego to połowa iloczynu przyprostokątnych:\n$P(x)=\\frac{1}{2}x\\cdot \\frac{8-4x}{4-x}$\n$=\\frac{x(4-2x)}{4-x}$\nTo należało wykazać.\nb) Długości boków muszą być dodatnie. Zatem $x>0$ oraz $y>0$:\n$\\frac{8-4x}{4-x}>0$\nMianownik jest dodatni, bo $x<4$, więc\n$8-4x>0$\n$x<2$\nSprawdzamy jeszcze przeciwprostokątną:\n$4-x-y$\n$=\\frac{(4-x)^{2}-(8-4x)}{4-x}$\n$=\\frac{x^{2}-4x+8}{4-x}$\nLicznik jest zawsze dodatni, bo $x^{2}-4x+8=(x-2)^{2}+4$. Przeciwprostokątna ma więc długość dodatnią dla każdego $x\\in (0,2)$.\nDziedziną funkcji $P$ jest przedział $(0,2)$.\nc) Zapisujemy licznik jako $4x-2x^{2}$ i obliczamy pochodną ilorazu:\n$P'(x)=\\frac{M}{(4-x)^{2}}$\ngdzie\n$M=(4-4x)(4-x)$\n$+(4x-2x^{2})$\n$=2x^{2}-16x+16$\nPochodna jest równa zero, gdy\n$x^{2}-8x+8=0$\n$\\Delta =64-32=32$\n$x=\\frac{8-4\\sqrt{2}}{2}=4-2\\sqrt{2}$ lub $x=\\frac{8+4\\sqrt{2}}{2}=4+2\\sqrt{2}$\nDo przedziału $(0,2)$ należy tylko $x=4-2\\sqrt{2}\\approx 1{,}17$.\nDla $x\\in (0,4-2\\sqrt{2})$ jest $P'(x)>0$, więc funkcja rośnie. Dla $x\\in (4-2\\sqrt{2},2)$ jest $P'(x)<0$, więc funkcja maleje. Największe pole jest zatem dla $x=4-2\\sqrt{2}$.\nObliczamy drugą przyprostokątną. Dla tego $x$ mamy $4-x=2\\sqrt{2}$ oraz $8-4x=8\\sqrt{2}-8$:\n$|BC|=\\frac{8\\sqrt{2}-8}{2\\sqrt{2}}$\n$=4-2\\sqrt{2}$\nPrzeciwprostokątna:\n$|AB|=4-2(4-2\\sqrt{2})$\n$=4\\sqrt{2}-4$\nPole:\n$P=\\frac{1}{2}(4-2\\sqrt{2})^{2}$\n$=\\frac{1}{2}(24-16\\sqrt{2})$\n$=12-8\\sqrt{2}$\nOdpowiedź: przyprostokątne mają długość $4-2\\sqrt{2}$, przeciwprostokątna ma długość $4\\sqrt{2}-4$, a największe pole jest równe $12-8\\sqrt{2}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2106); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

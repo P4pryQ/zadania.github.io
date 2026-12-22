@@ -1,0 +1,337 @@
+{
+  "r-2020lipiecmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wielomian $W(x)=x^{3}-x^{2}-x-2$ jest podzielny bez reszty przez wielomian",
+    "options": {
+      "A": "$x+2$",
+      "B": "$x+1$",
+      "C": "$x-1$",
+      "D": "$x-2$"
+    },
+    "answer": "D",
+    "solution": "Wielomian jest podzielny przez dwumian $x-a$, gdy $W(a)=0$. Sprawdzamy kolejne dwumiany.\nDla $x+2$: $W(-2)=-8-4+2-2=-12$\nDla $x+1$: $W(-1)=-1-1+1-2=-3$\nDla $x-1$: $W(1)=1-1-1-2=-3$\nDla $x-2$: $W(2)=8-4-2-2=0$\nTylko dla $x-2$ otrzymaliśmy zero.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Granica $\\lim _{x\\to +\\infty }\\left(\\frac{x^{3}+8}{x^{2}-4}-x\\right)$ jest równa",
+    "options": {
+      "A": "$-\\infty $",
+      "B": "$+\\infty $",
+      "C": "$0$",
+      "D": "$-2$"
+    },
+    "answer": "C",
+    "solution": "Oba składniki dążą do nieskończoności, więc najpierw zapisujemy różnicę jako jeden ułamek:\n$\\frac{x^{3}+8}{x^{2}-4}-x$\n$=\\frac{x^{3}+8-x^{3}+4x}{x^{2}-4}$\n$=\\frac{4x+8}{x^{2}-4}$\nLicznik rozkładamy na $4(x+2)$, a mianownik na $(x-2)(x+2)$. Po skróceniu:\n$\\frac{4(x+2)}{(x-2)(x+2)}=\\frac{4}{x-2}$\nGdy $x$ rośnie do nieskończoności, mianownik też rośnie do nieskończoności, więc\n$\\lim _{x\\to +\\infty }\\frac{4}{x-2}=0$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i monotoniczność",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{3x+1}{x^{2}+1}$ dla wszystkich liczb rzeczywistych $x$.\nPochodna $f'$ tej funkcji jest określona wzorem",
+    "options": {
+      "A": "$f'(x)=\\frac{3}{2x}$",
+      "B": "$f'(x)=\\frac{-3x^{2}-2x+3}{2x}$",
+      "C": "$f'(x)=\\frac{-3x^{2}-2x+3}{(x^{2}+1)^{2}}$",
+      "D": "$f'(x)=\\frac{9x^{2}+2x+3}{(x^{2}+1)^{2}}$"
+    },
+    "answer": "C",
+    "solution": "Korzystamy ze wzoru na pochodną ilorazu:\n$\\left(\\frac{g}{h}\\right)'=\\frac{g'h-gh'}{h^{2}}$\nTutaj $g(x)=3x+1$ i $h(x)=x^{2}+1$, więc $g'(x)=3$ i $h'(x)=2x$.\nObliczamy licznik:\n$3(x^{2}+1)-(3x+1)\\cdot 2x$\n$=3x^{2}+3-6x^{2}-2x$\n$=-3x^{2}-2x+3$\nMianownik jest równy $(x^{2}+1)^{2}$, zatem\n$f'(x)=\\frac{-3x^{2}-2x+3}{(x^{2}+1)^{2}}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wyrażenie $\\frac{1}{\\sqrt{3}+\\sqrt{2}+1}$ jest równe",
+    "options": {
+      "A": "$\\sqrt{3}+\\sqrt{2}-1$",
+      "B": "$\\frac{2+\\sqrt{2}-\\sqrt{6}}{4}$",
+      "C": "$\\frac{1}{4}$",
+      "D": "$\\frac{\\sqrt{3}+\\sqrt{2}-1}{6}$"
+    },
+    "answer": "B",
+    "solution": "Usuwamy pierwiastki z mianownika. Traktujemy $\\sqrt{2}+1$ jako jedną liczbę i mnożymy licznik oraz mianownik przez $(\\sqrt{2}+1)-\\sqrt{3}$.\nW mianowniku korzystamy ze wzoru na różnicę kwadratów:\n$(\\sqrt{2}+1)^{2}-(\\sqrt{3})^{2}$\n$=2+2\\sqrt{2}+1-3$\n$=2\\sqrt{2}$\nWyrażenie jest więc równe\n$\\frac{\\sqrt{2}+1-\\sqrt{3}}{2\\sqrt{2}}$\nMnożymy jeszcze licznik i mianownik przez $\\sqrt{2}$:\n$\\frac{\\sqrt{2}\\cdot (\\sqrt{2}+1-\\sqrt{3})}{2\\sqrt{2}\\cdot \\sqrt{2}}$\n$=\\frac{2+\\sqrt{2}-\\sqrt{6}}{4}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Suma wszystkich wyrazów nieskończonego ciągu geometrycznego $(a_{n})$, określonego dla $n\\ge 1$, jest równa $2$, a suma kwadratów wszystkich wyrazów tego ciągu jest równa $3$. Oblicz iloraz ciągu $(a_{n})$.\nWpisz kolejno – od lewej do prawej – cyfrę jedności, części dziesiętnych i setnych otrzymanego wyniku.",
+    "options": null,
+    "answer": "$014$",
+    "solution": "Sumy są skończone, więc iloraz $q$ spełnia warunek $|q|<1$. Ze wzoru na sumę nieskończonego ciągu geometrycznego:\n$\\frac{a_{1}}{1-q}=2$\n$a_{1}=2(1-q)$\nKwadraty wyrazów też tworzą ciąg geometryczny. Jego pierwszy wyraz to $a_{1}^{2}$, a iloraz to $q^{2}$. Zatem\n$\\frac{a_{1}^{2}}{1-q^{2}}=3$\nPodstawiamy $a_{1}=2(1-q)$ i rozkładamy mianownik:\n$\\frac{4(1-q)^{2}}{(1-q)(1+q)}=3$\nPonieważ $q\\ne 1$, skracamy przez $1-q$:\n$\\frac{4(1-q)}{1+q}=3$\n$4-4q=3+3q$\n$7q=1$\n$q=\\frac{1}{7}=0{,}1428\\ldots$\nOdpowiedź: iloraz jest równy $\\frac{1}{7}$; cyfry do wpisania: $0$, $1$, $4$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Pierwszy wyraz ciągu $(a_{n})$, określonego dla $n\\ge 1$, jest równy $2$. Wszystkie wyrazy tego ciągu spełniają warunek $a_{n}=3\\cdot a_{n+1}+n^{2}$. Oblicz sumę $a_{1}+a_{2}+a_{3}$.",
+    "options": null,
+    "answer": "$\\frac{10}{9}$",
+    "solution": "Podstawiamy do podanego warunku kolejne liczby $n$.\nDla $n=1$:\n$a_{1}=3a_{2}+1$\n$2=3a_{2}+1$\n$a_{2}=\\frac{1}{3}$\nDla $n=2$:\n$a_{2}=3a_{3}+4$\n$\\frac{1}{3}=3a_{3}+4$\n$3a_{3}=-\\frac{11}{3}$\n$a_{3}=-\\frac{11}{9}$\nObliczamy sumę:\n$2+\\frac{1}{3}-\\frac{11}{9}$\n$=\\frac{18}{9}+\\frac{3}{9}-\\frac{11}{9}=\\frac{10}{9}$\nOdpowiedź: suma jest równa $\\frac{10}{9}$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Dany jest czworokąt wypukły, którego kolejnymi wierzchołkami są punkty $A$, $B$, $C$ i $D$. Wykaż, że jeżeli $|\\measuredangle ADB|=|\\measuredangle ACB|$, to $|\\measuredangle BAC|=|\\measuredangle BDC|$.",
+    "options": null,
+    "answer": "",
+    "solution": "Czworokąt jest wypukły, więc jego przekątne $AC$ i $BD$ przecinają się. Oznaczmy punkt przecięcia przez $E$.\nKrok 1. Porównujemy trójkąty $AED$ i $BEC$.\nKąty $AED$ i $BEC$ są równe, bo są wierzchołkowe.\nKąt $ADE$ to kąt $ADB$, a kąt $BCE$ to kąt $ACB$. Z założenia te kąty są równe.\nTrójkąty $AED$ i $BEC$ mają więc dwie pary równych kątów, czyli są podobne. Wynika z tego równość\n$\\frac{|AE|}{|BE|}=\\frac{|DE|}{|CE|}$\nMożemy ją zapisać inaczej:\n$\\frac{|AE|}{|DE|}=\\frac{|BE|}{|CE|}$\nKrok 2. Porównujemy trójkąty $AEB$ i $DEC$.\nKąty $AEB$ i $DEC$ są równe, bo są wierzchołkowe.\nZ kroku 1 wiemy, że boki leżące przy tych kątach są proporcjonalne.\nTrójkąty $AEB$ i $DEC$ są więc podobne (cecha bok–kąt–bok). Wierzchołkowi $A$ odpowiada wierzchołek $D$, a wierzchołkowi $B$ wierzchołek $C$.\nKrok 3. Odpowiadające sobie kąty trójkątów podobnych są równe, więc\n$|\\measuredangle EAB|=|\\measuredangle EDC|$\nKąt $EAB$ to kąt $BAC$, a kąt $EDC$ to kąt $BDC$. Zatem\n$|\\measuredangle BAC|=|\\measuredangle BDC|$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby nieparzystej $n$ wyrażenie $n^{5}-3n^{4}-n+3$ jest podzielne przez $16$.",
+    "options": null,
+    "answer": "",
+    "solution": "Rozkładamy wyrażenie na czynniki. Grupujemy wyrazy:\n$n^{5}-3n^{4}-n+3$\n$=n^{4}(n-3)-(n-3)$\n$=(n-3)(n^{4}-1)$\nKorzystamy dwa razy ze wzoru na różnicę kwadratów:\n$n^{4}-1=(n^{2}-1)(n^{2}+1)$\n$=(n-1)(n+1)(n^{2}+1)$\nCałe wyrażenie jest więc iloczynem czterech czynników:\n$(n-3)$, $(n-1)$, $(n+1)$ i $(n^{2}+1)$\nLiczba $n$ jest nieparzysta. Wtedy liczby $n-3$, $n-1$ i $n+1$ są parzyste. Kwadrat liczby nieparzystej jest nieparzysty, więc $n^{2}+1$ też jest liczbą parzystą.\nKażdy z czterech czynników jest podzielny przez $2$, więc ich iloczyn jest podzielny przez\n$2\\cdot 2\\cdot 2\\cdot 2=16$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "9",
+    "page": 9,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozwiąż równanie $4\\sin ^{3}x+\\sin 2x=2\\sin ^{2}x\\cdot (2\\cos x+1)$.",
+    "options": null,
+    "answer": "$x=k\\pi $ lub $x=\\frac{\\pi }{4}+k\\pi $ lub $x=\\frac{\\pi }{6}+2k\\pi $ lub $x=\\frac{5\\pi }{6}+2k\\pi $, gdzie $k\\in \\mathbb{Z}$",
+    "solution": "Korzystamy ze wzoru $\\sin 2x=2\\sin x\\cos x$ i dzielimy obie strony równania przez $2$:\n$2\\sin ^{3}x+\\sin x\\cos x$\n$=\\sin ^{2}x\\cdot (2\\cos x+1)$\nPrzenosimy wszystko na lewą stronę i wyłączamy $\\sin x$ przed nawias. W nawiasie zostaje\n$2\\sin ^{2}x+\\cos x$\n$-2\\sin x\\cos x-\\sin x$\nGrupujemy wyrazy w nawiasie:\n$2\\sin x(\\sin x-\\cos x)$\n$-(\\sin x-\\cos x)$\n$=(\\sin x-\\cos x)$\n$\\cdot (2\\sin x-1)$\nRównanie ma więc postać\n$\\sin x\\cdot (\\sin x-\\cos x)$ $\\cdot (2\\sin x-1)=0$\nIloczyn jest równy zero, gdy jeden z czynników jest równy zero.\nPrzypadek 1: $\\sin x=0$. Wtedy $x=k\\pi $.\nPrzypadek 2: $\\sin x=\\cos x$. Gdyby $\\cos x=0$, to także $\\sin x=0$, a to niemożliwe, bo $\\sin ^{2}x+\\cos ^{2}x=1$. Możemy więc podzielić przez $\\cos x$:\n$\\operatorname{tg}x=1$\n$x=\\frac{\\pi }{4}+k\\pi $\nPrzypadek 3: $\\sin x=\\frac{1}{2}$. Wtedy\n$x=\\frac{\\pi }{6}+2k\\pi $ lub $x=\\frac{5\\pi }{6}+2k\\pi $\nOdpowiedź: $x=k\\pi $ lub $x=\\frac{\\pi }{4}+k\\pi $ lub $x=\\frac{\\pi }{6}+2k\\pi $ lub $x=\\frac{5\\pi }{6}+2k\\pi $, gdzie $k\\in \\mathbb{Z}$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "10",
+    "page": 10,
+    "points": 4,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dla pewnych liczb rzeczywistych $a>1$, $b>1$ i $N>1$ jest spełniona równość\n$\\log _{a^{2}b}N=\\frac{3}{20}\\cdot (\\log _{a}N+\\log _{b}N)$.\nWyznacz wszystkie wartości wyrażenia $\\log _{a}b$.",
+    "options": null,
+    "answer": "$\\log _{a}b=\\frac{2}{3}$ lub $\\log _{a}b=3$",
+    "solution": "Zapisujemy wszystkie logarytmy przy podstawie $a$. Oznaczmy $x=\\log _{a}b$. Ponieważ $a>1$ i $b>1$, to $x>0$.\nZe wzoru na zamianę podstawy logarytmu:\n$\\log _{b}N=\\frac{\\log _{a}N}{\\log _{a}b}=\\frac{\\log _{a}N}{x}$\n$\\log _{a^{2}b}N=\\frac{\\log _{a}N}{\\log _{a}(a^{2}b)}$\nObliczamy mianownik ostatniego ułamka:\n$\\log _{a}(a^{2}b)=\\log _{a}a^{2}+\\log _{a}b$\n$=2+x$\nRówność z treści zadania przyjmuje postać\n$\\frac{\\log _{a}N}{2+x}$\n$=\\frac{3}{20}\\left(\\log _{a}N+\\frac{\\log _{a}N}{x}\\right)$\nPonieważ $N>1$, to $\\log _{a}N\\ne 0$. Dzielimy obie strony przez $\\log _{a}N$:\n$\\frac{1}{2+x}=\\frac{3}{20}\\left(1+\\frac{1}{x}\\right)$\nMnożymy obie strony przez $20x(2+x)$:\n$20x=3(x+1)(x+2)$\n$20x=3x^{2}+9x+6$\n$3x^{2}-11x+6=0$\n$\\Delta =121-72=49$\n$x=\\frac{11-7}{6}=\\frac{2}{3}$ lub $x=\\frac{11+7}{6}=3$\nObie liczby są dodatnie, więc obie spełniają warunek $x>0$.\nOdpowiedź: $\\log _{a}b=\\frac{2}{3}$ lub $\\log _{a}b=3$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "11",
+    "page": 12,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których nierówność\n$(m^{2}+4m-5)\\cdot x^{2}+2x$ $>2mx-2$\njest prawdziwa dla każdej liczby rzeczywistej $x$.",
+    "options": null,
+    "answer": "$m\\in (-\\infty ,-11)\\cup \\langle 1,+\\infty )$",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$(m^{2}+4m-5)x^{2}$\n$+(2-2m)x+2>0$\nWspółczynnik przy $x^{2}$ rozkładamy na czynniki:\n$m^{2}+4m-5$\n$=(m-1)(m+5)$\nPrzypadek 1: współczynnik przy $x^{2}$ jest równy zero, czyli $m=1$ lub $m=-5$.\nDla $m=1$ nierówność ma postać $2>0$. Jest prawdziwa dla każdego $x$, więc $m=1$ spełnia warunki zadania.\nDla $m=-5$ nierówność ma postać $12x+2>0$. Nie jest prawdziwa na przykład dla $x=-1$, więc $m=-5$ odrzucamy.\nPrzypadek 2: nierówność jest kwadratowa. Jest prawdziwa dla każdego $x$, gdy parabola ma ramiona skierowane w górę i nie ma punktów wspólnych z osią $Ox$. Potrzebne są więc dwa warunki: współczynnik przy $x^{2}$ dodatni i $\\Delta <0$.\nPierwszy warunek:\n$(m-1)(m+5)>0$\n$m<-5$ lub $m>1$\nDrugi warunek:\n$\\Delta =(2-2m)^{2}$\n$-4\\cdot 2\\cdot (m^{2}+4m-5)$\n$=4m^{2}-8m+4$\n$-8m^{2}-32m+40$\n$=-4m^{2}-40m+44$\n$=-4(m^{2}+10m-11)$\n$=-4(m-1)(m+11)$\nWyróżnik jest ujemny, gdy $(m-1)(m+11)>0$, czyli\n$m<-11$ lub $m>1$\nOba warunki są spełnione dla $m<-11$ lub $m>1$.\nDołączamy $m=1$ z przypadku 1.\nOdpowiedź: $m\\in (-\\infty ,-11)\\cup \\langle 1,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "12",
+    "page": 14,
+    "points": 6,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Punkt $A=(-2,6)$ jest wierzchołkiem rombu $ABCD$ o polu równym $82{,}5$. Przekątna $BD$ tego rombu zawiera się w prostej $l$ o równaniu $2x-y-5=0$. Wyznacz współrzędne pozostałych wierzchołków tego rombu.",
+    "options": null,
+    "answer": "$B=\\left(\\frac{5}{4},-\\frac{5}{2}\\right)$, $C=(10,0)$, $D=\\left(\\frac{27}{4},\\frac{17}{2}\\right)$",
+    "solution": "Przekątne rombu są prostopadłe i dzielą się na połowy. Niech $S$ będzie punktem ich przecięcia.\nKrok 1. Wyznaczamy prostą $AC$. Prosta $l$ ma równanie $y=2x-5$, więc prosta prostopadła do niej ma współczynnik kierunkowy $-\\frac{1}{2}$. Przechodzi przez $A=(-2,6)$:\n$y=-\\frac{1}{2}(x+2)+6$\n$y=-\\frac{1}{2}x+5$\nKrok 2. Wyznaczamy punkt $S$, czyli punkt przecięcia obu prostych:\n$2x-5=-\\frac{1}{2}x+5$\n$\\frac{5}{2}x=10$\n$x=4$\nWtedy $y=2\\cdot 4-5=3$, więc $S=(4,3)$.\nKrok 3. Punkt $S$ jest środkiem odcinka $AC$, więc\n$C=(2\\cdot 4+2,2\\cdot 3-6)$\n$C=(10,0)$\nKrok 4. Obliczamy długości przekątnych:\n$|AC|=\\sqrt{12^{2}+(-6)^{2}}$\n$=\\sqrt{180}=6\\sqrt{5}$\nPole rombu to połowa iloczynu przekątnych:\n$\\frac{1}{2}\\cdot 6\\sqrt{5}\\cdot |BD|=82{,}5$\n$|BD|=\\frac{27{,}5}{\\sqrt{5}}=\\frac{11\\sqrt{5}}{2}$\nZatem\n$|SB|=|SD|=\\frac{11\\sqrt{5}}{4}$\nKrok 5. Punkty $B$ i $D$ leżą na prostej $l$, więc mają współrzędne $(x,2x-5)$. Obliczamy kwadrat ich odległości od punktu $S=(4,3)$:\n$(x-4)^{2}+(2x-8)^{2}$\n$=5(x-4)^{2}$\nTa liczba ma być równa $\\left(\\frac{11\\sqrt{5}}{4}\\right)^{2}=\\frac{121\\cdot 5}{16}$, więc\n$(x-4)^{2}=\\frac{121}{16}$\n$x-4=-\\frac{11}{4}$ lub $x-4=\\frac{11}{4}$\n$x=\\frac{5}{4}$ lub $x=\\frac{27}{4}$\nDrugie współrzędne:\ndla $x=\\frac{5}{4}$: $y=\\frac{5}{2}-5=-\\frac{5}{2}$\ndla $x=\\frac{27}{4}$: $y=\\frac{27}{2}-5=\\frac{17}{2}$\nOdpowiedź: $C=(10,0)$, a dwa pozostałe wierzchołki to $B=\\left(\\frac{5}{4},-\\frac{5}{2}\\right)$ i $D=\\left(\\frac{27}{4},\\frac{17}{2}\\right)$. Punkty $B$ i $D$ można zamienić miejscami, bo romb jest wtedy ten sam.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "13",
+    "page": 16,
+    "points": 3,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Oblicz, ile jest siedmiocyfrowych liczb naturalnych takich, że w zapisie dziesiętnym iloczyn wszystkich cyfr każdej z tych liczb jest równy $28$.",
+    "options": null,
+    "answer": "$147$",
+    "solution": "Rozkładamy liczbę $28$ na czynniki: $28=2\\cdot 2\\cdot 7$. Cyfra $7$ musi więc wystąpić dokładnie raz, a iloczyn pozostałych cyfr jest równy $4$. Są dwie możliwości.\nPrzypadek 1: cyfry $7$ i $4$ oraz pięć jedynek.\nMiejsce dla siódemki wybieramy na $7$ sposobów, a dla czwórki na $6$ sposobów. Na pozostałych miejscach stoją jedynki:\n$7\\cdot 6=42$\nPrzypadek 2: cyfra $7$, dwie dwójki i cztery jedynki.\nMiejsce dla siódemki wybieramy na $7$ sposobów, a dwa miejsca dla dwójek spośród sześciu pozostałych na $\\binom{6}{2}=15$ sposobów:\n$7\\cdot 15=105$\nŻadna z tych liczb nie zawiera zera, więc wszystkie są siedmiocyfrowe. Dodajemy wyniki:\n$42+105=147$\nOdpowiedź: takich liczb jest $147$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "14",
+    "page": 18,
+    "points": 6,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest romb $ABCD$. Przez wierzchołki $B$ i $D$ poprowadzono dwie proste równoległe przecinające boki $CD$ i $AB$ – odpowiednio – w punktach $M$ i $N$, tak, że podzieliły one ten romb na trzy figury $AND$, $NBMD$, $BCM$ o równych polach. Ponadto wiadomo, że $|MB|=|ND|=|BD|$ (zobacz rysunek). Oblicz cosinus kąta ostrego tego rombu.\n[[FIG:r-2020lipiecmaturarozszerzona-f14]]",
+    "options": null,
+    "answer": "$\\frac{5}{6}$",
+    "solution": "Oznaczmy przez $a$ długość boku rombu, a przez $P$ jego pole.\nKrok 1. Porównujemy pola trójkątów $AND$ i $NBD$.\nPole trójkąta $AND$ jest równe $\\frac{1}{3}P$.\nCzworokąt $NBMD$ jest równoległobokiem, bo jego przeciwległe boki są równoległe. Jego pole też jest równe $\\frac{1}{3}P$, a przekątna $BD$ dzieli go na dwa trójkąty o równych polach. Pole trójkąta $NBD$ jest więc równe $\\frac{1}{6}P$.\nPole trójkąta $AND$ jest zatem dwa razy większe od pola trójkąta $NBD$.\nKrok 2. Oba te trójkąty mają tę samą wysokość opuszczoną z wierzchołka $D$ na prostą $AB$. Stosunek ich pól jest więc równy stosunkowi podstaw:\n$\\frac{|AN|}{|NB|}=2$\nPonieważ $|AN|+|NB|=a$, to\n$|NB|=\\frac{1}{3}a$\nKrok 3. Trójkąt $NBD$ jest równoramienny, bo $|ND|=|BD|$. Niech $F$ będzie spodkiem wysokości opuszczonej z wierzchołka $D$. Ta wysokość dzieli podstawę $NB$ na połowy:\n$|FB|=\\frac{1}{2}\\cdot \\frac{1}{3}a=\\frac{1}{6}a$\n$|AF|=a-\\frac{1}{6}a=\\frac{5}{6}a$\nKrok 4. W trójkącie prostokątnym $AFD$ przeciwprostokątną jest bok $AD$ rombu. Oznaczmy kąt $DAB$ przez $\\alpha$:\n$\\cos \\alpha =\\frac{|AF|}{|AD|}=\\frac{\\frac{5}{6}a}{a}$\n$=\\frac{5}{6}$\nCosinus jest dodatni, więc $\\alpha$ jest kątem ostrym rombu.\nOdpowiedź: cosinus kąta ostrego rombu jest równy $\\frac{5}{6}$.",
+    "has_figure": true,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020lipiecmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Lipiec 2020 (dodatkowy, formuła 2015)",
+    "number": "15",
+    "page": 20,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie ostrosłupy prawidłowe czworokątne, w których suma promienia okręgu opisanego na podstawie i długości krawędzi bocznej jest równa $d$. Wyznacz długość krawędzi podstawy tego z rozpatrywanych ostrosłupów, który ma największą objętość. Oblicz tę największą objętość.",
+    "options": null,
+    "answer": "$a=\\frac{2\\sqrt{2}}{5}d$, $V=\\frac{8\\sqrt{5}}{375}d^{3}$",
+    "solution": "Oznaczmy: $r$ – promień okręgu opisanego na podstawie, $b$ – krawędź boczna, $a$ – krawędź podstawy, $H$ – wysokość ostrosłupa. Liczba $d$ jest dana.\nKrok 1. Zapisujemy wszystko za pomocą $r$.\nZ warunku $r+b=d$ mamy $b=d-r$.\nPromień $r$ to połowa przekątnej kwadratu, więc $a\\sqrt{2}=2r$ i $a=r\\sqrt{2}$. Pole podstawy jest równe\n$a^{2}=2r^{2}$\nWysokość $H$, promień $r$ i krawędź $b$ tworzą trójkąt prostokątny. Z twierdzenia Pitagorasa:\n$H^{2}=b^{2}-r^{2}$\n$=(d-r)^{2}-r^{2}$\n$=d^{2}-2dr$\nMusi być $r>0$ i $d^{2}-2dr>0$, więc $r\\in \\left(0,\\frac{d}{2}\\right)$.\nKrok 2. Zapisujemy objętość:\n$V(r)=\\frac{1}{3}\\cdot 2r^{2}\\cdot \\sqrt{d^{2}-2dr}$\n$=\\frac{2}{3}\\sqrt{d^{2}r^{4}-2dr^{5}}$\nPierwiastek jest funkcją rosnącą, więc objętość jest największa wtedy, gdy największe jest wyrażenie pod pierwiastkiem:\n$f(r)=d^{2}r^{4}-2dr^{5}$\nKrok 3. Obliczamy pochodną:\n$f'(r)=4d^{2}r^{3}-10dr^{4}$\n$=2dr^{3}(2d-5r)$\nW przedziale $\\left(0,\\frac{d}{2}\\right)$ pochodna jest równa zero tylko dla\n$r=\\frac{2}{5}d$\nDla $r\\in \\left(0,\\frac{2}{5}d\\right)$ jest $f'(r)>0$, więc funkcja $f$ rośnie. Dla $r\\in \\left(\\frac{2}{5}d,\\frac{1}{2}d\\right)$ jest $f'(r)<0$, więc funkcja $f$ maleje. Największa wartość jest zatem dla $r=\\frac{2}{5}d$.\nKrok 4. Obliczamy krawędź podstawy:\n$a=r\\sqrt{2}=\\frac{2\\sqrt{2}}{5}d$\nKrok 5. Obliczamy największą objętość:\n$a^{2}=2\\cdot \\frac{4}{25}d^{2}=\\frac{8}{25}d^{2}$\n$H^{2}=d^{2}-\\frac{4}{5}d^{2}=\\frac{1}{5}d^{2}$\n$H=\\frac{d}{\\sqrt{5}}=\\frac{\\sqrt{5}}{5}d$\n$V=\\frac{1}{3}\\cdot \\frac{8}{25}d^{2}\\cdot \\frac{\\sqrt{5}}{5}d$\n$=\\frac{8\\sqrt{5}}{375}d^{3}$\nOdpowiedź: krawędź podstawy ma długość $\\frac{2\\sqrt{2}}{5}d$, a największa objętość jest równa $\\frac{8\\sqrt{5}}{375}d^{3}$.",
+    "has_figure": false,
+    "_note": "CKE, lipiec 2020, termin dodatkowy, poziom rozszerzony (MMA-R1_1P-203); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

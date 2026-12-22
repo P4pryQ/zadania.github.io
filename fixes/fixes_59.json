@@ -1,0 +1,337 @@
+{
+  "r-2022majmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\log _{3}\\sqrt{27}-\\log _{27}\\sqrt{3}$ jest równa",
+    "options": {
+      "A": "$\\frac{4}{3}$",
+      "B": "$\\frac{1}{2}$",
+      "C": "$\\frac{11}{12}$",
+      "D": "$3$"
+    },
+    "answer": "A",
+    "solution": "Oba logarytmy obliczamy, zapisując liczby jako potęgi podstawy.\nPierwszy logarytm: $\\sqrt{27}=(3^{3})^{\\frac{1}{2}}=3^{\\frac{3}{2}}$, więc $\\log _{3}\\sqrt{27}=\\frac{3}{2}$.\nDrugi logarytm: $3=27^{\\frac{1}{3}}$, więc $\\sqrt{3}=27^{\\frac{1}{6}}$ i $\\log _{27}\\sqrt{3}=\\frac{1}{6}$.\nOdejmujemy:\n$\\frac{3}{2}-\\frac{1}{6}=\\frac{9}{6}-\\frac{1}{6}=\\frac{8}{6}=\\frac{4}{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i monotoniczność",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x^{3}-8}{x-2}$ dla każdej liczby rzeczywistej $x\\ne 2$. Wartość pochodnej tej funkcji dla argumentu $x=\\frac{1}{2}$ jest równa",
+    "options": {
+      "A": "$\\frac{3}{4}$",
+      "B": "$\\frac{9}{4}$",
+      "C": "$3$",
+      "D": "$\\frac{54}{8}$"
+    },
+    "answer": "C",
+    "solution": "Najpierw upraszczamy wzór funkcji. Ze wzoru na różnicę sześcianów:\n$x^{3}-8$\n$=(x-2)(x^{2}+2x+4)$\nDla $x\\ne 2$ możemy skrócić ułamek przez $x-2$:\n$f(x)=x^{2}+2x+4$\nObliczamy pochodną:\n$f'(x)=2x+2$\n$f'\\left(\\frac{1}{2}\\right)=2\\cdot \\frac{1}{2}+2=3$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Jeżeli $\\cos \\beta =-\\frac{1}{3}$ i $\\beta \\in \\left(\\pi ,\\frac{3}{2}\\pi \\right)$, to wartość wyrażenia $\\sin \\left(\\beta -\\frac{1}{3}\\pi \\right)$ jest równa",
+    "options": {
+      "A": "$\\frac{-2\\sqrt{2}+\\sqrt{3}}{6}$",
+      "B": "$\\frac{2\\sqrt{6}+1}{6}$",
+      "C": "$\\frac{2\\sqrt{2}+\\sqrt{3}}{6}$",
+      "D": "$\\frac{1-2\\sqrt{6}}{6}$"
+    },
+    "answer": "A",
+    "solution": "Obliczamy $\\sin \\beta$ z jedynki trygonometrycznej:\n$\\sin ^{2}\\beta =1-\\frac{1}{9}=\\frac{8}{9}$\nKąt $\\beta$ leży w trzeciej ćwiartce, a tam sinus jest ujemny, więc\n$\\sin \\beta =-\\frac{2\\sqrt{2}}{3}$\nKorzystamy ze wzoru na sinus różnicy (jest w karcie wzorów): $\\sin (\\alpha -\\gamma )=\\sin \\alpha \\cos \\gamma -\\cos \\alpha \\sin \\gamma$. Wiemy, że $\\cos \\frac{\\pi }{3}=\\frac{1}{2}$ i $\\sin \\frac{\\pi }{3}=\\frac{\\sqrt{3}}{2}$, więc\n$\\sin \\left(\\beta -\\frac{\\pi }{3}\\right)$\n$=-\\frac{2\\sqrt{2}}{3}\\cdot \\frac{1}{2}+\\frac{1}{3}\\cdot \\frac{\\sqrt{3}}{2}$\n$=\\frac{-2\\sqrt{2}}{6}+\\frac{\\sqrt{3}}{6}$\n$=\\frac{-2\\sqrt{2}+\\sqrt{3}}{6}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo warunkowe",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są dwie urny z kulami. W każdej z urn jest siedem kul. W pierwszej urnie są jedna kula biała i sześć kul czarnych, w drugiej urnie są cztery kule białe i trzy kule czarne.\nRzucamy jeden raz symetryczną monetą. Jeżeli wypadnie reszka, to losujemy jedną kulę z pierwszej urny, w przeciwnym przypadku – jedną kulę z drugiej urny.\nPrawdopodobieństwo zdarzenia polegającego na tym, że wylosujemy kulę białą w tym doświadczeniu, jest równe",
+    "options": {
+      "A": "$\\frac{5}{14}$",
+      "B": "$\\frac{9}{14}$",
+      "C": "$\\frac{5}{7}$",
+      "D": "$\\frac{6}{7}$"
+    },
+    "answer": "A",
+    "solution": "Każdą z urn wybieramy z prawdopodobieństwem $\\frac{1}{2}$.\nZ pierwszej urny kulę białą losujemy z prawdopodobieństwem $\\frac{1}{7}$, a z drugiej – z prawdopodobieństwem $\\frac{4}{7}$.\nZ twierdzenia o prawdopodobieństwie całkowitym (dodajemy obie gałęzie drzewka):\n$P=\\frac{1}{2}\\cdot \\frac{1}{7}+\\frac{1}{2}\\cdot \\frac{4}{7}$\n$P=\\frac{1}{14}+\\frac{4}{14}=\\frac{5}{14}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Ciąg $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$ wzorem $a_{n}=\\frac{(7p-1)n^{3}+5pn-3}{(p+1)n^{3}+n^{2}+p}$, gdzie $p$ jest liczbą rzeczywistą dodatnią.\nOblicz wartość $p$, dla której granica ciągu $(a_{n})$ jest równa $\\frac{4}{3}$. Wpisz kolejno – od lewej do prawej – pierwszą, drugą oraz trzecią cyfrę po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+    "options": null,
+    "answer": "$411$",
+    "solution": "Dzielimy licznik i mianownik przez najwyższą potęgę, czyli przez $n^{3}$:\n$a_{n}=\\frac{7p-1+\\frac{5p}{n^{2}}-\\frac{3}{n^{3}}}{p+1+\\frac{1}{n}+\\frac{p}{n^{3}}}$\nUłamki z $n$ w mianowniku dążą do $0$. Liczba $p$ jest dodatnia, więc $p+1\\ne 0$ i granica ciągu jest równa\n$\\frac{7p-1}{p+1}$\nRozwiązujemy równanie:\n$\\frac{7p-1}{p+1}=\\frac{4}{3}$\n$3(7p-1)=4(p+1)$\n$21p-3=4p+4$\n$17p=7$\n$p=\\frac{7}{17}=0{,}4117\\ldots$\nOdpowiedź: $p=\\frac{7}{17}$; cyfry do wpisania: $4$, $1$, $1$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $x$ i dla każdej liczby rzeczywistej $y$ takich, że $2x>y$, spełniona jest nierówność\n$7x^{3}+4x^{2}y$\n$\\ge y^{3}+2xy^{2}-x^{3}$",
+    "options": null,
+    "answer": "",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$8x^{3}+4x^{2}y$\n$-2xy^{2}-y^{3}\\ge 0$\nGrupujemy wyrazy i wyłączamy wspólny czynnik:\n$4x^{2}(2x+y)$\n$-y^{2}(2x+y)\\ge 0$\n$(2x+y)(4x^{2}-y^{2})\\ge 0$\nZe wzoru na różnicę kwadratów $4x^{2}-y^{2}=(2x-y)(2x+y)$, więc\n$(2x-y)(2x+y)^{2}\\ge 0$\nZ założenia $2x>y$, czyli $2x-y>0$. Kwadrat $(2x+y)^{2}$ jest nieujemny dla dowolnych liczb $x$ i $y$. Iloczyn liczby dodatniej i nieujemnej jest nieujemny, więc ostatnia nierówność jest prawdziwa.\nWszystkie przekształcenia były równoważne, dlatego prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Równania i nierówności",
+    "topic": "Wartość bezwzględna",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie:\n$|x-3|=2x+11$",
+    "options": null,
+    "answer": "$x=-\\frac{8}{3}$",
+    "solution": "Pozbywamy się wartości bezwzględnej, rozpatrując dwa przypadki.\nPrzypadek 1: $x\\ge 3$. Wtedy $|x-3|=x-3$:\n$x-3=2x+11$\n$x=-14$\nTa liczba nie spełnia warunku $x\\ge 3$, więc nie jest rozwiązaniem.\nPrzypadek 2: $x<3$. Wtedy $|x-3|=-x+3$:\n$-x+3=2x+11$\n$-3x=8$\n$x=-\\frac{8}{3}$\nTa liczba spełnia warunek $x<3$, więc jest rozwiązaniem.\nSprawdzenie: lewa strona $\\left|-\\frac{8}{3}-3\\right|=\\frac{17}{3}$, prawa strona $-\\frac{16}{3}+11=\\frac{17}{3}$.\nOdpowiedź: $x=-\\frac{8}{3}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "trudne",
+    "type": "proof",
+    "question": "Punkt $P$ jest punktem przecięcia przekątnych trapezu $ABCD$. Długość podstawy $CD$ jest o $2$ mniejsza od długości podstawy $AB$. Promień okręgu opisanego na trójkącie ostrokątnym $CPD$ jest o $3$ mniejszy od promienia okręgu opisanego na trójkącie $APB$.\nWykaż, że spełniony jest warunek $|DP|^{2}+|CP|^{2}-|CD|^{2}=\\frac{4\\sqrt{2}}{3}\\cdot |DP|\\cdot |CP|$.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy $|CD|=x$, więc $|AB|=x+2$. Niech $R$ będzie promieniem okręgu opisanego na trójkącie $CPD$. Wtedy promień okręgu opisanego na trójkącie $APB$ jest równy $R+3$.\nKąty $CPD$ i $APB$ są wierzchołkowe, więc mają tę samą miarę $\\alpha$.\nZ twierdzenia sinusów w trójkącie $CPD$:\n$\\frac{x}{\\sin \\alpha }=2R$, czyli $x=2R\\sin \\alpha$\nZ twierdzenia sinusów w trójkącie $APB$:\n$\\frac{x+2}{\\sin \\alpha }=2(R+3)$, czyli $x+2=2R\\sin \\alpha +6\\sin \\alpha$\nOdejmujemy pierwszą równość od drugiej:\n$2=6\\sin \\alpha$\n$\\sin \\alpha =\\frac{1}{3}$\nTrójkąt $CPD$ jest ostrokątny, więc $\\cos \\alpha >0$. Z jedynki trygonometrycznej:\n$\\cos \\alpha =\\sqrt{1-\\frac{1}{9}}=\\frac{2\\sqrt{2}}{3}$\nZ twierdzenia cosinusów w trójkącie $CPD$:\n$|CD|^{2}=|DP|^{2}+|CP|^{2}$\n$-2\\cdot |DP|\\cdot |CP|\\cdot \\cos \\alpha$\nPrzenosimy wyrazy i podstawiamy $\\cos \\alpha$:\n$|DP|^{2}+|CP|^{2}-|CD|^{2}$\n$=2\\cdot \\frac{2\\sqrt{2}}{3}\\cdot |DP|\\cdot |CP|$\n$=\\frac{4\\sqrt{2}}{3}\\cdot |DP|\\cdot |CP|$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "9",
+    "page": 10,
+    "points": 4,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Reszta z dzielenia wielomianu $W(x)=4x^{3}-6x^{2}-(5m+1)x-2m$ przez dwumian $x+2$ jest równa $(-30)$.\nOblicz $m$ i dla wyznaczonej wartości $m$ rozwiąż nierówność $W(x)\\ge 0$.",
+    "options": null,
+    "answer": "$m=3$; $x\\in \\left\\langle -1,-\\frac{1}{2}\\right\\rangle \\cup \\langle 3,+\\infty )$",
+    "solution": "Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x-a$ jest równa $W(a)$. Tutaj $a=-2$, więc $W(-2)=-30$.\nObliczamy $W(-2)$, podstawiając $(-2)^{3}=-8$ i $(-2)^{2}=4$:\n$W(-2)=-32-24$\n$+2(5m+1)-2m$\n$=8m-54$\nZatem $8m-54=-30$, czyli $8m=24$ i $m=3$.\nDla $m=3$ mamy\n$W(x)$\n$=4x^{3}-6x^{2}-16x-6$\n$=2(2x^{3}-3x^{2}-8x-3)$\nSzukamy pierwiastka wśród dzielników liczby $-3$. Dla $x=-1$:\n$-2-3+8-3=0$\nWielomian w nawiasie dzieli się więc przez $x+1$. Po podzieleniu:\n$W(x)$\n$=2(x+1)(2x^{2}-5x-3)$\nDla trójmianu $2x^{2}-5x-3$ mamy $\\Delta =25+24=49$, więc jego pierwiastki to $\\frac{5-7}{4}=-\\frac{1}{2}$ i $\\frac{5+7}{4}=3$.\nWielomian ma trzy pierwiastki jednokrotne: $-1$, $-\\frac{1}{2}$ i $3$. Współczynnik przy $x^{3}$ jest dodatni, więc wykres rysujemy od prawej strony od góry, a przy każdym pierwiastku znak się zmienia.\n$W(x)\\ge 0$ dla $x\\in \\left\\langle -1,-\\frac{1}{2}\\right\\rangle \\cup \\langle 3,+\\infty )$.\nOdpowiedź: $m=3$, a rozwiązaniem nierówności jest $x\\in \\left\\langle -1,-\\frac{1}{2}\\right\\rangle \\cup \\langle 3,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "10",
+    "page": 12,
+    "points": 4,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Ciąg $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$, jest geometryczny i ma wszystkie wyrazy dodatnie. Ponadto $a_{1}=675$ i $a_{22}=\\frac{5}{4}a_{23}+\\frac{1}{5}a_{21}$.\nCiąg $(b_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$, jest arytmetyczny.\nSuma wszystkich wyrazów ciągu $(a_{n})$ jest równa sumie dwudziestu pięciu początkowych kolejnych wyrazów ciągu $(b_{n})$. Ponadto $a_{3}=b_{4}$. Oblicz $b_{1}$.",
+    "options": null,
+    "answer": "$b_{1}=129$",
+    "solution": "Najpierw obliczamy iloraz $q$ ciągu $(a_{n})$. Zapisujemy $a_{22}=a_{21}q$ i $a_{23}=a_{21}q^{2}$:\n$a_{21}q=\\frac{5}{4}a_{21}q^{2}+\\frac{1}{5}a_{21}$\nWyrazy są dodatnie, więc dzielimy przez $a_{21}$, a potem mnożymy przez $20$:\n$20q=25q^{2}+4$\n$25q^{2}-20q+4=0$\n$(5q-2)^{2}=0$\n$q=\\frac{2}{5}$\nIloraz spełnia warunek $|q|<1$, więc istnieje suma wszystkich wyrazów:\n$S=\\frac{a_{1}}{1-q}=\\frac{675}{\\frac{3}{5}}=1125$\nObliczamy trzeci wyraz:\n$a_{3}=675\\cdot \\left(\\frac{2}{5}\\right)^{2}=108$\nNiech $r$ będzie różnicą ciągu $(b_{n})$. Z warunku $b_{4}=a_{3}$:\n$b_{1}+3r=108$\nSuma $25$ początkowych wyrazów ciągu $(b_{n})$ jest równa $1125$:\n$\\frac{2b_{1}+24r}{2}\\cdot 25=1125$\n$b_{1}+12r=45$\nOdejmujemy od tego równania poprzednie:\n$9r=-63$\n$r=-7$\n$b_{1}=108-3\\cdot (-7)$\n$=129$\nOdpowiedź: $b_{1}=129$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "11",
+    "page": 14,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie $\\sin x+\\sin 2x+\\sin 3x=0$ w przedziale $\\langle 0,\\pi \\rangle$.",
+    "options": null,
+    "answer": "$x\\in \\left\\{0,\\frac{\\pi }{2},\\frac{2\\pi }{3},\\pi \\right\\}$",
+    "solution": "Korzystamy ze wzoru na sumę sinusów (jest w karcie wzorów): $\\sin \\alpha +\\sin \\beta =2\\sin \\frac{\\alpha +\\beta }{2}\\cos \\frac{\\alpha -\\beta }{2}$. Stosujemy go do pierwszego i trzeciego składnika:\n$\\sin 3x+\\sin x$\n$=2\\sin 2x\\cos x$\nRównanie przyjmuje postać\n$2\\sin 2x\\cos x$\n$+\\sin 2x=0$\n$\\sin 2x\\,(2\\cos x+1)=0$\nIloczyn jest równy zero, gdy $\\sin 2x=0$ lub $\\cos x=-\\frac{1}{2}$.\nRównanie $\\sin 2x=0$: $2x=k\\pi$, czyli $x=\\frac{k\\pi }{2}$, gdzie $k$ jest liczbą całkowitą. W przedziale $\\langle 0,\\pi \\rangle$ leżą $0$, $\\frac{\\pi }{2}$ i $\\pi$.\nRównanie $\\cos x=-\\frac{1}{2}$: w przedziale $\\langle 0,\\pi \\rangle$ ma jedno rozwiązanie $x=\\frac{2\\pi }{3}$.\nOdpowiedź: $x\\in \\left\\{0,\\frac{\\pi }{2},\\frac{2\\pi }{3},\\pi \\right\\}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "12",
+    "page": 16,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$x^{2}-(m+1)x+m=0$\nma dwa różne rozwiązania rzeczywiste $x_{1}$ oraz $x_{2}$, spełniające warunki:\n$x_{1}\\ne 0$, $x_{2}\\ne 0$ oraz $\\frac{1}{x_{1}}+\\frac{1}{x_{2}}+2=\\frac{1}{x_{1}^{2}}+\\frac{1}{x_{2}^{2}}$",
+    "options": null,
+    "answer": "$m=-1$ lub $m=\\frac{1}{2}$",
+    "solution": "Dwa różne rozwiązania istnieją, gdy $\\Delta >0$:\n$\\Delta =(m+1)^{2}-4m$\n$=m^{2}-2m+1$\n$\\Delta =(m-1)^{2}$\nZatem $m\\ne 1$.\nZe wzorów Viète’a: $x_{1}+x_{2}=m+1$ oraz $x_{1}x_{2}=m$. Rozwiązania mają być różne od zera, więc $x_{1}x_{2}\\ne 0$, czyli $m\\ne 0$.\nPrzekształcamy podany warunek, sprowadzając ułamki do wspólnych mianowników:\n$\\frac{x_{1}+x_{2}}{x_{1}x_{2}}+2=\\frac{x_{1}^{2}+x_{2}^{2}}{(x_{1}x_{2})^{2}}$\nSuma kwadratów to $x_{1}^{2}+x_{2}^{2}=(x_{1}+x_{2})^{2}-2x_{1}x_{2}$, więc\n$x_{1}^{2}+x_{2}^{2}=(m+1)^{2}-2m$\n$=m^{2}+1$\nPodstawiamy:\n$\\frac{m+1}{m}+2=\\frac{m^{2}+1}{m^{2}}$\nMnożymy obie strony przez $m^{2}$:\n$m^{2}+m+2m^{2}=m^{2}+1$\n$2m^{2}+m-1=0$\n$\\Delta _{m}=1+8=9$\n$m=\\frac{-1-3}{4}=-1$ lub $m=\\frac{-1+3}{4}=\\frac{1}{2}$\nObie liczby spełniają warunki $m\\ne 1$ i $m\\ne 0$.\nOdpowiedź: $m=-1$ lub $m=\\frac{1}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "13",
+    "page": 18,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest graniastosłup prosty $ABCDEFGH$ o podstawie prostokątnej $ABCD$. Przekątne $AH$ i $AF$ ścian bocznych tworzą kąt ostry o mierze $\\alpha$ takiej, że $\\sin \\alpha =\\frac{12}{13}$ (zobacz rysunek). Pole trójkąta $AFH$ jest równe $26{,}4$.\n[[FIG:r-2022majmaturarozszerzona-f13]]\nOblicz wysokość $h$ tego graniastosłupa.",
+    "options": null,
+    "answer": "$h=\\sqrt{22}$",
+    "solution": "Kąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\sqrt{1-\\frac{144}{169}}=\\frac{5}{13}$\nPole trójkąta $AFH$ obliczamy ze wzoru z sinusem:\n$\\frac{1}{2}\\cdot |AF|\\cdot |AH|\\cdot \\frac{12}{13}=26{,}4$\n$|AF|\\cdot |AH|=57{,}2$\nOznaczmy krawędzie podstawy: $|AB|=a$ i $|AD|=b$. Ściany boczne i podstawa są prostokątami, więc z twierdzenia Pitagorasa:\n$|AF|^{2}=a^{2}+h^{2}$\n$|AH|^{2}=b^{2}+h^{2}$\n$|FH|^{2}=a^{2}+b^{2}$\nZ twierdzenia cosinusów w trójkącie $AFH$:\n$|FH|^{2}=|AF|^{2}+|AH|^{2}$\n$-2\\cdot |AF|\\cdot |AH|\\cdot \\cos \\alpha$\nPodstawiamy:\n$a^{2}+b^{2}=a^{2}+b^{2}+2h^{2}$\n$-2\\cdot 57{,}2\\cdot \\frac{5}{13}$\n$0=2h^{2}-44$\n$h^{2}=22$\n$h=\\sqrt{22}$\nOdpowiedź: $h=\\sqrt{22}$.",
+    "has_figure": true,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "14",
+    "page": 20,
+    "points": 6,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Punkt $A=(-3,2)$ jest wierzchołkiem trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Pole tego trójkąta jest równe $15$. Bok $BC$ zawarty jest w prostej o równaniu $y=x-1$.\nOblicz współrzędne wierzchołków $B$ i $C$ tego trójkąta.",
+    "options": null,
+    "answer": "$C=(4,3)$ i $B=(9,8)$ lub $C=(4,3)$ i $B=(-1,-2)$ lub $C=(-4,-5)$ i $B=(1,0)$ lub $C=(-4,-5)$ i $B=(-9,-10)$",
+    "solution": "Wysokość trójkąta opuszczona z wierzchołka $A$ na bok $BC$ to odległość punktu $A$ od prostej $y=x-1$, czyli $x-y-1=0$. Ze wzoru na odległość punktu od prostej:\n$d=\\frac{|-3-2-1|}{\\sqrt{1^{2}+(-1)^{2}}}$\n$=\\frac{6}{\\sqrt{2}}=3\\sqrt{2}$\nZ pola trójkąta obliczamy długość boku $BC$:\n$\\frac{1}{2}\\cdot |BC|\\cdot 3\\sqrt{2}=15$\n$|BC|=\\frac{30}{3\\sqrt{2}}=5\\sqrt{2}$\nTrójkąt jest równoramienny, więc także $|AC|=5\\sqrt{2}$.\nPunkt $C$ leży na prostej $y=x-1$, więc $C=(c,c-1)$. Z warunku $|AC|^{2}=50$:\n$(c+3)^{2}+(c-3)^{2}=50$\n$2c^{2}+18=50$\n$c^{2}=16$\n$c=4$ lub $c=-4$\nZatem $C=(4,3)$ lub $C=(-4,-5)$.\nPunkt $B$ też leży na tej prostej, więc $B=(b,b-1)$. Z warunku $|BC|^{2}=50$:\n$(b-c)^{2}+(b-c)^{2}=50$\n$(b-c)^{2}=25$\n$b=c+5$ lub $b=c-5$\nDla $C=(4,3)$ otrzymujemy $B=(9,8)$ lub $B=(-1,-2)$.\nDla $C=(-4,-5)$ otrzymujemy $B=(1,0)$ lub $B=(-9,-10)$.\nOdpowiedź: warunki zadania spełniają cztery pary punktów: $C=(4,3)$ i $B=(9,8)$; $C=(4,3)$ i $B=(-1,-2)$; $C=(-4,-5)$ i $B=(1,0)$; $C=(-4,-5)$ i $B=(-9,-10)$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022majmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "15",
+    "page": 22,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie trójkąty równoramienne o obwodzie równym $18$.\na) Wykaż, że pole $P$ każdego z tych trójkątów, jako funkcja długości $b$ ramienia, wyraża się wzorem $P(b)=\\frac{(18-2b)\\cdot \\sqrt{18b-81}}{2}$.\nb) Wyznacz dziedzinę funkcji $P$.\nc) Oblicz długości boków tego z rozpatrywanych trójkątów, który ma największe pole.",
+    "options": null,
+    "answer": "b) $\\left(\\frac{9}{2},9\\right)$; c) $6$, $6$, $6$",
+    "solution": "a) Oznaczmy przez $a$ długość podstawy, a przez $h$ wysokość opuszczoną na podstawę. Z obwodu:\n$a+2b=18$, czyli $a=18-2b$\nWysokość dzieli podstawę na dwie równe części, każda ma długość $\\frac{a}{2}=9-b$. Z twierdzenia Pitagorasa:\n$h^{2}=b^{2}-(9-b)^{2}$\n$h^{2}=b^{2}-81+18b-b^{2}$\n$h=\\sqrt{18b-81}$\nPodstawiamy do wzoru na pole:\n$P(b)=\\frac{a\\cdot h}{2}$\n$=\\frac{(18-2b)\\cdot \\sqrt{18b-81}}{2}$\nTo należało wykazać.\nb) Podstawa ma dodatnią długość, więc $18-2b>0$, czyli $b<9$.\nSuma ramion musi być większa od podstawy, więc $2b>18-2b$, czyli $b>\\frac{9}{2}$.\nDziedziną funkcji $P$ jest przedział $\\left(\\frac{9}{2},9\\right)$.\nc) W dziedzinie $18-2b>0$, więc możemy wprowadzić ten czynnik pod pierwiastek:\n$P(b)$\n$=\\frac{\\sqrt{(18-2b)^{2}(18b-81)}}{2}$\nPierwiastek jest funkcją rosnącą, więc pole jest największe wtedy, gdy największą wartość ma funkcja\n$f(b)=(18-2b)^{2}(18b-81)$\nWyłączamy czynniki $4$ i $9$ przed nawiasy:\n$f(b)=36(9-b)^{2}(2b-9)$\nObliczamy pochodną iloczynu:\n$f'(b)$\n$=-72(9-b)(2b-9)$\n$+72(9-b)^{2}$\n$=72(9-b)(9-2b+9-b)$\n$=72(9-b)(18-3b)$\n$=216(9-b)(6-b)$\nW przedziale $\\left(\\frac{9}{2},9\\right)$ pochodna jest równa zero tylko dla $b=6$.\nCzynnik $9-b$ jest w dziedzinie dodatni, więc $f'(b)>0$ dla $b\\in \\left(\\frac{9}{2},6\\right)$ i $f'(b)<0$ dla $b\\in (6,9)$.\nFunkcja $f$ rośnie w przedziale $\\left(\\frac{9}{2},6\\right\\rangle$, a maleje w przedziale $\\langle 6,9)$, więc największą wartość przyjmuje dla $b=6$.\nWtedy $a=18-2\\cdot 6=6$.\nOdpowiedź: największe pole ma trójkąt równoboczny o bokach długości $6$, $6$, $6$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2022, termin główny, poziom rozszerzony (EMAP-R0-100-2205); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

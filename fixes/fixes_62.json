@@ -1,0 +1,337 @@
+{
+  "r-2021marzecprobnarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\log _{2}9$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{\\log _{3}4}$",
+      "B": "$\\log _{3}4$",
+      "C": "$\\frac{1}{\\log _{3}\\sqrt{2}}$",
+      "D": "$\\log _{3}\\sqrt{2}$"
+    },
+    "answer": "C",
+    "solution": "Zamieniamy podstawę logarytmu na $3$ (wzór jest w karcie wzorów):\n$\\log _{2}9=\\frac{\\log _{3}9}{\\log _{3}2}=\\frac{2}{\\log _{3}2}$\nDzielimy licznik i mianownik przez $2$:\n$\\frac{2}{\\log _{3}2}=\\frac{1}{\\frac{1}{2}\\log _{3}2}$\nLiczbę $\\frac{1}{2}$ przenosimy do wykładnika: $\\frac{1}{2}\\log _{3}2=\\log _{3}2^{\\frac{1}{2}}=\\log _{3}\\sqrt{2}$, więc\n$\\log _{2}9=\\frac{1}{\\log _{3}\\sqrt{2}}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo warunkowe",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dane są dwie urny z kulami. W pierwszej urnie jest $10$ kul: $8$ białych i $2$ czarne, w drugiej jest $8$ kul: $5$ białych i $3$ czarne. Wylosowanie każdej z urn jest jednakowo prawdopodobne. Wylosowano jedną z tych urn i wyciągnięto z niej losowo jedną kulę. Wyciągnięta kula była czarna. Prawdopodobieństwo zdarzenia, że wylosowana kula pochodziła z pierwszej z tych urn, jest równe",
+    "options": {
+      "A": "$\\frac{2}{18}$",
+      "B": "$\\frac{15}{23}$",
+      "C": "$\\frac{8}{23}$",
+      "D": "$\\frac{5}{18}$"
+    },
+    "answer": "C",
+    "solution": "Oznaczmy: $U$ – wylosowano pierwszą urnę, $C$ – wyciągnięto kulę czarną.\nPrawdopodobieństwo, że wylosowano pierwszą urnę i kulę czarną:\n$P(U\\cap C)=\\frac{1}{2}\\cdot \\frac{2}{10}=\\frac{1}{10}$\nPrawdopodobieństwo, że wylosowano drugą urnę i kulę czarną:\n$\\frac{1}{2}\\cdot \\frac{3}{8}=\\frac{3}{16}$\nDodajemy obie możliwości:\n$P(C)=\\frac{1}{10}+\\frac{3}{16}$\n$=\\frac{8}{80}+\\frac{15}{80}=\\frac{23}{80}$\nSzukamy prawdopodobieństwa warunkowego:\n$P(U|C)=\\frac{P(U\\cap C)}{P(C)}$\n$=\\frac{8}{80}:\\frac{23}{80}=\\frac{8}{23}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Rachunek różniczkowy",
+    "topic": "Pochodna i styczna",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Prosta dana równaniem $y=\\frac{1}{2}x+\\frac{3}{2}$ jest prostopadła do stycznej do wykresu funkcji $f(x)=x^{4}-3x^{3}+x^{2}+x+5$ w punkcie",
+    "options": {
+      "A": "$(-1,6)$",
+      "B": "$(0,5)$",
+      "C": "$(1,5)$",
+      "D": "$(2,3)$"
+    },
+    "answer": "C",
+    "solution": "Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$. Podana prosta ma współczynnik $\\frac{1}{2}$, więc styczna musi mieć współczynnik $-2$.\nWspółczynnik kierunkowy stycznej to wartość pochodnej w punkcie styczności:\n$f'(x)=4x^{3}-9x^{2}+2x+1$\nSprawdzamy pierwsze współrzędne punktów z odpowiedzi:\n$f'(-1)=-4-9-2+1$\n$=-14$\n$f'(0)=1$\n$f'(1)=4-9+2+1$\n$=-2$\n$f'(2)=32-36+4+1$\n$=1$\nWartość $-2$ otrzymujemy tylko dla $x=1$. Wtedy $f(1)=1-3+1+1+5=5$, więc punktem styczności jest $(1,5)$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $x$ jest sumą wszystkich wyrazów nieskończonego ciągu geometrycznego o pierwszym wyrazie równym $1$ i ilorazie $\\frac{1}{\\sqrt{3}}$. Liczba $y$ jest sumą wszystkich wyrazów nieskończonego ciągu geometrycznego o pierwszym wyrazie równym $1$ i ilorazie $\\left(-\\frac{1}{\\sqrt{3}}\\right)$.\nWynika stąd, że liczba $x-y$ jest równa",
+    "options": {
+      "A": "$0$",
+      "B": "$\\sqrt{3}$",
+      "C": "$\\frac{2}{\\sqrt{3}-1}$",
+      "D": "$3$"
+    },
+    "answer": "B",
+    "solution": "Dla $|q|<1$ suma wszystkich wyrazów jest równa $S=\\frac{a_{1}}{1-q}$.\n$x=\\frac{1}{1-\\frac{1}{\\sqrt{3}}}=\\frac{\\sqrt{3}}{\\sqrt{3}-1}$\n$y=\\frac{1}{1+\\frac{1}{\\sqrt{3}}}=\\frac{\\sqrt{3}}{\\sqrt{3}+1}$\nOdejmujemy. Wspólny mianownik to $(\\sqrt{3}-1)(\\sqrt{3}+1)=3-1=2$:\n$x-y$\n$=\\frac{(3+\\sqrt{3})-(3-\\sqrt{3})}{2}$\n$=\\frac{2\\sqrt{3}}{2}=\\sqrt{3}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Oblicz, ile jest liczb dziesięciocyfrowych takich, że suma cyfr w każdej z tych liczb jest równa $13$ i żadna cyfra nie jest zerem.\nWpisz kolejno – od lewej do prawej – cyfrę setek, dziesiątek i jedności otrzymanego wyniku.",
+    "options": null,
+    "answer": "$220$",
+    "solution": "Żadna cyfra nie jest zerem, więc każda z $10$ cyfr jest równa co najmniej $1$. Same jedynki dają sumę $10$. Do sumy $13$ brakuje $3$, które trzeba dołożyć do niektórych cyfr. Są trzy możliwości.\nPrzypadek 1: całe $3$ dokładamy do jednej cyfry. Mamy jedną czwórkę i dziewięć jedynek:\n$\\binom{10}{1}=10$\nPrzypadek 2: do jednej cyfry dokładamy $2$, a do innej $1$. Mamy jedną trójkę, jedną dwójkę i osiem jedynek:\n$10\\cdot 9=90$\nPrzypadek 3: do trzech różnych cyfr dokładamy po $1$. Mamy trzy dwójki i siedem jedynek:\n$\\binom{10}{3}=120$\nDodajemy wyniki:\n$10+90+120=220$\nOdpowiedź: takich liczb jest $220$; cyfry do wpisania: $2$, $2$, $0$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $x$ większej od $2$ i dla każdej liczby rzeczywistej $y$ prawdziwa jest nierówność $5x^{2}-6xy+3y^{2}-2x-4>0$.",
+    "options": null,
+    "answer": "",
+    "solution": "Rozdzielamy $5x^{2}$ na $3x^{2}+2x^{2}$, żeby otrzymać wzór skróconego mnożenia:\n$3x^{2}-6xy+3y^{2}$\n$+2x^{2}-2x-4>0$\nPierwsze trzy wyrazy to\n$3(x^{2}-2xy+y^{2})$\n$=3(x-y)^{2}$\nTrójmian $2x^{2}-2x-4=2(x^{2}-x-2)$ ma pierwiastki $-1$ i $2$, więc\n$2x^{2}-2x-4$\n$=2(x+1)(x-2)$\nNierówność przyjmuje postać\n$3(x-y)^{2}$\n$+2(x+1)(x-2)>0$\nPierwszy składnik jest nieujemny, bo kwadrat liczby jest nieujemny.\nZ założenia $x>2$, więc $x+1>0$ i $x-2>0$. Drugi składnik jest więc dodatni.\nSuma liczby nieujemnej i dodatniej jest dodatnia, dlatego ostatnia nierówność jest prawdziwa. Przekształcenia były równoważne, więc prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie:\n$\\sin \\left(x+\\frac{1}{4}\\pi \\right)$\n$\\cdot \\cos \\left(x+\\frac{1}{4}\\pi \\right)=\\frac{\\sqrt{2}}{4}$",
+    "options": null,
+    "answer": "$x=-\\frac{\\pi }{8}+k\\pi$ lub $x=\\frac{\\pi }{8}+k\\pi$, gdzie $k\\in \\mathbb{Z}$",
+    "solution": "Korzystamy ze wzoru na sinus podwojonego kąta: $2\\sin \\alpha \\cos \\alpha =\\sin 2\\alpha$. Mnożymy obie strony równania przez $2$:\n$2\\sin \\left(x+\\frac{\\pi }{4}\\right)\\cos \\left(x+\\frac{\\pi }{4}\\right)$\n$=\\frac{\\sqrt{2}}{2}$\n$\\sin \\left(2x+\\frac{\\pi }{2}\\right)=\\frac{\\sqrt{2}}{2}$\nZe wzoru redukcyjnego $\\sin \\left(2x+\\frac{\\pi }{2}\\right)=\\cos 2x$, więc\n$\\cos 2x=\\frac{\\sqrt{2}}{2}$\nCosinus ma taką wartość dla kątów $\\frac{\\pi }{4}$ i $-\\frac{\\pi }{4}$ oraz różniących się od nich o wielokrotność $2\\pi$. Dla liczby całkowitej $k$:\n$2x=\\frac{\\pi }{4}+2k\\pi$ lub $2x=-\\frac{\\pi }{4}+2k\\pi$\n$x=\\frac{\\pi }{8}+k\\pi$ lub $x=-\\frac{\\pi }{8}+k\\pi$\nOdpowiedź: $x=-\\frac{\\pi }{8}+k\\pi$ lub $x=\\frac{\\pi }{8}+k\\pi$, gdzie $k\\in \\mathbb{Z}$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 4,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Na przeciwprostokątnej $AB$ trójkąta prostokątnego $ABC$ zbudowano kwadrat $ABDE$ (zobacz rysunek). Stosunek pola trójkąta do pola kwadratu jest równy $k$.\n[[FIG:r-2021marzecprobnarozszerzona-f8]]\nWykaż, że suma tangensów kątów ostrych tego trójkąta jest równa $\\frac{1}{2k}$.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy: $|BC|=a$, $|AC|=b$, $|AB|=c$. Niech $\\alpha$ będzie kątem przy wierzchołku $A$, a $\\beta$ – kątem przy wierzchołku $B$.\nPole trójkąta jest równe $\\frac{1}{2}ab$, a pole kwadratu $c^{2}$. Z warunku zadania:\n$\\frac{ab}{2c^{2}}=k$\nTangens to stosunek przyprostokątnej leżącej naprzeciw kąta do drugiej przyprostokątnej:\n$\\operatorname{tg}\\alpha =\\frac{a}{b}$, $\\operatorname{tg}\\beta =\\frac{b}{a}$\nDodajemy:\n$\\operatorname{tg}\\alpha +\\operatorname{tg}\\beta =\\frac{a}{b}+\\frac{b}{a}$\n$=\\frac{a^{2}+b^{2}}{ab}$\nZ twierdzenia Pitagorasa $a^{2}+b^{2}=c^{2}$, więc\n$\\operatorname{tg}\\alpha +\\operatorname{tg}\\beta =\\frac{c^{2}}{ab}$\nZ pierwszej równości $ab=2kc^{2}$. Podstawiamy:\n$\\frac{c^{2}}{ab}=\\frac{c^{2}}{2kc^{2}}=\\frac{1}{2k}$\nZatem $\\operatorname{tg}\\alpha +\\operatorname{tg}\\beta =\\frac{1}{2k}$. To należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "9",
+    "page": 10,
+    "points": 4,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Czworokąt $ABCD$ jest wpisany w okrąg o promieniu $R=5\\sqrt{2}$. Przekątna $BD$ tego czworokąta ma długość $10$. Kąty wewnętrzne $BAD$ i $ADC$ czworokąta $ABCD$ są ostre, a iloczyn sinusów wszystkich jego kątów wewnętrznych jest równy $\\frac{3}{8}$. Oblicz miary kątów wewnętrznych tego czworokąta.",
+    "options": null,
+    "answer": "$|\\measuredangle BAD|=45^{\\circ}$, $|\\measuredangle ABC|=120^{\\circ}$, $|\\measuredangle BCD|=135^{\\circ}$, $|\\measuredangle ADC|=60^{\\circ}$",
+    "solution": "Oznaczmy kąty czworokąta przy wierzchołkach $A$, $B$, $C$, $D$ odpowiednio przez $\\alpha$, $\\beta$, $\\gamma$, $\\delta$.\nOkrąg opisany na czworokącie jest też opisany na trójkącie $ABD$. Z twierdzenia sinusów:\n$\\frac{|BD|}{\\sin \\alpha }=2R$\n$\\sin \\alpha =\\frac{10}{10\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$\nKąt $\\alpha$ jest ostry, więc $\\alpha =45^{\\circ}$.\nW czworokącie wpisanym w okrąg sumy przeciwległych kątów są równe $180^{\\circ}$:\n$\\gamma =180^{\\circ}-45^{\\circ}$\n$=135^{\\circ}$\n$\\beta =180^{\\circ}-\\delta$\nSinusy kątów, których suma jest równa $180^{\\circ}$, są równe, więc $\\sin \\gamma =\\sin \\alpha$ i $\\sin \\beta =\\sin \\delta$. Iloczyn sinusów ma zatem postać\n$\\sin ^{2}\\alpha \\cdot \\sin ^{2}\\delta =\\frac{3}{8}$\n$\\frac{1}{2}\\sin ^{2}\\delta =\\frac{3}{8}$\n$\\sin ^{2}\\delta =\\frac{3}{4}$\nKąt $\\delta$ jest ostry, więc $\\sin \\delta =\\frac{\\sqrt{3}}{2}$ i $\\delta =60^{\\circ}$. Stąd\n$\\beta =180^{\\circ}-60^{\\circ}$\n$=120^{\\circ}$\nOdpowiedź: $|\\measuredangle BAD|=45^{\\circ}$, $|\\measuredangle ABC|=120^{\\circ}$, $|\\measuredangle BCD|=135^{\\circ}$, $|\\measuredangle ADC|=60^{\\circ}$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "10",
+    "page": 12,
+    "points": 4,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Reszty z dzielenia wielomianu $W(x)=x^{4}+bx^{3}+cx^{2}$ przez dwumiany $(x-2)$ i $(x-3)$ są odpowiednio równe $(-8)$ oraz $(-18)$. Oblicz resztę z dzielenia wielomianu $W$ przez dwumian $(x-4)$.",
+    "options": null,
+    "answer": "$0$",
+    "solution": "Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x-a$ jest równa $W(a)$. Z treści zadania $W(2)=-8$ i $W(3)=-18$.\nZapisujemy pierwszy warunek:\n$16+8b+4c=-8$\n$8b+4c=-24$\n$2b+c=-6$\nZapisujemy drugi warunek:\n$81+27b+9c=-18$\n$27b+9c=-99$\n$3b+c=-11$\nOdejmujemy od drugiego równania pierwsze:\n$b=-5$\nZ równania $2b+c=-6$ otrzymujemy\n$c=-6+10=4$\nZatem $W(x)=x^{4}-5x^{3}+4x^{2}$. Szukana reszta to\n$W(4)=256-320+64$\n$=0$\nOdpowiedź: reszta jest równa $0$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "11",
+    "page": 14,
+    "points": 4,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest graniastosłup prawidłowy trójkątny $ABCDEF$. Krawędź podstawy tego graniastosłupa ma długość $4$, a wysokość graniastosłupa jest równa $6$ (zobacz rysunek).\n[[FIG:r-2021marzecprobnarozszerzona-f11]]\nOblicz sinus kąta $AFB$.",
+    "options": null,
+    "answer": "$\\frac{4\\sqrt{3}}{13}$",
+    "solution": "Odcinki $AF$ i $BF$ to przekątne przystających ścian bocznych, więc mają równe długości. W trójkącie prostokątnym $ACF$:\n$|AF|^{2}=4^{2}+6^{2}=52$\n$|BF|^{2}=52$\nOznaczmy $|\\measuredangle AFB|=\\alpha$. Z twierdzenia cosinusów w trójkącie $AFB$:\n$|AB|^{2}=|AF|^{2}+|BF|^{2}$\n$-2\\cdot |AF|\\cdot |BF|\\cdot \\cos \\alpha$\nPodstawiamy długości. Ponieważ $|AF|=|BF|$, to $|AF|\\cdot |BF|=52$:\n$16=52+52-2\\cdot 52\\cdot \\cos \\alpha$\n$104\\cos \\alpha =88$\n$\\cos \\alpha =\\frac{11}{13}$\nSinus kąta trójkąta jest dodatni, więc z jedynki trygonometrycznej:\n$\\sin \\alpha =\\sqrt{1-\\frac{121}{169}}$\n$=\\frac{\\sqrt{48}}{13}=\\frac{4\\sqrt{3}}{13}$\nOdpowiedź: $\\sin |\\measuredangle AFB|=\\frac{4\\sqrt{3}}{13}$.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "12",
+    "page": 16,
+    "points": 5,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Czterowyrazowy ciąg $(a,b,c,d)$ jest rosnący i arytmetyczny. Kwadrat największego wyrazu tego ciągu jest równy podwojonej sumie kwadratów pozostałych wyrazów tego ciągu. Ponadto ciąg $(a+100,b,c)$ jest geometryczny. Oblicz wyrazy ciągu $(a,b,c,d)$.",
+    "options": null,
+    "answer": "$a=-36$, $b=144$, $c=324$, $d=504$",
+    "solution": "Niech $r$ będzie różnicą ciągu arytmetycznego. Ciąg jest rosnący, więc $r>0$ oraz\n$b=a+r$, $c=a+2r$, $d=a+3r$\nNajwiększym wyrazem jest $d$, więc z treści zadania:\n$d^{2}=2(a^{2}+b^{2}+c^{2})$\nLewa strona:\n$(a+3r)^{2}=a^{2}+6ar+9r^{2}$\nSuma kwadratów po prawej stronie:\n$a^{2}+(a+r)^{2}+(a+2r)^{2}$\n$=3a^{2}+6ar+5r^{2}$\nPodstawiamy i porządkujemy:\n$a^{2}+6ar+9r^{2}$\n$=6a^{2}+12ar+10r^{2}$\n$5a^{2}+6ar+r^{2}=0$\nRozkładamy na czynniki:\n$(a+r)(5a+r)=0$\n$r=-a$ lub $r=-5a$\nCiąg $(a+100,b,c)$ jest geometryczny, więc\n$b^{2}=(a+100)\\cdot c$\nPrzypadek 1: $r=-a$. Wtedy $b=0$, $c=-a$:\n$0=(a+100)\\cdot (-a)$\nPonieważ $r>0$, to $a\\ne 0$, więc $a=-100$. Ciąg $(a+100,b,c)$ to wtedy $(0,0,100)$, a on nie jest geometryczny. Ten przypadek odrzucamy.\nPrzypadek 2: $r=-5a$. Wtedy $b=-4a$, $c=-9a$:\n$16a^{2}=(a+100)\\cdot (-9a)$\nDzielimy przez $a\\ne 0$:\n$16a=-9a-900$\n$25a=-900$\n$a=-36$\nStąd $r=180$ oraz $b=144$, $c=324$, $d=504$.\nSprawdzenie: ciąg $(64,144,324)$ jest geometryczny, bo $144^{2}=20\\,736=64\\cdot 324$.\nOdpowiedź: $a=-36$, $b=144$, $c=324$, $d=504$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "13",
+    "page": 18,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest równoległobok, którego boki zawierają się w prostych o równaniach: $y=x+b$, $y=x+2b$, $y=b$, $y=2$, gdzie liczba rzeczywista $b$ spełnia warunki: $b\\ne 2$ i $b\\ne 0$. Wyznacz wszystkie wartości parametru $b$, dla których pole tego równoległoboku jest równe $1$.",
+    "options": null,
+    "answer": "$b=1-\\sqrt{2}$ lub $b=1$ lub $b=1+\\sqrt{2}$",
+    "solution": "Dwa boki równoległoboku leżą na poziomych prostych $y=b$ i $y=2$. Podstawą będzie bok na prostej $y=b$, a wysokością – odległość tych prostych.\nSzukamy końców podstawy, czyli punktów, w których prosta $y=b$ przecina pozostałe dwie proste:\n$x+b=b$, więc $x=0$\n$x+2b=b$, więc $x=-b$\nWierzchołkami są punkty $(0,b)$ i $(-b,b)$, więc długość podstawy jest równa $|b|$.\nOdległość prostych $y=b$ i $y=2$ jest równa $|b-2|$.\nPole równoległoboku:\n$P=|b|\\cdot |b-2|$\n$=|b(b-2)|$\nRozwiązujemy równanie $|b(b-2)|=1$, czyli $b(b-2)=-1$ lub $b(b-2)=1$.\nPrzypadek 1:\n$b^{2}-2b+1=0$\n$(b-1)^{2}=0$\n$b=1$\nPrzypadek 2:\n$b^{2}-2b-1=0$\n$\\Delta =4+4=8$\n$b=\\frac{2-2\\sqrt{2}}{2}=1-\\sqrt{2}$ lub $b=\\frac{2+2\\sqrt{2}}{2}=1+\\sqrt{2}$\nWszystkie trzy liczby spełniają warunki $b\\ne 2$ i $b\\ne 0$.\nOdpowiedź: $b=1-\\sqrt{2}$ lub $b=1$ lub $b=1+\\sqrt{2}$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "14",
+    "page": 20,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $a$, dla których równanie $x^{2}-2ax+a^{3}-2a=0$ ma dwa różne rozwiązania dodatnie.",
+    "options": null,
+    "answer": "$a\\in (\\sqrt{2},2)$",
+    "solution": "Równanie ma dwa różne rozwiązania dodatnie, gdy jednocześnie:\n$\\Delta >0$, $x_{1}+x_{2}>0$ i $x_{1}x_{2}>0$\nWarunek 1: $\\Delta >0$.\n$4a^{2}-4(a^{3}-2a)>0$\nDzielimy przez $-4$, więc zmieniamy znak nierówności:\n$a^{3}-a^{2}-2a<0$\n$a(a^{2}-a-2)<0$\n$a(a+1)(a-2)<0$\nMiejsca zerowe to $-1$, $0$ i $2$, wszystkie jednokrotne. Zatem $a\\in (-\\infty ,-1)\\cup (0,2)$.\nWarunek 2: ze wzoru Viète’a $x_{1}+x_{2}=2a$, więc\n$2a>0$\n$a>0$\nWarunek 3: ze wzoru Viète’a $x_{1}x_{2}=a^{3}-2a$, więc\n$a^{3}-2a>0$\n$a(a-\\sqrt{2})(a+\\sqrt{2})>0$\nZatem $a\\in (-\\sqrt{2},0)\\cup (\\sqrt{2},+\\infty )$.\nBierzemy część wspólną. Z warunków 1 i 2 zostaje $a\\in (0,2)$, a po uwzględnieniu warunku 3: $a\\in (\\sqrt{2},2)$.\nOdpowiedź: $a\\in (\\sqrt{2},2)$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021marzecprobnarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "15",
+    "page": 22,
+    "points": 6,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie trójkąty $ABC$, których wierzchołki $A$ i $B$ leżą na wykresie funkcji $f$ określonej wzorem $f(x)=\\frac{9}{x^{4}}$ dla $x\\ne 0$. Punkt $C$ ma współrzędne $\\left(0,-\\frac{1}{3}\\right)$, a punkty $A$ i $B$ są położone symetrycznie względem osi $Oy$ (zobacz rysunek).\n[[FIG:r-2021marzecprobnarozszerzona-f15]]\nOblicz współrzędne wierzchołków $A$ i $B$, dla których pole trójkąta $ABC$ jest najmniejsze. Oblicz to najmniejsze pole.",
+    "options": null,
+    "answer": "$A=\\left(3,\\frac{1}{9}\\right)$, $B=\\left(-3,\\frac{1}{9}\\right)$, $P=\\frac{4}{3}$",
+    "solution": "Oznaczmy przez $a$ pierwszą współrzędną punktu $A$, przy czym $a>0$ (jak na rysunku). Wtedy\n$A=\\left(a,\\frac{9}{a^{4}}\\right)$ i $B=\\left(-a,\\frac{9}{a^{4}}\\right)$\nPodstawa $AB$ jest pozioma i ma długość $2a$. Wysokość to różnica drugich współrzędnych punktów $A$ i $C$:\n$h=\\frac{9}{a^{4}}+\\frac{1}{3}$\nPole trójkąta jako funkcja zmiennej $a$:\n$P(a)=\\frac{1}{2}\\cdot 2a\\cdot \\left(\\frac{9}{a^{4}}+\\frac{1}{3}\\right)$\n$P(a)=\\frac{9}{a^{3}}+\\frac{1}{3}a$ dla $a>0$\nObliczamy pochodną:\n$P'(a)=-\\frac{27}{a^{4}}+\\frac{1}{3}$\n$=\\frac{a^{4}-81}{3a^{4}}$\nMianownik jest dodatni, więc o znaku pochodnej decyduje licznik. Pochodna jest równa zero, gdy $a^{4}=81$, czyli dla $a=3$ (bo $a>0$).\nDla $a\\in (0,3)$ jest $P'(a)<0$, więc funkcja maleje. Dla $a\\in (3,+\\infty )$ jest $P'(a)>0$, więc funkcja rośnie. Najmniejsze pole jest zatem dla $a=3$.\nObliczamy współrzędne: $\\frac{9}{3^{4}}=\\frac{9}{81}=\\frac{1}{9}$, więc $A=\\left(3,\\frac{1}{9}\\right)$ i $B=\\left(-3,\\frac{1}{9}\\right)$.\nObliczamy pole:\n$P(3)=\\frac{9}{27}+\\frac{1}{3}\\cdot 3=\\frac{4}{3}$\nOdpowiedź: $A=\\left(3,\\frac{1}{9}\\right)$, $B=\\left(-3,\\frac{1}{9}\\right)$, a najmniejsze pole jest równe $\\frac{4}{3}$.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, test diagnostyczny, poziom rozszerzony (EMAP-R0-100-2103); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

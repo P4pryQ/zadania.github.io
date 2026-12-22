@@ -70,11 +70,11 @@ function splitBullets(l){if(!/\\bullet|•/.test(l))return[l];
 /* długi wzór w zdaniu: dzielony przed znakami relacji i strzałkami, a bardzo długi także przed „+”, „−”, „·” (poza nawiasami i układami), żeby na telefonie mógł przejść
    do następnej linii zamiast wystawać poza kartę; „$a=b=c$” → „$a$ $=b$ $=c$” */
 const mathLen=s=>s.replace(/\\(?:sin|cos|tg|operatorname|log|iff|Rightarrow|Leftrightarrow)(?![a-z])/g,"###").replace(/\\[a-zA-Z]+/g,"#").replace(/[{}^_\s]/g,"").length;
-function splitMath(s,rel,min){const out=[];let d=0,cur="",m;
+function splitMath(s,rel,min,deep){const out=[];let d=0,cur="",m;
   const re=/\\(?:left|right)\s*(?:\\[a-zA-Z{}|]+|.)|\\(?:begin|end)(?=\{)|\\[a-zA-Z]+|\\.|[\s\S]/g;
   while((m=re.exec(s))){const x=m[0];
-    if(/^\\left(?![a-z])/.test(x)||x==="\\begin"||/^[{(\[]$/.test(x))d++;
-    else if(/^\\right(?![a-z])/.test(x)||x==="\\end"||/^[})\]]$/.test(x))d--;
+    if(/^\\left(?![a-z])/.test(x)||x==="\\begin"||(!deep&&x==="\\langle")||(deep?/^{$/:/^[{(\[]$/).test(x))d++;
+    else if(/^\\right(?![a-z])/.test(x)||x==="\\end"||(!deep&&x==="\\rangle")||(deep?/^}$/:/^[})\]]$/).test(x))d--;
     else if(d===0&&rel.test(x)&&cur.trim()&&mathLen(cur)>=min&&!/(?:\\(?:not|displaystyle|cdot)|[=<>+\-])\s*$/.test(cur)){out.push(cur.trim());cur=""}
     cur+=x}
   return d===0?out.concat(cur.trim()):[s]}
@@ -128,8 +128,43 @@ const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
    - karty na liście są przeliczane dopiero, gdy zbliżają się do ekranu (lazyTypeset). */
 let mjQueue=Promise.resolve();
 function typeset(el,n){n=n||0;const els=Array.isArray(el)?el:[el];if(!els.length)return;
-  if(window.MathJax&&MathJax.typesetPromise){mjQueue=mjQueue.then(()=>MathJax.typesetPromise(els.filter(e=>e.isConnected))).catch(()=>{})}
+  if(window.MathJax&&MathJax.typesetPromise){mjQueue=mjQueue.then(()=>MathJax.typesetPromise(els.filter(e=>e.isConnected))).then(()=>fitMath(els)).catch(()=>{})}
   else if(n<40){setTimeout(()=>typeset(els,n+1),500)}}
+/* wzór w osobnej linii szerszy niż karta (telefon):
+   - trochę za szeroki – mniejsza czcionka,
+   - dużo za szeroki – dzielony przed znakami relacji, ∪, „+”, „−”, „·” na kawałki, które same przechodzą do następnej linii,
+   - kawałek, którego nie da się podzielić (długi pierwiastek, ułamek) – mniejsza czcionka; dopiero poniżej FIT_MIN zostaje przewijanie. */
+const FIT_ONE=.8,FIT_MIN=.5;
+const eqRatio=e=>e.clientWidth?(e.clientWidth-1)/e.scrollWidth:1;
+function wideEqs(els){return els.filter(e=>e.isConnected).flatMap(e=>[...(e.matches(".eq")?[e]:[]),...e.querySelectorAll(".eq")]).map(e=>[e,eqRatio(e)]).filter(x=>x[0].scrollWidth>x[0].clientWidth+1&&x[0].clientWidth)}
+function shrinkEqs(l){l.forEach(([e,r])=>{const k=Math.max(FIT_MIN,r*(+e.dataset.fit||1));e.dataset.fit=k.toFixed(3);e.style.fontSize=(125*k).toFixed(1)+"%"})}
+const EQ_CUTS=[/^\\(?:land|lor|wedge|vee|Rightarrow|Leftrightarrow|implies|iff|quad)$/,/^(?:[=<>]|\\(?:approx|ne|neq|le|ge|leq|geq|cup))$/,/^[+\-]$/,/^\\cdot$/,/^[+\-]$/];
+/* kawałki wzoru przy podziale stopnia n: 1 – „∧”, „∨”, strzałki, 2 – także relacje, 3 – także „+” i „−”, 4 – także „·”, 5 – także „+” i „−” w zwykłych nawiasach */
+function eqPieces(s,n){const big=/^\s*\\displaystyle/.test(s);let p=[s.replace(/^\s*\\displaystyle\s*/,"")];
+  for(let i=0;i<n;i++)p=p.flatMap(x=>i>1&&mathLen(x)<=14?[x]:splitMath(x,EQ_CUTS[i],i>1?5:1,i===4));
+  if(p.length>1&&/^(?:=|\\cdot|[+\-])$/.test(p[p.length-1])){const z=p.pop();p[p.length-1]+=z}   // samotny znak na końcu zostaje przy poprzednim kawałku
+  return p.map(x=>"$"+(big?"\\displaystyle ":"")+(/^(?:[+\-]|\\cdot|\\cup)/.test(x)?"{}":"")+x.replace(/^\\(land|lor|wedge|vee)(?![a-z])/,"\\$1\\;")+"$")}
+const eqSrc=new WeakMap();
+/* wzór w zdaniu lub w odpowiedzi szerszy niż cała linia (najmniejsze telefony) – mniejsza czcionka */
+function fitInline(els){if(innerWidth>640)return;
+  els.filter(e=>e.isConnected).flatMap(e=>[...e.querySelectorAll('mjx-container[jax="SVG"]')]).filter(c=>!c.closest(".eq")&&c.parentElement.clientWidth)
+    .map(c=>{const p=c.parentElement,b=p.getBoundingClientRect(),q=getComputedStyle(p),g=c.firstElementChild.getBoundingClientRect();return[c,g.width,g.right-(b.right-parseFloat(q.paddingRight)-parseFloat(q.borderRightWidth))]})
+    .filter(x=>x[2]>1).forEach(([c,w,o])=>{c.style.fontSize=(118*Math.max(FIT_MIN,(w-o-1)/w)).toFixed(1)+"%";c.dataset.fit=1})}
+async function fitMath(els){
+  fitInline(els);
+  const w=wideEqs(els);if(!w.length)return;const doc=MathJax.startup.document;let cut=[];
+  w.forEach(([e,r])=>{if(e.dataset.brk||r>=FIT_ONE||!doc.getMathItemsWithin)return;const it=doc.getMathItemsWithin(e);if(it.length===1){eqSrc.set(e,it[0].math);cut.push(e)}});
+  const only=new Set(cut);shrinkEqs(w.filter(x=>!only.has(x[0])));
+  for(let n=1;n<=5&&cut.length;n++){
+    const brk=cut.filter(e=>{const p=eqPieces(eqSrc.get(e),n);if(p.length<2||p.length===+e.dataset.brk)return false;
+      clearMath(e);e.textContent=p.join(" ");e.dataset.brk=p.length;return true});
+    if(brk.length)await MathJax.typesetPromise(brk);
+    cut=wideEqs(cut).filter(x=>x[1]<(n<4?FIT_ONE:.7)).map(x=>x[0])}   // trochę za szeroki kawałek – wystarczy mniejsza czcionka
+  for(let i=0;i<3;i++)shrinkEqs(wideEqs(w.map(x=>x[0])).filter(x=>!(+x[0].dataset.fit<=FIT_MIN)))}
+/* rozwinięte „Wynik”/„Rozwiązanie” i obrót telefonu: szerokość znana dopiero teraz */
+document.addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&window.MathJax&&MathJax.typesetPromise)mjQueue=mjQueue.then(()=>fitMath([d])).catch(()=>{})},true);
+{let w=innerWidth,t=null;addEventListener("resize",()=>{if(innerWidth===w)return;clearTimeout(t);t=setTimeout(()=>{w=innerWidth;if(!window.MathJax||!MathJax.typesetPromise)return;
+  document.querySelectorAll(".eq[data-fit],mjx-container[data-fit]").forEach(e=>{e.style.fontSize="";delete e.dataset.fit});mjQueue=mjQueue.then(()=>fitMath([document.body])).catch(()=>{})},200)})}
 function clearMath(el){try{if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el])}catch(e){}}
 function setHTML(el,h){clearMath(el);el.innerHTML=h}
 let mjIO=null,mjBatch=[],mjTimer=null;

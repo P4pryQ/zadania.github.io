@@ -1,0 +1,337 @@
+{
+  "r-2020czerwiecmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wielomian $W$ określony wzorem $W(x)=x^{2019}-3x^{2000}+2x+6$",
+    "options": {
+      "A": "jest podzielny przez $(x-1)$ i z dzielenia przez $(x+1)$ daje resztę równą $6$.",
+      "B": "jest podzielny przez $(x+1)$ i z dzielenia przez $(x-1)$ daje resztę równą $6$.",
+      "C": "jest podzielny przez $(x-1)$ i jest podzielny przez $(x+1)$.",
+      "D": "nie jest podzielny ani przez $(x-1)$, ani przez $(x+1)$."
+    },
+    "answer": "B",
+    "solution": "Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x-a$ jest równa $W(a)$. Jeśli reszta jest równa zero, to wielomian jest podzielny przez ten dwumian.\nDla dwumianu $x-1$ obliczamy\n$W(1)=1-3+2+6=6$\nDla dwumianu $x+1$ obliczamy $W(-1)$. Liczba $-1$ podniesiona do potęgi nieparzystej daje $-1$, a do parzystej $1$:\n$W(-1)=-1-3-2+6$\n$=0$\nWielomian jest więc podzielny przez $(x+1)$, a z dzielenia przez $(x-1)$ daje resztę $6$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=\\frac{3n^{2}+7n-5}{11-5n+5n^{2}}$ dla każdej liczby naturalnej $n\\ge 1$. Granica tego ciągu jest równa",
+    "options": {
+      "A": "$3$",
+      "B": "$\\frac{1}{5}$",
+      "C": "$\\frac{3}{5}$",
+      "D": "$-\\frac{5}{11}$"
+    },
+    "answer": "C",
+    "solution": "Dzielimy licznik i mianownik przez najwyższą potęgę $n$, czyli przez $n^{2}$:\n$a_{n}=\\frac{3+\\frac{7}{n}-\\frac{5}{n^{2}}}{\\frac{11}{n^{2}}-\\frac{5}{n}+5}$\nUłamki z $n$ w mianowniku dążą do zera, więc\n$\\lim _{n\\to \\infty }a_{n}=\\frac{3}{5}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Mamy dwie urny. W pierwszej są $3$ kule białe i $7$ kul czarnych, w drugiej jest jedna kula biała i $9$ kul czarnych. Rzucamy symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek, od jednego oczka do sześciu oczek. Jeśli w wyniku rzutu otrzymamy ściankę z jednym oczkiem, to losujemy jedną kulę z pierwszej urny, w przeciwnym przypadku – losujemy jedną kulę z drugiej urny. Wtedy prawdopodobieństwo wylosowania kuli białej jest równe",
+    "options": {
+      "A": "$\\frac{2}{15}$",
+      "B": "$\\frac{1}{5}$",
+      "C": "$\\frac{4}{5}$",
+      "D": "$\\frac{13}{15}$"
+    },
+    "answer": "A",
+    "solution": "Z pierwszej urny losujemy z prawdopodobieństwem $\\frac{1}{6}$, a z drugiej z prawdopodobieństwem $\\frac{5}{6}$.\nPrawdopodobieństwo wylosowania kuli białej z pierwszej urny jest równe $\\frac{3}{10}$, a z drugiej $\\frac{1}{10}$.\nKorzystamy ze wzoru na prawdopodobieństwo całkowite:\n$P(B)=\\frac{1}{6}\\cdot \\frac{3}{10}+\\frac{5}{6}\\cdot \\frac{1}{10}$\n$=\\frac{3}{60}+\\frac{5}{60}=\\frac{8}{60}=\\frac{2}{15}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Po przekształceniu wyrażenia algebraicznego $(x\\sqrt{2}+y\\sqrt{3})^{4}$ do postaci $ax^{4}+bx^{3}y+cx^{2}y^{2}+dxy^{3}+ey^{4}$ współczynnik $c$ jest równy",
+    "options": {
+      "A": "$6$",
+      "B": "$36$",
+      "C": "$8\\sqrt{6}$",
+      "D": "$12\\sqrt{6}$"
+    },
+    "answer": "B",
+    "solution": "Czwarta potęga to kwadrat kwadratu. Najpierw obliczamy\n$(x\\sqrt{2}+y\\sqrt{3})^{2}$\n$=2x^{2}+2\\sqrt{6}xy+3y^{2}$\nPodnosimy ten wynik jeszcze raz do kwadratu. Interesują nas tylko wyrazy z $x^{2}y^{2}$. Powstają one na dwa sposoby:\nz kwadratu środkowego wyrazu: $(2\\sqrt{6}xy)^{2}=24x^{2}y^{2}$\nz podwojonego iloczynu skrajnych wyrazów: $2\\cdot 2x^{2}\\cdot 3y^{2}=12x^{2}y^{2}$\nZatem\n$c=24+12=36$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W trójkącie $ABC$ bok $AB$ jest $3$ razy dłuższy od boku $AC$, a długość boku $BC$ stanowi $\\frac{4}{5}$ długości boku $AB$. Oblicz cosinus najmniejszego kąta trójkąta $ABC$.\nWpisz kolejno – od lewej do prawej – pierwszą, drugą oraz trzecią cyfrę po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+    "options": null,
+    "answer": "$955$",
+    "solution": "Żeby uniknąć ułamków, oznaczmy $|AC|=5x$. Wtedy\n$|AB|=3\\cdot 5x=15x$\n$|BC|=\\frac{4}{5}\\cdot 15x=12x$\nNajmniejszy kąt leży naprzeciw najkrótszego boku, czyli naprzeciw $AC$. Jest to kąt $ABC$. Oznaczmy jego miarę przez $\\beta$.\nZ twierdzenia cosinusów:\n$(5x)^{2}=(15x)^{2}+(12x)^{2}$\n$-2\\cdot 15x\\cdot 12x\\cdot \\cos \\beta$\nDzielimy obie strony przez $x^{2}$:\n$25=225+144-360\\cos \\beta$\n$360\\cos \\beta =344$\n$\\cos \\beta =\\frac{344}{360}=\\frac{43}{45}$\n$=0{,}9555\\ldots$\nOdpowiedź: cosinus jest równy $\\frac{43}{45}$; cyfry do wpisania: $9$, $5$, $5$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Równania i nierówności",
+    "topic": "Wartość bezwzględna",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $a$, dla których równanie $|x-5|=(a-1)^{2}-4$ ma dwa różne rozwiązania dodatnie.",
+    "options": null,
+    "answer": "$a\\in (-2,-1)\\cup (3,4)$",
+    "solution": "Oznaczmy prawą stronę przez $k$, czyli $k=(a-1)^{2}-4$. Równanie $|x-5|=k$ ma dwa różne rozwiązania tylko dla $k>0$. Są nimi\n$x=5-k$ lub $x=5+k$\nWiększe rozwiązanie $5+k$ jest wtedy dodatnie. Mniejsze jest dodatnie, gdy $5-k>0$, czyli $k<5$. Musi więc zachodzić\n$0<k<5$\n$0<(a-1)^{2}-4<5$\n$4<(a-1)^{2}<9$\nPierwsza nierówność, $(a-1)^{2}>4$:\n$a-1<-2$ lub $a-1>2$\n$a<-1$ lub $a>3$\nDruga nierówność, $(a-1)^{2}<9$:\n$-3<a-1<3$\n$-2<a<4$\nBierzemy część wspólną:\n$a\\in (-2,-1)\\cup (3,4)$\nOdpowiedź: $a\\in (-2,-1)\\cup (3,4)$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "trudne",
+    "type": "proof",
+    "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|=6$, a punkt $D$ jest środkiem podstawy $AB$. Okrąg o środku $D$ jest styczny do prostej $AC$ w punkcie $M$. Punkt $K$ leży na boku $AC$, punkt $L$ leży na boku $BC$, odcinek $KL$ jest styczny do rozważanego okręgu oraz $|KC|=|LC|=2$ (zobacz rysunek).\n[[FIG:r-2020czerwiecmaturarozszerzona-f7]]\nWykaż, że $\\frac{|AM|}{|MC|}=\\frac{4}{5}$.",
+    "options": null,
+    "answer": "",
+    "solution": "Trójkąt $ABC$ jest równoramienny, więc prosta $CD$ jest prostopadła do $AB$. Ponieważ $|KC|=|LC|$, trójkąt $KLC$ też jest równoramienny, a odcinek $KL$ jest równoległy do $AB$. Niech $N$ będzie punktem przecięcia odcinków $KL$ i $CD$. Wtedy $DN\\perp KL$, więc $N$ jest punktem styczności odcinka $KL$ z okręgiem.\nKrok 1. Trójkąty $KNC$ i $ADC$ są podobne, bo $KN\\parallel AD$. Skala podobieństwa jest równa\n$\\frac{|KC|}{|AC|}=\\frac{2}{6}=\\frac{1}{3}$\nOznaczmy $|KN|=y$. Wtedy $|AD|=3y$.\nKrok 2. Odcinki stycznych poprowadzonych z punktu $K$ do okręgu są równe, więc\n$|KM|=|KN|=y$\nPunkt $M$ leży między punktami $A$ i $K$, zatem\n$|MC|=2+y$\n$|AM|=6-(2+y)$\n$=4-y$\nKrok 3. Promień $DM$ jest prostopadły do stycznej $AC$. Trójkąty prostokątne $AMD$ i $ADC$ mają wspólny kąt przy wierzchołku $A$, więc są podobne:\n$\\frac{|AM|}{|AD|}=\\frac{|AD|}{|AC|}$\n$|AM|\\cdot |AC|=|AD|^{2}$\nPodstawiamy:\n$(4-y)\\cdot 6=(3y)^{2}$\n$9y^{2}+6y-24=0$\n$3y^{2}+2y-8=0$\n$\\Delta =4+96=100$\n$y=\\frac{-2-10}{6}=-2$ lub $y=\\frac{-2+10}{6}=\\frac{4}{3}$\nDługość jest dodatnia, więc $y=\\frac{4}{3}$.\nKrok 4. Obliczamy długości odcinków:\n$|AM|=4-\\frac{4}{3}=\\frac{8}{3}$\n$|MC|=2+\\frac{4}{3}=\\frac{10}{3}$\nZatem\n$\\frac{|AM|}{|MC|}=\\frac{8}{3}:\\frac{10}{3}$\n$=\\frac{8}{10}=\\frac{4}{5}$\nTo należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Liczby dodatnie $a$ i $b$ spełniają równość $a^{2}+2a=4b^{2}+4b$. Wykaż, że $a=2b$.",
+    "options": null,
+    "answer": "",
+    "solution": "Przenosimy wszystko na lewą stronę i grupujemy wyrazy:\n$a^{2}-4b^{2}+2a-4b=0$\nPierwsze dwa wyrazy to różnica kwadratów, a z dwóch ostatnich wyłączamy $2$:\n$(a-2b)(a+2b)$\n$+2(a-2b)=0$\nWyłączamy wspólny nawias:\n$(a-2b)(a+2b+2)=0$\nIloczyn jest równy zero, gdy jeden z czynników jest równy zero.\nLiczby $a$ i $b$ są dodatnie, więc $a+2b+2>0$. Drugi czynnik nie może być równy zero, zatem\n$a-2b=0$\n$a=2b$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "9",
+    "page": 9,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie $3\\cos 2x+10\\cos ^{2}x=24\\sin x-3$ dla $x\\in \\langle 0,2\\pi \\rangle$.",
+    "options": null,
+    "answer": "$x=\\frac{\\pi }{6}$ lub $x=\\frac{5\\pi }{6}$",
+    "solution": "Zapisujemy równanie za pomocą samego sinusa. Korzystamy ze wzorów\n$\\cos 2x=1-2\\sin ^{2}x$ i $\\cos ^{2}x=1-\\sin ^{2}x$\nLewa strona równania:\n$3-6\\sin ^{2}x+10-10\\sin ^{2}x$\n$=13-16\\sin ^{2}x$\nRównanie przyjmuje postać\n$13-16\\sin ^{2}x=24\\sin x-3$\n$16\\sin ^{2}x+24\\sin x-16=0$\n$2\\sin ^{2}x+3\\sin x-2=0$\nOznaczmy $t=\\sin x$, gdzie $t\\in \\langle -1,1\\rangle$:\n$2t^{2}+3t-2=0$\n$\\Delta =9+16=25$\n$t=\\frac{-3-5}{4}=-2$ lub $t=\\frac{-3+5}{4}=\\frac{1}{2}$\nLiczba $-2$ nie należy do przedziału $\\langle -1,1\\rangle$. Zostaje\n$\\sin x=\\frac{1}{2}$\nW przedziale $\\langle 0,2\\pi \\rangle$: $x=\\frac{\\pi }{6}$ lub $x=\\pi -\\frac{\\pi }{6}=\\frac{5\\pi }{6}$.\nOdpowiedź: $x=\\frac{\\pi }{6}$ lub $x=\\frac{5\\pi }{6}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "10",
+    "page": 10,
+    "points": 5,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W trzywyrazowym ciągu geometrycznym $(a_{1},a_{2},a_{3})$ spełniona jest równość $a_{1}+a_{2}+a_{3}=\\frac{21}{4}$. Wyrazy $a_{1}$, $a_{2}$, $a_{3}$ są – odpowiednio – czwartym, drugim i pierwszym wyrazem rosnącego ciągu arytmetycznego. Oblicz $a_{1}$.",
+    "options": null,
+    "answer": "$a_{1}=3$",
+    "solution": "Oznaczmy przez $b$ pierwszy wyraz, a przez $r$ różnicę ciągu arytmetycznego. Ciąg jest rosnący, więc $r>0$. Z treści zadania:\n$a_{3}=b$, $a_{2}=b+r$, $a_{1}=b+3r$\nCiąg $(a_{1},a_{2},a_{3})$ jest geometryczny, więc kwadrat środkowego wyrazu jest równy iloczynowi wyrazów skrajnych:\n$(b+r)^{2}=b(b+3r)$\n$b^{2}+2br+r^{2}=b^{2}+3br$\n$r^{2}=br$\nPonieważ $r\\ne 0$, dzielimy obie strony przez $r$:\n$r=b$\nZatem $a_{3}=b$, $a_{2}=2b$, $a_{1}=4b$. Z podanej sumy:\n$4b+2b+b=\\frac{21}{4}$\n$7b=\\frac{21}{4}$\n$b=\\frac{3}{4}$\nWtedy\n$a_{1}=4\\cdot \\frac{3}{4}=3$\nSprawdzenie: ciąg $\\left(3,\\frac{3}{2},\\frac{3}{4}\\right)$ jest geometryczny o ilorazie $\\frac{1}{2}$.\nOdpowiedź: $a_{1}=3$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "11",
+    "page": 12,
+    "points": 4,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dane jest równanie kwadratowe $x^{2}-(3m+2)x+2m^{2}+7m-15=0$ z niewiadomą $x$. Wyznacz wszystkie wartości parametru $m$, dla których różne rozwiązania $x_{1}$ i $x_{2}$ tego równania istnieją i spełniają warunek\n$2x_{1}^{2}+5x_{1}x_{2}+2x_{2}^{2}=2$.",
+    "options": null,
+    "answer": "$m=-\\frac{9}{5}$ lub $m=\\frac{1}{4}$",
+    "solution": "Warunek 1: dwa różne rozwiązania, czyli $\\Delta >0$.\n$\\Delta =(3m+2)^{2}$\n$-4(2m^{2}+7m-15)$\n$=9m^{2}+12m+4$\n$-8m^{2}-28m+60$\n$=m^{2}-16m+64$\n$=(m-8)^{2}$\nWyróżnik jest dodatni dla każdego $m\\ne 8$.\nWarunek 2: równość z treści zadania. Oznaczmy $s=x_{1}+x_{2}$ i $p=x_{1}x_{2}$. Ponieważ $x_{1}^{2}+x_{2}^{2}=s^{2}-2p$, lewa strona jest równa\n$2(s^{2}-2p)+5p=2s^{2}+p$\nZe wzorów Viète’a:\n$s=3m+2$\n$p=2m^{2}+7m-15$\nPodstawiamy:\n$2(3m+2)^{2}$\n$+2m^{2}+7m-15=2$\n$18m^{2}+24m+8$\n$+2m^{2}+7m-17=0$\n$20m^{2}+31m-9=0$\n$\\Delta _{m}=961+720$\n$=1681=41^{2}$\n$m=\\frac{-31-41}{40}=-\\frac{9}{5}$ lub $m=\\frac{-31+41}{40}=\\frac{1}{4}$\nObie liczby są różne od $8$, więc spełniają też warunek 1.\nOdpowiedź: $m=-\\frac{9}{5}$ lub $m=\\frac{1}{4}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "12",
+    "page": 14,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Prosta o równaniu $x+y-10=0$ przecina okrąg o równaniu $x^{2}+y^{2}-8x-6y+8=0$ w punktach $K$ i $L$. Punkt $S$ jest środkiem cięciwy $KL$. Wyznacz równanie obrazu tego okręgu w jednokładności o środku $S$ i skali $k=-3$.",
+    "options": null,
+    "answer": "$(x-10)^{2}+(y-9)^{2}=153$",
+    "solution": "Zapisujemy równanie okręgu w postaci, z której odczytamy środek i promień:\n$x^{2}-8x+16+y^{2}-6y+9$\n$=-8+16+9$\n$(x-4)^{2}+(y-3)^{2}=17$\nŚrodkiem okręgu jest punkt $P=(4,3)$, a promień jest równy $\\sqrt{17}$.\nSzukamy punktu $S$. Prosta poprowadzona przez środek okręgu prostopadle do cięciwy dzieli tę cięciwę na połowy. Punkt $S$ jest więc punktem przecięcia prostej $y=-x+10$ z prostą prostopadłą do niej, przechodzącą przez punkt $P$.\nProsta prostopadła ma współczynnik kierunkowy $1$ i przechodzi przez $(4,3)$, więc ma równanie $y=x-1$. Rozwiązujemy:\n$x-1=-x+10$\n$2x=11$\n$x=\\frac{11}{2}$\nWtedy $y=\\frac{11}{2}-1=\\frac{9}{2}$, więc $S=\\left(\\frac{11}{2},\\frac{9}{2}\\right)$.\nNiech $P'=(a,b)$ będzie obrazem środka okręgu. Z definicji jednokładności o skali $-3$:\n$\\overrightarrow{SP'}=-3\\cdot \\overrightarrow{SP}$\nObliczamy współrzędne wektora $\\overrightarrow{SP}$:\n$\\overrightarrow{SP}=\\left[4-\\frac{11}{2},3-\\frac{9}{2}\\right]$\n$=\\left[-\\frac{3}{2},-\\frac{3}{2}\\right]$\nZatem $\\overrightarrow{SP'}=\\left[\\frac{9}{2},\\frac{9}{2}\\right]$ i\n$a=\\frac{11}{2}+\\frac{9}{2}=10$\n$b=\\frac{9}{2}+\\frac{9}{2}=9$\nPromień zwiększa się $|k|=3$ razy, więc\n$R=3\\sqrt{17}$\n$R^{2}=9\\cdot 17=153$\nOdpowiedź: obraz okręgu ma równanie $(x-10)^{2}+(y-9)^{2}=153$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "13",
+    "page": 16,
+    "points": 4,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Oblicz, ile jest wszystkich siedmiocyfrowych liczb naturalnych, w których zapisie dziesiętnym występują dokładnie trzy cyfry $1$ i dokładnie dwie cyfry $2$.",
+    "options": null,
+    "answer": "$12\\,960$",
+    "solution": "Liczba ma trzy jedynki, dwie dwójki i dwie inne cyfry. Każda z tych dwóch innych cyfr należy do zbioru $\\{0,3,4,5,6,7,8,9\\}$, więc można ją wybrać na $8$ sposobów.\nNajpierw liczymy wszystkie takie ciągi siedmiu cyfr, także te, które zaczynają się od zera.\nMiejsca dla jedynek wybieramy na $\\binom{7}{3}=35$ sposobów, a miejsca dla dwójek spośród czterech pozostałych na $\\binom{4}{2}=6$ sposobów. Na dwóch ostatnich miejscach wpisujemy dowolne z ośmiu cyfr:\n$35\\cdot 6\\cdot 8^{2}=13\\,440$\nTeraz liczymy ciągi, które zaczynają się od zera, bo one nie są liczbami siedmiocyfrowymi. Zostaje sześć miejsc: na trzy jedynki, dwie dwójki i jedną inną cyfrę:\n$\\binom{6}{3}\\cdot \\binom{3}{2}\\cdot 8$\n$=20\\cdot 3\\cdot 8=480$\nOdejmujemy:\n$13\\,440-480=12\\,960$\nOdpowiedź: takich liczb jest $12\\,960$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "14",
+    "page": 18,
+    "points": 6,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Podstawą ostrosłupa czworokątnego $ABCDS$ jest trapez $ABCD$ ($AB\\parallel CD$). Ramiona tego trapezu mają długości $|AD|=10$ i $|BC|=16$, a miara kąta $ABC$ jest równa $30^{\\circ}$. Każda ściana boczna tego ostrosłupa tworzy z płaszczyzną podstawy kąt $\\alpha$, taki, że $\\operatorname{tg}\\alpha =\\frac{9}{2}$. Oblicz objętość tego ostrosłupa.",
+    "options": null,
+    "answer": "$624$",
+    "solution": "Wszystkie ściany boczne są nachylone do podstawy pod tym samym kątem. Spodek $O$ wysokości ostrosłupa jest więc tak samo oddalony od wszystkich boków podstawy. To znaczy, że $O$ jest środkiem okręgu wpisanego w trapez.\nKrok 1. Obliczamy wysokość trapezu. Niech $E$ będzie spodkiem wysokości poprowadzonej z wierzchołka $C$ na prostą $AB$. W trójkącie prostokątnym $EBC$:\n$h=|BC|\\cdot \\sin 30^{\\circ}$\n$=16\\cdot \\frac{1}{2}=8$\nKrok 2. Obliczamy sumę podstaw. W trapez można wpisać okrąg, więc sumy długości przeciwległych boków są równe:\n$|AB|+|CD|=10+16$\n$=26$\nKrok 3. Obliczamy pole podstawy:\n$P=\\frac{1}{2}\\cdot 26\\cdot 8=104$\nKrok 4. Obliczamy wysokość ostrosłupa. Średnica okręgu wpisanego jest równa wysokości trapezu, więc jego promień to\n$r=\\frac{8}{2}=4$\nKąt $\\alpha$ leży w trójkącie prostokątnym, którego przyprostokątnymi są wysokość ostrosłupa $H$ i promień $r$. Zatem\n$\\frac{H}{r}=\\operatorname{tg}\\alpha$\n$H=4\\cdot \\frac{9}{2}=18$\nKrok 5. Obliczamy objętość:\n$V=\\frac{1}{3}\\cdot 104\\cdot 18=624$\nOdpowiedź: objętość ostrosłupa jest równa $624$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "15",
+    "page": 20,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Należy zaprojektować wymiary prostokątnego ekranu smartfona, tak aby odległości tego ekranu od krótszych brzegów smartfona były równe $0{,}5$ cm każda, a odległości tego ekranu od dłuższych brzegów smartfona były równe $0{,}3$ cm każda (zobacz rysunek – ekran zaznaczono kolorem szarym). Sam ekran ma mieć powierzchnię $60$ cm². Wyznacz takie wymiary ekranu smartfona, przy których powierzchnia ekranu wraz z obramowaniem jest najmniejsza.\n[[FIG:r-2020czerwiecmaturarozszerzona-f15]]",
+    "options": null,
+    "answer": "$6$ cm $\\times$ $10$ cm",
+    "solution": "Oznaczmy przez $x$ szerokość ekranu (bok równoległy do krótszych brzegów smartfona), a przez $y$ jego długość, w centymetrach. Pole ekranu jest równe $60$ cm²:\n$xy=60$\n$y=\\frac{60}{x}$\nSmartfon jest szerszy od ekranu o $2\\cdot 0{,}3=0{,}6$ cm i dłuższy o $2\\cdot 0{,}5=1$ cm. Powierzchnia ekranu z obramowaniem:\n$P(x)=(x+0{,}6)\\left(\\frac{60}{x}+1\\right)$\n$=60+x+\\frac{36}{x}+0{,}6$\n$P(x)=x+\\frac{36}{x}+60{,}6$\nWyznaczamy dziedzinę. Długość $x$ jest dodatnia, a szerokość smartfona ma być mniejsza od jego długości:\n$x+0{,}6<\\frac{60}{x}+1$\n$x^{2}-0{,}4x-60<0$\nDodatnie rozwiązania tej nierówności to $x\\in (0,x_{0})$, gdzie $x_{0}=0{,}2+\\sqrt{60{,}04}\\approx 7{,}95$.\nObliczamy pochodną:\n$P'(x)=1-\\frac{36}{x^{2}}$\n$=\\frac{x^{2}-36}{x^{2}}$\nPochodna jest równa zero, gdy $x^{2}=36$, czyli dla $x=6$ (bo $x>0$). Ta liczba należy do dziedziny.\nDla $x\\in (0,6)$ jest $P'(x)<0$, więc funkcja maleje. Dla $x\\in (6,x_{0})$ jest $P'(x)>0$, więc funkcja rośnie. Najmniejsza powierzchnia jest zatem dla $x=6$.\nObliczamy drugi wymiar:\n$y=\\frac{60}{6}=10$\nOdpowiedź: ekran powinien mieć wymiary $6$ cm na $10$ cm.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony (MMA-R1_1P-202); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "r-2020czerwiecmaturastararozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "1",
+    "page": 2,
+    "points": 4,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż nierówność $\\left(\\frac{1}{x}-1\\right)^{-1}\\le 1$.",
+    "options": null,
+    "answer": "$x\\in (-\\infty ,0)$ $\\cup \\left(0,\\frac{1}{2}\\right\\rangle \\cup (1,+\\infty )$",
+    "solution": "Ustalamy dziedzinę. Liczba $x$ jest w mianowniku, więc $x\\ne 0$. Potęga o wykładniku $-1$ to odwrotność, więc $\\frac{1}{x}-1\\ne 0$, czyli $x\\ne 1$.\nUpraszczamy lewą stronę:\n$\\frac{1}{x}-1=\\frac{1-x}{x}$\n$\\left(\\frac{1-x}{x}\\right)^{-1}=\\frac{x}{1-x}$\nRozwiązujemy nierówność:\n$\\frac{x}{1-x}\\le 1$\n$\\frac{x-(1-x)}{1-x}\\le 0$\n$\\frac{2x-1}{1-x}\\le 0$\nZnak ułamka jest taki sam jak znak iloczynu licznika i mianownika, więc dla $x\\ne 1$:\n$(2x-1)(1-x)\\le 0$\nMiejsca zerowe to $\\frac{1}{2}$ i $1$. Współczynnik przy $x^{2}$ jest ujemny, więc parabola ma ramiona skierowane w dół. Po odrzuceniu liczby $1$:\n$x\\in \\left(-\\infty ,\\frac{1}{2}\\right\\rangle \\cup (1,+\\infty )$\nZ dziedziny wynika, że trzeba jeszcze odrzucić $x=0$.\nOdpowiedź: $x\\in (-\\infty ,0)\\cup \\left(0,\\frac{1}{2}\\right\\rangle \\cup (1,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony, stara matura; tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturastararozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "8",
+    "page": 12,
+    "points": 4,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W trójkącie równoramiennym $ABC$: $|AC|=|BC|=10$, a miara kąta $ABC$ jest równa $30^{\\circ}$. Na boku $BC$ wybrano punkt $P$, taki, że $\\frac{|BP|}{|PC|}=\\frac{2}{3}$. Oblicz sinus kąta $\\alpha$ (zobacz rysunek).\n[[FIG:r-2020czerwiecmaturastararozszerzona-f8]]",
+    "options": null,
+    "answer": "$\\frac{1}{7}$",
+    "solution": "Punkt $P$ dzieli bok $BC$ o długości $10$ w stosunku $2:3$, więc\n$|BP|=\\frac{2}{5}\\cdot 10=4$\n$|PC|=\\frac{3}{5}\\cdot 10=6$\nKąty przy podstawie $AB$ trójkąta równoramiennego są równe i mają po $30^{\\circ}$, więc\n$|\\measuredangle ACB|=180^{\\circ}-2\\cdot 30^{\\circ}$\n$=120^{\\circ}$\nObliczamy długość odcinka $AP$ z twierdzenia cosinusów w trójkącie $APC$:\n$|AP|^{2}=10^{2}+6^{2}$\n$-2\\cdot 10\\cdot 6\\cdot \\cos 120^{\\circ}$\nPonieważ $\\cos 120^{\\circ}=-\\frac{1}{2}$, to\n$|AP|^{2}=100+36+60$\n$=196$\n$|AP|=14$\nTeraz stosujemy twierdzenie sinusów w trójkącie $ABP$. Naprzeciw kąta $\\alpha$ leży bok $BP$, a naprzeciw kąta $30^{\\circ}$ bok $AP$:\n$\\frac{|BP|}{\\sin \\alpha }=\\frac{|AP|}{\\sin 30^{\\circ}}$\n$\\frac{4}{\\sin \\alpha }=14:\\frac{1}{2}=28$\n$\\sin \\alpha =\\frac{4}{28}=\\frac{1}{7}$\nOdpowiedź: $\\sin \\alpha =\\frac{1}{7}$.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony, stara matura; tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2020czerwiecmaturastararozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "10",
+    "page": 16,
+    "points": 5,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest kwadrat $ABCD$ o boku długości $2$. Na bokach $BC$ i $CD$ tego kwadratu wybrano – odpowiednio – punkty $P$ i $Q$, takie, że długość odcinka $|PC|=|QD|=x$ (zobacz rysunek). Wyznacz tę wartość $x$, dla której pole trójkąta $APQ$ osiąga wartość najmniejszą. Oblicz to najmniejsze pole.\n[[FIG:r-2020czerwiecmaturastararozszerzona-f10]]",
+    "options": null,
+    "answer": "$x=1$, $P=\\frac{3}{2}$",
+    "solution": "Pole trójkąta $APQ$ otrzymamy, odejmując od pola kwadratu pola trzech trójkątów prostokątnych: $ABP$, $PCQ$ i $ADQ$.\nBok kwadratu ma długość $2$, więc $|BP|=2-x$ i $|QC|=2-x$, gdzie $x\\in \\langle 0,2\\rangle$.\n$P_{ABP}=\\frac{1}{2}\\cdot 2\\cdot (2-x)$\n$=2-x$\n$P_{PCQ}=\\frac{1}{2}\\cdot x\\cdot (2-x)$\n$=x-\\frac{1}{2}x^{2}$\n$P_{ADQ}=\\frac{1}{2}\\cdot 2\\cdot x=x$\nSuma tych pól:\n$2-x+x-\\frac{1}{2}x^{2}+x$\n$=2+x-\\frac{1}{2}x^{2}$\nPole kwadratu jest równe $4$, więc\n$P(x)=4-\\left(2+x-\\frac{1}{2}x^{2}\\right)$\n$P(x)=\\frac{1}{2}x^{2}-x+2$\nJest to funkcja kwadratowa, a współczynnik przy $x^{2}$ jest dodatni. Najmniejszą wartość przyjmuje więc w wierzchołku paraboli:\n$x=\\frac{-b}{2a}=\\frac{1}{2\\cdot \\frac{1}{2}}=1$\nLiczba $1$ należy do przedziału $\\langle 0,2\\rangle$. Obliczamy najmniejsze pole:\n$P(1)=\\frac{1}{2}-1+2=\\frac{3}{2}$\nOdpowiedź: pole jest najmniejsze dla $x=1$ i jest równe $\\frac{3}{2}$.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, poziom rozszerzony, stara matura; tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

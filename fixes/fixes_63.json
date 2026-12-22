@@ -1,0 +1,337 @@
+{
+  "r-2021majmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Różnica $\\cos ^{2}165^{\\circ}-\\sin ^{2}165^{\\circ}$ jest równa",
+    "options": {
+      "A": "$-1$",
+      "B": "$-\\frac{\\sqrt{3}}{2}$",
+      "C": "$-\\frac{1}{2}$",
+      "D": "$\\frac{\\sqrt{3}}{2}$"
+    },
+    "answer": "D",
+    "solution": "Korzystamy ze wzoru na cosinus podwojonego kąta: $\\cos ^{2}\\alpha -\\sin ^{2}\\alpha =\\cos 2\\alpha$. Dla $\\alpha =165^{\\circ}$ otrzymujemy\n$\\cos ^{2}165^{\\circ}-\\sin ^{2}165^{\\circ}$\n$=\\cos 330^{\\circ}$\nKąt $330^{\\circ}$ to $360^{\\circ}-30^{\\circ}$, więc\n$\\cos 330^{\\circ}=\\cos 30^{\\circ}$\n$=\\frac{\\sqrt{3}}{2}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji $f$ określonej dla każdej liczby rzeczywistej $x$.\n[[FIG:r-2021majmaturarozszerzona-f2]]\nJeden spośród podanych poniżej wzorów jest wzorem tej funkcji. Wskaż wzór funkcji $f$.",
+    "options": {
+      "A": "$f(x)=\\frac{\\cos x+1}{|\\cos x|+1}$",
+      "B": "$f(x)=\\frac{\\sin x+1}{|\\sin x|+1}$",
+      "C": "$f(x)=\\frac{|\\cos x|-2}{\\cos x-2}$",
+      "D": "$f(x)=\\frac{|\\sin x|-2}{\\sin x-2}$"
+    },
+    "answer": "C",
+    "solution": "Z wykresu odczytujemy, że $f(\\pi )$ jest liczbą większą od $0$ i mniejszą od $1$. Sprawdzamy, jaką wartość dają podane wzory dla $x=\\pi$. Pamiętamy, że $\\cos \\pi =-1$ i $\\sin \\pi =0$.\nWzór A:\n$\\frac{-1+1}{1+1}=0$\nWzór B:\n$\\frac{0+1}{0+1}=1$\nWzór C:\n$\\frac{1-2}{-1-2}=\\frac{1}{3}$\nWzór D:\n$\\frac{0-2}{0-2}=1$\nTylko wzór C daje liczbę między $0$ a $1$.\nSprawdzamy jeszcze poziome odcinki wykresu. Gdy $\\cos x\\ge 0$, to $|\\cos x|=\\cos x$ i wzór C daje $f(x)=1$. Tak jest na przykład dla $x\\in \\left\\langle -\\frac{\\pi }{2},\\frac{\\pi }{2}\\right\\rangle$, co zgadza się z rysunkiem.\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wielomiany",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wielomian $W(x)=x^{4}+81$ jest podzielny przez",
+    "options": {
+      "A": "$x-3$",
+      "B": "$x^{2}+9$",
+      "C": "$x^{2}-3\\sqrt{2}x+9$",
+      "D": "$x^{2}+3\\sqrt{2}x-9$"
+    },
+    "answer": "C",
+    "solution": "Rozkładamy wielomian na czynniki. Dodajemy i odejmujemy $18x^{2}$, żeby otrzymać kwadrat sumy:\n$x^{4}+81$\n$=x^{4}+18x^{2}+81-18x^{2}$\n$=(x^{2}+9)^{2}-(3\\sqrt{2}x)^{2}$\nKorzystamy ze wzoru na różnicę kwadratów. Czynnikami są\n$x^{2}+9-3\\sqrt{2}x$ oraz $x^{2}+9+3\\sqrt{2}x$\nZatem wielomian $W$ jest podzielny przez $x^{2}-3\\sqrt{2}x+9$.\nPozostałe odpowiedzi nie pasują: $W(3)=162\\ne 0$, więc $W$ nie dzieli się przez $x-3$. Dzielenie przez $x^{2}+9$ daje resztę $162$. Trójmian $x^{2}+3\\sqrt{2}x-9$ ma pierwiastki, a wielomian $W$ nie ma ich wcale, bo $x^{4}+81>0$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wartość bezwzględna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba różnych pierwiastków równania $3x+|x-4|=0$ jest równa",
+    "options": {
+      "A": "$0$",
+      "B": "$1$",
+      "C": "$2$",
+      "D": "$3$"
+    },
+    "answer": "B",
+    "solution": "Rozpatrujemy dwa przypadki.\nPrzypadek 1: $x\\ge 4$. Wtedy $|x-4|=x-4$:\n$3x+x-4=0$\n$4x=4$\n$x=1$\nLiczba $1$ nie spełnia warunku $x\\ge 4$, więc nie jest rozwiązaniem.\nPrzypadek 2: $x<4$. Wtedy $|x-4|=-x+4$:\n$3x-x+4=0$\n$2x=-4$\n$x=-2$\nLiczba $-2$ spełnia warunek $x<4$, więc jest rozwiązaniem.\nRównanie ma jeden pierwiastek.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Oblicz granicę\n$\\lim _{n\\to \\infty }\\frac{(3n+2)^{2}-(1-2n)^{2}}{(2n-1)^{2}}$\nWpisz kolejno – od lewej do prawej – cyfrę jedności i pierwsze dwie cyfry po przecinku skończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+    "options": null,
+    "answer": "$125$",
+    "solution": "Porządkujemy licznik:\n$(3n+2)^{2}-(1-2n)^{2}$\n$=9n^{2}+12n+4$\n$-(1-4n+4n^{2})$\n$=5n^{2}+16n+3$\nPorządkujemy mianownik:\n$(2n-1)^{2}=4n^{2}-4n+1$\nDzielimy licznik i mianownik przez $n^{2}$:\n$\\lim _{n\\to \\infty }\\frac{5+\\frac{16}{n}+\\frac{3}{n^{2}}}{4-\\frac{4}{n}+\\frac{1}{n^{2}}}=\\frac{5}{4}$\nUłamki z $n$ w mianowniku dążą do zera, dlatego zostaje $\\frac{5}{4}=1{,}25$.\nOdpowiedź: granica jest równa $1{,}25$; cyfry do wpisania: $1$, $2$, $5$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Niech $\\log _{2}18=c$. Wykaż, że $\\log _{3}4=\\frac{4}{c-1}$.",
+    "options": null,
+    "answer": "",
+    "solution": "Rozkładamy liczbę $18$ na czynniki: $18=2\\cdot 3^{2}$. Zatem\n$c=\\log _{2}(2\\cdot 3^{2})$\n$c=\\log _{2}2+\\log _{2}3^{2}$\n$c=1+2\\log _{2}3$\nWyznaczamy $\\log _{2}3$:\n$\\log _{2}3=\\frac{c-1}{2}$\nLiczba $\\log _{2}3$ jest dodatnia, więc $c-1\\ne 0$.\nTeraz w liczbie $\\log _{3}4$ zamieniamy podstawę logarytmu na $2$:\n$\\log _{3}4=\\frac{\\log _{2}4}{\\log _{2}3}=\\frac{2}{\\log _{2}3}$\nPodstawiamy wyznaczoną wartość:\n$\\log _{3}4=2:\\frac{c-1}{2}=\\frac{4}{c-1}$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż nierówność:\n$\\frac{2x-1}{1-x}\\le \\frac{2+2x}{5x}$",
+    "options": null,
+    "answer": "$x\\in \\left(-\\infty ,-\\frac{1}{4}\\right\\rangle$ $\\cup \\left(0,\\frac{2}{3}\\right\\rangle$ $\\cup (1,+\\infty )$",
+    "solution": "Mianowniki muszą być różne od zera: $x\\ne 1$ i $x\\ne 0$.\nPrzenosimy wszystko na lewą stronę i sprowadzamy do wspólnego mianownika:\n$\\frac{2x-1}{1-x}-\\frac{2+2x}{5x}\\le 0$\n$\\frac{L}{5x(1-x)}\\le 0$\ngdzie $L$ oznacza licznik:\n$L=5x(2x-1)$\n$-(2+2x)(1-x)$\n$=10x^{2}-5x-(2-2x^{2})$\n$=12x^{2}-5x-2$\nSzukamy jego miejsc zerowych:\n$\\Delta =25+96=121$\n$x=\\frac{5-11}{24}=-\\frac{1}{4}$ lub $x=\\frac{5+11}{24}=\\frac{2}{3}$\nZnak ułamka jest taki sam jak znak iloczynu licznika i mianownika, więc dla $x\\ne 0$ i $x\\ne 1$ rozwiązujemy nierówność\n$12\\left(x+\\frac{1}{4}\\right)\\left(x-\\frac{2}{3}\\right)$\n$\\cdot 5x(1-x)\\le 0$\nMiejsca zerowe po kolei: $-\\frac{1}{4}$, $0$, $\\frac{2}{3}$, $1$, wszystkie jednokrotne. Współczynnik przy $x^{4}$ jest ujemny, więc wykres zaczynamy z prawej strony od dołu i przy każdym miejscu zerowym zmieniamy znak.\nIloczyn jest niedodatni dla $x\\in \\left(-\\infty ,-\\frac{1}{4}\\right\\rangle$, $x\\in \\left\\langle 0,\\frac{2}{3}\\right\\rangle$ oraz $x\\in \\langle 1,+\\infty )$. Odrzucamy liczby $0$ i $1$, które nie należą do dziedziny.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{1}{4}\\right\\rangle \\cup \\left(0,\\frac{2}{3}\\right\\rangle \\cup (1,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "trudne",
+    "type": "proof",
+    "question": "Dany jest trójkąt równoboczny $ABC$. Na bokach $AB$ i $AC$ wybrano punkty – odpowiednio – $D$ i $E$ takie, że $|BD|=|AE|=\\frac{1}{3}|AB|$. Odcinki $CD$ i $BE$ przecinają się w punkcie $P$ (zobacz rysunek).\n[[FIG:r-2021majmaturarozszerzona-f8]]\nWykaż, że pole trójkąta $DBP$ jest $21$ razy mniejsze od pola trójkąta $ABC$.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy $|BD|=|AE|=x$. Wtedy bok trójkąta $ABC$ ma długość $3x$.\nKrok 1. Trójkąty $BCD$ i $ABE$ są przystające, bo $|BD|=|AE|$, $|BC|=|AB|$, a kąty między tymi bokami mają po $60^{\\circ}$. Stąd\n$|\\measuredangle BCD|=|\\measuredangle ABE|$\nKrok 2. Porównujemy trójkąty $DBP$ i $DCB$. Mają wspólny kąt przy wierzchołku $D$. Ponadto\n$|\\measuredangle DBP|=|\\measuredangle ABE|$\n$=|\\measuredangle BCD|=|\\measuredangle DCB|$\nTrójkąty $DBP$ i $DCB$ są więc podobne (cecha kąt–kąt).\nKrok 3. Obliczamy skalę podobieństwa. Naprzeciw kąta $P$ w trójkącie $DBP$ leży bok $DB$, a naprzeciw równego mu kąta $B$ w trójkącie $DCB$ leży bok $DC$. Skala jest równa\n$k=\\frac{|DB|}{|DC|}$\nZ twierdzenia cosinusów w trójkącie $BCD$:\n$|DC|^{2}$\n$=x^{2}+(3x)^{2}$\n$-2\\cdot x\\cdot 3x\\cdot \\cos 60^{\\circ}$\n$=x^{2}+9x^{2}-3x^{2}=7x^{2}$\nZatem\n$k^{2}=\\frac{x^{2}}{7x^{2}}=\\frac{1}{7}$\nKrok 4. Stosunek pól figur podobnych jest równy kwadratowi skali, więc\n$P_{DBP}=\\frac{1}{7}P_{DCB}$\nTrójkąty $DCB$ i $ABC$ mają tę samą wysokość poprowadzoną z wierzchołka $C$, a podstawa $BD$ jest trzy razy krótsza od podstawy $AB$. Stąd\n$P_{DCB}=\\frac{1}{3}P_{ABC}$\nŁączymy obie równości:\n$P_{DBP}=\\frac{1}{7}\\cdot \\frac{1}{3}P_{ABC}$\n$=\\frac{1}{21}P_{ABC}$\nTo należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "9",
+    "page": 10,
+    "points": 4,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo warunkowe",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Ze zbioru wszystkich liczb naturalnych czterocyfrowych losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że wylosowana liczba jest podzielna przez $15$, jeśli wiadomo, że jest ona podzielna przez $18$.",
+    "options": null,
+    "answer": "$\\frac{1}{5}$",
+    "solution": "Oznaczmy: $A$ – wylosowana liczba jest podzielna przez $15$, $B$ – wylosowana liczba jest podzielna przez $18$. Szukamy prawdopodobieństwa warunkowego. Wszystkie liczby są jednakowo prawdopodobne, więc\n$P(A|B)=\\frac{|A\\cap B|}{|B|}$\nLiczymy liczby czterocyfrowe podzielne przez $18$. Najmniejsza to $1008=18\\cdot 56$, a największa to $9990=18\\cdot 555$:\n$|B|=555-56+1$\n$=500$\nLiczba jest podzielna jednocześnie przez $15$ i przez $18$, gdy dzieli się przez ich najmniejszą wspólną wielokrotność, czyli przez $90$. Najmniejsza taka liczba czterocyfrowa to $1080=90\\cdot 12$, a największa to $9990=90\\cdot 111$:\n$|A\\cap B|=111-12+1$\n$=100$\nObliczamy prawdopodobieństwo:\n$P(A|B)=\\frac{100}{500}=\\frac{1}{5}$\nOdpowiedź: $\\frac{1}{5}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "10",
+    "page": 12,
+    "points": 4,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Prosta przechodząca przez punkty $A=(8,-6)$ i $B=(5,15)$ jest styczna do okręgu o środku w punkcie $O=(0,0)$. Oblicz promień tego okręgu i współrzędne punktu styczności tego okręgu z prostą $AB$.",
+    "options": null,
+    "answer": "$r=5\\sqrt{2}$, $P=(7,1)$",
+    "solution": "Wyznaczamy równanie prostej $AB$. Współczynnik kierunkowy:\n$a=\\frac{15-(-6)}{5-8}=\\frac{21}{-3}$\n$=-7$\nProsta $y=-7x+b$ przechodzi przez punkt $A=(8,-6)$:\n$-6=-56+b$\n$b=50$\nProsta $AB$ ma równanie $y=-7x+50$, czyli $7x+y-50=0$.\nPromień okręgu jest równy odległości środka $O=(0,0)$ od stycznej:\n$r=\\frac{|7\\cdot 0+0-50|}{\\sqrt{7^{2}+1^{2}}}$\n$=\\frac{50}{\\sqrt{50}}$\n$r=\\sqrt{50}=5\\sqrt{2}$\nPromień poprowadzony do punktu styczności jest prostopadły do stycznej. Leży więc na prostej, która przechodzi przez punkt $(0,0)$ i ma współczynnik kierunkowy $\\frac{1}{7}$, czyli na prostej $y=\\frac{1}{7}x$.\nSzukamy punktu $P$, wspólnego dla obu prostych:\n$\\frac{1}{7}x=-7x+50$\n$x=-49x+350$\n$50x=350$\n$x=7$\nWtedy $y=\\frac{1}{7}\\cdot 7=1$.\nOdpowiedź: $r=5\\sqrt{2}$, a punkt styczności to $P=(7,1)$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "11",
+    "page": 14,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których trójmian kwadratowy\n$4x^{2}-2(m+1)x+m$\nma dwa różne pierwiastki rzeczywiste $x_{1}$ oraz $x_{2}$, spełniające warunki:\n$x_{1}\\ne 0$, $x_{2}\\ne 0$ oraz $x_{1}+x_{2}\\le \\frac{1}{x_{1}}+\\frac{1}{x_{2}}$.",
+    "options": null,
+    "answer": "$m\\in (-\\infty ,-1\\rangle$ $\\cup (0,1)\\cup (1,4\\rangle$",
+    "solution": "Warunek 1: dwa różne pierwiastki, czyli $\\Delta >0$.\n$4(m+1)^{2}-16m>0$\n$4(m^{2}+2m+1-4m)>0$\n$4(m-1)^{2}>0$\nTa nierówność jest prawdziwa dla każdego $m\\ne 1$.\nWarunek 2: oba pierwiastki są różne od zera, czyli ich iloczyn jest różny od zera. Ze wzoru Viète’a $x_{1}x_{2}=\\frac{m}{4}$, więc $m\\ne 0$.\nWarunek 3: nierówność z treści zadania. Prawą stronę sprowadzamy do wspólnego mianownika:\n$x_{1}+x_{2}\\le \\frac{x_{1}+x_{2}}{x_{1}x_{2}}$\nZe wzoru Viète’a $x_{1}+x_{2}=\\frac{2(m+1)}{4}=\\frac{m+1}{2}$. Podstawiamy:\n$\\frac{m+1}{2}\\le \\frac{m+1}{2}:\\frac{m}{4}$\n$\\frac{m+1}{2}\\le \\frac{2(m+1)}{m}$\nPrzenosimy wszystko na lewą stronę:\n$\\frac{m(m+1)-4(m+1)}{2m}\\le 0$\n$\\frac{(m+1)(m-4)}{2m}\\le 0$\nZnak ułamka jest taki sam jak znak iloczynu licznika i mianownika, więc dla $m\\ne 0$:\n$2m(m+1)(m-4)\\le 0$\nMiejsca zerowe to $-1$, $0$, $4$, wszystkie jednokrotne. Iloczyn jest niedodatni dla $m\\le -1$ oraz dla $m$ od $0$ do $4$. Po odrzuceniu liczby $0$:\n$m\\in (-\\infty ,-1\\rangle \\cup (0,4\\rangle$\nŁączymy warunki. Trzeba jeszcze odrzucić $m=1$.\nOdpowiedź: $m\\in (-\\infty ,-1\\rangle \\cup (0,1)\\cup (1,4\\rangle$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "12",
+    "page": 16,
+    "points": 5,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozwiąż równanie $\\cos 2x=\\frac{\\sqrt{2}}{2}(\\cos x-\\sin x)$ w przedziale $\\langle 0,\\pi \\rangle$.",
+    "options": null,
+    "answer": "$x=\\frac{\\pi }{4}$ lub $x=\\frac{7\\pi }{12}$",
+    "solution": "Korzystamy ze wzoru $\\cos 2x=\\cos ^{2}x-\\sin ^{2}x$ i ze wzoru na różnicę kwadratów:\n$\\cos 2x$\n$=(\\cos x-\\sin x)$\n$\\cdot (\\cos x+\\sin x)$\nPrzenosimy wszystko na lewą stronę i wyłączamy wspólny czynnik:\n$(\\cos x-\\sin x)$\n$\\cdot \\left(\\cos x+\\sin x-\\frac{\\sqrt{2}}{2}\\right)=0$\nIloczyn jest równy zero, gdy jeden z czynników jest równy zero.\nPrzypadek 1: $\\cos x=\\sin x$. W przedziale $\\langle 0,\\pi \\rangle$ sinus i cosinus są równe tylko dla\n$x=\\frac{\\pi }{4}$\nPrzypadek 2:\n$\\cos x+\\sin x=\\frac{\\sqrt{2}}{2}$\nMnożymy obie strony przez $\\frac{\\sqrt{2}}{2}$. Ta liczba to jednocześnie $\\cos \\frac{\\pi }{4}$ i $\\sin \\frac{\\pi }{4}$:\n$\\cos x\\cos \\frac{\\pi }{4}$\n$+\\sin x\\sin \\frac{\\pi }{4}=\\frac{1}{2}$\nPo lewej stronie jest wzór na cosinus różnicy kątów:\n$\\cos \\left(x-\\frac{\\pi }{4}\\right)=\\frac{1}{2}$\nDla liczby całkowitej $k$:\n$x-\\frac{\\pi }{4}=\\frac{\\pi }{3}+2k\\pi$ lub $x-\\frac{\\pi }{4}=-\\frac{\\pi }{3}+2k\\pi$\n$x=\\frac{7\\pi }{12}+2k\\pi$ lub $x=-\\frac{\\pi }{12}+2k\\pi$\nDo przedziału $\\langle 0,\\pi \\rangle$ należy tylko $x=\\frac{7\\pi }{12}$.\nOdpowiedź: $x=\\frac{\\pi }{4}$ lub $x=\\frac{7\\pi }{12}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "13",
+    "page": 18,
+    "points": 4,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest trójkąt prostokątny $ABC$. Promień okręgu wpisanego w ten trójkąt jest pięć razy krótszy od przeciwprostokątnej tego trójkąta. Oblicz sinus tego z kątów ostrych trójkąta $ABC$, który ma większą miarę.",
+    "options": null,
+    "answer": "$\\frac{4}{5}$",
+    "solution": "Oznaczmy: $a$, $b$ – przyprostokątne, $c$ – przeciwprostokątna, $r$ – promień okręgu wpisanego. Z treści zadania $c=5r$.\nPromień okręgu wpisanego w trójkąt prostokątny jest równy $r=\\frac{a+b-c}{2}$, więc\n$a+b=2r+c=7r$\n$b=7r-a$\nZ twierdzenia Pitagorasa:\n$a^{2}+b^{2}=25r^{2}$\n$a^{2}+(7r-a)^{2}=25r^{2}$\n$2a^{2}-14ar+24r^{2}=0$\n$a^{2}-7ar+12r^{2}=0$\nRozkładamy na czynniki:\n$(a-3r)(a-4r)=0$\n$a=3r$ lub $a=4r$\nGdy $a=3r$, to $b=4r$, a gdy $a=4r$, to $b=3r$. W obu przypadkach boki trójkąta mają długości $3r$, $4r$, $5r$.\nWiększy kąt ostry leży naprzeciw dłuższej przyprostokątnej, czyli boku $4r$. Jego sinus jest równy\n$\\frac{4r}{5r}=\\frac{4}{5}$\nOdpowiedź: $\\frac{4}{5}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "14",
+    "page": 20,
+    "points": 6,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dane są parabola o równaniu $y=x^{2}$ oraz punkty $A=(0,2)$ i $B=(1,3)$ (zobacz rysunek). Rozpatrujemy wszystkie trójkąty $ABC$, których wierzchołek $C$ leży na tej paraboli. Niech $m$ oznacza pierwszą współrzędną punktu $C$.\n[[FIG:r-2021majmaturarozszerzona-f14]]\na) Wyznacz pole $P$ trójkąta $ABC$ jako funkcję zmiennej $m$.\nb) Wyznacz wszystkie wartości $m$, dla których trójkąt $ABC$ jest ostrokątny.",
+    "options": null,
+    "answer": "a) $P(m)=\\frac{1}{2}|m^{2}-m-2|$ dla $m\\ne -1$ i $m\\ne 2$\nb) $m\\in \\left(\\frac{-1-\\sqrt{17}}{2},-2\\right)\\cup \\left(1,\\frac{-1+\\sqrt{17}}{2}\\right)$",
+    "solution": "Punkt $C$ leży na paraboli, więc $C=(m,m^{2})$.\na) Prosta $AB$ przechodzi przez punkty $(0,2)$ i $(1,3)$, więc ma równanie $y=x+2$, czyli $x-y+2=0$. Długość podstawy $AB$:\n$|AB|=\\sqrt{1^{2}+1^{2}}=\\sqrt{2}$\nWysokość trójkąta to odległość punktu $C$ od prostej $AB$:\n$h=\\frac{|m-m^{2}+2|}{\\sqrt{2}}$\n$=\\frac{|m^{2}-m-2|}{\\sqrt{2}}$\nPole trójkąta:\n$P(m)=\\frac{1}{2}\\cdot |AB|\\cdot h$\n$P(m)=\\frac{1}{2}|m^{2}-m-2|$\nTrójkąt istnieje, gdy punkt $C$ nie leży na prostej $AB$, czyli gdy $m^{2}-m-2\\ne 0$. Stąd $m\\ne -1$ i $m\\ne 2$.\nb) Trójkąt jest ostrokątny, gdy każdy jego kąt jest ostry. Zaczynamy od kątów przy wierzchołkach $A$ i $B$. Są one ostre, gdy punkt $C$ leży między prostymi prostopadłymi do prostej $AB$ poprowadzonymi przez punkty $A$ i $B$.\nProste prostopadłe do $AB$ mają współczynnik kierunkowy $-1$:\nprzez punkt $A$: $y=-x+2$\nprzez punkt $B$: $y=-x+4$\nPunkt $C=(m,m^{2})$ leży między nimi, gdy\n$-m+2<m^{2}<-m+4$\nPierwsza nierówność:\n$m^{2}+m-2>0$\n$(m+2)(m-1)>0$\n$m\\in (-\\infty ,-2)\\cup (1,+\\infty )$\nDruga nierówność:\n$m^{2}+m-4<0$\n$\\Delta =1+16=17$\n$m_{1}=\\frac{-1-\\sqrt{17}}{2}$, $m_{2}=\\frac{-1+\\sqrt{17}}{2}$\n$m\\in (m_{1},m_{2})$\nPonieważ $\\sqrt{17}\\approx 4{,}12$, końce tego przedziału to około $-2{,}56$ i $1{,}56$. Część wspólna obu warunków:\n$\\left(\\frac{-1-\\sqrt{17}}{2},-2\\right)$\n$\\cup \\left(1,\\frac{-1+\\sqrt{17}}{2}\\right)$\nSprawdzamy jeszcze kąt przy wierzchołku $C$. Jest on ostry, gdy $|CA|^{2}+|CB|^{2}>|AB|^{2}$. Obliczamy:\n$|CA|^{2}=m^{2}+(m^{2}-2)^{2}$\n$=m^{4}-3m^{2}+4$\n$|CB|^{2}$\n$=(m-1)^{2}+(m^{2}-3)^{2}$\n$=m^{4}-5m^{2}-2m+10$\nWarunek przyjmuje postać\n$2m^{4}-8m^{2}-2m+14>2$\n$m^{4}-4m^{2}-m+6>0$\n$(m^{2}-2)^{2}+(2-m)>0$\nDla wyznaczonych wartości mamy $m<2$, więc $2-m>0$ i nierówność jest prawdziwa. Kąt przy wierzchołku $C$ jest zatem ostry.\nW wyznaczonym zbiorze nie ma liczb $-1$ i $2$, więc trójkąt zawsze istnieje.\nOdpowiedź:\na) $P(m)=\\frac{1}{2}|m^{2}-m-2|$ dla $m\\ne -1$ i $m\\ne 2$\nb) $m\\in \\left(\\frac{-1-\\sqrt{17}}{2},-2\\right)\\cup \\left(1,\\frac{-1+\\sqrt{17}}{2}\\right)$",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2021majmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "15",
+    "page": 24,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Pewien zakład otrzymał zamówienie na wykonanie prostopadłościennego zbiornika (całkowicie otwartego od góry) o pojemności $144$ m³. Dno zbiornika ma być kwadratem. Żaden z wymiarów zbiornika (krawędzi prostopadłościanu) nie może przekraczać $9$ metrów. Całkowity koszt wykonania zbiornika ustalono w następujący sposób:\n– $100$ zł za $1$ m² dna\n– $75$ zł za $1$ m² ściany bocznej.\nOblicz wymiary zbiornika, dla którego tak ustalony koszt wykonania będzie najmniejszy.",
+    "options": null,
+    "answer": "$6$ m $\\times$ $6$ m $\\times$ $4$ m (dno: $6$ m na $6$ m, wysokość: $4$ m)",
+    "solution": "Oznaczmy: $x$ – długość krawędzi dna, $h$ – wysokość zbiornika (w metrach). Pojemność jest równa $144$ m³:\n$x^{2}\\cdot h=144$\n$h=\\frac{144}{x^{2}}$\nŻaden wymiar nie może przekraczać $9$ metrów. Zatem $x\\le 9$ oraz\n$\\frac{144}{x^{2}}\\le 9$\n$x^{2}\\ge 16$\n$x\\ge 4$\nStąd $x\\in \\langle 4,9\\rangle$.\nDno ma pole $x^{2}$, a cztery ściany boczne mają razem pole $4xh$. Koszt w złotych:\n$K(x)=100x^{2}+75\\cdot 4xh$\n$=100x^{2}+300x\\cdot \\frac{144}{x^{2}}$\n$K(x)=100x^{2}+\\frac{43\\,200}{x}$\nObliczamy pochodną:\n$K'(x)=200x-\\frac{43\\,200}{x^{2}}$\n$=\\frac{200(x^{3}-216)}{x^{2}}$\nPochodna jest równa zero, gdy $x^{3}=216$, czyli dla $x=6$.\nMianownik jest dodatni, więc o znaku pochodnej decyduje licznik.\nDla $x\\in \\langle 4,6)$ jest $K'(x)<0$, więc funkcja maleje. Dla $x\\in (6,9\\rangle$ jest $K'(x)>0$, więc funkcja rośnie. Najmniejszy koszt jest zatem dla $x=6$.\nObliczamy wysokość:\n$h=\\frac{144}{36}=4$\nOdpowiedź: dno zbiornika powinno mieć wymiary $6$ m na $6$ m, a wysokość powinna być równa $4$ m.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny, poziom rozszerzony (EMAP-R0-100-2105); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

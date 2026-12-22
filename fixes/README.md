@@ -75,6 +75,28 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 `fixes_57.json` – 33 nowe zadania: wrzesień 2020 (termin poprawkowy, formuła 2015); zad. 27 pominięte, bo to samo co p-2020lipiecmaturapodstawowa-30.
 
 `fixes_58.json` – poprawki istniejących zadań: arkusz przykładowy CKE 2023 (poziom podstawowy) porównany z oryginałem (rysunki `p-2023przykladowyarkuszckepodstawowa-f*.png` w zad. 8, 10, 11, 21, 27, 30, wzory i podziały linii), klamry funkcji określonych kilkoma wzorami w 6 zadaniach, 8 zmienionych działów i tematów (także w innych arkuszach).
+
+`fixes_59.json` – 15 nowych zadań: maj 2022, poziom rozszerzony (termin główny, formuła 2015, `EMAP-R0-100-2205`). Umiejętności do podobnych zadań dopisane od razu.
+
+`fixes_60.json` – 15 nowych zadań: czerwiec 2022, poziom rozszerzony (termin dodatkowy, formuła 2015, `EMAP-R0-100-2206`). Zad. 4: treść jest nieścisła (trójkąt 5, 5, 8 nie jest ostrokątny), w rozwiązaniu jest uwaga. Zad. 12: w zasadach oceniania CKE jest literówka we wzorze na objętość, wynik jest z pełnego rozwiązania.
+
+`fixes_61.json` – 13 nowych zadań: grudzień 2022, poziom rozszerzony (próbny CKE, formuła 2023, `MMAP-R0-100-2212`).
+
+`fixes_62.json` – 15 nowych zadań: marzec 2021, poziom rozszerzony (próbny CKE, formuła 2015, `EMAP-R0-100-2103`).
+
+`fixes_63.json` – 15 nowych zadań: maj 2021, poziom rozszerzony (termin główny, formuła 2015, `EMAP-R0-100-2105`).
+
+`fixes_64.json` – 15 nowych zadań: czerwiec 2021, poziom rozszerzony (termin dodatkowy, formuła 2015, `EMAP-R0-100-2106`).
+
+`fixes_65.json` – 15 nowych zadań: kwiecień 2020, poziom rozszerzony (próbny CKE, formuła 2015, `MMA-R1`).
+
+`fixes_66.json` – 15 nowych zadań: czerwiec 2020, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-202`).
+
+`fixes_67.json` – 3 nowe zadania (1, 8, 10) ze „starej” matury z czerwca 2020, poziom rozszerzony; pozostałe powtarzają się z arkuszem formuły 2015.
+
+`fixes_68.json` – 15 nowych zadań: lipiec 2020, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-203`).
+
+`fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.
 `fixes_34.json` – 47 zadań otwartych, w których answer był zdaniem z zasad oceniania: sam wynik; przy okazji usunięte resztki arkusza i zasady oceniania z rozwiązań. `fixes_35.json` – błędy OCR w opcjach i treści (m.in. zgubione podstawy logarytmów i wykładniki), sprawdzone z arkuszami CKE.

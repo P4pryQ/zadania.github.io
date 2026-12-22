@@ -195,7 +195,7 @@ def math_segments(s):
     return parts[1::2]
 
 
-GRADING = re.compile(r"dyskalkuli|zasad\w* oceniania|schemat oceniania|zdając(?:y|ego|emu)\b|^\d pkt –|Maks\. liczba pkt", re.I | re.M)
+GRADING = re.compile(r"dyskalkuli|zasad\w* oceniania|schemat oceniania|zdając(?:y|ego|emu)\b(?! zalicza egzamin)|^\d pkt –|Maks\. liczba pkt", re.I | re.M)
 
 
 def check(t, images):

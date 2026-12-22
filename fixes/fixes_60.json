@@ -1,0 +1,337 @@
+{
+  "r-2022czerwiecmaturarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wiadomo, że $\\log _{5}2=a$ i $\\log _{5}3=b$. Wtedy liczba $\\log _{18}40$ jest równa",
+    "options": {
+      "A": "$\\frac{3a+1}{a+b}$",
+      "B": "$\\frac{2a+1}{a+b}$",
+      "C": "$\\frac{2a+1}{a+2b}$",
+      "D": "$\\frac{3a+1}{2b+a}$"
+    },
+    "answer": "D",
+    "solution": "Zamieniamy podstawę logarytmu na $5$ (wzór jest w karcie wzorów):\n$\\log _{18}40=\\frac{\\log _{5}40}{\\log _{5}18}$\nRozkładamy liczby na czynniki: $40=2^{3}\\cdot 5$ oraz $18=2\\cdot 3^{2}$.\nLicznik:\n$\\log _{5}40=3\\log _{5}2+\\log _{5}5$\n$=3a+1$\nMianownik:\n$\\log _{5}18=\\log _{5}2+2\\log _{5}3$\n$=a+2b$\nZatem\n$\\log _{18}40=\\frac{3a+1}{2b+a}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Granica $\\lim_{x\\to -3}\\frac{0{,}5x^{2}+3{,}5x+6}{-x^{2}+2x+15}$ jest równa",
+    "options": {
+      "A": "$\\left(-\\frac{1}{8}\\right)$",
+      "B": "$\\frac{1}{16}$",
+      "C": "$\\left(-\\frac{1}{16}\\right)$",
+      "D": "$\\frac{7}{4}$"
+    },
+    "answer": "B",
+    "solution": "Po podstawieniu $x=-3$ licznik i mianownik są równe $0$, więc rozkładamy je na czynniki.\nLicznik:\n$0{,}5(x^{2}+7x+12)$\n$=0{,}5(x+3)(x+4)$\nMianownik:\n$-(x^{2}-2x-15)$\n$=-(x+3)(x-5)$\nSkracamy przez $x+3$ i podstawiamy $x=-3$:\n$\\lim_{x\\to -3}\\frac{0{,}5(x+4)}{-(x-5)}=\\frac{0{,}5\\cdot 1}{8}$\n$=\\frac{1}{16}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Sumą wektorów $\\vec{a}=\\left[2+2m,\\frac{2}{3}n+1\\right]$ oraz $\\vec{b}=[n+1,m+2]$ jest wektor $\\vec{c}=[0,0]$. Wynika stąd, że",
+    "options": {
+      "A": "$m=1$ i $n=3$.",
+      "B": "$m=-9$ i $n=-21$.",
+      "C": "$m=3$ i $n=-9$.",
+      "D": "$m=-1$ i $n=0$."
+    },
+    "answer": "C",
+    "solution": "Wektory dodajemy, dodając ich odpowiednie współrzędne. Każda z tych sum ma być równa $0$:\n$2+2m+n+1=0$\n$\\frac{2}{3}n+1+m+2=0$\nZ pierwszego równania $n=-2m-3$. Drugie równanie mnożymy przez $3$:\n$2n+3m+9=0$\nPodstawiamy $n$:\n$2(-2m-3)+3m+9=0$\n$-m+3=0$\n$m=3$\nWtedy $n=-2\\cdot 3-3=-9$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Pole trójkąta ostrokątnego o bokach $5$ i $8$ jest równe $12$. Długość trzeciego boku tego trójkąta jest równa",
+    "options": {
+      "A": "$5$",
+      "B": "$8$",
+      "C": "$\\sqrt{41}$",
+      "D": "$\\sqrt{143}$"
+    },
+    "answer": "A",
+    "solution": "Niech $\\gamma$ będzie kątem między bokami $5$ i $8$. Ze wzoru na pole trójkąta z sinusem:\n$\\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\sin \\gamma =12$\n$\\sin \\gamma =\\frac{12}{20}=\\frac{3}{5}$\nKąt $\\gamma$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\gamma =\\sqrt{1-\\frac{9}{25}}=\\frac{4}{5}$\nDługość $c$ trzeciego boku obliczamy z twierdzenia cosinusów:\n$c^{2}=5^{2}+8^{2}-2\\cdot 5\\cdot 8\\cdot \\frac{4}{5}$\n$c^{2}=25+64-64=25$\n$c=5$\nUwaga: w treści zadania jest nieścisłość. Trójkąt o bokach $5$, $5$, $8$ jest rozwartokątny, bo $5^{2}+5^{2}<8^{2}$. Ostry jest tylko kąt między bokami $5$ i $8$. Mimo to w kluczu CKE poprawna jest odpowiedź A, a pozostałe odpowiedzi nie pasują do podanego pola.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "5",
+    "page": 4,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo warunkowe",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Wśród $390$ pracowników pewnej firmy jest $150$ kobiet i $240$ mężczyzn. Wśród nich w wieku przedemerytalnym jest $21$ kobiet i $43$ mężczyzn. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że losowo wybrany pracownik tej firmy jest w wieku przedemerytalnym – pod warunkiem że jest mężczyzną.\nWpisz kolejno – od lewej do prawej – pierwszą, drugą oraz trzecią cyfrę po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+    "options": null,
+    "answer": "$179$",
+    "solution": "Wiemy, że wybrany pracownik jest mężczyzną, więc bierzemy pod uwagę tylko $240$ mężczyzn. W wieku przedemerytalnym jest $43$ z nich.\nPrawdopodobieństwo warunkowe jest więc równe\n$P=\\frac{43}{240}=0{,}1791\\ldots$\nTen sam wynik daje wzór: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{43}{390}:\\frac{240}{390}=\\frac{43}{240}$.\nOdpowiedź: $\\frac{43}{240}$; cyfry do wpisania: $1$, $7$, $9$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "6",
+    "page": 5,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $x$ i dla każdej liczby rzeczywistej $y$ takich, że $x\\ne y$, spełniona jest nierówność\n$x^{4}+y^{4}>xy(x^{2}+y^{2})$",
+    "options": null,
+    "answer": "",
+    "solution": "Mnożymy nawias i przenosimy wszystko na lewą stronę:\n$x^{4}-x^{3}y$\n$-xy^{3}+y^{4}>0$\nWyłączamy wspólne czynniki:\n$x^{3}(x-y)-y^{3}(x-y)>0$\n$(x-y)(x^{3}-y^{3})>0$\nZe wzoru na różnicę sześcianów $x^{3}-y^{3}=(x-y)(x^{2}+xy+y^{2})$, więc\n$(x-y)^{2}(x^{2}+xy+y^{2})>0$\nSprawdzamy znak obu czynników.\nZ założenia $x\\ne y$, więc $(x-y)^{2}>0$.\nDrugi czynnik zapisujemy jako sumę kwadratów:\n$x^{2}+xy+y^{2}$\n$=\\left(x+\\frac{y}{2}\\right)^{2}+\\frac{3}{4}y^{2}$\nTa suma jest nieujemna. Byłaby równa $0$ tylko dla $y=0$ i $x=0$, a wtedy $x=y$, co jest sprzeczne z założeniem. Zatem $x^{2}+xy+y^{2}>0$.\nIloczyn dwóch liczb dodatnich jest dodatni, więc ostatnia nierówność jest prawdziwa. Przekształcenia były równoważne, dlatego prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "7",
+    "page": 6,
+    "points": 3,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Oblicz, ile jest wszystkich liczb naturalnych pięciocyfrowych, w których zapisie występują dokładnie dwie cyfry nieparzyste.",
+    "options": null,
+    "answer": "$27\\,500$",
+    "solution": "Jest $5$ cyfr nieparzystych ($1$, $3$, $5$, $7$, $9$) i $5$ cyfr parzystych ($0$, $2$, $4$, $6$, $8$). Pierwszą cyfrą nie może być $0$, więc rozpatrujemy dwa przypadki.\nPrzypadek 1: pierwsza cyfra jest nieparzysta.\nWybieramy ją na $5$ sposobów. Na drugą cyfrę nieparzystą wybieramy jedno z $4$ pozostałych miejsc, a potem samą cyfrę na $5$ sposobów. Na trzech wolnych miejscach stoją cyfry parzyste, każda na $5$ sposobów:\n$5\\cdot 4\\cdot 5\\cdot 5^{3}=12\\,500$\nPrzypadek 2: pierwsza cyfra jest parzysta.\nNie może być zerem, więc wybieramy ją na $4$ sposoby. Z czterech pozostałych miejsc wybieramy dwa na cyfry nieparzyste, na $\\binom{4}{2}=6$ sposobów. Każdą z czterech ostatnich cyfr wybieramy na $5$ sposobów:\n$4\\cdot 6\\cdot 5^{2}\\cdot 5^{2}=15\\,000$\nDodajemy wyniki:\n$12\\,500+15\\,000=27\\,500$\nOdpowiedź: takich liczb jest $27\\,500$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "8",
+    "page": 8,
+    "points": 3,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$\\frac{3x+1}{2x+1}\\le \\frac{3x+4}{2x+3}$",
+    "options": null,
+    "answer": "$x\\in \\left(-\\infty ,-\\frac{3}{2}\\right)$ $\\cup \\left(-\\frac{1}{2},+\\infty \\right)$",
+    "solution": "Mianowniki muszą być różne od zera, więc $x\\ne -\\frac{1}{2}$ i $x\\ne -\\frac{3}{2}$.\nNie mnożymy przez mianowniki, bo nie znamy ich znaku. Przenosimy wszystko na lewą stronę i sprowadzamy do wspólnego mianownika:\n$\\frac{L}{(2x+1)(2x+3)}\\le 0$\ngdzie licznik $L$ to różnica iloczynów $(3x+1)(2x+3)$ i $(3x+4)(2x+1)$. Obliczamy je:\n$(3x+1)(2x+3)$\n$=6x^{2}+11x+3$\n$(3x+4)(2x+1)$\n$=6x^{2}+11x+4$\nZatem $L=-1$ i nierówność ma postać\n$\\frac{-1}{(2x+1)(2x+3)}\\le 0$\nLicznik jest ujemny, więc ułamek jest ujemny dokładnie wtedy, gdy mianownik jest dodatni:\n$(2x+1)(2x+3)>0$\nMiejsca zerowe to $-\\frac{3}{2}$ i $-\\frac{1}{2}$, a parabola ma ramiona skierowane w górę. Zatem $x<-\\frac{3}{2}$ lub $x>-\\frac{1}{2}$.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{3}{2}\\right)\\cup \\left(-\\frac{1}{2},+\\infty \\right)$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "9",
+    "page": 10,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "W trapezie $ABCD$ o podstawach $AB$ i $CD$ przez punkt $O$ przecięcia się przekątnych poprowadzono dwie proste równoległe do boków $BC$ i $AD$. Prosta równoległa do boku $BC$ przecina bok $AB$ w punkcie $B'$, a prosta równoległa do boku $AD$ przecina bok $AB$ w punkcie $A'$. Wykaż, że $|AA'|=|BB'|$.",
+    "options": null,
+    "answer": "",
+    "solution": "Pokażemy, że odcinki $AB'$ i $A'B$ mają równe długości.\nProsta $OB'$ jest równoległa do $BC$, więc trójkąty $AB'O$ i $ABC$ są podobne (mają równe kąty). Stąd\n$\\frac{|AB'|}{|AB|}=\\frac{|AO|}{|AC|}$\nProsta $OA'$ jest równoległa do $AD$, więc trójkąty $A'BO$ i $ABD$ też są podobne. Stąd\n$\\frac{|A'B|}{|AB|}=\\frac{|BO|}{|BD|}$\nPodstawy trapezu są równoległe, więc trójkąty $ABO$ i $CDO$ są podobne. Oznaczmy przez $s$ skalę tego podobieństwa:\n$\\frac{|AO|}{|OC|}=\\frac{|BO|}{|OD|}=s$\nZatem $|AO|=s\\cdot |OC|$ i $|BO|=s\\cdot |OD|$, więc\n$\\frac{|AO|}{|AC|}=\\frac{s\\cdot |OC|}{s\\cdot |OC|+|OC|}$\n$=\\frac{s}{s+1}$\n$\\frac{|BO|}{|BD|}=\\frac{s\\cdot |OD|}{s\\cdot |OD|+|OD|}$\n$=\\frac{s}{s+1}$\nPrawe strony są równe, dlatego\n$\\frac{|AB'|}{|AB|}=\\frac{|A'B|}{|AB|}$\nczyli $|AB'|=|A'B|$.\nPunkty $A'$ i $B'$ leżą na odcinku $AB$, więc\n$|AA'|=|AB|-|A'B|$\n$|BB'|=|AB|-|AB'|$\nOd tej samej długości odejmujemy równe długości, więc $|AA'|=|BB'|$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "10",
+    "page": 12,
+    "points": 4,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest nieskończony ciąg geometryczny $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$, którego iloraz $q$ jest równy pierwszemu wyrazowi i spełnia warunek $|q|<1$.\nStosunek sumy $S_{N}$ wszystkich wyrazów tego ciągu o numerach nieparzystych do sumy $S_{P}$ wszystkich wyrazów tego ciągu o numerach parzystych jest równy różnicy tych sum, tj. $\\frac{S_{N}}{S_{P}}=S_{N}-S_{P}$. Oblicz $q$.",
+    "options": null,
+    "answer": "$q=\\frac{1-\\sqrt{5}}{2}$",
+    "solution": "Wiemy, że $a_{1}=q$, więc $a_{2}=q^{2}$.\nWyrazy o numerach nieparzystych ($a_{1},a_{3},a_{5},\\ldots$) tworzą ciąg geometryczny o ilorazie $q^{2}$. Tak samo wyrazy o numerach parzystych ($a_{2},a_{4},a_{6},\\ldots$). Ponieważ $|q|<1$, to $q^{2}<1$ i obie sumy istnieją:\n$S_{N}=\\frac{a_{1}}{1-q^{2}}=\\frac{q}{1-q^{2}}$\n$S_{P}=\\frac{a_{2}}{1-q^{2}}=\\frac{q^{2}}{1-q^{2}}$\nSuma $S_{P}$ jest w mianowniku, więc $q\\ne 0$.\nObliczamy stosunek sum:\n$\\frac{S_{N}}{S_{P}}=\\frac{q}{q^{2}}=\\frac{1}{q}$\nObliczamy różnicę sum:\n$S_{N}-S_{P}=\\frac{q-q^{2}}{1-q^{2}}$\n$=\\frac{q(1-q)}{(1-q)(1+q)}$\n$=\\frac{q}{1+q}$\nPorównujemy:\n$\\frac{1}{q}=\\frac{q}{1+q}$\n$q^{2}=1+q$\n$q^{2}-q-1=0$\n$\\Delta =1+4=5$\n$q=\\frac{1-\\sqrt{5}}{2}$ lub $q=\\frac{1+\\sqrt{5}}{2}$\nDruga liczba jest większa od $1$, więc nie spełnia warunku $|q|<1$. Pierwsza jest równa około $-0{,}62$, więc spełnia ten warunek.\nOdpowiedź: $q=\\frac{1-\\sqrt{5}}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "11",
+    "page": 14,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie $\\cos (3x)+\\sqrt{3}\\sin (3x)+1=0$ w przedziale $\\langle 0,\\pi \\rangle$.",
+    "options": null,
+    "answer": "$x\\in \\left\\{\\frac{\\pi }{3},\\frac{5\\pi }{9},\\pi \\right\\}$",
+    "solution": "Dzielimy obie strony przez $2$, żeby otrzymać znane wartości sinusa i cosinusa:\n$\\frac{1}{2}\\cos (3x)+\\frac{\\sqrt{3}}{2}\\sin (3x)$\n$=-\\frac{1}{2}$\nWiemy, że $\\frac{1}{2}=\\sin \\frac{\\pi }{6}$ i $\\frac{\\sqrt{3}}{2}=\\cos \\frac{\\pi }{6}$. Ze wzoru na sinus sumy lewa strona to $\\sin \\left(3x+\\frac{\\pi }{6}\\right)$, więc\n$\\sin \\left(3x+\\frac{\\pi }{6}\\right)=-\\frac{1}{2}$\nStąd dla liczby całkowitej $k$ mamy dwa przypadki.\nPrzypadek 1:\n$3x+\\frac{\\pi }{6}=\\frac{7\\pi }{6}+2k\\pi$\n$3x=\\pi +2k\\pi$\n$x=\\frac{\\pi }{3}+\\frac{2k\\pi }{3}$\nW przedziale $\\langle 0,\\pi \\rangle$ leżą $\\frac{\\pi }{3}$ (dla $k=0$) i $\\pi$ (dla $k=1$).\nPrzypadek 2:\n$3x+\\frac{\\pi }{6}=\\frac{11\\pi }{6}+2k\\pi$\n$3x=\\frac{5\\pi }{3}+2k\\pi$\n$x=\\frac{5\\pi }{9}+\\frac{2k\\pi }{3}$\nW przedziale $\\langle 0,\\pi \\rangle$ leży tylko $\\frac{5\\pi }{9}$ (dla $k=0$).\nOdpowiedź: $x\\in \\left\\{\\frac{\\pi }{3},\\frac{5\\pi }{9},\\pi \\right\\}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "12",
+    "page": 16,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Podstawą graniastosłupa prostego $ABCDA_{1}B_{1}C_{1}D_{1}$ jest trapez równoramienny $ABCD$ wpisany w okrąg o środku $O$ i promieniu $R$. Dłuższa podstawa $AB$ trapezu jest średnicą tego okręgu, a krótsza – cięciwą odpowiadającą kątowi środkowemu o mierze $2\\alpha$ (zobacz rysunek). Przekątna ściany bocznej zawierającej ramię trapezu jest nachylona do płaszczyzny podstawy pod kątem o mierze $\\alpha$.\n[[FIG:r-2022czerwiecmaturarozszerzona-f12]]\nWyznacz objętość tego graniastosłupa jako funkcję promienia $R$ i miary kąta $\\alpha$.",
+    "options": null,
+    "answer": "$V=R^{3}\\cdot \\sin \\alpha$ $\\cdot (1+\\sin \\alpha )\\sqrt{2-2\\sin \\alpha }$",
+    "solution": "Najpierw obliczamy wymiary trapezu.\nTrójkąt $COD$ jest równoramienny ($|OC|=|OD|=R$), a kąt $COD$ ma miarę $2\\alpha$. Wysokość z wierzchołka $O$ dzieli go na dwa trójkąty prostokątne z kątem $\\alpha$ przy $O$ i przeciwprostokątną $R$. Stąd:\n$|CD|=2R\\sin \\alpha$\nTa wysokość jest też wysokością $h$ trapezu:\n$h=R\\cos \\alpha$\nKąty $AOD$ i $BOC$ są równe, a razem z kątem $COD$ tworzą kąt półpełny, więc\n$|\\measuredangle BOC|=\\frac{180^{\\circ}-2\\alpha }{2}$\n$=90^{\\circ}-\\alpha$\nDługość ramienia $BC$ obliczamy z twierdzenia cosinusów w trójkącie $BOC$. Wiemy, że $\\cos (90^{\\circ}-\\alpha )=\\sin \\alpha$:\n$|BC|^{2}=2R^{2}-2R^{2}\\sin \\alpha$\n$|BC|=R\\sqrt{2-2\\sin \\alpha }$\nTeraz obliczamy wysokość $H$ graniastosłupa. Przekątna $BC_{1}$ ściany bocznej tworzy z podstawą kąt $CBC_{1}$ o mierze $\\alpha$. W trójkącie prostokątnym $BCC_{1}$:\n$\\frac{H}{|BC|}=\\operatorname{tg}\\alpha$\n$H=|BC|\\cdot \\operatorname{tg}\\alpha$\n$=R\\sqrt{2-2\\sin \\alpha }\\cdot \\operatorname{tg}\\alpha$\nPole podstawy:\n$P_{p}=\\frac{|AB|+|CD|}{2}\\cdot h$\n$=\\frac{2R+2R\\sin \\alpha }{2}\\cdot R\\cos \\alpha$\n$=R^{2}(1+\\sin \\alpha )\\cos \\alpha$\nObjętość to $V=P_{p}\\cdot H$. Korzystamy z równości $\\cos \\alpha \\cdot \\operatorname{tg}\\alpha =\\sin \\alpha$:\n$V=R^{3}\\sin \\alpha$\n$\\cdot (1+\\sin \\alpha )\\sqrt{2-2\\sin \\alpha }$\nOdpowiedź: $V=R^{3}\\sin \\alpha (1+\\sin \\alpha )\\sqrt{2-2\\sin \\alpha }$.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-13": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "13",
+    "page": 18,
+    "points": 6,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$(x-4)[x^{2}+(m-3)x$\n$+m^{2}-m-6]=0$\nma trzy różne rozwiązania rzeczywiste $x_{1}$, $x_{2}$ oraz $x_{3}$, spełniające warunek\n$x_{1}\\cdot x_{2}\\cdot x_{3}$\n$>x_{1}^{2}+x_{2}^{2}+x_{3}^{2}-5m-51$",
+    "options": null,
+    "answer": "$m\\in \\left(-\\frac{11}{3},-2\\right)\\cup (1,3)$ i $m\\ne \\frac{-3-\\sqrt{17}}{2}$",
+    "solution": "Jednym rozwiązaniem jest $4$; oznaczmy je $x_{3}=4$. Pozostałe dwa to pierwiastki trójmianu\n$x^{2}+(m-3)x$\n$+m^{2}-m-6$\nWarunek 1: trójmian ma dwa różne pierwiastki, czyli $\\Delta >0$:\n$(m-3)^{2}$\n$-4(m^{2}-m-6)>0$\n$-3m^{2}-2m+33>0$\n$3m^{2}+2m-33<0$\nDla tego trójmianu $\\Delta _{m}=4+396=400$, a pierwiastki to $\\frac{-2-20}{6}=-\\frac{11}{3}$ i $\\frac{-2+20}{6}=3$. Zatem\n$m\\in \\left(-\\frac{11}{3},3\\right)$\nWarunek 2: liczba $4$ nie jest pierwiastkiem trójmianu:\n$16+4(m-3)$\n$+m^{2}-m-6\\ne 0$\n$m^{2}+3m-2\\ne 0$\n$m\\ne \\frac{-3-\\sqrt{17}}{2}$ i $m\\ne \\frac{-3+\\sqrt{17}}{2}$\nWarunek 3: nierówność z treści zadania. Ze wzorów Viète’a:\n$x_{1}+x_{2}=3-m$\n$x_{1}x_{2}=m^{2}-m-6$\nSuma kwadratów to $(x_{1}+x_{2})^{2}-2x_{1}x_{2}$:\n$x_{1}^{2}+x_{2}^{2}$\n$=(3-m)^{2}$\n$-2(m^{2}-m-6)$\n$=-m^{2}-4m+21$\nPodstawiamy do nierówności razem z $x_{3}=4$:\n$4(m^{2}-m-6)$\n$>-m^{2}-4m+21$\n$+16-5m-51$\n$4m^{2}-4m-24$\n$>-m^{2}-9m-14$\n$5m^{2}+5m-10>0$\n$m^{2}+m-2>0$\n$(m+2)(m-1)>0$\n$m<-2$ lub $m>1$\nŁączymy warunki 1 i 3: $m\\in \\left(-\\frac{11}{3},-2\\right)\\cup (1,3)$.\nZostaje warunek 2. Liczba $\\frac{-3-\\sqrt{17}}{2}\\approx -3{,}56$ leży w pierwszym z tych przedziałów, więc ją usuwamy. Liczba $\\frac{-3+\\sqrt{17}}{2}\\approx 0{,}56$ nie leży w żadnym z nich.\nOdpowiedź: $m\\in \\left(-\\frac{11}{3},-2\\right)\\cup (1,3)$ i $m\\ne \\frac{-3-\\sqrt{17}}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-14": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "14",
+    "page": 20,
+    "points": 6,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dane są okrąg $o_{1}$ o równaniu $(x-6)^{2}+(y-4)^{2}=98$ oraz okrąg $o_{2}$ o promieniu $2\\sqrt{5}$. Środki okręgów $o_{1}$ i $o_{2}$ leżą po różnych stronach prostej $k$ o równaniu $y=-3x-6$, a punkty wspólne obu okręgów leżą na prostej $k$. Wyznacz równanie okręgu $o_{2}$.",
+    "options": null,
+    "answer": "$(x+3)^{2}+(y-1)^{2}=20$",
+    "solution": "Najpierw szukamy punktów wspólnych okręgu $o_{1}$ i prostej $k$. Podstawiamy $y=-3x-6$:\n$(x-6)^{2}$\n$+(-3x-10)^{2}=98$\n$10x^{2}+48x+38=0$\n$5x^{2}+24x+19=0$\n$\\Delta =576-380$\n$=196$\n$x=\\frac{-24+14}{10}=-1$ lub $x=\\frac{-24-14}{10}=-\\frac{19}{5}$\nWystarczy nam jeden z tych punktów. Dla $x=-1$ mamy $y=-3$, więc $B=(-1,-3)$ leży na obu okręgach.\nProsta przechodząca przez środki okręgów jest prostopadła do prostej $k$, na której leży ich wspólna cięciwa. Ma więc współczynnik kierunkowy $\\frac{1}{3}$ i przechodzi przez środek $S_{1}=(6,4)$:\n$y=\\frac{1}{3}(x-6)+4$\n$y=\\frac{1}{3}x+2$\nŚrodek okręgu $o_{2}$ leży na tej prostej, więc $S_{2}=\\left(a,\\frac{1}{3}a+2\\right)$. Odległość $S_{2}$ od punktu $B$ jest równa promieniowi $2\\sqrt{5}$:\n$(a+1)^{2}+\\left(\\frac{1}{3}a+5\\right)^{2}=20$\n$\\frac{10}{9}a^{2}+\\frac{16}{3}a+6=0$\n$5a^{2}+24a+27=0$\n$\\Delta =576-540$\n$=36$\n$a=\\frac{-24-6}{10}=-3$ lub $a=\\frac{-24+6}{10}=-\\frac{9}{5}$\nOtrzymujemy dwa punkty: $(-3,1)$ i $\\left(-\\frac{9}{5},\\frac{7}{5}\\right)$. Sprawdzamy, który leży po drugiej stronie prostej $k$ niż $S_{1}$. Prosta $k$ to $3x+y+6=0$, więc porównujemy znaki wyrażenia $3x+y+6$:\ndla $(6,4)$: $18+4+6=28>0$\ndla $(-3,1)$: $-9+1+6=-2<0$\ndla $\\left(-\\frac{9}{5},\\frac{7}{5}\\right)$: $-\\frac{27}{5}+\\frac{7}{5}+6=2>0$\nPo przeciwnej stronie niż $S_{1}$ leży tylko punkt $(-3,1)$, więc $S_{2}=(-3,1)$. Kwadrat promienia to $(2\\sqrt{5})^{2}=20$.\nOdpowiedź: $(x+3)^{2}+(y-1)^{2}=20$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022czerwiecmaturarozszerzona-15": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2022 (dodatkowy, formuła 2015)",
+    "number": "15",
+    "page": 22,
+    "points": 7,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rozpatrujemy wszystkie trójkąty równoramienne ostrokątne $ABC$ ($|AC|=|BC|$), na których opisano okrąg o promieniu $R=1$. Niech $x$ oznacza odległość środka okręgu od podstawy $AB$ trójkąta.\na) Wykaż, że pole $P$ każdego z tych trójkątów, jako funkcja długości $x$, wyraża się wzorem $P(x)=(x+1)\\cdot \\sqrt{1-x^{2}}$.\nb) Wyznacz dziedzinę funkcji $P$.\nc) Oblicz długość odcinka $x$ tego z rozpatrywanych trójkątów, który ma największe pole. Oblicz to największe pole.",
+    "options": null,
+    "answer": "b) $(0,1)$; c) $x=\\frac{1}{2}$, $P=\\frac{3\\sqrt{3}}{4}$",
+    "solution": "a) Niech $S$ będzie środkiem okręgu, a $D$ – środkiem podstawy $AB$. Wtedy $CD$ jest wysokością trójkąta. Trójkąt jest ostrokątny, więc punkt $S$ leży wewnątrz niego, na odcinku $CD$.\nMamy $|SD|=x$ i $|CS|=1$, więc wysokość trójkąta jest równa\n$|CD|=x+1$\nW trójkącie prostokątnym $SDB$ przeciwprostokątna $SB$ ma długość $1$. Z twierdzenia Pitagorasa:\n$|DB|=\\sqrt{1-x^{2}}$\n$|AB|=2\\sqrt{1-x^{2}}$\nPole trójkąta:\n$P(x)=\\frac{1}{2}\\cdot |AB|\\cdot |CD|$\n$=\\frac{1}{2}\\cdot 2\\sqrt{1-x^{2}}\\cdot (x+1)$\n$=(x+1)\\cdot \\sqrt{1-x^{2}}$\nTo należało wykazać.\nb) Środek okręgu leży wewnątrz trójkąta, więc $x>0$. Odległość środka od cięciwy $AB$ jest mniejsza od promienia, więc $x<1$. Dziedziną funkcji $P$ jest przedział $(0,1)$.\nc) W dziedzinie $x+1>0$, więc możemy wprowadzić ten czynnik pod pierwiastek:\n$P(x)=\\sqrt{(x+1)^{2}(1-x^{2})}$\nPierwiastek jest funkcją rosnącą, więc pole jest największe wtedy, gdy największą wartość ma funkcja\n$f(x)=(x+1)^{2}(1-x^{2})$\n$f(x)=-x^{4}-2x^{3}+2x+1$\nObliczamy pochodną:\n$f'(x)=-4x^{3}-6x^{2}+2$\nLiczba $-1$ jest jej pierwiastkiem, bo $4-6+2=0$. Dzielimy przez $x+1$ i rozkładamy na czynniki:\n$f'(x)$\n$=-2(x+1)(2x^{2}+x-1)$\n$=-2(x+1)^{2}(2x-1)$\nW przedziale $(0,1)$ pochodna jest równa zero tylko dla $x=\\frac{1}{2}$.\nCzynnik $(x+1)^{2}$ jest dodatni, więc $f'(x)>0$ dla $x\\in \\left(0,\\frac{1}{2}\\right)$ i $f'(x)<0$ dla $x\\in \\left(\\frac{1}{2},1\\right)$.\nFunkcja $f$ rośnie w przedziale $\\left(0,\\frac{1}{2}\\right\\rangle$, a maleje w przedziale $\\left\\langle \\frac{1}{2},1\\right)$, więc największą wartość przyjmuje dla $x=\\frac{1}{2}$.\nObliczamy największe pole:\n$P\\left(\\frac{1}{2}\\right)=\\frac{3}{2}\\cdot \\sqrt{\\frac{3}{4}}=\\frac{3\\sqrt{3}}{4}$\nOdpowiedź: $x=\\frac{1}{2}$, a największe pole jest równe $\\frac{3\\sqrt{3}}{4}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2022, termin dodatkowy, poziom rozszerzony (EMAP-R0-100-2206); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

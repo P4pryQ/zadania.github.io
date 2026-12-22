@@ -1,0 +1,275 @@
+{
+  "r-2022grudzienprobnarozszerzona-1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "1",
+    "page": 4,
+    "points": 2,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Oblicz\n$\\frac{\\log _{3}5\\cdot \\log _{25}27}{\\log _{7}\\sqrt[6]{49}}$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$\\frac{9}{2}$",
+    "solution": "Najpierw obliczamy licznik. Zamieniamy podstawę drugiego logarytmu na $3$ (wzór jest w karcie wzorów):\n$\\log _{25}27=\\frac{\\log _{3}27}{\\log _{3}25}$\n$=\\frac{3}{2\\log _{3}5}$\nMnożymy przez $\\log _{3}5$, który się skraca:\n$\\log _{3}5\\cdot \\frac{3}{2\\log _{3}5}=\\frac{3}{2}$\nTeraz mianownik. Zapisujemy $\\sqrt[6]{49}$ jako potęgę liczby $7$:\n$\\sqrt[6]{49}=(7^{2})^{\\frac{1}{6}}=7^{\\frac{1}{3}}$\nwięc $\\log _{7}\\sqrt[6]{49}=\\frac{1}{3}$.\nDzielimy licznik przez mianownik:\n$\\frac{3}{2}:\\frac{1}{3}=\\frac{3}{2}\\cdot 3=\\frac{9}{2}$\nOdpowiedź: $\\frac{9}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-2.1": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "2.1",
+    "page": 5,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Funkcja $g$ jest określona wzorem $g(x)=\\left|-\\frac{1}{4}x^{2}+3x-5\\right|$ dla każdego $x\\in \\mathbb{R}$. Fragment wykresu funkcji $g$ w kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono na rysunku (jednostki pominięto).\n[[FIG:r-2022grudzienprobnarozszerzona-f2]]\nWyznacz zbiór wszystkich wartości, jakie funkcja $g$ przyjmuje w przedziale $[9,11]$. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$\\left[0,\\frac{9}{4}\\right]$",
+    "solution": "Oznaczmy $f(x)=-\\frac{1}{4}x^{2}+3x-5$, więc $g(x)=|f(x)|$.\nObliczamy miejsca zerowe:\n$-\\frac{1}{4}x^{2}+3x-5=0$\nMnożymy obie strony przez $-4$:\n$x^{2}-12x+20=0$\n$\\Delta =144-80=64$\n$x=\\frac{12-8}{2}=2$ lub $x=\\frac{12+8}{2}=10$\nMiejsce zerowe $10$ leży w przedziale $[9,11]$, więc najmniejszą wartością funkcji $g$ jest w nim $0$ (wartość bezwzględna nie może być ujemna).\nNa wykresie widać, że między miejscami zerowymi funkcja rośnie do punktu $x=\\frac{2+10}{2}=6$, a potem maleje. Zatem w przedziale $[9,10]$ funkcja $g$ maleje do $0$, a w przedziale $[10,11]$ rośnie. Największa wartość jest więc na jednym z końców:\n$g(9)=\\left|-\\frac{81}{4}+27-5\\right|$\n$=\\frac{7}{4}$\n$g(11)=\\left|-\\frac{121}{4}+33-5\\right|$\n$=\\frac{9}{4}$\nWiększa z tych liczb to $\\frac{9}{4}$. Funkcja przyjmuje też wszystkie wartości pośrednie.\nOdpowiedź: zbiorem wartości jest $\\left[0,\\frac{9}{4}\\right]$.",
+    "has_figure": true,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-2.2": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "2.2",
+    "page": 6,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Funkcja $g$ jest określona wzorem $g(x)=\\left|-\\frac{1}{4}x^{2}+3x-5\\right|$ dla każdego $x\\in \\mathbb{R}$. Fragment wykresu funkcji $g$ w kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono na rysunku (jednostki pominięto).\n[[FIG:r-2022grudzienprobnarozszerzona-f2]]\nWyznacz zbiór wszystkich wartości parametru $m$, dla których równanie $g(x)=|m|$ ma dokładnie dwa rozwiązania dodatnie. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$m\\in (-5,-4)\\cup \\{0\\}\\cup (4,5)$",
+    "solution": "Rozwiązania równania $g(x)=|m|$ to pierwsze współrzędne punktów wspólnych wykresu funkcji $g$ i poziomej prostej $y=|m|$.\nObliczamy potrzebne punkty wykresu.\nPrzecięcie z osią $Oy$: $g(0)=|-5|=5$.\nMiejsca zerowe:\n$-\\frac{1}{4}x^{2}+3x-5=0$\n$x^{2}-12x+20=0$\n$x=2$ lub $x=10$\nWierzchołek „górki” między miejscami zerowymi leży dla $x=\\frac{2+10}{2}=6$:\n$g(6)=|-9+18-5|$\n$=4$\nTeraz liczymy dodatnie rozwiązania, czyli punkty wspólne na prawo od osi $Oy$:\ndla $|m|=0$ są dwa: $2$ i $10$,\ndla $0<|m|<4$ są cztery,\ndla $|m|=4$ są trzy,\ndla $4<|m|<5$ są dwa: jedno między $0$ i $2$, drugie większe od $10$,\ndla $|m|\\ge 5$ jest jedno, bo lewa część wykresu osiąga te wartości dopiero dla $x\\le 0$.\nDwa rozwiązania dodatnie są więc dla $|m|=0$ lub $4<|m|<5$. Stąd $m=0$ lub $m\\in (-5,-4)$, lub $m\\in (4,5)$.\nOdpowiedź: $m\\in (-5,-4)\\cup \\{0\\}\\cup (4,5)$.",
+    "has_figure": true,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-3": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "3",
+    "page": 7,
+    "points": 3,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $x$ oraz dla każdej liczby rzeczywistej $y$, spełniających warunek $x+y\\ge 1$, prawdziwa jest nierówność\n$x^{3}+2xy+y^{3}$\n$\\ge x^{2}+xy(x+y)+y^{2}$",
+    "options": null,
+    "answer": "",
+    "solution": "Przenosimy wszystko na lewą stronę i grupujemy wyrazy:\n$x^{3}+y^{3}-xy(x+y)$\n$-(x^{2}-2xy+y^{2})\\ge 0$\nZe wzoru na sumę sześcianów $x^{3}+y^{3}=(x+y)(x^{2}-xy+y^{2})$. Wyłączamy $x+y$ przed nawias:\n$x^{3}+y^{3}-xy(x+y)$\n$=(x+y)(x^{2}-2xy+y^{2})$\n$=(x+y)(x-y)^{2}$\nNierówność przyjmuje postać\n$(x+y)(x-y)^{2}$\n$-(x-y)^{2}\\ge 0$\n$(x-y)^{2}(x+y-1)\\ge 0$\nKwadrat $(x-y)^{2}$ jest nieujemny. Z założenia $x+y\\ge 1$, więc także $x+y-1\\ge 0$. Iloczyn dwóch liczb nieujemnych jest nieujemny, więc ostatnia nierówność jest prawdziwa.\nPrzekształcenia były równoważne, dlatego prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-4": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "4",
+    "page": 8,
+    "points": 3,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Maszyna napełnia torebki herbatą. Każda torebka ma zostać napełniona $200$ g herbaty. Torebkę, która zawiera mniej niż $200$ g herbaty, nazywamy torebką z niedowagą. Prawdopodobieństwo tego, że pojedyncza torebka napełniona przez tę maszynę jest z niedowagą, jest równe $0{,}1$. Kontroli poddano masę herbaty w torebkach napełnianych przez tę maszynę danego dnia. Do kontroli wybrano losowo $20$ torebek.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że wśród tych $20$ losowo wybranych torebek znajdą się co najwyżej dwie torebki z niedowagą. Zapisz obliczenia. Wynik zapisz w zaokrągleniu do drugiego miejsca po przecinku.",
+    "options": null,
+    "answer": "$0{,}68$",
+    "solution": "Korzystamy ze schematu Bernoullego. Sukces to torebka z niedowagą:\n$p=0{,}1$, $q=1-p=0{,}9$, liczba prób $n=20$\nPrawdopodobieństwo dokładnie $k$ sukcesów (wzór jest w karcie wzorów):\n$P_{20}(k)=\\binom{20}{k}\\cdot p^{k}\\cdot q^{20-k}$\nCo najwyżej dwie torebki z niedowagą to $0$, $1$ albo $2$ sukcesy.\nObliczamy każde z tych prawdopodobieństw, zapisując je z czynnikiem $0{,}9^{18}$:\n$P_{20}(0)=0{,}9^{20}$\n$=0{,}81\\cdot 0{,}9^{18}$\n$P_{20}(1)=20\\cdot 0{,}1\\cdot 0{,}9^{19}$\n$=1{,}8\\cdot 0{,}9^{18}$\n$P_{20}(2)=190\\cdot 0{,}01\\cdot 0{,}9^{18}$\n$=1{,}9\\cdot 0{,}9^{18}$\nDodajemy:\n$P(A)$\n$=(0{,}81+1{,}8+1{,}9)\\cdot 0{,}9^{18}$\n$=4{,}51\\cdot 0{,}9^{18}$\n$\\approx 4{,}51\\cdot 0{,}1501\\approx 0{,}68$\nOdpowiedź: $P(A)\\approx 0{,}68$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-5": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "5",
+    "page": 9,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Równania trygonometryczne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$6\\sin x+2\\sqrt{3}\\cos x$\n$+3\\operatorname{tg}x+\\sqrt{3}=0$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$x=-\\frac{\\pi }{6}+k\\pi$ lub $x=\\frac{2\\pi }{3}+2k\\pi$ lub $x=-\\frac{2\\pi }{3}+2k\\pi$, gdzie $k\\in \\mathbb{Z}$",
+    "solution": "Tangens istnieje, gdy $\\cos x\\ne 0$, czyli $x\\ne \\frac{\\pi }{2}+k\\pi$ dla $k\\in \\mathbb{Z}$.\nZapisujemy $\\operatorname{tg}x=\\frac{\\sin x}{\\cos x}$ i mnożymy równanie przez $\\cos x$:\n$6\\sin x\\cos x+2\\sqrt{3}\\cos ^{2}x$\n$+3\\sin x+\\sqrt{3}\\cos x=0$\nGrupujemy wyrazy. Z dwóch pierwszych wyłączamy $2\\cos x$:\n$2\\cos x\\,(3\\sin x+\\sqrt{3}\\cos x)$\n$+(3\\sin x+\\sqrt{3}\\cos x)=0$\nWyłączamy wspólny nawias:\n$(2\\cos x+1)$\n$\\cdot (3\\sin x+\\sqrt{3}\\cos x)=0$\nIloczyn jest równy zero, gdy jeden z czynników jest równy zero.\nPrzypadek 1:\n$2\\cos x+1=0$\n$\\cos x=-\\frac{1}{2}$\n$x=\\frac{2\\pi }{3}+2k\\pi$ lub $x=-\\frac{2\\pi }{3}+2k\\pi$\nPrzypadek 2:\n$3\\sin x+\\sqrt{3}\\cos x=0$\nDzielimy przez $3\\cos x$, bo $\\cos x\\ne 0$:\n$\\operatorname{tg}x=-\\frac{\\sqrt{3}}{3}$\n$x=-\\frac{\\pi }{6}+k\\pi$\nDla żadnej z tych liczb cosinus nie jest równy zero, więc wszystkie są rozwiązaniami.\nOdpowiedź: $x=-\\frac{\\pi }{6}+k\\pi$ lub $x=\\frac{2\\pi }{3}+2k\\pi$ lub $x=-\\frac{2\\pi }{3}+2k\\pi$, gdzie $k\\in \\mathbb{Z}$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-6": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "6",
+    "page": 10,
+    "points": 4,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "W trójkącie $ABC$ poprowadzono dwusieczne kątów przecinające boki $BC$, $AC$ i $AB$ tego trójkąta w punktach – odpowiednio – $K$, $L$ oraz $M$. Punkt $P$ jest punktem przecięcia tych dwusiecznych. Na czworokątach $CLPK$ oraz $BKPM$ można opisać okrąg.\nUdowodnij, że trójkąt $ABC$ jest równoboczny.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy kąty trójkąta: $|\\measuredangle BAC|=2\\alpha$, $|\\measuredangle ABC|=2\\beta$, $|\\measuredangle BCA|=2\\gamma$. Suma kątów trójkąta daje\n$2\\alpha +2\\beta +2\\gamma =180^{\\circ}$\n$\\alpha +\\beta +\\gamma =90^{\\circ}$\nDwusieczne dzielą kąty na połowy, więc w trójkącie $ABP$ kąty przy $A$ i $B$ mają miary $\\alpha$ i $\\beta$. Stąd\n$|\\measuredangle APB|=180^{\\circ}-(\\alpha +\\beta )$\n$=180^{\\circ}-(90^{\\circ}-\\gamma )$\n$=90^{\\circ}+\\gamma$\nKąty $LPK$ i $APB$ są wierzchołkowe, więc $|\\measuredangle LPK|=90^{\\circ}+\\gamma$.\nNa czworokącie $CLPK$ można opisać okrąg, więc suma jego przeciwległych kątów jest równa $180^{\\circ}$. Dla kątów przy $C$ i $P$:\n$2\\gamma +90^{\\circ}+\\gamma =180^{\\circ}$\n$3\\gamma =90^{\\circ}$\n$\\gamma =30^{\\circ}$\nZatem $|\\measuredangle BCA|=2\\gamma =60^{\\circ}$.\nTak samo postępujemy z czworokątem $BKPM$. Z trójkąta $APC$ otrzymujemy\n$|\\measuredangle APC|=180^{\\circ}-(\\alpha +\\gamma )$\n$=90^{\\circ}+\\beta$\nKąty $KPM$ i $APC$ są wierzchołkowe, więc $|\\measuredangle KPM|=90^{\\circ}+\\beta$. Suma przeciwległych kątów:\n$2\\beta +90^{\\circ}+\\beta =180^{\\circ}$\n$\\beta =30^{\\circ}$\nZatem $|\\measuredangle ABC|=60^{\\circ}$.\nTrzeci kąt ma miarę\n$|\\measuredangle BAC|=180^{\\circ}-60^{\\circ}-60^{\\circ}$\n$=60^{\\circ}$\nWszystkie kąty trójkąta $ABC$ mają po $60^{\\circ}$, więc jest on równoboczny. To należało udowodnić.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-7": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "7",
+    "page": 12,
+    "points": 4,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Olejarnia wytwarza olej ekologiczny. Aby produkcja była opłacalna, dzienna wielkość produkcji musi wynosić co najmniej $480$ litrów i nie może przekroczyć $530$ litrów (ze względu na ograniczone moce produkcyjne). Przy poziomie produkcji $(480+x)$ litrów dziennie przeciętny koszt $K$ (w złotych) wytworzenia jednego litra oleju jest równy\n$K(x)=\\frac{22x^{2}-621{,}5x+23\\,430}{480+x}$, gdzie $x\\in [0,50]$.\nOblicz, ile litrów oleju dziennie powinna wytworzyć olejarnia, aby przeciętny koszt produkcji jednego litra oleju był najmniejszy (z zachowaniem opłacalności produkcji). Oblicz ten najmniejszy przeciętny koszt. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$495$ litrów; $38{,}50$ zł",
+    "solution": "Szukamy najmniejszej wartości funkcji $K$ w przedziale $[0,50]$. Obliczamy pochodną ilorazu:\n$K'(x)=\\frac{L(x)}{(480+x)^{2}}$\ngdzie licznik jest równy\n$L(x)$\n$=(44x-621{,}5)(480+x)$\n$-(22x^{2}-621{,}5x+23\\,430)$\nPo wymnożeniu i redukcji:\n$L(x)$\n$=22x^{2}+21\\,120x-321\\,750$\nWyłączamy $22$ przed nawias:\n$L(x)$\n$=22(x^{2}+960x-14\\,625)$\nMianownik jest zawsze dodatni, więc znak pochodnej zależy tylko od licznika. Obliczamy miejsca zerowe:\n$x^{2}+960x-14\\,625=0$\n$\\Delta =960^{2}+4\\cdot 14\\,625$\n$=980\\,100=990^{2}$\n$x=\\frac{-960-990}{2}=-975$ lub $x=\\frac{-960+990}{2}=15$\nDo przedziału $[0,50]$ należy tylko $x=15$.\nDla $x\\in [0,15)$ jest $K'(x)<0$, więc funkcja maleje. Dla $x\\in (15,50]$ jest $K'(x)>0$, więc funkcja rośnie. Najmniejszą wartość funkcja $K$ przyjmuje zatem dla $x=15$.\nWielkość produkcji: $480+15=495$ litrów dziennie.\nObliczamy koszt:\n$K(15)$\n$=\\frac{4950-9322{,}5+23\\,430}{495}$\n$=\\frac{19\\,057{,}5}{495}=38{,}5$\nOdpowiedź: olejarnia powinna wytwarzać $495$ litrów oleju dziennie, a najmniejszy przeciętny koszt jednego litra to $38{,}50$ zł.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-8": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "8",
+    "page": 14,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$\\frac{x-1}{x^{2}-4}-\\frac{1}{2-x}$\n$\\ge \\frac{3}{2+x}+2$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$x\\in [-3,-2)\\cup \\left(2,\\frac{5}{2}\\right]$",
+    "solution": "Mianowniki muszą być różne od zera: $x\\ne -2$ i $x\\ne 2$.\nZauważamy, że $-\\frac{1}{2-x}=\\frac{1}{x-2}$ oraz $x^{2}-4=(x-2)(x+2)$. Przenosimy wszystko na lewą stronę:\n$\\frac{x-1}{(x-2)(x+2)}+\\frac{1}{x-2}$\n$-\\frac{3}{x+2}-2\\ge 0$\nSprowadzamy do wspólnego mianownika $(x-2)(x+2)$. W liczniku otrzymujemy\n$(x-1)+(x+2)$\n$-3(x-2)-2(x^{2}-4)$\n$=-2x^{2}-x+15$\nNierówność ma więc postać\n$\\frac{-2x^{2}-x+15}{(x-2)(x+2)}\\ge 0$\nSzukamy miejsc zerowych licznika:\n$\\Delta =1+120=121$\n$x=\\frac{1+11}{-4}=-3$ lub $x=\\frac{1-11}{-4}=\\frac{5}{2}$\nLicznik to $-2(x+3)\\left(x-\\frac{5}{2}\\right)$. Znak ułamka jest taki sam jak znak iloczynu licznika i mianownika, więc dla $x\\ne \\pm 2$ rozwiązujemy nierówność\n$-2(x+3)\\left(x-\\frac{5}{2}\\right)$\n$\\cdot (x-2)(x+2)\\ge 0$\nMiejsca zerowe po kolei: $-3$, $-2$, $2$, $\\frac{5}{2}$, wszystkie jednokrotne. Współczynnik przy $x^{4}$ jest ujemny, więc wykres zaczynamy z prawej strony od dołu i przy każdym miejscu zerowym zmieniamy znak.\nIloczyn jest nieujemny dla $x\\in [-3,-2]\\cup \\left[2,\\frac{5}{2}\\right]$. Odrzucamy liczby $-2$ i $2$, które nie należą do dziedziny.\nOdpowiedź: $x\\in [-3,-2)\\cup \\left(2,\\frac{5}{2}\\right]$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-9": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "9",
+    "page": 16,
+    "points": 5,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$x^{2}-(m-4)x$\n$+m^{2}-7m+12=0$\nma dwa różne rozwiązania rzeczywiste $x_{1}$ oraz $x_{2}$, spełniające warunek\n$x_{1}^{3}+x_{2}^{3}$\n$<5x_{1}^{2}\\cdot x_{2}+5x_{1}\\cdot x_{2}^{2}$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$m\\in \\left(\\frac{20}{7},4\\right)$",
+    "solution": "Warunek 1: dwa różne rozwiązania, czyli $\\Delta >0$:\n$(m-4)^{2}$\n$-4(m^{2}-7m+12)>0$\nZauważamy, że $m^{2}-7m+12=(m-3)(m-4)$, więc wyłączamy $m-4$ przed nawias:\n$(m-4)$\n$\\cdot (m-4-4(m-3))>0$\n$(m-4)(8-3m)>0$\nMiejsca zerowe to $4$ i $\\frac{8}{3}$, a parabola ma ramiona skierowane w dół, więc\n$m\\in \\left(\\frac{8}{3},4\\right)$\nWarunek 2: nierówność z treści zadania. Oznaczmy $s=x_{1}+x_{2}$ i $p=x_{1}x_{2}$. Ze wzorów Viète’a:\n$s=m-4$\n$p=m^{2}-7m+12$\nLewa strona nierówności:\n$x_{1}^{3}+x_{2}^{3}=s(s^{2}-3p)$\nPrawa strona:\n$5x_{1}x_{2}(x_{1}+x_{2})=5ps$\nZatem\n$s(s^{2}-3p)<5ps$\n$s(s^{2}-8p)<0$\nZ warunku 1 wiemy, że $m<4$, czyli $s<0$. Dzielimy przez liczbę ujemną, więc zmieniamy znak nierówności:\n$s^{2}-8p>0$\n$(m-4)^{2}$\n$-8(m-3)(m-4)>0$\n$(m-4)$\n$\\cdot (m-4-8m+24)>0$\n$(m-4)(20-7m)>0$\nMiejsca zerowe to $4$ i $\\frac{20}{7}$, a parabola ma ramiona skierowane w dół, więc\n$m\\in \\left(\\frac{20}{7},4\\right)$\nŁączymy oba warunki. Ponieważ $\\frac{8}{3}<\\frac{20}{7}$, częścią wspólną jest $\\left(\\frac{20}{7},4\\right)$.\nOdpowiedź: $m\\in \\left(\\frac{20}{7},4\\right)$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-10": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "10",
+    "page": 18,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest ostrosłup prawidłowy czworokątny $ABCDS$ o podstawie $ABCD$. Krawędź podstawy tego ostrosłupa ma długość $a$. Ściana boczna jest nachylona do płaszczyzny podstawy pod kątem o mierze $\\alpha$ takim, że $\\cos \\alpha =\\frac{\\sqrt{10}}{10}$. Przez krawędź $BC$ podstawy ostrosłupa poprowadzono płaszczyznę $\\pi$ prostopadłą do ściany bocznej $SAD$.\nSporządź rysunek tego ostrosłupa, zaznacz na rysunku przekrój wyznaczony przez płaszczyznę $\\pi$ i nazwij figurę, która jest tym przekrojem. Oblicz pole otrzymanego przekroju. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$P=\\frac{27\\sqrt{10}}{100}a^{2}$",
+    "solution": "Niech $G$ i $P$ będą środkami krawędzi $AD$ i $BC$, a $O$ – środkiem podstawy.\nPłaszczyzna $\\pi$ zawiera prostą $BC$ równoległą do $AD$, więc przecina ścianę $SAD$ wzdłuż odcinka $EF$ równoległego do $AD$. Przekrój $BCFE$ jest trapezem równoramiennym. Niech $R$ będzie środkiem odcinka $EF$.\n[[FIG:r-2022grudzienprobnarozszerzona-f10r]]\nKąt nachylenia ściany bocznej do podstawy to kąt $SGO$. W trójkącie prostokątnym $SOG$ mamy $|OG|=\\frac{a}{2}$, więc\n$\\frac{a}{2}:|SG|=\\frac{\\sqrt{10}}{10}$\n$|SG|=\\frac{a}{2}\\cdot \\frac{10}{\\sqrt{10}}=\\frac{\\sqrt{10}}{2}a$\nPłaszczyzna $\\pi$ jest prostopadła do ściany $SAD$, więc trójkąt $GRP$ ma kąt prosty przy $R$. Jego przeciwprostokątna to $|GP|=a$, a kąt przy $G$ ma miarę $\\alpha$:\n$|RG|=a\\cos \\alpha =\\frac{\\sqrt{10}}{10}a$\n$|RP|=a\\sin \\alpha$\nZ jedynki trygonometrycznej:\n$\\sin \\alpha =\\sqrt{1-\\frac{10}{100}}$\n$=\\frac{3\\sqrt{10}}{10}$\nOdcinek $RP$ jest wysokością trapezu, więc $|RP|=\\frac{3\\sqrt{10}}{10}a$.\nZostaje długość krótszej podstawy $EF$. Obliczamy\n$|RS|=|SG|-|RG|$\n$=\\frac{\\sqrt{10}}{2}a-\\frac{\\sqrt{10}}{10}a$\n$=\\frac{2\\sqrt{10}}{5}a$\nTrójkąty $EFS$ i $ADS$ są podobne, a ich wysokości to $RS$ i $SG$:\n$\\frac{|EF|}{a}=\\frac{|RS|}{|SG|}$\n$=\\frac{2}{5}:\\frac{1}{2}=\\frac{4}{5}$\n$|EF|=\\frac{4}{5}a$\nPole trapezu:\n$P=\\frac{|BC|+|EF|}{2}\\cdot |RP|$\n$=\\frac{9}{10}a\\cdot \\frac{3\\sqrt{10}}{10}a$\n$=\\frac{27\\sqrt{10}}{100}a^{2}$\nOdpowiedź: przekrój jest trapezem równoramiennym o polu $\\frac{27\\sqrt{10}}{100}a^{2}$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-11": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "11",
+    "page": 20,
+    "points": 5,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest trapez $ABCD$ o podstawach $AB$ i $CD$, w którym $|AB|>|CD|$ oraz ramię $BC$ ma długość $6$. Na tym trapezie opisano okrąg o promieniu $R=5$. Miary kątów $BAC$ i $ABC$ tego trapezu spełniają warunek\n$\\frac{\\sin |\\measuredangle BAC|}{\\sin |\\measuredangle ABC|}=\\frac{5}{8}$\nOblicz pole i obwód trapezu $ABCD$. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$P=\\frac{27\\,648}{625}$, $L=\\frac{684}{25}$",
+    "solution": "Oznaczmy $|\\measuredangle BAC|=\\alpha$ i $|\\measuredangle ABC|=\\beta$. Okrąg opisany na trapezie jest też opisany na trójkącie $ABC$. Z twierdzenia sinusów:\n$\\frac{|BC|}{\\sin \\alpha }=2R$\n$\\sin \\alpha =\\frac{6}{10}=\\frac{3}{5}$\nZ podanego warunku:\n$\\sin \\beta =\\frac{8}{5}\\sin \\alpha =\\frac{24}{25}$\nTrapez wpisany w okrąg jest równoramienny. Kąt $\\beta$ leży przy dłuższej podstawie, więc jest ostry:\n$\\cos \\beta =\\sqrt{1-\\left(\\frac{24}{25}\\right)^{2}}$\n$=\\frac{7}{25}$\nKąt $\\alpha$ też jest ostry, bo $\\alpha <|\\measuredangle BAD|=\\beta$:\n$\\cos \\alpha =\\sqrt{1-\\left(\\frac{3}{5}\\right)^{2}}=\\frac{4}{5}$\nKąt $ACB$ ma miarę $180^{\\circ}-(\\alpha +\\beta )$, więc jego sinus jest równy $\\sin (\\alpha +\\beta )$:\n$\\sin (\\alpha +\\beta )$\n$=\\sin \\alpha \\cos \\beta +\\cos \\alpha \\sin \\beta$\n$=\\frac{3}{5}\\cdot \\frac{7}{25}+\\frac{4}{5}\\cdot \\frac{24}{25}=\\frac{117}{125}$\nZ twierdzenia sinusów obliczamy dłuższą podstawę:\n$|AB|=2R\\sin (\\alpha +\\beta )$\n$=10\\cdot \\frac{117}{125}=\\frac{234}{25}$\nNiech $E$ będzie spodkiem wysokości $CE$ trapezu. W trójkącie prostokątnym $BEC$:\n$|CE|=6\\sin \\beta =\\frac{144}{25}$\n$|EB|=6\\cos \\beta =\\frac{42}{25}$\nTrapez jest równoramienny, więc krótsza podstawa jest równa\n$|CD|=|AB|-2|EB|$\n$=\\frac{234}{25}-\\frac{84}{25}=6$\nObliczamy pole:\n$P=\\frac{1}{2}\\left(\\frac{234}{25}+6\\right)\\cdot \\frac{144}{25}$\n$=\\frac{192}{25}\\cdot \\frac{144}{25}=\\frac{27\\,648}{625}$\nObliczamy obwód (ramiona mają długość $6$):\n$L=\\frac{234}{25}+3\\cdot 6=\\frac{684}{25}$\nOdpowiedź: pole jest równe $\\frac{27\\,648}{625}\\approx 44{,}24$, a obwód $\\frac{684}{25}=27{,}36$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "r-2022grudzienprobnarozszerzona-12": {
+    "_new": true,
+    "level": "rozszerzony",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "12",
+    "page": 22,
+    "points": 6,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Prosta $k$ o równaniu $x+y-9=0$ przecina parabolę o równaniu $y=\\frac{1}{4}x^{2}-\\frac{3}{2}x+\\frac{1}{4}$ w punktach $A$ oraz $B$. Pierwsza współrzędna punktu $A$ jest liczbą dodatnią; pierwsza współrzędna punktu $B$ jest liczbą ujemną. Prosta $l$ jest równoległa do prostej $k$ i styczna do danej paraboli w punkcie $C$.\nOblicz odległość punktu $C$ od prostej $k$ oraz pole trójkąta $ABC$. Zapisz obliczenia.",
+    "options": null,
+    "answer": "$d=\\frac{9\\sqrt{2}}{2}$, $P=54$",
+    "solution": "Najpierw szukamy punktów $A$ i $B$. Z równania prostej $y=9-x$, więc\n$\\frac{1}{4}x^{2}-\\frac{3}{2}x+\\frac{1}{4}=9-x$\n$x^{2}-6x+1=36-4x$\n$x^{2}-2x-35=0$\n$\\Delta =4+140=144$\n$x=\\frac{2-12}{2}=-5$ lub $x=\\frac{2+12}{2}=7$\nObliczamy drugie współrzędne: $9-7=2$ i $9-(-5)=14$. Zatem $A=(7,2)$ i $B=(-5,14)$.\nTeraz szukamy punktu $C$. Styczna $l$ jest równoległa do prostej $y=-x+9$, więc ma współczynnik kierunkowy $-1$. Jest on równy pochodnej funkcji w punkcie styczności:\n$y'=\\frac{1}{2}x-\\frac{3}{2}$\n$\\frac{1}{2}x-\\frac{3}{2}=-1$\n$x=1$\n$y=\\frac{1}{4}-\\frac{3}{2}+\\frac{1}{4}=-1$\nZatem $C=(1,-1)$.\nOdległość punktu $C$ od prostej $x+y-9=0$:\n$d=\\frac{|1-1-9|}{\\sqrt{1^{2}+1^{2}}}$\n$=\\frac{9}{\\sqrt{2}}=\\frac{9\\sqrt{2}}{2}$\nTa odległość jest wysokością trójkąta $ABC$ opuszczoną na bok $AB$. Obliczamy długość tego boku:\n$|AB|^{2}$\n$=(-5-7)^{2}+(14-2)^{2}$\n$=144+144=288$\n$|AB|=\\sqrt{288}=12\\sqrt{2}$\nPole trójkąta:\n$P=\\frac{1}{2}\\cdot 12\\sqrt{2}\\cdot \\frac{9\\sqrt{2}}{2}$\n$=54$\nOdpowiedź: odległość jest równa $\\frac{9\\sqrt{2}}{2}$, a pole trójkąta $54$.",
+    "has_figure": false,
+    "_note": "CKE, grudzień 2022, test diagnostyczny, poziom rozszerzony (MMAP-R0-100-2212, formuła 2023); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}
