@@ -910,7 +910,7 @@ async function syncStart(code,start){
   syncUI()}
 
 /* przycisk i okno */
-function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="Synchronizacja"+(on?(syncErr?" !":" ✓"):"");b.classList.toggle("on",on&&!syncErr);
+function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="⇄ Synchronizacja"+(on?(syncErr?" !":" ✓"):"");b.classList.toggle("on",on&&!syncErr);
   b.title=on?(syncErr||"Postęp jest synchronizowany między urządzeniami"):"Przenieś postęp na telefon lub komputer i trzymaj go wszędzie takiego samego"}
 function syncStatus(){const s=syncState();if(syncErr)return[syncErr,"er"];if(syncBusy)return["Synchronizuję…",""];if(!s)return[syncMsg,""];
   const n=Object.keys(syncQueue()).length;return[(syncMsg?syncMsg+" ":"")+(n?"Zmiany czekające na wysłanie: "+n+".":s.at?"Zsynchronizowano: "+fmtDate(s.at)+".":""),n?"":"ok"]}
@@ -1267,7 +1267,7 @@ function initApp(){
   $("appIos").onclick=()=>{
     open("Aplikacja na iPhone'a / iPada",(isIOS?"":other("iPhonie lub iPadzie"))
       +'<ol class="apps"><li>Otwórz tę stronę w <b>Safari</b>.</li><li>Naciśnij <b>Udostępnij</b> <span class="shr" aria-hidden="true">⬆︎</span> (kwadrat ze strzałką – na dole ekranu, na iPadzie u góry).</li><li>Przewiń w dół i wybierz <b>„Do ekranu początkowego”</b>.</li><li>Naciśnij <b>„Dodaj”</b> – ikona <b>„Matura mat.”</b> pojawi się na ekranie początkowym.</li></ol>'
-      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej same. Aby je przenieść, włącz w Safari „Synchronizację” (pod filtrami) i wpisz kod w aplikacji.</p>',false)};
+      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej same. Aby je przenieść, włącz w Safari „Synchronizację” (przycisk u góry strony) i wpisz kod w aplikacji.</p>',false)};
   $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
 
 /* =====================================================================
