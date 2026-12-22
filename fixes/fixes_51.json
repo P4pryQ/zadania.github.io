@@ -1,0 +1,877 @@
+{
+  "p-2021czerwiecmaturapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $\\sqrt{2}\\cdot (\\sqrt{2}-\\sqrt{3})+\\sqrt{3}\\cdot (\\sqrt{2}-\\sqrt{3})$ jest równa",
+    "options": {
+      "A": "$5-2\\sqrt{6}$",
+      "B": "$5$",
+      "C": "$5+2\\sqrt{6}$",
+      "D": "$-1$"
+    },
+    "answer": "D",
+    "solution": "Wykonujemy mnożenie w obu składnikach:\n$\\sqrt{2}\\cdot (\\sqrt{2}-\\sqrt{3})=2-\\sqrt{6}$\n$\\sqrt{3}\\cdot (\\sqrt{2}-\\sqrt{3})=\\sqrt{6}-3$\nDodajemy wyniki:\n$2-\\sqrt{6}+\\sqrt{6}-3=-1$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(7^{\\frac{5}{4}}\\cdot 7^{\\frac{1}{4}}\\right)^{\\frac{2}{3}}$ jest równa",
+    "options": {
+      "A": "$7^{\\frac{5}{3}}$",
+      "B": "$7^{1}$",
+      "C": "$7^{\\frac{3}{2}}$",
+      "D": "$7^{\\frac{10}{3}}$"
+    },
+    "answer": "B",
+    "solution": "Przy mnożeniu potęg o tej samej podstawie dodajemy wykładniki:\n$7^{\\frac{5}{4}}\\cdot 7^{\\frac{1}{4}}=7^{\\frac{6}{4}}=7^{\\frac{3}{2}}$\nPrzy potęgowaniu potęgi mnożymy wykładniki:\n$\\left(7^{\\frac{3}{2}}\\right)^{\\frac{2}{3}}=7^{1}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Niech $\\log _{3}18=c$. Wtedy $\\log _{3}54$ jest równy",
+    "options": {
+      "A": "$c-1$",
+      "B": "$c$",
+      "C": "$c+1$",
+      "D": "$c+2$"
+    },
+    "answer": "C",
+    "solution": "Zauważamy, że $54=18\\cdot 3$. Logarytm iloczynu jest sumą logarytmów:\n$\\log _{3}54=\\log _{3}18+\\log _{3}3$\n$\\log _{3}54=c+1$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Cenę drukarki obniżono o $20\\%$, a następnie nową cenę obniżono o $10\\%$. W wyniku obu tych zmian cena drukarki zmniejszyła się w stosunku do ceny sprzed obu obniżek o",
+    "options": {
+      "A": "$18\\%$",
+      "B": "$28\\%$",
+      "C": "$30\\%$",
+      "D": "$72\\%$"
+    },
+    "answer": "B",
+    "solution": "Oznaczmy początkową cenę przez $x$.\nPo obniżce o $20\\%$ cena jest równa $0{,}8x$.\nPo kolejnej obniżce o $10\\%$ zostaje $90\\%$ tej nowej ceny:\n$0{,}9\\cdot 0{,}8x=0{,}72x$\nZostało $72\\%$ początkowej ceny, więc cena zmniejszyła się o $100\\%-72\\%=28\\%$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $x$ wyrażenie $(x-1)^{2}-(2-x)^{2}$ jest równe",
+    "options": {
+      "A": "$2x-3$",
+      "B": "$2x^{2}-6x-3$",
+      "C": "$(2x-3)^{2}$",
+      "D": "$9$"
+    },
+    "answer": "A",
+    "solution": "Stosujemy wzór na kwadrat różnicy:\n$(x-1)^{2}=x^{2}-2x+1$\n$(2-x)^{2}=4-4x+x^{2}$\nOdejmujemy, pamiętając o zmianie znaków:\n$x^{2}-2x+1-4+4x-x^{2}$\n$=2x-3$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "6",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wskaż rysunek, na którym przedstawiony jest zbiór wszystkich liczb rzeczywistych $x$, spełniających jednocześnie nierówności $0<7-3x$ oraz $7-3x\\le 5x-3$.\n[[FIG:p-2021czerwiecmaturapodstawowa-f6]]",
+    "options": {
+      "A": "rysunek A",
+      "B": "rysunek B",
+      "C": "rysunek C",
+      "D": "rysunek D"
+    },
+    "answer": "B",
+    "solution": "Rozwiązujemy pierwszą nierówność:\n$0<7-3x$\n$3x<7$\n$x<\\frac{7}{3}$\nRozwiązujemy drugą nierówność:\n$7-3x\\le 5x-3$\n$-8x\\le -10$\n$x\\ge \\frac{5}{4}$\nObie nierówności spełniają liczby z przedziału $\\left\\langle \\frac{5}{4},\\frac{7}{3}\\right)$. Liczba $\\frac{5}{4}$ należy do zbioru (pełne kółko), a liczba $\\frac{7}{3}$ nie (puste kółko). Taki zbiór jest na rysunku B.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Rozwiązaniem równania $x\\sqrt{3}+2=2x-8$ jest liczba",
+    "options": {
+      "A": "$10(2+\\sqrt{3})$",
+      "B": "$\\frac{10}{\\sqrt{3}-2}$",
+      "C": "$10(\\sqrt{3}-2)$",
+      "D": "$\\frac{\\sqrt{3}+10}{2}$"
+    },
+    "answer": "A",
+    "solution": "Przenosimy wyrazy z $x$ na prawą stronę, a liczby na lewą:\n$2+8=2x-x\\sqrt{3}$\n$10=x(2-\\sqrt{3})$\n$x=\\frac{10}{2-\\sqrt{3}}$\nUsuwamy niewymierność z mianownika. Mnożymy licznik i mianownik przez $2+\\sqrt{3}$. Mianownik jest wtedy równy $2^{2}-(\\sqrt{3})^{2}=1$:\n$x=\\frac{10(2+\\sqrt{3})}{1}$\n$x=10(2+\\sqrt{3})$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Równanie $\\frac{x^{2}-7x}{x^{2}-49}=0$ ma w zbiorze liczb rzeczywistych dokładnie",
+    "options": {
+      "A": "jedno rozwiązanie.",
+      "B": "dwa rozwiązania.",
+      "C": "trzy rozwiązania.",
+      "D": "cztery rozwiązania."
+    },
+    "answer": "A",
+    "solution": "Mianownik nie może być równy $0$:\n$x^{2}-49\\ne 0$, więc $x\\ne 7$ i $x\\ne -7$\nUłamek jest równy $0$, gdy jego licznik jest równy $0$:\n$x^{2}-7x=0$\n$x(x-7)=0$\n$x=0$ lub $x=7$\nLiczbę $7$ odrzucamy, bo zeruje mianownik. Zostaje jedno rozwiązanie: $x=0$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "9",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono wykres funkcji $f$ określonej w zbiorze $(-1,7)$.\n[[FIG:p-2021czerwiecmaturapodstawowa-f9]]\nWskaż zdanie prawdziwe.",
+    "options": {
+      "A": "Funkcja $f$ ma trzy miejsca zerowe.",
+      "B": "Zbiorem wartości funkcji $f$ jest $\\langle -1,1)$.",
+      "C": "Funkcja $f$ osiąga wartość największą równą $1$.",
+      "D": "Funkcja $f$ osiąga wartości ujemne dla argumentów ze zbioru $(-1,0)$."
+    },
+    "answer": "C",
+    "solution": "Sprawdzamy kolejne zdania:\nA. Wykres ma z osią $Ox$ dwa punkty wspólne: dla $x=1$ i między $4$ a $5$. Punkt $(7,0)$ nie należy do wykresu (puste kółko). Zdanie jest fałszywe.\nB. Funkcja przyjmuje wartość $1$, np. dla $x=5$, więc zbiorem wartości jest $\\langle -1,1\\rangle$. Zdanie jest fałszywe.\nC. Największa wartość funkcji to $1$, przyjmowana dla argumentów z przedziału $\\langle 5,6\\rangle$. Zdanie jest prawdziwe.\nD. Dla argumentów z przedziału $(-1,0)$ wykres leży nad osią $Ox$, więc wartości są dodatnie. Zdanie jest fałszywe.\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wykresem funkcji kwadratowej $f$ określonej wzorem $f(x)=-3(x+4)(x-2)$ jest parabola o wierzchołku $W=(p,q)$. Współrzędne wierzchołka $W$ spełniają warunki",
+    "options": {
+      "A": "$p>0$ i $q>0$",
+      "B": "$p<0$ i $q>0$",
+      "C": "$p<0$ i $q<0$",
+      "D": "$p>0$ i $q<0$"
+    },
+    "answer": "B",
+    "solution": "Z postaci iloczynowej odczytujemy miejsca zerowe: $-4$ i $2$. Pierwsza współrzędna wierzchołka leży w połowie między nimi:\n$p=\\frac{-4+2}{2}=-1$\nDruga współrzędna wierzchołka to wartość funkcji dla $x=-1$:\n$q=-3\\cdot 3\\cdot (-3)$\n$=27$\nZatem $p<0$ i $q>0$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "11",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$. Jednym z miejsc zerowych tej funkcji jest liczba $2$. Do wykresu funkcji $f$ należy punkt $(0,3)$. Prosta o równaniu $x=-2$ jest osią symetrii paraboli, będącej wykresem funkcji $f$.\n[[FIG:p-2021czerwiecmaturapodstawowa-f11]]\nDrugim miejscem zerowym funkcji $f$ jest liczba",
+    "options": {
+      "A": "$-2$",
+      "B": "$-3$",
+      "C": "$-4$",
+      "D": "$-6$"
+    },
+    "answer": "D",
+    "solution": "Miejsca zerowe funkcji kwadratowej leżą symetrycznie względem osi symetrii paraboli, czyli prostej $x=-2$.\nMiejsce zerowe $2$ leży w odległości $4$ na prawo od tej prostej, więc drugie leży w odległości $4$ na lewo:\n$-2-4=-6$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "12",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$. Jednym z miejsc zerowych tej funkcji jest liczba $2$. Do wykresu funkcji $f$ należy punkt $(0,3)$. Prosta o równaniu $x=-2$ jest osią symetrii paraboli, będącej wykresem funkcji $f$.\n[[FIG:p-2021czerwiecmaturapodstawowa-f11]]\nWartość funkcji $f$ dla argumentu $(-4)$ jest równa",
+    "options": {
+      "A": "$-2$",
+      "B": "$0$",
+      "C": "$3$",
+      "D": "$4$"
+    },
+    "answer": "C",
+    "solution": "Osią symetrii paraboli jest prosta $x=-2$. Argumenty $-4$ i $0$ leżą po obu jej stronach w tej samej odległości, równej $2$. Funkcja przyjmuje dla nich tę samą wartość:\n$f(-4)=f(0)=3$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "13",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są ciągi $(a_{n})$, $(b_{n})$, $(c_{n})$, $(d_{n})$, określone dla każdej liczby naturalnej $n\\ge 1$ wzorami: $a_{n}=20n+3$, $b_{n}=2n^{2}-3$, $c_{n}=n^{2}+10n-2$, $d_{n}=\\frac{n+187}{n}$. Liczba $197$ jest dziesiątym wyrazem ciągu",
+    "options": {
+      "A": "$(a_{n})$",
+      "B": "$(b_{n})$",
+      "C": "$(c_{n})$",
+      "D": "$(d_{n})$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy dziesiąty wyraz każdego ciągu:\n$a_{10}=20\\cdot 10+3=203$\n$b_{10}=2\\cdot 10^{2}-3=197$\n$c_{10}=10^{2}+100-2$\n$=198$\n$d_{10}=\\frac{10+187}{10}=19{,}7$\nLiczba $197$ jest dziesiątym wyrazem ciągu $(b_{n})$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "14",
+    "page": 10,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg geometryczny $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$, jest rosnący i wszystkie jego wyrazy są dodatnie. Ponadto spełniony jest warunek $a_{3}=a_{1}\\cdot a_{2}$. Niech $q$ oznacza iloraz ciągu $(a_{n})$. Wtedy",
+    "options": {
+      "A": "$a_{1}=\\frac{1}{q}$",
+      "B": "$a_{1}=q$",
+      "C": "$a_{1}=q^{2}$",
+      "D": "$a_{1}=q^{3}$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy wyrazy za pomocą $a_{1}$ i $q$: $a_{2}=a_{1}q$ oraz $a_{3}=a_{1}q^{2}$. Podstawiamy do warunku:\n$a_{1}q^{2}=a_{1}\\cdot a_{1}q$\nWyrazy ciągu i iloraz są dodatnie, więc możemy podzielić obie strony przez $a_{1}q$:\n$q=a_{1}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "15",
+    "page": 10,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Kąt o mierze $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha =\\sqrt{5}$. Wtedy",
+    "options": {
+      "A": "$\\cos ^{2}\\alpha =\\frac{1}{6}$",
+      "B": "$\\cos ^{2}\\alpha =\\frac{1}{5}$",
+      "C": "$\\cos ^{2}\\alpha =\\frac{\\sqrt{5}}{5}$",
+      "D": "$\\cos ^{2}\\alpha =\\frac{5}{6}$"
+    },
+    "answer": "A",
+    "solution": "Tangens to iloraz sinusa i cosinusa, więc\n$\\sin \\alpha =\\sqrt{5}\\cos \\alpha$\n$\\sin ^{2}\\alpha =5\\cos ^{2}\\alpha$\nPodstawiamy do jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$5\\cos ^{2}\\alpha +\\cos ^{2}\\alpha =1$\n$6\\cos ^{2}\\alpha =1$\n$\\cos ^{2}\\alpha =\\frac{1}{6}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "16",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na okręgu o środku w punkcie $O$ leżą punkty $A$, $B$ oraz $C$. Odcinek $AC$ jest średnicą tego okręgu, a kąt środkowy $AOB$ ma miarę $82^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021czerwiecmaturapodstawowa-f16]]\nMiara kąta $OBC$ jest równa",
+    "options": {
+      "A": "$41^{\\circ}$",
+      "B": "$45^{\\circ}$",
+      "C": "$49^{\\circ}$",
+      "D": "$51^{\\circ}$"
+    },
+    "answer": "A",
+    "solution": "Kąt wpisany $ACB$ jest oparty na tym samym łuku co kąt środkowy $AOB$, więc jest dwa razy mniejszy:\n$|\\measuredangle ACB|=82^{\\circ}:2$\n$=41^{\\circ}$\nOdcinki $OB$ i $OC$ to promienie okręgu, więc trójkąt $OBC$ jest równoramienny i kąty przy jego podstawie $BC$ są równe. Zatem kąt $OBC$ też ma miarę $41^{\\circ}$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "17",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są okrąg i prosta styczna do tego okręgu w punkcie $A$. Punkty $B$ i $C$ są położone na okręgu tak, że $BC$ jest jego średnicą. Cięciwa $AB$ tworzy ze styczną kąt o mierze $40^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021czerwiecmaturapodstawowa-f17]]\nMiara kąta $ABC$ jest równa",
+    "options": {
+      "A": "$20^{\\circ}$",
+      "B": "$40^{\\circ}$",
+      "C": "$45^{\\circ}$",
+      "D": "$50^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Oznaczmy środek okręgu przez $O$. Leży on na średnicy $BC$, więc kąt $ABC$ to ten sam kąt co $ABO$.\nStyczna jest prostopadła do promienia $OA$, więc\n$|\\measuredangle OAB|=90^{\\circ}-40^{\\circ}$\n$=50^{\\circ}$\nOdcinki $OA$ i $OB$ to promienie, więc trójkąt $OAB$ jest równoramienny i kąt $ABO$ też ma miarę $50^{\\circ}$. Zatem kąt $ABC$ ma miarę $50^{\\circ}$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "18",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest trójkąt prostokątny $ABC$ o bokach $|AC|=24$, $|BC|=10$, $|AB|=26$. Dwusieczne kątów tego trójkąta przecinają się w punkcie $P$ (zobacz rysunek).\n[[FIG:p-2021czerwiecmaturapodstawowa-f18]]\nOdległość $x$ punktu $P$ od przeciwprostokątnej $AB$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$4$",
+      "C": "$\\frac{5}{2}$",
+      "D": "$\\frac{13}{3}$"
+    },
+    "answer": "B",
+    "solution": "Punkt przecięcia dwusiecznych kątów trójkąta leży w tej samej odległości $x$ od wszystkich trzech boków (jest środkiem okręgu wpisanego).\nPole trójkąta prostokątnego $ABC$:\n$P_{ABC}=\\frac{1}{2}\\cdot 24\\cdot 10=120$\nOdcinki $PA$, $PB$ i $PC$ dzielą ten trójkąt na trzy trójkąty o podstawach $24$, $10$ i $26$ oraz wysokości $x$:\n$\\frac{1}{2}\\cdot (24+10+26)\\cdot x=120$\n$30x=120$\n$x=4$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "19",
+    "page": 14,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Jeden z boków równoległoboku ma długość równą $5$. Przekątne tego równoległoboku mogą mieć długości",
+    "options": {
+      "A": "$4$ i $6$",
+      "B": "$4$ i $3$",
+      "C": "$10$ i $10$",
+      "D": "$5$ i $5$"
+    },
+    "answer": "C",
+    "solution": "Przekątne równoległoboku przecinają się w połowie. Bok długości $5$ i połowy obu przekątnych tworzą trójkąt, więc suma połówek przekątnych musi być większa od $5$.\nA. $2+3=5$, a to nie jest więcej niż $5$.\nB. $2+1{,}5=3{,}5$, czyli za mało.\nC. $5+5=10$, a $10>5$. Trójkąt o bokach $5$, $5$, $5$ istnieje.\nD. $2{,}5+2{,}5=5$, a to nie jest więcej niż $5$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "20",
+    "page": 14,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W pewnym trójkącie równoramiennym największy kąt ma miarę $120^{\\circ}$, a najdłuższy bok ma długość $12$ (zobacz rysunek).\n[[FIG:p-2021czerwiecmaturapodstawowa-f20]]\nNajkrótsza wysokość tego trójkąta ma długość równą",
+    "options": {
+      "A": "$6$",
+      "B": "$2\\sqrt{3}$",
+      "C": "$4\\sqrt{3}$",
+      "D": "$6\\sqrt{3}$"
+    },
+    "answer": "B",
+    "solution": "Najkrótsza wysokość trójkąta jest poprowadzona na najdłuższy bok, czyli na podstawę długości $12$. Dzieli ona podstawę na dwa odcinki długości $6$.\nKąty przy podstawie mają miarę $(180^{\\circ}-120^{\\circ}):2=30^{\\circ}$. W trójkącie prostokątnym utworzonym przez wysokość $h$:\n$\\frac{h}{6}=\\operatorname{tg}30^{\\circ}=\\frac{\\sqrt{3}}{3}$\n$h=2\\sqrt{3}$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "21",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta przechodząca przez punkty $(-4,-1)$ oraz $(5,5)$ ma równanie",
+    "options": {
+      "A": "$y=x+3$",
+      "B": "$y=\\frac{2}{3}x+\\frac{5}{3}$",
+      "C": "$y=x-3$",
+      "D": "$y=\\frac{2}{3}x+\\frac{11}{3}$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy współczynnik kierunkowy prostej:\n$a=\\frac{5-(-1)}{5-(-4)}=\\frac{6}{9}=\\frac{2}{3}$\nProsta ma równanie $y=\\frac{2}{3}x+b$. Podstawiamy współrzędne punktu $(5,5)$:\n$5=\\frac{10}{3}+b$\n$b=\\frac{5}{3}$\nRównanie prostej to $y=\\frac{2}{3}x+\\frac{5}{3}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "22",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Proste o równaniach $y=-\\frac{1}{m-2}x-1$ i $y=\\frac{1}{3}x+1$ są równoległe. Wynika stąd, że",
+    "options": {
+      "A": "$m=\\frac{5}{3}$",
+      "B": "$m=-1$",
+      "C": "$m=\\frac{7}{3}$",
+      "D": "$m=5$"
+    },
+    "answer": "B",
+    "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$-\\frac{1}{m-2}=\\frac{1}{3}$\nLewa strona ma być równa $\\frac{1}{3}$, więc mianownik $m-2$ musi być równy $-3$:\n$m-2=-3$\n$m=-1$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "23",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W prostokącie $ABCD$ dane są wierzchołki $C=(-3,1)$ oraz $D=(2,1)$. Bok $AD$ ma długość $6$. Pole tego prostokąta jest równe",
+    "options": {
+      "A": "$6\\sqrt{29}$",
+      "B": "$12\\sqrt{2}$",
+      "C": "$24$",
+      "D": "$30$"
+    },
+    "answer": "D",
+    "solution": "Punkty $C$ i $D$ mają tę samą drugą współrzędną, więc długość boku $CD$ to różnica pierwszych współrzędnych:\n$|CD|=2-(-3)=5$\nBoki $CD$ i $AD$ są sąsiednie, więc pole prostokąta jest równe\n$P=5\\cdot 6=30$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "24",
+    "page": 16,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Obrazem prostej o równaniu $x-2y+3=0$ w symetrii osiowej względem osi $Oy$ jest prosta o równaniu",
+    "options": {
+      "A": "$-x+2y+3=0$",
+      "B": "$-x+2y-3=0$",
+      "C": "$x+2y-3=0$",
+      "D": "$x+2y+3=0$"
+    },
+    "answer": "C",
+    "solution": "W symetrii względem osi $Oy$ punkt $(x,y)$ przechodzi na punkt $(-x,y)$. Wystarczy znaleźć obrazy dwóch punktów prostej.\nDla $x=-3$ mamy $y=0$, a dla $x=1$ mamy $y=2$. Do danej prostej należą więc punkty $(-3,0)$ i $(1,2)$.\nIch obrazy to $(3,0)$ i $(-1,2)$. Sprawdzamy równanie $x+2y-3=0$:\n$3+2\\cdot 0-3=0$\n$-1+2\\cdot 2-3=0$\nOba punkty je spełniają. Pozostałych równań nie spełnia punkt $(-1,2)$ albo punkt $(3,0)$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "25",
+    "page": 16,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Graniastosłup prawidłowy ma $36$ krawędzi. Długość każdej z tych krawędzi jest równa $4$. Pole powierzchni bocznej tego graniastosłupa jest równe",
+    "options": {
+      "A": "$176$",
+      "B": "$192$",
+      "C": "$224$",
+      "D": "$288$"
+    },
+    "answer": "B",
+    "solution": "Graniastosłup, którego podstawa ma $n$ boków, ma $3n$ krawędzi: po $n$ w każdej podstawie i $n$ bocznych.\n$3n=36$\n$n=12$\nPowierzchnia boczna składa się z $12$ ścian. Każda jest kwadratem o boku $4$:\n$P_{b}=12\\cdot 4^{2}=192$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "26",
+    "page": 16,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wysokość ściany bocznej ostrosłupa prawidłowego sześciokątnego jest $2$ razy dłuższa od krawędzi jego podstawy. Stosunek pola powierzchni bocznej tego ostrosłupa do pola jego podstawy jest równy",
+    "options": {
+      "A": "$\\frac{1}{2}$",
+      "B": "$\\frac{4\\sqrt{3}}{3}$",
+      "C": "$1$",
+      "D": "$\\frac{\\sqrt{3}}{4}$"
+    },
+    "answer": "B",
+    "solution": "Oznaczmy krawędź podstawy przez $a$. Wysokość ściany bocznej jest równa $2a$.\nPowierzchnia boczna to $6$ trójkątów o podstawie $a$ i wysokości $2a$:\n$P_{b}=6\\cdot \\frac{1}{2}\\cdot a\\cdot 2a$\n$=6a^{2}$\nPodstawa to sześciokąt foremny, czyli $6$ trójkątów równobocznych o boku $a$:\n$P_{p}=6\\cdot \\frac{a^{2}\\sqrt{3}}{4}=\\frac{3a^{2}\\sqrt{3}}{2}$\nObliczamy stosunek:\n$\\frac{P_{b}}{P_{p}}=\\frac{6\\cdot 2}{3\\sqrt{3}}=\\frac{4}{\\sqrt{3}}$\n$\\frac{4}{\\sqrt{3}}=\\frac{4\\sqrt{3}}{3}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "27",
+    "page": 16,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W pudełku znajdują się płytki z literami. Na każdej płytce jest wydrukowana jedna litera – spółgłoskowa albo samogłoskowa. Płytek z literami spółgłoskowymi jest o $25\\%$ więcej niż płytek z literami samogłoskowymi. Losujemy jedną płytkę. Prawdopodobieństwo wylosowania płytki z literą samogłoskową jest równe",
+    "options": {
+      "A": "$0{,}75$",
+      "B": "$0{,}25$",
+      "C": "$\\frac{4}{9}$",
+      "D": "$\\frac{5}{9}$"
+    },
+    "answer": "C",
+    "solution": "Oznaczmy liczbę płytek z samogłoskami przez $x$. Płytek ze spółgłoskami jest wtedy $1{,}25x$, a wszystkich płytek:\n$x+1{,}25x=2{,}25x$\nPrawdopodobieństwo wylosowania samogłoski jest równe\n$\\frac{x}{2{,}25x}=\\frac{1}{2{,}25}=\\frac{4}{9}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "28",
+    "page": 16,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Średnia arytmetyczna czterech liczb dodatnich: $2$, $3x$, $3x+2$, $3x+4$ jest równa $\\frac{13}{2}$. Wynika stąd, że",
+    "options": {
+      "A": "$x=9$",
+      "B": "$x=\\frac{13}{2}$",
+      "C": "$x=\\frac{5}{9}$",
+      "D": "$x=2$"
+    },
+    "answer": "D",
+    "solution": "Suma czterech liczb jest równa ich średniej pomnożonej przez $4$, czyli $\\frac{13}{2}\\cdot 4=26$. Suma podanych liczb to $9x+8$, bo $3x+3x+3x=9x$ i $2+2+4=8$. Rozwiązujemy równanie:\n$9x+8=26$\n$9x=18$\n$x=2$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "29",
+    "page": 18,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$2(x+1)(x-3)<x^{2}-9$",
+    "options": null,
+    "answer": "$(1,3)$",
+    "solution": "Wykonujemy mnożenie po lewej stronie:\n$2(x^{2}-2x-3)<x^{2}-9$\n$2x^{2}-4x-6<x^{2}-9$\nPrzenosimy wszystko na lewą stronę:\n$x^{2}-4x+3<0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-4)^{2}-4\\cdot 1\\cdot 3=4$, $\\sqrt{\\Delta }=2$\n$x_{1}=\\frac{4-2}{2}=1$, $x_{2}=\\frac{4+2}{2}=3$\nRamiona paraboli są skierowane w górę, więc trójmian jest ujemny między miejscami zerowymi.\nOdpowiedź: $x\\in (1,3)$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "30",
+    "page": 19,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla wszystkich liczb rzeczywistych $a$, $b$ i $c$ takich, że $\\frac{a+b}{2}>c$ i $\\frac{b+c}{2}>a$, prawdziwa jest nierówność\n$\\frac{a+c}{2}<b$",
+    "options": null,
+    "answer": "",
+    "solution": "Mnożymy obie nierówności z założenia przez $2$:\n$a+b>2c$\n$b+c>2a$\nObie nierówności mają ten sam kierunek, więc możemy dodać je stronami:\n$a+2b+c>2a+2c$\nOdejmujemy od obu stron $a+c$:\n$2b>a+c$\nDzielimy obie strony przez $2$:\n$b>\\frac{a+c}{2}$\nczyli $\\frac{a+c}{2}<b$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "31",
+    "page": 20,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest ciąg arytmetyczny $(a_{n})$, określony dla wszystkich liczb naturalnych $n\\ge 1$. Suma dwudziestu początkowych wyrazów tego ciągu jest równa $20a_{21}+62$. Oblicz różnicę ciągu $(a_{n})$.",
+    "options": null,
+    "answer": "$-\\frac{31}{105}$",
+    "solution": "Oznaczmy różnicę ciągu przez $r$.\nZapisujemy sumę dwudziestu początkowych wyrazów za pomocą $a_{1}$ i $r$:\n$S_{20}=\\frac{2a_{1}+19r}{2}\\cdot 20$\n$S_{20}=20a_{1}+190r$\nWyraz $a_{21}$ jest równy $a_{1}+20r$, więc $20a_{21}=20a_{1}+400r$.\nZ treści zadania $S_{20}=20a_{21}+62$, czyli $20a_{1}+190r=20a_{1}+400r+62$. Odejmujemy od obu stron $20a_{1}$ i $400r$:\n$-210r=62$\n$r=-\\frac{62}{210}=-\\frac{31}{105}$\nOdpowiedź: różnica ciągu jest równa $-\\frac{31}{105}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "32",
+    "page": 21,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest trapez o podstawach długości $a$ oraz $b$ i wysokości $h$. Każdą z podstaw tego trapezu wydłużono o $25\\%$, a wysokość skrócono tak, że powstał nowy trapez o takim samym polu. Oblicz, o ile procent skrócono wysokość $h$ trapezu.",
+    "options": null,
+    "answer": "$20\\%$",
+    "solution": "Podstawy nowego trapezu mają długości $1{,}25a$ i $1{,}25b$. Oznaczmy jego wysokość przez $x$. Pola obu trapezów są równe:\n$\\frac{(a+b)h}{2}=\\frac{1{,}25(a+b)x}{2}$\nMnożymy obie strony przez $2$ i dzielimy przez $a+b$ (to liczba dodatnia):\n$h=1{,}25x$\n$x=\\frac{h}{1{,}25}=0{,}8h$\nNowa wysokość to $80\\%$ początkowej, więc skrócono ją o $100\\%-80\\%=20\\%$.\nOdpowiedź: wysokość skrócono o $20\\%$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "33",
+    "page": 22,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W trójkącie $ABC$ boki $BC$ i $AC$ są równej długości. Prosta $k$ jest prostopadła do podstawy $AB$ tego trójkąta i przecina boki $AB$ oraz $BC$ w punktach – odpowiednio – $D$ i $E$. Pole czworokąta $ADEC$ jest $17$ razy większe od pola trójkąta $BED$. Oblicz $\\frac{|CE|}{|EB|}$.",
+    "options": null,
+    "answer": "$2$",
+    "solution": "Oznaczmy pole trójkąta $BED$ przez $P$. Pole czworokąta $ADEC$ jest równe $17P$, więc pole całego trójkąta $ABC$ jest równe $18P$.\nPoprowadźmy wysokość $CF$ na podstawę $AB$. Trójkąt $ABC$ jest równoramienny, więc wysokość dzieli go na dwa trójkąty o równych polach. Pole trójkąta $BCF$ jest równe $9P$.\nProsta $k$ i wysokość $CF$ są prostopadłe do $AB$, więc są równoległe. Trójkąty $BCF$ i $BED$ są podobne: mają wspólny kąt przy wierzchołku $B$ i po jednym kącie prostym.\nStosunek pól figur podobnych to kwadrat skali podobieństwa $s$:\n$s^{2}=\\frac{9P}{P}=9$\n$s=3$\nZatem $|CB|=3|EB|$. Odcinek $CE$ to różnica odcinków $CB$ i $EB$:\n$|CE|=3|EB|-|EB|$\n$=2|EB|$\n$\\frac{|CE|}{|EB|}=2$\nOdpowiedź: stosunek jest równy $2$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "34",
+    "page": 23,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych, których cyfra dziesiątek należy do zbioru $\\{3,4,5,6,7,8\\}$, a cyfra jedności należy do zbioru $\\{0,1,2,3,4\\}$, losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że wylosujemy liczbę dwucyfrową, która jest podzielna przez $4$.",
+    "options": null,
+    "answer": "$\\frac{3}{10}$",
+    "solution": "Cyfrę dziesiątek można wybrać na $6$ sposobów, a cyfrę jedności na $5$, więc wszystkich liczb jest $|\\Omega |=6\\cdot 5=30$.\nWypisujemy te z nich, które są podzielne przez $4$:\n$32$, $40$, $44$, $52$, $60$, $64$, $72$, $80$, $84$\nJest ich $9$. Oznaczmy to zdarzenie przez $A$. Zatem\n$P(A)=\\frac{9}{30}=\\frac{3}{10}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{3}{10}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021czerwiecmaturapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2021 (dodatkowy, formuła 2015)",
+    "number": "35",
+    "page": 24,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Podstawa $AB$ trójkąta równoramiennego $ABC$ jest zawarta w prostej o równaniu $y=-2x+16$. Wierzchołki $B$ i $C$ mają współrzędne $B=(3,10)$ i $C=(-2,3)$. Oblicz współrzędne wierzchołka $A$ i pole trójkąta $ABC$.",
+    "options": null,
+    "answer": "$A=\\left(\\frac{33}{5},\\frac{14}{5}\\right)$, $P=\\frac{153}{5}$",
+    "solution": "Odcinek $AB$ jest podstawą, więc ramiona $AC$ i $BC$ są równe. Punkt $A$ leży na danej prostej, więc $A=(x,-2x+16)$.\nObliczamy kwadraty długości ramion:\n$|BC|^{2}=5^{2}+7^{2}=74$\n$|AC|^{2}=(x+2)^{2}+(13-2x)^{2}$, czyli po podniesieniu do kwadratu $|AC|^{2}=5x^{2}-48x+173$\nPorównujemy je i porządkujemy równanie:\n$5x^{2}-48x+173=74$\n$5x^{2}-48x+99=0$\n$\\Delta =(-48)^{2}-4\\cdot 5\\cdot 99=324$, $\\sqrt{\\Delta }=18$\n$x_{1}=\\frac{48-18}{10}=3$, $x_{2}=\\frac{48+18}{10}=\\frac{33}{5}$\nDla $x=3$ otrzymujemy punkt $B$, więc odrzucamy to rozwiązanie. Zatem $x=\\frac{33}{5}$ i\n$y=-2\\cdot \\frac{33}{5}+16=\\frac{14}{5}$\n$A=\\left(\\frac{33}{5},\\frac{14}{5}\\right)$\nWysokość trójkąta równoramiennego opuszczona z punktu $C$ dzieli podstawę $AB$ na połowy. Jej drugim końcem jest środek $M$ podstawy:\n$M=\\left(\\frac{24}{5},\\frac{32}{5}\\right)$\nObliczamy długość podstawy:\n$|AB|^{2}=\\left(\\frac{18}{5}\\right)^{2}+\\left(\\frac{36}{5}\\right)^{2}$\n$|AB|=\\frac{18\\sqrt{5}}{5}$\nObliczamy wysokość:\n$|CM|^{2}=\\left(\\frac{34}{5}\\right)^{2}+\\left(\\frac{17}{5}\\right)^{2}$\n$|CM|=\\frac{17\\sqrt{5}}{5}$\nObliczamy pole trójkąta:\n$P=\\frac{1}{2}\\cdot \\frac{18\\sqrt{5}}{5}\\cdot \\frac{17\\sqrt{5}}{5}$\n$P=\\frac{153}{5}$\nOdpowiedź: $A=\\left(\\frac{33}{5},\\frac{14}{5}\\right)$, a pole trójkąta jest równe $\\frac{153}{5}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2021, termin dodatkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

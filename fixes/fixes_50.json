@@ -1,0 +1,877 @@
+{
+  "p-2021majmaturapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $100^{5}\\cdot (0{,}1)^{-6}$ jest równa",
+    "options": {
+      "A": "$10^{13}$",
+      "B": "$10^{16}$",
+      "C": "$10^{-1}$",
+      "D": "$10^{-30}$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy oba czynniki jako potęgi liczby $10$:\n$100^{5}=(10^{2})^{5}=10^{10}$\n$(0{,}1)^{-6}=(10^{-1})^{-6}$\n$=10^{6}$\nPrzy mnożeniu potęg o tej samej podstawie dodajemy wykładniki:\n$10^{10}\\cdot 10^{6}=10^{16}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $78$ stanowi $150\\%$ liczby $c$. Wtedy liczba $c$ jest równa",
+    "options": {
+      "A": "$60$",
+      "B": "$52$",
+      "C": "$48$",
+      "D": "$39$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy $150\\%$ jako $1{,}5$:\n$1{,}5c=78$\n$c=78:1{,}5=52$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Rozważamy przedziały liczbowe $(-\\infty ,5)$ i $\\langle -1,+\\infty )$. Ile jest wszystkich liczb całkowitych, które należą jednocześnie do obu rozważanych przedziałów?",
+    "options": {
+      "A": "$6$",
+      "B": "$5$",
+      "C": "$4$",
+      "D": "$7$"
+    },
+    "answer": "A",
+    "solution": "Do obu przedziałów jednocześnie należą liczby z ich części wspólnej, czyli z przedziału $\\langle -1,5)$.\nLiczba $-1$ należy do tego przedziału, a liczba $5$ nie. Liczby całkowite z tego przedziału to:\n$-1$, $0$, $1$, $2$, $3$, $4$\nJest ich $6$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Suma $2\\log \\sqrt{10}+\\log 10^{3}$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$3$",
+      "C": "$4$",
+      "D": "$5$"
+    },
+    "answer": "C",
+    "solution": "Zapis $\\log$ bez podstawy oznacza logarytm o podstawie $10$.\n$\\log \\sqrt{10}=\\log 10^{\\frac{1}{2}}=\\frac{1}{2}$\n$\\log 10^{3}=3$\nObliczamy sumę:\n$2\\cdot \\frac{1}{2}+3=4$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Różnica $0{,}(3)-\\frac{23}{33}$ jest równa",
+    "options": {
+      "A": "$-0{,}(39)$",
+      "B": "$-\\frac{39}{100}$",
+      "C": "$-0{,}36$",
+      "D": "$-\\frac{4}{11}$"
+    },
+    "answer": "D",
+    "solution": "Ułamek okresowy $0{,}(3)$ jest równy $\\frac{1}{3}$. Sprowadzamy ułamki do wspólnego mianownika $33$:\n$\\frac{11}{33}-\\frac{23}{33}=-\\frac{12}{33}$\nSkracamy ułamek przez $3$:\n$-\\frac{12}{33}=-\\frac{4}{11}$\nUwaga: $\\frac{4}{11}=0{,}(36)$, więc odpowiedź $-0{,}36$ jest tylko przybliżeniem.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "6",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $\\frac{2-x}{2}-2x\\ge 1$ jest przedział",
+    "options": {
+      "A": "$\\langle 0,+\\infty )$",
+      "B": "$(-\\infty ,0\\rangle$",
+      "C": "$(-\\infty ,5\\rangle$",
+      "D": "$\\left(-\\infty ,\\frac{1}{3}\\right\\rangle$"
+    },
+    "answer": "B",
+    "solution": "Mnożymy obie strony nierówności przez $2$:\n$2-x-4x\\ge 2$\n$-5x\\ge 0$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x\\le 0$\nZbiorem rozwiązań jest przedział $(-\\infty ,0\\rangle$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Na poniższym rysunku przedstawiono wykres funkcji $f$ określonej w zbiorze $\\langle -6,5\\rangle$.\n[[FIG:p-2021majmaturapodstawowa-f7]]\nFunkcja $g$ jest określona wzorem $g(x)=f(x)-2$ dla $x\\in \\langle -6,5\\rangle$. Wskaż zdanie prawdziwe.",
+    "options": {
+      "A": "Liczba $f(2)+g(2)$ jest równa $(-2)$.",
+      "B": "Zbiory wartości funkcji $f$ i $g$ są równe.",
+      "C": "Funkcje $f$ i $g$ mają te same miejsca zerowe.",
+      "D": "Punkt $P=(0,-2)$ należy do wykresów funkcji $f$ i $g$."
+    },
+    "answer": "A",
+    "solution": "Każda wartość funkcji $g$ jest o $2$ mniejsza od wartości funkcji $f$ dla tego samego argumentu.\nA. Z wykresu $f(2)=0$, więc $g(2)=0-2=-2$. Suma jest równa $0+(-2)=-2$. Zdanie jest prawdziwe.\nB. Największa wartość funkcji $f$ to $3$, a funkcji $g$ to $3-2=1$. Zbiory wartości są różne, więc zdanie jest fałszywe.\nC. Liczba $2$ jest miejscem zerowym funkcji $f$, ale $g(2)=-2$. Zdanie jest fałszywe.\nD. Z wykresu $f(0)=-2$, ale $g(0)=-4$. Punkt $P$ nie należy do wykresu funkcji $g$, więc zdanie jest fałszywe.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono geometryczną interpretację jednego z niżej zapisanych układów równań.\n[[FIG:p-2021majmaturapodstawowa-f8]]\nWskaż ten układ, którego geometryczną interpretację przedstawiono na rysunku.",
+    "options": {
+      "A": "$\\begin{cases}y=x+1\\\\ y=-2x+4\\end{cases}$",
+      "B": "$\\begin{cases}y=x-1\\\\ y=2x+4\\end{cases}$",
+      "C": "$\\begin{cases}y=x-1\\\\ y=-2x+4\\end{cases}$",
+      "D": "$\\begin{cases}y=x+1\\\\ y=2x+4\\end{cases}$"
+    },
+    "answer": "A",
+    "solution": "Odczytujemy z rysunku równania obu prostych.\nPierwsza prosta przecina oś $Oy$ w punkcie $(0,1)$ i przechodzi przez punkt $(1,2)$. Gdy $x$ rośnie o $1$, $y$ rośnie o $1$, więc jej równanie to $y=x+1$.\nDruga prosta przecina oś $Oy$ w punkcie $(0,4)$ i przechodzi przez punkt $(1,2)$. Gdy $x$ rośnie o $1$, $y$ maleje o $2$, więc jej równanie to $y=-2x+4$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "9",
+    "page": 6,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Proste o równaniach $y=3x-5$ oraz $y=\\frac{m-3}{2}x+\\frac{9}{2}$ są równoległe, gdy",
+    "options": {
+      "A": "$m=1$",
+      "B": "$m=3$",
+      "C": "$m=6$",
+      "D": "$m=9$"
+    },
+    "answer": "D",
+    "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$\\frac{m-3}{2}=3$\n$m-3=6$\n$m=9$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x^{2}}{2x-2}$ dla każdej liczby rzeczywistej $x\\ne 1$. Wtedy dla argumentu $x=\\sqrt{3}-1$ wartość funkcji $f$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{\\sqrt{3}-1}$",
+      "B": "$-1$",
+      "C": "$1$",
+      "D": "$\\frac{1}{\\sqrt{3}-2}$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy osobno licznik i mianownik dla $x=\\sqrt{3}-1$.\nLicznik (wzór na kwadrat różnicy):\n$(\\sqrt{3}-1)^{2}=3-2\\sqrt{3}+1$\n$=4-2\\sqrt{3}$\nMianownik:\n$2(\\sqrt{3}-1)-2=2\\sqrt{3}-4$\nMianownik jest liczbą przeciwną do licznika, więc wartość funkcji jest równa $-1$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Do wykresu funkcji $f$ określonej dla każdej liczby rzeczywistej $x$ wzorem $f(x)=3^{x}-2$ należy punkt o współrzędnych",
+    "options": {
+      "A": "$(-1,-5)$",
+      "B": "$(0,-2)$",
+      "C": "$(0,-1)$",
+      "D": "$(2,4)$"
+    },
+    "answer": "C",
+    "solution": "Obliczamy wartości funkcji dla argumentów podanych w odpowiedziach:\n$f(-1)=3^{-1}-2=-\\frac{5}{3}$\n$f(0)=3^{0}-2=1-2$\n$=-1$\n$f(2)=3^{2}-2=7$\nDo wykresu należy więc punkt $(0,-1)$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ określona wzorem $f(x)=-2(x+1)(x-3)$ jest malejąca w przedziale",
+    "options": {
+      "A": "$\\langle 1,+\\infty )$",
+      "B": "$(-\\infty ,1\\rangle$",
+      "C": "$(-\\infty ,-8\\rangle$",
+      "D": "$\\langle -8,+\\infty )$"
+    },
+    "answer": "A",
+    "solution": "Z postaci iloczynowej odczytujemy miejsca zerowe: $-1$ i $3$. Pierwsza współrzędna wierzchołka paraboli leży dokładnie w połowie między nimi:\n$p=\\frac{-1+3}{2}=1$\nWspółczynnik $-2$ jest ujemny, więc ramiona paraboli są skierowane w dół. Funkcja rośnie do wierzchołka, a potem maleje, czyli jest malejąca w przedziale $\\langle 1,+\\infty )$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Trzywyrazowy ciąg $\\left(15,\\ 3x,\\ \\frac{5}{3}\\right)$ jest geometryczny i wszystkie jego wyrazy są dodatnie. Stąd wynika, że",
+    "options": {
+      "A": "$x=\\frac{3}{5}$",
+      "B": "$x=\\frac{4}{5}$",
+      "C": "$x=1$",
+      "D": "$x=\\frac{5}{3}$"
+    },
+    "answer": "D",
+    "solution": "W ciągu geometrycznym kwadrat środkowego wyrazu jest równy iloczynowi wyrazów sąsiednich:\n$(3x)^{2}=15\\cdot \\frac{5}{3}$\n$(3x)^{2}=25$\nWyrazy ciągu są dodatnie, więc\n$3x=5$\n$x=\\frac{5}{3}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "14",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(b_{n})$ jest określony wzorem $b_{n}=3n^{2}-25n$ dla każdej liczby naturalnej $n\\ge 1$. Liczba niedodatnich wyrazów ciągu $(b_{n})$ jest równa",
+    "options": {
+      "A": "$14$",
+      "B": "$13$",
+      "C": "$9$",
+      "D": "$8$"
+    },
+    "answer": "D",
+    "solution": "Wyraz jest niedodatni, gdy jest ujemny albo równy $0$:\n$3n^{2}-25n\\le 0$\n$n(3n-25)\\le 0$\nLiczba $n$ jest dodatnia, więc możemy przez nią podzielić:\n$3n-25\\le 0$\n$n\\le \\frac{25}{3}=8\\frac{1}{3}$\nWarunek spełniają liczby naturalne od $1$ do $8$, czyli niedodatnich wyrazów jest $8$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg arytmetyczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Trzeci i piąty wyraz ciągu spełniają warunek $a_{3}+a_{5}=58$. Wtedy czwarty wyraz tego ciągu jest równy",
+    "options": {
+      "A": "$28$",
+      "B": "$29$",
+      "C": "$33$",
+      "D": "$40$"
+    },
+    "answer": "B",
+    "solution": "W ciągu arytmetycznym każdy wyraz (oprócz pierwszego) jest średnią arytmetyczną wyrazów sąsiednich:\n$a_{4}=\\frac{a_{3}+a_{5}}{2}$\n$a_{4}=\\frac{58}{2}=29$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdego kąta ostrego $\\alpha$ iloczyn $\\frac{\\cos \\alpha }{1-\\sin ^{2}\\alpha }\\cdot \\frac{1-\\cos ^{2}\\alpha }{\\sin \\alpha }$ jest równy",
+    "options": {
+      "A": "$\\sin \\alpha$",
+      "B": "$\\operatorname{tg}\\alpha$",
+      "C": "$\\cos \\alpha$",
+      "D": "$\\sin ^{2}\\alpha$"
+    },
+    "answer": "B",
+    "solution": "Z jedynki trygonometrycznej:\n$1-\\sin ^{2}\\alpha =\\cos ^{2}\\alpha$\n$1-\\cos ^{2}\\alpha =\\sin ^{2}\\alpha$\nPodstawiamy i skracamy ułamki:\n$\\frac{\\cos \\alpha }{\\cos ^{2}\\alpha }\\cdot \\frac{\\sin ^{2}\\alpha }{\\sin \\alpha }$\n$=\\frac{1}{\\cos \\alpha }\\cdot \\sin \\alpha$\n$=\\operatorname{tg}\\alpha$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $k$ jest styczna w punkcie $A$ do okręgu o środku $O$. Punkt $B$ leży na tym okręgu i miara kąta $AOB$ jest równa $80^{\\circ}$. Przez punkty $O$ i $B$ poprowadzono prostą, która przecina prostą $k$ w punkcie $C$ (zobacz rysunek).\n[[FIG:p-2021majmaturapodstawowa-f17]]\nMiara kąta $BAC$ jest równa",
+    "options": {
+      "A": "$10^{\\circ}$",
+      "B": "$30^{\\circ}$",
+      "C": "$40^{\\circ}$",
+      "D": "$50^{\\circ}$"
+    },
+    "answer": "C",
+    "solution": "Odcinki $OA$ i $OB$ to promienie okręgu, więc trójkąt $AOB$ jest równoramienny. Kąty przy jego podstawie $AB$ są równe:\n$|\\measuredangle OAB|=\\frac{180^{\\circ}-80^{\\circ}}{2}$\n$=50^{\\circ}$\nStyczna jest prostopadła do promienia poprowadzonego do punktu styczności, więc kąt $OAC$ ma miarę $90^{\\circ}$. Zatem\n$|\\measuredangle BAC|=90^{\\circ}-50^{\\circ}$\n$=40^{\\circ}$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "18",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Trójkąt prostokątny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Przyprostokątna $AC$ trójkąta prostokątnego $ABC$ ma długość $8$ oraz $\\operatorname{tg}\\alpha =\\frac{2}{5}$ (zobacz rysunek).\n[[FIG:p-2021majmaturapodstawowa-f18]]\nPole tego trójkąta jest równe",
+    "options": {
+      "A": "$12$",
+      "B": "$\\frac{37}{3}$",
+      "C": "$\\frac{62}{5}$",
+      "D": "$\\frac{64}{5}$"
+    },
+    "answer": "D",
+    "solution": "Tangens kąta $\\alpha$ to stosunek przyprostokątnej $BC$ (leży naprzeciw kąta) do przyprostokątnej $AC$ (leży przy kącie):\n$\\frac{|BC|}{8}=\\frac{2}{5}$\n$|BC|=\\frac{16}{5}$\nPole trójkąta prostokątnego to połowa iloczynu przyprostokątnych:\n$P=\\frac{1}{2}\\cdot 8\\cdot \\frac{16}{5}=\\frac{64}{5}$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pole pewnego trójkąta równobocznego jest równe $\\frac{4\\sqrt{3}}{9}$. Obwód tego trójkąta jest równy",
+    "options": {
+      "A": "$4$",
+      "B": "$2$",
+      "C": "$\\frac{4}{3}$",
+      "D": "$\\frac{2}{3}$"
+    },
+    "answer": "A",
+    "solution": "Pole trójkąta równobocznego o boku $a$ jest równe $\\frac{a^{2}\\sqrt{3}}{4}$:\n$\\frac{a^{2}\\sqrt{3}}{4}=\\frac{4\\sqrt{3}}{9}$\n$a^{2}=\\frac{16}{9}$\n$a=\\frac{4}{3}$\nObwód jest równy $3\\cdot \\frac{4}{3}=4$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "20",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W trójkącie $ABC$ bok $BC$ ma długość $13$, a wysokość $CD$ tego trójkąta dzieli bok $AB$ na odcinki o długościach $|AD|=3$ i $|BD|=12$ (zobacz rysunek).\n[[FIG:p-2021majmaturapodstawowa-f20]]\nDługość boku $AC$ jest równa",
+    "options": {
+      "A": "$\\sqrt{34}$",
+      "B": "$\\frac{13}{4}$",
+      "C": "$2\\sqrt{14}$",
+      "D": "$3\\sqrt{45}$"
+    },
+    "answer": "A",
+    "solution": "Wysokość $CD$ dzieli trójkąt $ABC$ na dwa trójkąty prostokątne. Z twierdzenia Pitagorasa dla trójkąta $BCD$:\n$|CD|^{2}=13^{2}-12^{2}=25$\n$|CD|=5$\nZ twierdzenia Pitagorasa dla trójkąta $ACD$:\n$|AC|^{2}=3^{2}+5^{2}=34$\n$|AC|=\\sqrt{34}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "21",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku $S$. Miary kątów $SBC$, $BCD$, $CDA$ są równe odpowiednio: $|\\measuredangle SBC|=60^{\\circ}$, $|\\measuredangle BCD|=110^{\\circ}$, $|\\measuredangle CDA|=90^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021majmaturapodstawowa-f21]]\nWynika stąd, że miara $\\alpha$ kąta $DAS$ jest równa",
+    "options": {
+      "A": "$25^{\\circ}$",
+      "B": "$30^{\\circ}$",
+      "C": "$35^{\\circ}$",
+      "D": "$40^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Odcinki $SA$, $SB$, $SC$ i $SD$ to promienie okręgu, więc trójkąty $SBC$, $SCD$ i $SDA$ są równoramienne. W każdym z nich kąty przy podstawie są równe.\nTrójkąt $SBC$: kąt $SCB$ ma miarę $60^{\\circ}$. Zatem kąt $SCD$ ma miarę $110^{\\circ}-60^{\\circ}=50^{\\circ}$.\nTrójkąt $SCD$: kąt $SDC$ ma miarę $50^{\\circ}$. Zatem kąt $SDA$ ma miarę $90^{\\circ}-50^{\\circ}=40^{\\circ}$.\nTrójkąt $SDA$: kąt $DAS$ ma miarę $40^{\\circ}$, czyli $\\alpha =40^{\\circ}$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "22",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W równoległoboku $ABCD$, przedstawionym na rysunku, kąt $\\alpha$ ma miarę $70^{\\circ}$.\n[[FIG:p-2021majmaturapodstawowa-f22]]\nWtedy kąt $\\beta$ ma miarę",
+    "options": {
+      "A": "$80^{\\circ}$",
+      "B": "$70^{\\circ}$",
+      "C": "$60^{\\circ}$",
+      "D": "$50^{\\circ}$"
+    },
+    "answer": "B",
+    "solution": "Kąty równoległoboku leżące przy tym samym boku mają razem $180^{\\circ}$, więc kąt $ADC$ ma miarę $180^{\\circ}-70^{\\circ}=110^{\\circ}$.\nObie wysokości poprowadzone z punktu $B$ razem z bokami wychodzącymi z punktu $D$ tworzą czworokąt. Jego kąty to $90^{\\circ}$, $90^{\\circ}$, $110^{\\circ}$ i $\\beta$. Suma kątów czworokąta jest równa $360^{\\circ}$:\n$\\beta =360^{\\circ}-2\\cdot 90^{\\circ}-110^{\\circ}$\n$\\beta =70^{\\circ}$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "W każdym $n$-kącie wypukłym ($n\\ge 3$) liczba przekątnych jest równa $\\frac{n(n-3)}{2}$. Wielokątem wypukłym, w którym liczba przekątnych jest o $25$ większa od liczby boków, jest",
+    "options": {
+      "A": "siedmiokąt.",
+      "B": "dziesięciokąt.",
+      "C": "dwunastokąt.",
+      "D": "piętnastokąt."
+    },
+    "answer": "B",
+    "solution": "Wielokąt ma $n$ boków, a przekątnych ma o $25$ więcej:\n$\\frac{n(n-3)}{2}=n+25$\n$n^{2}-3n=2n+50$\n$n^{2}-5n-50=0$\n$\\Delta =(-5)^{2}-4\\cdot 1\\cdot (-50)=225$, $\\sqrt{\\Delta }=15$\n$n_{1}=\\frac{5-15}{2}=-5$, $n_{2}=\\frac{5+15}{2}=10$\nLiczba boków jest dodatnia, więc $n=10$. Tym wielokątem jest dziesięciokąt.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "24",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pole figury $F_{1}$ złożonej z dwóch stycznych zewnętrznie kół o promieniach $1$ i $3$ jest równe polu figury $F_{2}$ złożonej z dwóch stycznych zewnętrznie kół o promieniach długości $r$ (zobacz rysunek).\n[[FIG:p-2021majmaturapodstawowa-f24]]\nDługość $r$ promienia jest równa",
+    "options": {
+      "A": "$\\sqrt{3}$",
+      "B": "$2$",
+      "C": "$\\sqrt{5}$",
+      "D": "$3$"
+    },
+    "answer": "C",
+    "solution": "Obliczamy pola obu figur:\n$P_{1}=\\pi \\cdot 1^{2}+\\pi \\cdot 3^{2}$\n$=10\\pi$\n$P_{2}=\\pi r^{2}+\\pi r^{2}$\n$=2\\pi r^{2}$\nPola są równe:\n$2\\pi r^{2}=10\\pi$\n$r^{2}=5$\n$r=\\sqrt{5}$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "25",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkt $A=(3,-5)$ jest wierzchołkiem kwadratu $ABCD$, a punkt $M=(1,3)$ jest punktem przecięcia się przekątnych tego kwadratu. Wynika stąd, że pole kwadratu $ABCD$ jest równe",
+    "options": {
+      "A": "$68$",
+      "B": "$136$",
+      "C": "$2\\sqrt{34}$",
+      "D": "$8\\sqrt{34}$"
+    },
+    "answer": "B",
+    "solution": "Przekątne kwadratu przecinają się w połowie, więc odcinek $AM$ to połowa przekątnej:\n$|AM|^{2}=(-2)^{2}+8^{2}$\n$|AM|^{2}=4+64=68$\nPrzekątna $d$ jest dwa razy dłuższa od odcinka $AM$, więc\n$d^{2}=4\\cdot 68=272$\nPole kwadratu o przekątnej $d$ jest równe\n$P=\\frac{d^{2}}{2}=\\frac{272}{2}=136$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Z wierzchołków sześcianu $ABCDEFGH$ losujemy jednocześnie dwa różne wierzchołki. Prawdopodobieństwo tego, że wierzchołki te będą końcami przekątnej sześcianu $ABCDEFGH$, jest równe",
+    "options": {
+      "A": "$\\frac{1}{7}$",
+      "B": "$\\frac{4}{7}$",
+      "C": "$\\frac{1}{14}$",
+      "D": "$\\frac{3}{7}$"
+    },
+    "answer": "A",
+    "solution": "Sześcian ma $8$ wierzchołków. Dwa z nich można wybrać na\n$\\frac{8\\cdot 7}{2}=28$\nsposobów (dzielimy przez $2$, bo kolejność nie ma znaczenia).\nSześcian ma $4$ przekątne, więc zdarzeniu sprzyjają $4$ wybory. Prawdopodobieństwo jest równe\n$\\frac{4}{28}=\\frac{1}{7}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "27",
+    "page": 14,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wszystkich liczb naturalnych trzycyfrowych, większych od $700$, w których każda cyfra należy do zbioru $\\{1,2,3,7,8,9\\}$ i żadna cyfra się nie powtarza, jest",
+    "options": {
+      "A": "$108$",
+      "B": "$60$",
+      "C": "$40$",
+      "D": "$299$"
+    },
+    "answer": "B",
+    "solution": "Liczba ma być większa od $700$, więc cyfrą setek może być $7$, $8$ albo $9$. To $3$ możliwości.\nCyfrę dziesiątek wybieramy spośród $5$ pozostałych cyfr zbioru, a cyfrę jedności spośród $4$ pozostałych.\nZ reguły mnożenia:\n$3\\cdot 5\\cdot 4=60$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "28",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Sześciowyrazowy ciąg liczbowy $(1,\\ 2,\\ 2x,\\ x+2,\\ 5,\\ 6)$ jest niemalejący. Mediana wyrazów tego ciągu jest równa $4$. Wynika stąd, że",
+    "options": {
+      "A": "$x=1$",
+      "B": "$x=\\frac{3}{2}$",
+      "C": "$x=2$",
+      "D": "$x=\\frac{8}{3}$"
+    },
+    "answer": "C",
+    "solution": "Ciąg jest niemalejący, więc jego wyrazy są już ustawione od najmniejszego do największego. Mediana sześciu liczb to średnia trzeciej i czwartej:\n$\\frac{2x+x+2}{2}=4$\n$3x+2=8$\n$x=2$\nSprawdzenie: dla $x=2$ otrzymujemy ciąg $(1,2,4,4,5,6)$, który jest niemalejący.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "29",
+    "page": 16,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$x^{2}-5x\\le 14$",
+    "options": null,
+    "answer": "$\\langle -2,7\\rangle$",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$x^{2}-5x-14\\le 0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-5)^{2}-4\\cdot 1\\cdot (-14)=81$, $\\sqrt{\\Delta }=9$\n$x_{1}=\\frac{5-9}{2}=-2$, $x_{2}=\\frac{5+9}{2}=7$\nRamiona paraboli są skierowane w górę, więc trójmian jest niedodatni między miejscami zerowymi, razem z nimi.\nOdpowiedź: $x\\in \\langle -2,7\\rangle$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "30",
+    "page": 17,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdych trzech dodatnich liczb $a$, $b$ i $c$ takich, że $a<b$, spełniona jest nierówność\n$\\frac{a}{b}<\\frac{a+c}{b+c}$",
+    "options": null,
+    "answer": "",
+    "solution": "Zaczynamy od założenia:\n$a<b$\nLiczba $c$ jest dodatnia, więc po pomnożeniu obu stron przez $c$ znak nierówności się nie zmienia:\n$ac<bc$\nDodajemy do obu stron $ab$:\n$ab+ac<ab+bc$\nWyłączamy wspólne czynniki przed nawias:\n$a(b+c)<b(a+c)$\nLiczby $b$ i $b+c$ są dodatnie, więc możemy podzielić obie strony przez $b(b+c)$ bez zmiany znaku nierówności:\n$\\frac{a}{b}<\\frac{a+c}{b+c}$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "31",
+    "page": 18,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Funkcja liniowa $f$ przyjmuje wartość $2$ dla argumentu $0$, a ponadto $f(4)-f(2)=6$. Wyznacz wzór funkcji $f$.",
+    "options": null,
+    "answer": "$f(x)=3x+2$",
+    "solution": "Wzór funkcji liniowej to $f(x)=ax+b$.\nZ warunku $f(0)=2$ otrzymujemy $b=2$.\nKorzystamy z drugiego warunku:\n$f(4)-f(2)=6$\n$4a+2-(2a+2)=6$\n$2a=6$\n$a=3$\nOdpowiedź: $f(x)=3x+2$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "32",
+    "page": 19,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$\\frac{3x+2}{3x-2}=4-x$",
+    "options": null,
+    "answer": "$x=\\frac{5}{3}$, $x=2$",
+    "solution": "Mianownik nie może być równy $0$, więc $x\\ne \\frac{2}{3}$.\nMnożymy obie strony równania przez $3x-2$:\n$3x+2=(4-x)(3x-2)$\n$3x+2=14x-8-3x^{2}$\n$3x^{2}-11x+10=0$\n$\\Delta =(-11)^{2}-4\\cdot 3\\cdot 10=1$, $\\sqrt{\\Delta }=1$\n$x_{1}=\\frac{11-1}{6}=\\frac{5}{3}$, $x_{2}=\\frac{11+1}{6}=2$\nObie liczby są różne od $\\frac{2}{3}$, więc obie są rozwiązaniami.\nOdpowiedź: $x=\\frac{5}{3}$ lub $x=2$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "33",
+    "page": 20,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Trójkąt równoboczny $ABC$ ma pole równe $9\\sqrt{3}$. Prosta równoległa do boku $BC$ przecina boki $AB$ i $AC$ – odpowiednio – w punktach $K$ i $L$. Trójkąty $ABC$ i $AKL$ są podobne, a stosunek długości boków tych trójkątów jest równy $\\frac{3}{2}$. Oblicz długość boku trójkąta $AKL$.",
+    "options": null,
+    "answer": "$4$",
+    "solution": "Obliczamy długość boku $a$ trójkąta równobocznego $ABC$ z wzoru na pole:\n$\\frac{a^{2}\\sqrt{3}}{4}=9\\sqrt{3}$\n$a^{2}=36$\n$a=6$\nTrójkąt $AKL$ jest podobny do trójkąta równobocznego, więc też jest równoboczny. Oznaczmy jego bok przez $x$. Stosunek boków trójkątów $ABC$ i $AKL$ jest równy $\\frac{3}{2}$:\n$\\frac{6}{x}=\\frac{3}{2}$\n$3x=12$\n$x=4$\nOdpowiedź: bok trójkąta $AKL$ ma długość $4$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "34",
+    "page": 21,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Gracz rzuca dwukrotnie symetryczną sześcienną kostką do gry i oblicza sumę liczb wyrzuconych oczek. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że suma liczb wyrzuconych oczek jest równa $4$ lub $5$, lub $6$.",
+    "options": null,
+    "answer": "$\\frac{1}{3}$",
+    "solution": "Wynikiem doświadczenia jest para liczb od $1$ do $6$. Wszystkich wyników jest $|\\Omega |=6\\cdot 6=36$ i są jednakowo prawdopodobne.\nWypisujemy wyniki sprzyjające zdarzeniu $A$:\nsuma $4$: $(1,3)$, $(2,2)$, $(3,1)$\nsuma $5$: $(1,4)$, $(2,3)$, $(3,2)$, $(4,1)$\nsuma $6$: $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$, $(5,1)$\nJest ich $|A|=3+4+5=12$. Zatem\n$P(A)=\\frac{12}{36}=\\frac{1}{3}$\nOdpowiedź: $P(A)=\\frac{1}{3}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021majmaturapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2021 (główny, formuła 2015)",
+    "number": "35",
+    "page": 22,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Punkty $A=(-20,12)$ i $B=(7,3)$ są wierzchołkami trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Wierzchołek $C$ leży na osi $Oy$ układu współrzędnych. Oblicz współrzędne wierzchołka $C$ oraz obwód tego trójkąta.",
+    "options": null,
+    "answer": "$C=(0,27)$, obwód: $50+9\\sqrt{10}$",
+    "solution": "Punkt $C$ leży na osi $Oy$, więc $C=(0,y)$.\nBoki $AC$ i $BC$ są równe, więc równe są też kwadraty ich długości. Obliczamy je ze wzoru na odległość punktów:\n$|AC|^{2}=20^{2}+(y-12)^{2}$\n$|BC|^{2}=7^{2}+(y-3)^{2}$\nPo podniesieniu do kwadratu i uporządkowaniu:\n$|AC|^{2}=y^{2}-24y+544$\n$|BC|^{2}=y^{2}-6y+58$\nPorównujemy oba wyrażenia:\n$-24y+544=-6y+58$\n$-18y=-486$\n$y=27$\nZatem $C=(0,27)$.\nObliczamy długości boków:\n$|AC|=\\sqrt{20^{2}+15^{2}}$\n$|AC|=\\sqrt{625}=25$\n$|BC|=|AC|=25$\n$|AB|=\\sqrt{27^{2}+(-9)^{2}}$\n$|AB|=\\sqrt{810}=9\\sqrt{10}$\nObwód trójkąta jest równy $25+25+9\\sqrt{10}=50+9\\sqrt{10}$.\nOdpowiedź: $C=(0,27)$, a obwód trójkąta jest równy $50+9\\sqrt{10}$.",
+    "has_figure": false,
+    "_note": "CKE, maj 2021, termin główny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

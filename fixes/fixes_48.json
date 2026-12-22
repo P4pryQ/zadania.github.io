@@ -1,0 +1,860 @@
+{
+  "p-2022grudzienprobnapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "1",
+    "page": 4,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(5\\cdot 5^{\\frac{1}{2}}\\right)^{\\frac{1}{3}}$ jest równa",
+    "options": {
+      "A": "$\\sqrt[6]{5}$",
+      "B": "$\\sqrt[3]{25}$",
+      "C": "$\\sqrt{5}$",
+      "D": "$\\sqrt[3]{5}$"
+    },
+    "answer": "C",
+    "solution": "Przy mnożeniu potęg o tej samej podstawie dodajemy wykładniki:\n$5\\cdot 5^{\\frac{1}{2}}=5^{1+\\frac{1}{2}}=5^{\\frac{3}{2}}$\nPrzy potęgowaniu potęgi mnożymy wykładniki:\n$\\left(5^{\\frac{3}{2}}\\right)^{\\frac{1}{3}}=5^{\\frac{1}{2}}=\\sqrt{5}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "2",
+    "page": 4,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pan Nowak kupił obligacje Skarbu Państwa za $40\\,000$ zł oprocentowane $7\\%$ w skali roku. Odsetki są naliczane i kapitalizowane co rok.\nWartość obligacji kupionych przez pana Nowaka będzie po dwóch latach równa",
+    "options": {
+      "A": "$40\\,000\\cdot (1{,}07)^{2}$ zł",
+      "B": "$40\\,000\\cdot (1{,}7)^{2}$ zł",
+      "C": "$40\\,000\\cdot 1{,}14$ zł",
+      "D": "$40\\,000\\cdot 1{,}49$ zł"
+    },
+    "answer": "A",
+    "solution": "Po każdym roku wartość obligacji rośnie o $7\\%$, czyli jest mnożona przez $1{,}07$.\nPo pierwszym roku: $40\\,000\\cdot 1{,}07$ zł.\nOdsetki są dopisywane do kwoty, więc po drugim roku mnożymy jeszcze raz przez $1{,}07$: $40\\,000\\cdot 1{,}07\\cdot 1{,}07=40\\,000\\cdot (1{,}07)^{2}$ zł.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "3",
+    "page": 5,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Właściciel sklepu kupił w hurtowni $50$ par identycznych spodni po $x$ zł za parę i $40$ identycznych marynarek po $y$ zł za sztukę. Za zakupy w hurtowni zapłacił $8000$ zł. Po doliczeniu marży $50\\%$ na każdą parę spodni i $20\\%$ na każdą marynarkę ceny detaliczne spodni i marynarki były jednakowe.\nCenę pary spodni $x$ oraz cenę marynarki $y$, jakie trzeba zapłacić w hurtowni, można obliczyć z układu równań",
+    "options": {
+      "A": "$\\begin{cases}x+y=8000\\\\ 0{,}5x=0{,}2y\\end{cases}$",
+      "B": "$\\begin{cases}50x+40y=8000\\\\ 0{,}5x=0{,}2y\\end{cases}$",
+      "C": "$\\begin{cases}50x+40y=8000\\\\ 1{,}5x=1{,}2y\\end{cases}$",
+      "D": "$\\begin{cases}x+y=8000\\\\ 1{,}5x=1{,}2y\\end{cases}$"
+    },
+    "answer": "C",
+    "solution": "Za $50$ par spodni i $40$ marynarek zapłacono razem $8000$ zł:\n$50x+40y=8000$\nCena spodni z marżą $50\\%$ to $1{,}5x$, a cena marynarki z marżą $20\\%$ to $1{,}2y$. Te ceny są równe:\n$1{,}5x=1{,}2y$\nOba równania zawiera tylko układ C.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "4",
+    "page": 6,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczby rzeczywiste $x$ i $y$ są dodatnie oraz $x\\ne y$.\nWyrażenie $\\frac{1}{x-y}+\\frac{1}{x+y}$ można przekształcić do postaci",
+    "options": {
+      "A": "$\\frac{2}{x-y}$",
+      "B": "$\\frac{2}{x^{2}-y^{2}}$",
+      "C": "$\\frac{2x}{x^{2}-y^{2}}$",
+      "D": "$\\frac{-2xy}{x+y}$"
+    },
+    "answer": "C",
+    "solution": "Wspólnym mianownikiem jest $(x-y)(x+y)=x^{2}-y^{2}$. Rozszerzamy oba ułamki:\n$\\frac{x+y}{x^{2}-y^{2}}+\\frac{x-y}{x^{2}-y^{2}}$\nDodajemy liczniki: $x+y+x-y=2x$. Otrzymujemy\n$\\frac{2x}{x^{2}-y^{2}}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "6",
+    "page": 7,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=-\\log x$ dla wszystkich liczb rzeczywistych dodatnich $x$.\nWartość funkcji $f$ dla argumentu $x=\\sqrt{10}$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$\\left(-\\frac{1}{2}\\right)$",
+      "C": "$\\frac{1}{2}$",
+      "D": "$(-2)$"
+    },
+    "answer": "B",
+    "solution": "Zapis $\\log x$ oznacza logarytm o podstawie $10$.\n$\\sqrt{10}=10^{\\frac{1}{2}}$, więc $\\log \\sqrt{10}=\\frac{1}{2}$.\n$f\\left(\\sqrt{10}\\right)=-\\log \\sqrt{10}$\n$=-\\frac{1}{2}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-7.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "7.1",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment wykresu funkcji kwadratowej $f(x)=ax^{2}+bx+c$. Wierzchołek paraboli, która jest wykresem funkcji $f$, ma współrzędne $(5,-3)$. Jeden z punktów przecięcia paraboli z osią $Ox$ układu współrzędnych ma współrzędne $(4,0)$.\n[[FIG:p-2022grudzienprobnapodstawowa-f7]]\nZapisz zbiór wszystkich wartości funkcji $f$.",
+    "options": null,
+    "answer": "$[-3,+\\infty )$",
+    "solution": "Ramiona paraboli są skierowane w górę, więc najmniejszą wartość funkcja przyjmuje w wierzchołku $(5,-3)$. Ta wartość jest równa $-3$.\nFunkcja przyjmuje też wszystkie wartości większe od $-3$.\nOdpowiedź: zbiorem wartości jest przedział $[-3,+\\infty )$.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-7.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "7.2",
+    "page": 9,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment wykresu funkcji kwadratowej $f(x)=ax^{2}+bx+c$. Wierzchołek paraboli, która jest wykresem funkcji $f$, ma współrzędne $(5,-3)$. Jeden z punktów przecięcia paraboli z osią $Ox$ układu współrzędnych ma współrzędne $(4,0)$.\n[[FIG:p-2022grudzienprobnapodstawowa-f7]]\nWyznacz wzór funkcji kwadratowej $f$ w postaci kanonicznej.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$f(x)=3(x-5)^{2}-3$",
+    "solution": "Postać kanoniczna to $f(x)=a(x-p)^{2}+q$, gdzie $(p,q)$ jest wierzchołkiem paraboli. Wierzchołek ma współrzędne $(5,-3)$, więc\n$f(x)=a(x-5)^{2}-3$\nPunkt $(4,0)$ należy do wykresu, więc $f(4)=0$:\n$a(4-5)^{2}-3=0$\n$a-3=0$\n$a=3$\nOdpowiedź: $f(x)=3(x-5)^{2}-3$.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "8",
+    "page": 10,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dana jest nierówność kwadratowa\n$(3x-9)(x+k)<0$\nz niewiadomą $x$ i parametrem $k\\in \\mathbb{R}$. Rozwiązaniem tej nierówności jest przedział $(-2,3)$.\nLiczba $k$ jest równa",
+    "options": {
+      "A": "$(-2)$",
+      "B": "$2$",
+      "C": "$(-3)$",
+      "D": "$3$"
+    },
+    "answer": "B",
+    "solution": "Końce przedziału, który jest rozwiązaniem, to miejsca zerowe wyrażenia $(3x-9)(x+k)$.\n$3x-9=0$, więc $x=3$\n$x+k=0$, więc $x=-k$\nDrugim końcem przedziału jest $-2$, zatem $-k=-2$, czyli $k=2$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "9",
+    "page": 10,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dana jest funkcja kwadratowa $f(x)=ax^{2}+bx+c$, gdzie $a$, $b$ i $c$ są liczbami rzeczywistymi takimi, że $a\\ne 0$ oraz $c<0$. Funkcja $f$ nie ma miejsc zerowych.\nDokończ zdanie tak, aby było prawdziwe. Wybierz odpowiedź A albo B oraz jej uzasadnienie 1., 2. albo 3.\nWykres funkcji $f$ leży w całości [A. nad osią $Ox$ / B. pod osią $Ox$], ponieważ\n1. $a<0$ i $b^{2}-4ac<0$.\n2. $a>0$ i $b^{2}-4ac<0$.\n3. $a<0$ i $b^{2}-4ac=0$.",
+    "options": null,
+    "answer": "B, 1",
+    "solution": "Funkcja nie ma miejsc zerowych, więc $\\Delta =b^{2}-4ac<0$, a parabola leży w całości po jednej stronie osi $Ox$.\nWykres przecina oś $Oy$ w punkcie $(0,c)$. Ponieważ $c<0$, ten punkt leży pod osią $Ox$, więc cała parabola leży pod osią $Ox$.\nJej ramiona muszą być skierowane w dół, czyli $a<0$.\nOdpowiedź: B, 1.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "10",
+    "page": 11,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest układ równań\n$\\begin{cases}y=x-1\\\\ y=-x+1\\end{cases}$\nNa którym z rysunków A–D przedstawiona jest interpretacja geometryczna tego układu równań?\n[[FIG:p-2022grudzienprobnapodstawowa-f10]]",
+    "options": {
+      "A": "rysunek A",
+      "B": "rysunek B",
+      "C": "rysunek C",
+      "D": "rysunek D"
+    },
+    "answer": "A",
+    "solution": "Szukamy punktu wspólnego obu prostych:\n$x-1=-x+1$\n$2x=2$, więc $x=1$ i $y=0$.\nProste przecinają się w punkcie $(1,0)$. Tak jest tylko na rysunku A.\nSprawdzenie: prosta $y=x-1$ przecina oś $Oy$ w punkcie $(0,-1)$, a prosta $y=-x+1$ w punkcie $(0,1)$. To też zgadza się z rysunkiem A.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "11",
+    "page": 12,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest wielomian $W$ określony wzorem $W(x)=x^{3}-2x^{2}-3x+6$ dla każdej liczby rzeczywistej $x$.\nWielomian $W$ przy rozkładzie na czynniki ma postać",
+    "options": {
+      "A": "$W(x)=(x+2)(x^{2}-3)$",
+      "B": "$W(x)=(x-2)(x^{2}-3)$",
+      "C": "$W(x)=(x+2)(x^{2}+3)$",
+      "D": "$W(x)=(x-2)(x^{2}+3)$"
+    },
+    "answer": "B",
+    "solution": "Grupujemy wyrazy: z dwóch pierwszych wyłączamy $x^{2}$, a z dwóch ostatnich $-3$:\n$x^{2}(x-2)-3(x-2)$\nWyłączamy wspólny czynnik $(x-2)$:\n$(x-2)(x^{2}-3)$\nSprawdzenie: po wymnożeniu otrzymujemy $x^{3}-3x-2x^{2}+6$, czyli wielomian $W$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "12",
+    "page": 12,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Równanie $\\frac{(4-x)(2x-3)}{(3x-5)(3-2x)}=0$ w zbiorze liczb rzeczywistych ma dokładnie",
+    "options": {
+      "A": "jedno rozwiązanie.",
+      "B": "dwa rozwiązania.",
+      "C": "trzy rozwiązania.",
+      "D": "cztery rozwiązania."
+    },
+    "answer": "A",
+    "solution": "Mianownik nie może być równy $0$, więc $x\\ne \\frac{5}{3}$ i $x\\ne \\frac{3}{2}$.\nUłamek jest równy $0$, gdy jego licznik jest równy $0$:\n$4-x=0$ lub $2x-3=0$\n$x=4$ lub $x=\\frac{3}{2}$\nLiczbę $\\frac{3}{2}$ odrzucamy, bo zeruje mianownik. Zostaje jedno rozwiązanie: $x=4$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "13",
+    "page": 13,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dana jest nierówność\n$2-\\frac{x}{2}\\ge \\frac{x}{3}-3$\nNajwiększą liczbą całkowitą, która spełnia tę nierówność, jest",
+    "options": {
+      "A": "$6$",
+      "B": "$5$",
+      "C": "$7$",
+      "D": "$(-6)$"
+    },
+    "answer": "A",
+    "solution": "Mnożymy obie strony nierówności przez $6$:\n$12-3x\\ge 2x-18$\n$-5x\\ge -30$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x\\le 6$\nNajwiększą liczbą całkowitą, która spełnia tę nierówność, jest $6$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "14",
+    "page": 13,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby naturalnej $n$ liczba $5n^{2}+15n$ jest podzielna przez $10$.",
+    "options": null,
+    "answer": "",
+    "solution": "Wyłączamy wspólny czynnik przed nawias:\n$5n^{2}+15n=5n(n+3)$\nPokażemy, że iloczyn $n(n+3)$ jest liczbą parzystą.\nJeśli $n$ jest liczbą parzystą, to iloczyn $n(n+3)$ jest parzysty.\nJeśli $n$ jest liczbą nieparzystą, to $n+3$ jest sumą dwóch liczb nieparzystych, czyli liczbą parzystą. Iloczyn $n(n+3)$ też jest więc parzysty.\nW obu przypadkach $n(n+3)=2k$ dla pewnej liczby całkowitej $k$. Zatem\n$5n(n+3)=5\\cdot 2k$\n$=10k$\nLiczba $10k$ jest podzielna przez $10$, co należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "15",
+    "page": 14,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=2n^{2}+n$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest malejący.\n2. Ósmy wyraz ciągu $(a_{n})$ jest równy $136$.",
+    "options": null,
+    "answer": "F, P",
+    "solution": "1. Obliczamy dwa pierwsze wyrazy:\n$a_{1}=2\\cdot 1+1=3$\n$a_{2}=2\\cdot 4+2=10$\nDrugi wyraz jest większy od pierwszego, więc ciąg nie jest malejący. Stwierdzenie jest fałszywe.\n2. Podstawiamy $n=8$:\n$a_{8}=2\\cdot 64+8=136$\nStwierdzenie jest prawdziwe.\nOdpowiedź: F, P.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "16",
+    "page": 14,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pięciowyrazowy ciąg $\\left(-3,\\frac{1}{2},x,y,11\\right)$ jest arytmetyczny.\nLiczby $x$ oraz $y$ są równe",
+    "options": {
+      "A": "$x=4$ oraz $y=\\frac{15}{2}$.",
+      "B": "$x=\\frac{15}{2}$ oraz $y=4$.",
+      "C": "$x=-4$ oraz $y=\\frac{15}{2}$.",
+      "D": "$x=-\\frac{15}{2}$ oraz $y=4$."
+    },
+    "answer": "A",
+    "solution": "Obliczamy różnicę ciągu:\n$r=\\frac{1}{2}-(-3)=\\frac{7}{2}$\nKażdy następny wyraz jest większy od poprzedniego o $\\frac{7}{2}$:\n$x=\\frac{1}{2}+\\frac{7}{2}=4$\n$y=4+\\frac{7}{2}=\\frac{15}{2}$\nSprawdzenie: $\\frac{15}{2}+\\frac{7}{2}=11$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "17",
+    "page": 15,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest ciąg geometryczny $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$. W tym ciągu $a_{1}=-5$, $a_{2}=15$, $a_{3}=-45$.\nUzupełnij zdanie. Wybierz dwie właściwe odpowiedzi spośród oznaczonych literami A–F i wpisz te litery w wykropkowanych miejscach.\nWzór ogólny ciągu $(a_{n})$ zapisano w odpowiedziach oznaczonych literami: ……… oraz ……… .\nA. $a_{n}=-5\\cdot (-3)^{n-1}$\nB. $a_{n}=-5\\cdot (-3)^{n}$\nC. $a_{n}=-5\\cdot 3^{n-1}$\nD. $a_{n}=-5\\cdot \\frac{(-3)^{n}}{3}$\nE. $a_{n}=5\\cdot \\frac{(-3)^{n}}{3}$\nF. $a_{n}=5\\cdot (-3)^{n}\\cdot 3$",
+    "options": null,
+    "answer": "A, E",
+    "solution": "Iloraz ciągu to $q=\\frac{a_{2}}{a_{1}}=\\frac{15}{-5}=-3$.\nStosujemy wzór na $n$-ty wyraz ciągu geometrycznego $a_{n}=a_{1}\\cdot q^{n-1}$:\n$a_{n}=-5\\cdot (-3)^{n-1}$\nTo jest odpowiedź A. Ten sam wzór można zapisać inaczej, bo $(-3)^{n-1}=\\frac{(-3)^{n}}{-3}$:\n$-5\\cdot \\frac{(-3)^{n}}{-3}=5\\cdot \\frac{(-3)^{n}}{3}$\nTo jest odpowiedź E.\nPozostałe wzory odpadają już dla $n=1$ albo $n=2$: wzory B, D i F dają $a_{1}$ równe kolejno $15$, $5$ i $-45$, a wzór C daje $a_{2}=-15$.\nOdpowiedź: A, E.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ]
+  },
+  "p-2022grudzienprobnapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "18",
+    "page": 16,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\frac{1}{\\sin ^{2}\\alpha }+\\frac{1}{\\cos ^{2}\\alpha }=\\frac{64}{9}$.\nWartość wyrażenia $\\sin \\alpha \\cdot \\cos \\alpha$ jest równa",
+    "options": {
+      "A": "$\\frac{8}{3}$",
+      "B": "$\\frac{3}{8}$",
+      "C": "$\\frac{64}{9}$",
+      "D": "$\\frac{9}{64}$"
+    },
+    "answer": "B",
+    "solution": "Dodajemy ułamki po lewej stronie, sprowadzając je do wspólnego mianownika:\n$\\frac{\\cos ^{2}\\alpha +\\sin ^{2}\\alpha }{\\sin ^{2}\\alpha \\cdot \\cos ^{2}\\alpha }=\\frac{64}{9}$\nZ jedynki trygonometrycznej licznik jest równy $1$:\n$\\frac{1}{\\sin ^{2}\\alpha \\cdot \\cos ^{2}\\alpha }=\\frac{64}{9}$\n$(\\sin \\alpha \\cdot \\cos \\alpha )^{2}=\\frac{9}{64}$\nKąt $\\alpha$ jest ostry, więc sinus i cosinus są dodatnie:\n$\\sin \\alpha \\cdot \\cos \\alpha =\\frac{3}{8}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "19",
+    "page": 16,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $C$ leżą na okręgu o środku $O$ (zobacz rysunek). Ponadto $|\\measuredangle AOC|=130^{\\circ}$ oraz $|\\measuredangle BOA|=110^{\\circ}$.\n[[FIG:p-2022grudzienprobnapodstawowa-f19]]\nMiara kąta wewnętrznego $BAC$ trójkąta $ABC$ jest równa",
+    "options": {
+      "A": "$60^{\\circ}$",
+      "B": "$55^{\\circ}$",
+      "C": "$50^{\\circ}$",
+      "D": "$65^{\\circ}$"
+    },
+    "answer": "A",
+    "solution": "Kąty $AOC$, $BOA$ i $BOC$ tworzą razem kąt pełny:\n$360^{\\circ}-130^{\\circ}-110^{\\circ}=120^{\\circ}$\nZatem kąt środkowy $BOC$ ma miarę $120^{\\circ}$. Kąt wpisany $BAC$ jest oparty na tym samym łuku, więc jest dwa razy mniejszy:\n$|\\measuredangle BAC|=60^{\\circ}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "20",
+    "page": 18,
+    "points": 4,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Do wyznaczenia trzech boków pewnego kąpieliska w kształcie prostokąta należy użyć liny o długości $200$ m. Czwarty bok tego kąpieliska będzie pokrywał się z brzegiem plaży, który w tym miejscu jest linią prostą (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f20]]\nOblicz wymiary $a$ i $b$ kąpieliska tak, aby jego powierzchnia była największa.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$a=50$ m, $b=100$ m",
+    "solution": "Lina wyznacza dwa boki długości $a$ i jeden bok długości $b$:\n$2a+b=200$\n$b=200-2a$\nOba wymiary muszą być dodatnie: $a>0$ i $200-2a>0$, więc $a\\in (0,100)$.\nZapisujemy pole kąpieliska $P=a\\cdot b$ jako funkcję zmiennej $a$:\n$P(a)=a(200-2a)$\n$P(a)=-2a^{2}+200a$\nTo funkcja kwadratowa z ujemnym współczynnikiem przy $a^{2}$, więc największą wartość przyjmuje w wierzchołku paraboli:\n$a=\\frac{-200}{2\\cdot (-2)}=50$\nLiczba $50$ należy do przedziału $(0,100)$.\nObliczamy drugi wymiar:\n$b=200-2\\cdot 50=100$\nOdpowiedź: powierzchnia jest największa dla $a=50$ m i $b=100$ m.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "21",
+    "page": 20,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest kwadrat $ABCD$ o boku długości $8$. Z wierzchołka $A$ zakreślono koło o promieniu równym długości boku kwadratu (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f21]]\nPole powierzchni części wspólnej koła i kwadratu jest równe",
+    "options": {
+      "A": "$16\\pi$",
+      "B": "$8\\pi$",
+      "C": "$4\\sqrt{2}\\pi$",
+      "D": "$16\\sqrt{2}\\pi$"
+    },
+    "answer": "A",
+    "solution": "Kąt przy wierzchołku $A$ kwadratu ma miarę $90^{\\circ}$, więc część wspólna jest ćwiartką koła o promieniu $8$:\n$\\frac{1}{4}\\cdot \\pi \\cdot 8^{2}=\\frac{64\\pi }{4}$\n$=16\\pi$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "22",
+    "page": 21,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Odcinki $AC$ i $BD$ przecinają się w punkcie $O$. Ponadto $|AD|=4$ i $|OD|=|BC|=6$. Kąty $ODA$ i $BCO$ są proste (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f22]]\nDługość odcinka $OC$ jest równa",
+    "options": {
+      "A": "$9$",
+      "B": "$8$",
+      "C": "$2\\sqrt{13}$",
+      "D": "$3\\sqrt{13}$"
+    },
+    "answer": "A",
+    "solution": "Trójkąty $ODA$ i $OCB$ są prostokątne, a ich kąty przy wierzchołku $O$ są równe (kąty wierzchołkowe). Trójkąty są więc podobne.\nBok $OD$ odpowiada bokowi $OC$, a bok $AD$ odpowiada bokowi $BC$:\n$\\frac{|OC|}{|OD|}=\\frac{|BC|}{|AD|}$\n$\\frac{|OC|}{6}=\\frac{6}{4}$\n$|OC|=9$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "23",
+    "page": 22,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Przekątne równoległoboku $ABCD$ mają długości: $|AC|=16$ oraz $|BD|=12$. Wierzchołki $E$, $F$, $G$ oraz $H$ rombu $EFGH$ leżą na bokach równoległoboku $ABCD$ (zobacz rysunek). Boki tego rombu są równoległe do przekątnych równoległoboku.\n[[FIG:p-2022grudzienprobnapodstawowa-f23]]\nOblicz długość boku rombu $EFGH$.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$\\frac{48}{7}$",
+    "solution": "Oznaczmy długość boku rombu przez $x$. Z rysunku: $EH\\parallel AC$ i $EF\\parallel BD$.\nTrójkąty $DEH$ i $DAC$ są podobne (mają wspólny kąt przy $D$, a $EH\\parallel AC$), więc\n$\\frac{|DE|}{|DA|}=\\frac{|EH|}{|AC|}=\\frac{x}{16}$\nTrójkąty $AEF$ i $ADB$ są podobne (mają wspólny kąt przy $A$, a $EF\\parallel BD$), więc\n$\\frac{|AE|}{|AD|}=\\frac{|EF|}{|BD|}=\\frac{x}{12}$\nPunkt $E$ leży na boku $AD$, więc $|DE|+|AE|=|AD|$. Suma obu ułamków jest zatem równa $1$:\n$\\frac{x}{16}+\\frac{x}{12}=1$\nMnożymy obie strony przez $48$:\n$3x+4x=48$\n$x=\\frac{48}{7}$\nOdpowiedź: bok rombu ma długość $\\frac{48}{7}$.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "24",
+    "page": 23,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Dany jest trójkąt $ABC$, w którym $|AC|=4$, $|AB|=3$, $\\cos \\measuredangle BAC=\\frac{4}{5}$. Oblicz pole trójkąta $ABC$.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$\\frac{18}{5}$",
+    "solution": "Oznaczmy $\\alpha =|\\measuredangle BAC|$. Sinus tego kąta obliczamy z jedynki trygonometrycznej:\n$\\sin ^{2}\\alpha =1-\\left(\\frac{4}{5}\\right)^{2}=\\frac{9}{25}$\nSinus kąta w trójkącie jest dodatni, więc $\\sin \\alpha =\\frac{3}{5}$.\nStosujemy wzór na pole trójkąta $P=\\frac{1}{2}bc\\sin \\alpha$:\n$P=\\frac{1}{2}\\cdot 4\\cdot 3\\cdot \\frac{3}{5}=\\frac{18}{5}$\nOdpowiedź: pole trójkąta $ABC$ jest równe $\\frac{18}{5}$.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-25.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "25.1",
+    "page": 24,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest sześciokąt foremny $ABCDEF$ o polu równym $6\\sqrt{3}$ (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f25]]\nPole trójkąta $ABE$ jest równe",
+    "options": {
+      "A": "$6$",
+      "B": "$4\\sqrt{3}$",
+      "C": "$2\\sqrt{3}$",
+      "D": "$4$"
+    },
+    "answer": "C",
+    "solution": "Sześciokąt foremny składa się z sześciu przystających trójkątów równobocznych o wspólnym wierzchołku $S$ (środku sześciokąta). Pole każdego z nich jest równe\n$6\\sqrt{3}:6=\\sqrt{3}$\nPrzekątna $BE$ przechodzi przez środek $S$, więc $S$ jest środkiem odcinka $BE$. Odcinek $AS$ dzieli trójkąt $ABE$ na dwa trójkąty o równych polach: $ABS$ i $ASE$.\nTrójkąt $ABS$ jest jednym z sześciu trójkątów równobocznych, więc jego pole to $\\sqrt{3}$.\n$P_{ABE}=2\\cdot \\sqrt{3}=2\\sqrt{3}$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-25.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "25.2",
+    "page": 24,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest sześciokąt foremny $ABCDEF$ o polu równym $6\\sqrt{3}$ (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f25]]\nDługość odcinka $AE$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$2\\sqrt{3}$",
+      "C": "$4\\sqrt{3}$",
+      "D": "$4$"
+    },
+    "answer": "B",
+    "solution": "Sześciokąt foremny o boku $a$ składa się z sześciu trójkątów równobocznych o boku $a$. Pole jednego z nich to $6\\sqrt{3}:6=\\sqrt{3}$, więc\n$\\frac{a^{2}\\sqrt{3}}{4}=\\sqrt{3}$\n$a^{2}=4$\n$a=2$\nOdcinek $AE$ to krótsza przekątna sześciokąta. Składa się z dwóch wysokości trójkątów równobocznych o boku $2$:\n$|AE|=2\\cdot \\frac{2\\sqrt{3}}{2}=2\\sqrt{3}$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "26",
+    "page": 25,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest trapez $ABCD$, w którym $AB\\parallel CD$ oraz przekątne $AC$ i $BD$ przecinają się w punkcie $O$ (zobacz rysunek). Wysokość tego trapezu jest równa $12$. Obwód trójkąta $ABO$ jest równy $39$, a obwód trójkąta $CDO$ jest równy $13$.\n[[FIG:p-2022grudzienprobnapodstawowa-f26]]\nWysokość trójkąta $ABO$ poprowadzona z punktu $O$ jest równa",
+    "options": {
+      "A": "$3$",
+      "B": "$4$",
+      "C": "$9$",
+      "D": "$6$"
+    },
+    "answer": "C",
+    "solution": "Proste $AB$ i $CD$ są równoległe, więc trójkąty $ABO$ i $CDO$ mają równe kąty, czyli są podobne. Skala podobieństwa jest równa stosunkowi obwodów:\n$39:13=3$\nWysokości tych trójkątów poprowadzone z punktu $O$ są w tej samej skali. Oznaczmy wysokość trójkąta $CDO$ przez $h$, wtedy wysokość trójkąta $ABO$ to $3h$.\nRazem dają wysokość trapezu:\n$h+3h=12$\n$h=3$\nWysokość trójkąta $ABO$ jest równa $3\\cdot 3=9$.\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "27",
+    "page": 25,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dany jest okrąg $\\mathcal{O}$ o równaniu\n$(x-3)^{2}+(y-3)^{2}=13$\nOkrąg $\\mathcal{O}$ przecina oś $Oy$ w punktach o współrzędnych",
+    "options": {
+      "A": "$(0,1)$ i $(0,5)$.",
+      "B": "$(0,1)$ i $(0,-5)$.",
+      "C": "$(1,0)$ i $(5,0)$.",
+      "D": "$(0,-1)$ i $(0,5)$."
+    },
+    "answer": "A",
+    "solution": "Każdy punkt osi $Oy$ ma pierwszą współrzędną równą $0$. Podstawiamy $x=0$ do równania okręgu:\n$(0-3)^{2}+(y-3)^{2}=13$\n$(y-3)^{2}=4$\n$y-3=2$ lub $y-3=-2$\n$y=5$ lub $y=1$\nPunkty przecięcia to $(0,1)$ i $(0,5)$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "28",
+    "page": 26,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dane są proste $k$ oraz $l$ o równaniach\n$k\\colon y=\\frac{1}{3}x-1$\n$l\\colon y=-3x+6$\nProste $k$ oraz $l$",
+    "options": {
+      "A": "nie mają punktów wspólnych.",
+      "B": "są prostopadłe.",
+      "C": "przecinają się w punkcie $P=(0,-1)$.",
+      "D": "się pokrywają."
+    },
+    "answer": "B",
+    "solution": "Współczynniki kierunkowe prostych $k$ i $l$ to $\\frac{1}{3}$ i $-3$. Mnożymy je:\n$\\frac{1}{3}\\cdot (-3)=-1$\nIloczyn współczynników kierunkowych jest równy $-1$, więc proste są prostopadłe.\nOdpowiedź C odpada, bo punkt $(0,-1)$ nie leży na prostej $l$: dla $x=0$ mamy na niej $y=6$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "29",
+    "page": 26,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dane są punkty $A=(1,2)$ i $B=(2m,m)$, gdzie $m$ jest liczbą rzeczywistą, oraz prosta $k$ o równaniu $y=-x-1$.\nProsta przechodząca przez punkty $A$ i $B$ jest równoległa do prostej $k$, gdy",
+    "options": {
+      "A": "$m=-1$",
+      "B": "$m=1$",
+      "C": "$m=\\frac{1}{2}$",
+      "D": "$m=2$"
+    },
+    "answer": "B",
+    "solution": "Proste równoległe mają równe współczynniki kierunkowe. Prosta $k$ ma współczynnik kierunkowy $-1$, więc prosta $AB$ też musi mieć współczynnik $-1$:\n$\\frac{m-2}{2m-1}=-1$\n$m-2=-2m+1$\n$3m=3$\n$m=1$\nSprawdzenie: dla $m=1$ mamy $B=(2,1)$, a prosta przez $(1,2)$ i $(2,1)$ ma współczynnik kierunkowy $-1$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-30.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "30.1",
+    "page": 27,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $9$. Wierzchołki podstawy $ABCD$ sześcianu połączono odcinkami z punktem $W$, który jest punktem przecięcia przekątnych podstawy $EFGH$. Otrzymano w ten sposób ostrosłup prawidłowy czworokątny $ABCDW$ (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f30]]\nObjętość $V$ ostrosłupa $ABCDW$ jest równa",
+    "options": {
+      "A": "$243$",
+      "B": "$364{,}5$",
+      "C": "$489$",
+      "D": "$729$"
+    },
+    "answer": "A",
+    "solution": "Podstawą ostrosłupa jest kwadrat o boku $9$, a wysokość ostrosłupa jest równa krawędzi sześcianu, czyli $9$.\n$V=\\frac{1}{3}\\cdot 9^{2}\\cdot 9=\\frac{729}{3}$\n$=243$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-30.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "30.2",
+    "page": 28,
+    "points": 2,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $9$. Wierzchołki podstawy $ABCD$ sześcianu połączono odcinkami z punktem $W$, który jest punktem przecięcia przekątnych podstawy $EFGH$. Otrzymano w ten sposób ostrosłup prawidłowy czworokątny $ABCDW$ (zobacz rysunek).\n[[FIG:p-2022grudzienprobnapodstawowa-f30]]\nOblicz cosinus kąta nachylenia krawędzi bocznej ostrosłupa do płaszczyzny podstawy.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$\\frac{\\sqrt{3}}{3}$",
+    "solution": "Niech $S$ będzie środkiem kwadratu $ABCD$. Odcinek $WS$ jest wysokością ostrosłupa, więc $|WS|=9$. Szukanym kątem jest kąt $WAS$ w trójkącie prostokątnym $ASW$.\nOdcinek $AS$ to połowa przekątnej kwadratu o boku $9$:\n$|AS|=\\frac{9\\sqrt{2}}{2}$\nDługość krawędzi bocznej obliczamy z twierdzenia Pitagorasa:\n$|AW|^{2}=\\left(\\frac{9\\sqrt{2}}{2}\\right)^{2}+9^{2}$\n$|AW|^{2}=\\frac{81}{2}+81=\\frac{243}{2}$\nObliczamy kwadrat cosinusa szukanego kąta $\\alpha$:\n$\\cos ^{2}\\alpha =\\frac{|AS|^{2}}{|AW|^{2}}$\n$=\\frac{81}{2}:\\frac{243}{2}=\\frac{1}{3}$\nKąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$\nOdpowiedź: cosinus szukanego kąta jest równy $\\frac{\\sqrt{3}}{3}$.",
+    "has_figure": true,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "31",
+    "page": 29,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest sześcian $\\mathcal{F}$ o krawędzi długości $a$ i objętości $V$ oraz sześcian $\\mathcal{G}$ o krawędzi długości $3a$.\nObjętość sześcianu $\\mathcal{G}$ jest równa",
+    "options": {
+      "A": "$3V$",
+      "B": "$9V$",
+      "C": "$18V$",
+      "D": "$27V$"
+    },
+    "answer": "D",
+    "solution": "Objętość sześcianu $\\mathcal{F}$ to $V=a^{3}$. Obliczamy objętość sześcianu $\\mathcal{G}$:\n$(3a)^{3}=27a^{3}=27V$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "32",
+    "page": 29,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na loterii stosunek liczby losów wygrywających do liczby losów przegrywających jest równy $2:7$. Zakupiono jeden los z tej loterii.\nPrawdopodobieństwo zdarzenia polegającego na tym, że zakupiony los jest wygrywający, jest równe",
+    "options": {
+      "A": "$\\frac{1}{9}$",
+      "B": "$\\frac{1}{2}$",
+      "C": "$\\frac{2}{9}$",
+      "D": "$\\frac{2}{7}$"
+    },
+    "answer": "C",
+    "solution": "Oznaczmy liczbę losów wygrywających przez $2x$, a przegrywających przez $7x$. Wszystkich losów jest wtedy $2x+7x=9x$.\nPrawdopodobieństwo, że los jest wygrywający:\n$\\frac{2x}{9x}=\\frac{2}{9}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  },
+  "p-2022grudzienprobnapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Grudzień 2022 (próbny CKE)",
+    "number": "33",
+    "page": 30,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "W eksperymencie badano kiełkowanie nasion w pięciu donicach. Na koniec eksperymentu policzono wykiełkowane nasiona w każdej z donic:\n• w I donicy – $133$ nasiona\n• w II donicy – $140$ nasion\n• w III donicy – $119$ nasion\n• w IV donicy – $147$ nasion\n• w V donicy – $161$ nasion.\nOdchylenie standardowe liczby wykiełkowanych nasion jest równe $\\sigma =14$.\nPodaj numery donic, w których liczba wykiełkowanych nasion mieści się w przedziale określonym przez jedno odchylenie standardowe od średniej.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "I, II, IV",
+    "solution": "Obliczamy średnią liczbę wykiełkowanych nasion. Suma to $133+140+119+147+161=700$, więc średnia jest równa\n$700:5=140$\nPrzedział określony przez jedno odchylenie standardowe od średniej ma końce:\n$140-14=126$\n$140+14=154$\nSprawdzamy, które liczby należą do przedziału $[126,154]$: należą $133$, $140$ i $147$, a nie należą $119$ i $161$.\nOdpowiedź: są to donice o numerach I, II i IV.",
+    "has_figure": false,
+    "_note": "CKE, 15 grudnia 2022 (MMAP-P0-100-2212); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone. Zad. 5 pominięte: to samo co p-2023sierpienpoprawkowapodstawowa-30"
+  }
+}

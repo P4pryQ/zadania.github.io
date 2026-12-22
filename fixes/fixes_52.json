@@ -1,0 +1,851 @@
+{
+  "p-2021sierpienpoprawkowapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $9^{-10}\\cdot 3^{19}$ jest równa",
+    "options": {
+      "A": "$27^{9}$",
+      "B": "$9^{-2}$",
+      "C": "$3^{10}$",
+      "D": "$3^{-1}$"
+    },
+    "answer": "D",
+    "solution": "Zapisujemy pierwszą potęgę jako potęgę liczby $3$:\n$9^{-10}=(3^{2})^{-10}=3^{-20}$\nPrzy mnożeniu potęg o tej samej podstawie dodajemy wykładniki:\n$3^{-20}\\cdot 3^{19}=3^{-1}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\log _{6}9+2\\log _{6}2$ jest równa",
+    "options": {
+      "A": "$\\log _{6}\\frac{9}{4}$",
+      "B": "$1$",
+      "C": "$2$",
+      "D": "$\\log _{6}\\frac{81}{2}$"
+    },
+    "answer": "C",
+    "solution": "Czynnik $2$ przed logarytmem zapisujemy jako wykładnik:\n$2\\log _{6}2=\\log _{6}2^{2}$\n$=\\log _{6}4$\nSuma logarytmów o tej samej podstawie to logarytm iloczynu:\n$\\log _{6}9+\\log _{6}4=\\log _{6}36$\n$\\log _{6}36=2$, bo $6^{2}=36$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $x$ i każdej liczby rzeczywistej $y$ wyrażenie $(3x+8y)^{2}$ jest równe",
+    "options": {
+      "A": "$9x^{2}+48xy+64y^{2}$",
+      "B": "$9x^{2}+64y^{2}$",
+      "C": "$3x^{2}+48xy+8y^{2}$",
+      "D": "$3x^{2}+8y^{2}$"
+    },
+    "answer": "A",
+    "solution": "Stosujemy wzór $(a+b)^{2}=a^{2}+2ab+b^{2}$ dla $a=3x$ i $b=8y$:\n$a^{2}=(3x)^{2}=9x^{2}$\n$2ab=2\\cdot 3x\\cdot 8y$\n$=48xy$\n$b^{2}=(8y)^{2}=64y^{2}$\nWyrażenie jest równe $9x^{2}+48xy+64y^{2}$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $(-2)$ jest rozwiązaniem równania",
+    "options": {
+      "A": "$x^{2}+4=0$",
+      "B": "$\\frac{x+2}{2}=1$",
+      "C": "$\\frac{x}{x+2}=0$",
+      "D": "$x^{2}(x+2)+2(x+2)=0$"
+    },
+    "answer": "D",
+    "solution": "Podstawiamy $x=-2$ do lewej strony każdego równania:\nA. $(-2)^{2}+4=8$, a nie $0$.\nB. $\\frac{-2+2}{2}=0$, a nie $1$.\nC. Mianownik $x+2$ jest równy $0$, więc wyrażenie nie ma sensu dla $x=-2$.\nD. $(-2)^{2}\\cdot 0+2\\cdot 0=0$, czyli równość jest prawdziwa.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "6",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $5-\\frac{2-6x}{4}\\ge 2x+1$ jest przedział",
+    "options": {
+      "A": "$(-\\infty ,1\\rangle$",
+      "B": "$\\langle 1,+\\infty )$",
+      "C": "$(-\\infty ,7\\rangle$",
+      "D": "$\\langle 7,+\\infty )$"
+    },
+    "answer": "C",
+    "solution": "Mnożymy obie strony nierówności przez $4$:\n$20-(2-6x)\\ge 8x+4$\n$18+6x\\ge 8x+4$\n$-2x\\ge -14$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x\\le 7$\nZbiorem rozwiązań jest przedział $(-\\infty ,7\\rangle$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=-2x+4$. Wykres funkcji $f$ przesunięto wzdłuż osi $Ox$ o $2$ jednostki w lewo (tzn. przeciwnie do zwrotu osi), w wyniku czego otrzymano wykres funkcji $g$. Funkcja $g$ jest określona wzorem",
+    "options": {
+      "A": "$g(x)=-2x+2$",
+      "B": "$g(x)=-2x$",
+      "C": "$g(x)=-2x+6$",
+      "D": "$g(x)=-2x+8$"
+    },
+    "answer": "B",
+    "solution": "Przesunięcie wykresu o $2$ jednostki w lewo oznacza, że $g(x)=f(x+2)$:\n$g(x)=-2(x+2)+4$\n$g(x)=-2x-4+4$\n$g(x)=-2x$\nSprawdzenie: miejscem zerowym funkcji $f$ jest $2$, a funkcji $g$ jest $0$, czyli liczba o $2$ mniejsza.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=ax+4$ dla każdej liczby rzeczywistej $x$. Miejscem zerowym tej funkcji jest liczba $(-1)$. Wtedy",
+    "options": {
+      "A": "$a=-4$",
+      "B": "$a=1$",
+      "C": "$a=4$",
+      "D": "$a=5$"
+    },
+    "answer": "C",
+    "solution": "Liczba $-1$ jest miejscem zerowym, więc $f(-1)=0$:\n$a\\cdot (-1)+4=0$\n$a=4$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $k$ przechodzi przez punkt $A=(2,-3)$ i jest nachylona do osi $Ox$ pod kątem $45^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f9]]\nProsta $k$ ma równanie",
+    "options": {
+      "A": "$y=x-5$",
+      "B": "$y=-x-1$",
+      "C": "$y=-x+5$",
+      "D": "$y=x+5$"
+    },
+    "answer": "A",
+    "solution": "Współczynnik kierunkowy prostej jest równy tangensowi kąta nachylenia do osi $Ox$:\n$a=\\operatorname{tg}45^{\\circ}=1$\nProsta ma równanie $y=x+b$. Podstawiamy współrzędne punktu $A=(2,-3)$:\n$-3=2+b$\n$b=-5$\nRównanie prostej to $y=x-5$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-2(x+3)(x-5)$. Wierzchołek paraboli, która jest wykresem funkcji $f$, ma współrzędną $x$ równą",
+    "options": {
+      "A": "$(-3)$",
+      "B": "$(-1)$",
+      "C": "$1$",
+      "D": "$5$"
+    },
+    "answer": "C",
+    "solution": "Z postaci iloczynowej odczytujemy miejsca zerowe: $-3$ i $5$. Pierwsza współrzędna wierzchołka leży w połowie między nimi:\n$p=\\frac{-3+5}{2}=1$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=-x^{2}+4$ dla każdej liczby rzeczywistej $x$. Zbiorem wartości funkcji $f$ jest przedział",
+    "options": {
+      "A": "$(-\\infty ,-2\\rangle$",
+      "B": "$\\langle 2,+\\infty )$",
+      "C": "$\\langle -4,+\\infty )$",
+      "D": "$(-\\infty ,4\\rangle$"
+    },
+    "answer": "D",
+    "solution": "Wykresem funkcji jest parabola o wierzchołku $(0,4)$. Współczynnik przy $x^{2}$ jest ujemny, więc ramiona paraboli są skierowane w dół.\nNajwiększą wartością funkcji jest $4$, a wartości najmniejszej nie ma. Zbiorem wartości jest przedział $(-\\infty ,4\\rangle$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$.\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f12]]\nJeden spośród podanych poniżej wzorów jest wzorem tej funkcji. Wskaż wzór funkcji $f$.",
+    "options": {
+      "A": "$f(x)=x^{2}-6x+11$",
+      "B": "$f(x)=-x^{2}+x+2$",
+      "C": "$f(x)=x^{2}-6x-7$",
+      "D": "$f(x)=-x^{2}+6x-7$"
+    },
+    "answer": "D",
+    "solution": "Ramiona paraboli są skierowane w dół, więc współczynnik przy $x^{2}$ jest ujemny. To wyklucza odpowiedzi A i C.\nWykres przecina oś $Oy$ poniżej osi $Ox$, więc $f(0)<0$. Sprawdzamy pozostałe wzory:\nB. $f(0)=2$, czyli liczba dodatnia. Wzór nie pasuje.\nD. $f(0)=-7$, czyli liczba ujemna. Wzór pasuje.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg arytmetyczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Różnica tego ciągu jest równa $2$. Wtedy",
+    "options": {
+      "A": "$a_{24}-a_{6}=18$",
+      "B": "$a_{24}-a_{6}=20$",
+      "C": "$a_{24}-a_{6}=36$",
+      "D": "$a_{24}-a_{6}=38$"
+    },
+    "answer": "C",
+    "solution": "Od wyrazu $a_{6}$ do wyrazu $a_{24}$ jest $24-6=18$ kroków, a każdy zwiększa wyraz o różnicę $2$:\n$a_{24}-a_{6}=18\\cdot 2=36$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "14",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Suma wszystkich liczb całkowitych dodatnich parzystych i jednocześnie mniejszych od $1001$ jest równa",
+    "options": {
+      "A": "$\\frac{2+998}{2}\\cdot 499$",
+      "B": "$\\frac{2+1000}{2}\\cdot 500$",
+      "C": "$\\frac{2+1001}{2}\\cdot 500$",
+      "D": "$\\frac{1+1001}{2}\\cdot 1001$"
+    },
+    "answer": "B",
+    "solution": "Liczby parzyste dodatnie mniejsze od $1001$ to $2$, $4$, $6$, …, $1000$. Tworzą ciąg arytmetyczny o pierwszym wyrazie $2$ i ostatnim $1000$.\nJest ich $1000:2=500$.\nZe wzoru na sumę wyrazów ciągu arytmetycznego:\n$S_{500}=\\frac{2+1000}{2}\\cdot 500$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Trójwyrazowy ciąg $(2,x,18)$ jest rosnącym ciągiem geometrycznym. Wtedy",
+    "options": {
+      "A": "$x=16$",
+      "B": "$x=10$",
+      "C": "$x=6$",
+      "D": "$x=9$"
+    },
+    "answer": "C",
+    "solution": "W ciągu geometrycznym kwadrat środkowego wyrazu jest równy iloczynowi wyrazów sąsiednich:\n$x^{2}=2\\cdot 18=36$\n$x=6$ lub $x=-6$\nCiąg jest rosnący, więc $x$ leży między $2$ a $18$. Zatem $x=6$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry i $\\sin \\alpha =\\frac{7}{25}$. Wynika stąd, że",
+    "options": {
+      "A": "$\\cos \\alpha =\\frac{576}{625}$",
+      "B": "$\\cos \\alpha =\\frac{24}{25}$",
+      "C": "$\\cos \\alpha =-\\sqrt{\\frac{24}{25}}$",
+      "D": "$\\cos \\alpha =\\frac{18}{25}$"
+    },
+    "answer": "B",
+    "solution": "Korzystamy z jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$\\cos ^{2}\\alpha =1-\\frac{49}{625}=\\frac{576}{625}$\nKąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\frac{24}{25}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Czworokąt $ABCD$ jest wpisany w okrąg o środku $S$. Bok $AD$ jest średnicą tego okręgu, a miara kąta $BDC$ jest równa $20^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f17]]\nWtedy miara kąta $BSC$ jest równa",
+    "options": {
+      "A": "$10^{\\circ}$",
+      "B": "$20^{\\circ}$",
+      "C": "$30^{\\circ}$",
+      "D": "$40^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Kąt wpisany $BDC$ i kąt środkowy $BSC$ są oparte na tym samym łuku $BC$. Kąt środkowy jest dwa razy większy od wpisanego:\n$|\\measuredangle BSC|=2\\cdot 20^{\\circ}$\n$=40^{\\circ}$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "18",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Okrąg o środku w punkcie $O$ jest wpisany w trójkąt $ABC$. Wiadomo, że $|AB|=|AC|$ i $|\\measuredangle BOC|=100^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f18]]\nMiara kąta $BAC$ jest równa",
+    "options": {
+      "A": "$20^{\\circ}$",
+      "B": "$30^{\\circ}$",
+      "C": "$40^{\\circ}$",
+      "D": "$50^{\\circ}$"
+    },
+    "answer": "A",
+    "solution": "Środek okręgu wpisanego w trójkąt leży na dwusiecznych jego kątów, więc odcinki $BO$ i $CO$ dzielą kąty $ABC$ i $ACB$ na połowy.\nW trójkącie $BOC$ kąty przy wierzchołkach $B$ i $C$ mają razem $180^{\\circ}-100^{\\circ}=80^{\\circ}$. To połowa sumy kątów $ABC$ i $ACB$, więc te kąty mają razem $2\\cdot 80^{\\circ}=160^{\\circ}$.\nZatem\n$|\\measuredangle BAC|=180^{\\circ}-160^{\\circ}$\n$|\\measuredangle BAC|=20^{\\circ}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku w punkcie $O$. Cięciwy $DB$ i $AC$ przecinają się w punkcie $E$, $|\\measuredangle ACB|=55^{\\circ}$ oraz $|\\measuredangle AEB|=140^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f19]]\nMiara kąta $DAC$ jest równa",
+    "options": {
+      "A": "$45^{\\circ}$",
+      "B": "$55^{\\circ}$",
+      "C": "$70^{\\circ}$",
+      "D": "$85^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Kąty wpisane $ADB$ i $ACB$ są oparte na tym samym łuku $AB$, więc są równe:\n$|\\measuredangle ADB|=55^{\\circ}$\nKąty $AED$ i $AEB$ są przyległe:\n$|\\measuredangle AED|=180^{\\circ}-140^{\\circ}$\n$|\\measuredangle AED|=40^{\\circ}$\nSuma kątów trójkąta $AED$ jest równa $180^{\\circ}$. Kąt $DAE$ to ten sam kąt co $DAC$, więc jego miara jest równa $180^{\\circ}-55^{\\circ}-40^{\\circ}=85^{\\circ}$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "20",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Przekątna $AC$ prostokąta $ABCD$ ma długość $70$. Na boku $AB$ obrano punkt $E$, na przekątnej $AC$ obrano punkt $F$, a na boku $AD$ obrano punkt $G$ – tak, że czworokąt $AEFG$ jest prostokątem (zobacz rysunek). Ponadto $|EF|=30$ i $|GF|=40$.\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f20]]\nObwód prostokąta $ABCD$ jest równy",
+    "options": {
+      "A": "$158$",
+      "B": "$196$",
+      "C": "$336$",
+      "D": "$490$"
+    },
+    "answer": "B",
+    "solution": "Odcinek $AF$ jest przekątną prostokąta $AEFG$ o bokach $40$ i $30$. Z twierdzenia Pitagorasa:\n$|AF|^{2}=40^{2}+30^{2}$\n$=2500$\n$|AF|=50$\nProstokąty $ABCD$ i $AEFG$ są podobne, bo ich przekątne leżą na tej samej prostej. Skala podobieństwa jest równa stosunkowi przekątnych: $\\frac{70}{50}=\\frac{7}{5}$.\nObwód prostokąta $AEFG$ jest równy $2\\cdot (40+30)=140$. Obwód prostokąta $ABCD$ jest $\\frac{7}{5}$ razy większy:\n$140\\cdot \\frac{7}{5}=196$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "21",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W układzie współrzędnych dane są dwa punkty $A=(1,-2)$ oraz $B=(3,1)$. Współczynnik kierunkowy prostej $AB$ jest równy",
+    "options": {
+      "A": "$\\left(-\\frac{3}{2}\\right)$",
+      "B": "$\\left(-\\frac{2}{3}\\right)$",
+      "C": "$\\frac{2}{3}$",
+      "D": "$\\frac{3}{2}$"
+    },
+    "answer": "D",
+    "solution": "Współczynnik kierunkowy to iloraz różnicy drugich współrzędnych i różnicy pierwszych współrzędnych:\n$a=\\frac{1-(-2)}{3-1}=\\frac{3}{2}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "22",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $k$ ma równanie $y=-\\frac{4}{7}x+24$. Współczynnik kierunkowy prostej prostopadłej do prostej $k$ jest równy",
+    "options": {
+      "A": "$\\frac{7}{4}$",
+      "B": "$\\left(-\\frac{7}{4}\\right)$",
+      "C": "$\\left(-\\frac{4}{7}\\right)$",
+      "D": "$\\frac{4}{7}$"
+    },
+    "answer": "A",
+    "solution": "Iloczyn współczynników kierunkowych prostych prostopadłych jest równy $-1$. Oznaczmy szukany współczynnik przez $a$:\n$-\\frac{4}{7}\\cdot a=-1$\n$a=\\frac{7}{4}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A=(3,7)$ i $C=(-4,6)$ są końcami przekątnej kwadratu $ABCD$. Promień okręgu opisanego na tym kwadracie jest równy",
+    "options": {
+      "A": "$\\frac{\\sqrt{2}}{2}$",
+      "B": "$\\frac{5}{2}$",
+      "C": "$\\frac{5\\sqrt{2}}{2}$",
+      "D": "$5$"
+    },
+    "answer": "C",
+    "solution": "Obliczamy długość przekątnej:\n$|AC|=\\sqrt{(-7)^{2}+(-1)^{2}}$\n$|AC|=\\sqrt{50}=5\\sqrt{2}$\nPrzekątna kwadratu jest średnicą okręgu opisanego na tym kwadracie, więc promień jest dwa razy krótszy:\n$R=\\frac{5\\sqrt{2}}{2}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "24",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Każda krawędź graniastosłupa prawidłowego sześciokątnego ma długość równą $2$ (zobacz rysunek).\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f24]]\nPole powierzchni całkowitej tego graniastosłupa jest równe",
+    "options": {
+      "A": "$24+2\\sqrt{3}$",
+      "B": "$24+6\\sqrt{3}$",
+      "C": "$24+12\\sqrt{3}$",
+      "D": "$24+24\\sqrt{3}$"
+    },
+    "answer": "C",
+    "solution": "Powierzchnia boczna składa się z $6$ kwadratów o boku $2$:\n$P_{b}=6\\cdot 2^{2}=24$\nPodstawa to sześciokąt foremny, czyli $6$ trójkątów równobocznych o boku $2$:\n$P_{p}=6\\cdot \\frac{2^{2}\\sqrt{3}}{4}=6\\sqrt{3}$\nGraniastosłup ma dwie podstawy:\n$P_{c}=24+2\\cdot 6\\sqrt{3}$\n$P_{c}=24+12\\sqrt{3}$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "25",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Przekątna sześcianu jest równa $6$. Wynika stąd, że objętość tego sześcianu jest równa",
+    "options": {
+      "A": "$24\\sqrt{3}$",
+      "B": "$72$",
+      "C": "$54\\sqrt{2}$",
+      "D": "$648\\sqrt{3}$"
+    },
+    "answer": "A",
+    "solution": "Przekątna sześcianu o krawędzi $a$ ma długość $a\\sqrt{3}$:\n$a\\sqrt{3}=6$\n$a=\\frac{6}{\\sqrt{3}}=2\\sqrt{3}$\nObliczamy objętość:\n$V=(2\\sqrt{3})^{3}=8\\cdot 3\\sqrt{3}$\n$V=24\\sqrt{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wszystkich liczb naturalnych pięciocyfrowych parzystych jest",
+    "options": {
+      "A": "$9\\cdot 2\\cdot 10^{3}$",
+      "B": "$9\\cdot 5\\cdot 10^{3}$",
+      "C": "$5\\cdot 10^{4}$",
+      "D": "$4\\cdot 10^{5}$"
+    },
+    "answer": "B",
+    "solution": "Pierwsza cyfra nie może być zerem, więc ma $9$ możliwości.\nDruga, trzecia i czwarta cyfra są dowolne, czyli każda ma $10$ możliwości.\nOstatnia cyfra musi być parzysta: $0$, $2$, $4$, $6$ albo $8$. To $5$ możliwości.\nZ reguły mnożenia:\n$9\\cdot 10^{3}\\cdot 5=9\\cdot 5\\cdot 10^{3}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "27",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W pudełku znajdują się tylko kule białe i kule czerwone. Stosunek liczby kul białych do liczby kul czerwonych jest równy $3:4$. Wylosowanie każdej kuli z tego pudełka jest jednakowo prawdopodobne. Losujemy jedną kulę. Niech $A$ oznacza zdarzenie polegające na tym, że wylosowana z pudełka kula będzie biała. Prawdopodobieństwo zdarzenia $A$ jest równe",
+    "options": {
+      "A": "$\\frac{1}{4}$",
+      "B": "$\\frac{1}{3}$",
+      "C": "$\\frac{3}{7}$",
+      "D": "$\\frac{3}{4}$"
+    },
+    "answer": "C",
+    "solution": "Stosunek liczby kul białych do czerwonych jest równy $3:4$, więc kul białych jest $3x$, a czerwonych $4x$. Wszystkich kul jest $3x+4x=7x$.\nPrawdopodobieństwo wylosowania kuli białej jest równe\n$P(A)=\\frac{3x}{7x}=\\frac{3}{7}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "28",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Średnia arytmetyczna pięciu liczb: $5x+6$, $6x+7$, $7x+8$, $8x+9$, $9x+10$, jest równa $8$. Wtedy $x$ jest równe",
+    "options": {
+      "A": "$(-35)$",
+      "B": "$0$",
+      "C": "$0{,}35$",
+      "D": "$35$"
+    },
+    "answer": "B",
+    "solution": "Dodajemy osobno wyrazy z $x$ i liczby. Wyrazy z $x$ dają razem $35x$, bo $5+6+7+8+9=35$, a liczby dają $6+7+8+9+10=40$.\nSuma pięciu liczb jest równa ich średniej pomnożonej przez $5$, czyli $8\\cdot 5=40$:\n$35x+40=40$\n$x=0$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "29",
+    "page": 16,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$x^{2}-5\\ge 4x$",
+    "options": null,
+    "answer": "$(-\\infty ,-1\\rangle \\cup \\langle 5,+\\infty )$",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$x^{2}-4x-5\\ge 0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-4)^{2}-4\\cdot 1\\cdot (-5)=36$, $\\sqrt{\\Delta }=6$\n$x_{1}=\\frac{4-6}{2}=-1$, $x_{2}=\\frac{4+6}{2}=5$\nRamiona paraboli są skierowane w górę, więc trójmian jest nieujemny na zewnątrz miejsc zerowych, razem z nimi.\nOdpowiedź: $x\\in (-\\infty ,-1\\rangle \\cup \\langle 5,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "30",
+    "page": 17,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$\\frac{x+8}{x-7}=2x$",
+    "options": null,
+    "answer": "$x=-\\frac{1}{2}$, $x=8$",
+    "solution": "Mianownik nie może być równy $0$, więc $x\\ne 7$.\nMnożymy obie strony równania przez $x-7$:\n$x+8=2x(x-7)$\n$x+8=2x^{2}-14x$\n$2x^{2}-15x-8=0$\n$\\Delta =(-15)^{2}-4\\cdot 2\\cdot (-8)=289$, $\\sqrt{\\Delta }=17$\n$x_{1}=\\frac{15-17}{4}=-\\frac{1}{2}$, $x_{2}=\\frac{15+17}{4}=8$\nObie liczby są różne od $7$, więc obie są rozwiązaniami.\nOdpowiedź: $x=-\\frac{1}{2}$ lub $x=8$.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "31",
+    "page": 18,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $a$ i każdej liczby rzeczywistej $b$ spełniona jest nierówność\n$b(5b-4a)+a^{2}\\ge 0$",
+    "options": null,
+    "answer": "",
+    "solution": "Wykonujemy mnożenie po lewej stronie:\n$5b^{2}-4ab+a^{2}\\ge 0$\nZapisujemy $5b^{2}$ jako $b^{2}+4b^{2}$:\n$b^{2}+4b^{2}-4ab+a^{2}\\ge 0$\nTrzy ostatnie składniki to kwadrat różnicy, bo $(2b-a)^{2}=4b^{2}-4ab+a^{2}$:\n$b^{2}+(2b-a)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc suma dwóch kwadratów też jest nieujemna. Otrzymana nierówność jest prawdziwa dla wszystkich liczb rzeczywistych $a$ i $b$.\nWszystkie przekształcenia były równoważne, więc prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "32",
+    "page": 19,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "W trójkącie $ABC$ kąt przy wierzchołku $A$ jest prosty, a kąt przy wierzchołku $B$ ma miarę $30^{\\circ}$. Na boku $AB$ tego trójkąta obrano punkt $D$ tak, że miara kąta $CDA$ jest równa $60^{\\circ}$ oraz $|AD|=6$ (zobacz rysunek). Oblicz $|BD|$.\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f32]]",
+    "options": null,
+    "answer": "$12$",
+    "solution": "Trójkąt $ADC$ jest prostokątny (kąt prosty przy $A$), a jego kąt przy wierzchołku $D$ ma miarę $60^{\\circ}$:\n$\\cos 60^{\\circ}=\\frac{|AD|}{|CD|}$\n$\\frac{1}{2}=\\frac{6}{|CD|}$\n$|CD|=12$\nKąt $CDB$ jest przyległy do kąta $CDA$, więc ma miarę $180^{\\circ}-60^{\\circ}=120^{\\circ}$.\nW trójkącie $BCD$ kąt przy wierzchołku $B$ ma miarę $30^{\\circ}$, więc kąt przy wierzchołku $C$ ma miarę $180^{\\circ}-120^{\\circ}-30^{\\circ}=30^{\\circ}$.\nTrójkąt $BCD$ ma dwa równe kąty, więc jest równoramienny:\n$|BD|=|CD|=12$\nOdpowiedź: $|BD|=12$.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "33",
+    "page": 20,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest trapez $ABCD$ o podstawach $AB$ i $CD$. Przekątne $AC$ i $BD$ tego trapezu przecinają się w punkcie $S$ (zobacz rysunek) tak, że $\\frac{|AS|}{|SC|}=\\frac{3}{2}$. Pole trójkąta $ABS$ jest równe $12$. Oblicz pole trójkąta $CDS$.\n[[FIG:p-2021sierpienpoprawkowapodstawowa-f33]]",
+    "options": null,
+    "answer": "$\\frac{16}{3}$",
+    "solution": "Podstawy trapezu są równoległe, więc kąty naprzemianległe są równe: kąt $SAB$ jest równy kątowi $SCD$, a kąt $SBA$ jest równy kątowi $SDC$. Trójkąty $ABS$ i $CDS$ są podobne.\nBokowi $AS$ odpowiada bok $CS$, więc skala podobieństwa trójkąta $ABS$ do trójkąta $CDS$ jest równa $\\frac{3}{2}$.\nStosunek pól figur podobnych jest równy kwadratowi skali. Oznaczmy pole trójkąta $CDS$ przez $P$:\n$\\frac{12}{P}=\\left(\\frac{3}{2}\\right)^{2}$\n$\\frac{12}{P}=\\frac{9}{4}$\n$P=\\frac{12\\cdot 4}{9}=\\frac{16}{3}$\nOdpowiedź: pole trójkąta $CDS$ jest równe $\\frac{16}{3}$.",
+    "has_figure": true,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "34",
+    "page": 21,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego do sześciu oczek. Niech $A$ oznacza zdarzenie polegające na tym, że iloczyn liczb oczek wyrzuconych w dwóch rzutach jest równy $12$. Oblicz prawdopodobieństwo zdarzenia $A$.",
+    "options": null,
+    "answer": "$\\frac{1}{9}$",
+    "solution": "Wynikiem doświadczenia jest para liczb od $1$ do $6$. Wszystkich wyników jest $|\\Omega |=6\\cdot 6=36$ i są jednakowo prawdopodobne.\nWypisujemy pary o iloczynie $12$:\n$(2,6)$, $(6,2)$, $(3,4)$, $(4,3)$\nZatem $|A|=4$ i\n$P(A)=\\frac{4}{36}=\\frac{1}{9}$\nOdpowiedź: $P(A)=\\frac{1}{9}$.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021sierpienpoprawkowapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)",
+    "number": "35",
+    "page": 22,
+    "points": 5,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=\\frac{5-3n}{7}$ dla każdej liczby naturalnej $n\\ge 1$. Trójwyrazowy ciąg $(a_{4},\\ x^{2}+2,\\ a_{11})$, gdzie $x$ jest liczbą rzeczywistą, jest geometryczny. Oblicz $x$ oraz iloraz tego ciągu geometrycznego.",
+    "options": null,
+    "answer": "$x=0$, iloraz: $-2$",
+    "solution": "Obliczamy czwarty i jedenasty wyraz ciągu $(a_{n})$:\n$a_{4}=\\frac{5-12}{7}=-1$\n$a_{11}=\\frac{5-33}{7}=-4$\nCiąg geometryczny ma więc postać $(-1,\\ x^{2}+2,\\ {-4})$. Kwadrat środkowego wyrazu jest równy iloczynowi wyrazów sąsiednich:\n$(x^{2}+2)^{2}=(-1)\\cdot (-4)$\n$(x^{2}+2)^{2}=4$\n$x^{2}+2=2$ lub $x^{2}+2=-2$\n$x^{2}=0$ lub $x^{2}=-4$\nKwadrat liczby rzeczywistej nie może być ujemny, więc zostaje $x^{2}=0$, czyli $x=0$.\nDla $x=0$ otrzymujemy ciąg $(-1,\\ 2,\\ {-4})$. Obliczamy jego iloraz:\n$q=\\frac{2}{-1}=-2$\nOdpowiedź: $x=0$, a iloraz ciągu jest równy $-2$.",
+    "has_figure": false,
+    "_note": "CKE, sierpień 2021, termin poprawkowy (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "p-2022sierpienpoprawkowapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\frac{8^{-40}}{2^{10}}$ jest równa",
+    "options": {
+      "A": "$4^{-4}$",
+      "B": "$4^{-50}$",
+      "C": "$2^{-47}$",
+      "D": "$2^{-130}$"
+    },
+    "answer": "D",
+    "solution": "$8^{-40}=\\left(2^{3}\\right)^{-40}=2^{-120}$\n$2^{-120}:2^{10}=2^{-120-10}$\n$=2^{-130}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\log _{2}32-\\log _{2}8$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$14$",
+      "C": "$16$",
+      "D": "$24$"
+    },
+    "answer": "A",
+    "solution": "$\\log _{2}32=5$, bo $2^{5}=32$.\n$\\log _{2}8=3$, bo $2^{3}=8$.\n$5-3=2$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(5-2\\sqrt{3}\\right)^{2}$ jest równa",
+    "options": {
+      "A": "$25+4\\sqrt{3}$",
+      "B": "$25-4\\sqrt{3}$",
+      "C": "$37+20\\sqrt{3}$",
+      "D": "$37-20\\sqrt{3}$"
+    },
+    "answer": "D",
+    "solution": "Stosujemy wzór $(a-b)^{2}=a^{2}-2ab+b^{2}$. Tutaj $a=5$ i $b=2\\sqrt{3}$:\n$a^{2}=25$\n$2ab=2\\cdot 5\\cdot 2\\sqrt{3}$\n$=20\\sqrt{3}$\n$b^{2}=4\\cdot 3=12$\nRazem: $25-20\\sqrt{3}+12=37-20\\sqrt{3}$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Cenę $x$ (w złotych) pewnego towaru obniżono najpierw o $30\\%$, a następnie obniżono o $20\\%$ w odniesieniu do ceny obowiązującej w danym momencie. Po obydwu tych obniżkach cena towaru jest równa",
+    "options": {
+      "A": "$0{,}36\\cdot x$ złotych.",
+      "B": "$0{,}44\\cdot x$ złotych.",
+      "C": "$0{,}50\\cdot x$ złotych.",
+      "D": "$0{,}56\\cdot x$ złotych."
+    },
+    "answer": "D",
+    "solution": "Po obniżce o $30\\%$ zostaje $70\\%$ ceny: $0{,}7x$.\nPo obniżce o $20\\%$ zostaje $80\\%$ tej nowej ceny:\n$0{,}8\\cdot 0{,}7x=0{,}56x$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Jednym z rozwiązań równania $5(x+1)-x^{2}(x+1)=0$ jest liczba",
+    "options": {
+      "A": "$1$",
+      "B": "$(-1)$",
+      "C": "$5$",
+      "D": "$(-5)$"
+    },
+    "answer": "B",
+    "solution": "Wyłączamy wspólny czynnik $(x+1)$ przed nawias:\n$(x+1)\\left(5-x^{2}\\right)=0$\n$x+1=0$ lub $5-x^{2}=0$\n$x=-1$ lub $x=-\\sqrt{5}$ lub $x=\\sqrt{5}$\nSpośród podanych liczb rozwiązaniem jest tylko $-1$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "6",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $\\frac{8x-3}{4}>6x$ jest przedział",
+    "options": {
+      "A": "$\\left(-\\infty ,-\\frac{3}{4}\\right)$",
+      "B": "$\\left(-\\frac{3}{4},+\\infty \\right)$",
+      "C": "$\\left(-\\infty ,-\\frac{3}{16}\\right)$",
+      "D": "$\\left(-\\frac{3}{16},+\\infty \\right)$"
+    },
+    "answer": "C",
+    "solution": "Mnożymy obie strony nierówności przez $4$:\n$8x-3>24x$\n$-16x>3$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x<-\\frac{3}{16}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Suma wszystkich rozwiązań równania $(2x-1)(2x-2)(x+2)=0$ jest równa",
+    "options": {
+      "A": "$\\left(-\\frac{7}{2}\\right)$",
+      "B": "$\\left(-\\frac{1}{2}\\right)$",
+      "C": "$\\frac{1}{2}$",
+      "D": "$1$"
+    },
+    "answer": "B",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$2x-1=0$, więc $x=\\frac{1}{2}$\n$2x-2=0$, więc $x=1$\n$x+2=0$, więc $x=-2$\nSuma rozwiązań: $\\frac{1}{2}+1-2=-\\frac{1}{2}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkt $A=(1,2)$ należy do wykresu funkcji $f$, określonej wzorem $f(x)=\\left(m^{2}-3\\right)x^{3}-m^{2}+m+1$ dla każdej liczby rzeczywistej $x$. Wtedy",
+    "options": {
+      "A": "$m=-4$",
+      "B": "$m=-2$",
+      "C": "$m=0$",
+      "D": "$m=4$"
+    },
+    "answer": "D",
+    "solution": "Punkt $A=(1,2)$ należy do wykresu, więc $f(1)=2$:\n$m^{2}-3-m^{2}+m+1=2$\n$m-2=2$\n$m=4$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja liniowa $f$ określona wzorem $f(x)=(2m-5)x+22$ jest rosnąca dla",
+    "options": {
+      "A": "$m>\\frac{2}{5}$",
+      "B": "$m>2{,}5$",
+      "C": "$m>0$",
+      "D": "$m>2$"
+    },
+    "answer": "B",
+    "solution": "Funkcja liniowa jest rosnąca, gdy jej współczynnik kierunkowy jest dodatni:\n$2m-5>0$\n$2m>5$\n$m>2{,}5$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "10",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ określona wzorem $f(x)=x^{2}+bx+c$ osiąga dla $x=2$ wartość najmniejszą równą $4$. Wtedy",
+    "options": {
+      "A": "$b=-4,\\ c=8$",
+      "B": "$b=4,\\ c=-8$",
+      "C": "$b=-4,\\ c=-8$",
+      "D": "$b=4,\\ c=8$"
+    },
+    "answer": "A",
+    "solution": "Funkcja osiąga wartość najmniejszą w wierzchołku, więc wierzchołkiem paraboli jest punkt $(2,4)$. Współczynnik przy $x^{2}$ jest równy $1$.\nZapisujemy wzór w postaci kanonicznej i przekształcamy:\n$f(x)=(x-2)^{2}+4$\n$f(x)=x^{2}-4x+4+4$\n$f(x)=x^{2}-4x+8$\nZatem $b=-4$ i $c=8$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dana jest funkcja kwadratowa $f$ określona wzorem $f(x)=-2(x-2)(x+1)$. Funkcja $f$ jest rosnąca w zbiorze",
+    "options": {
+      "A": "$\\left(-\\infty ,\\frac{1}{2}\\right\\rangle$",
+      "B": "$(-1,2)$",
+      "C": "$\\left(0,\\frac{5}{2}\\right)$",
+      "D": "$\\left\\langle \\frac{5}{2},+\\infty \\right)$"
+    },
+    "answer": "A",
+    "solution": "Z postaci iloczynowej odczytujemy miejsca zerowe: $-1$ i $2$. Pierwsza współrzędna wierzchołka jest ich średnią:\n$p=\\frac{-1+2}{2}=\\frac{1}{2}$\nWspółczynnik $a=-2$ jest ujemny, więc ramiona paraboli są skierowane w dół. Funkcja rośnie na lewo od wierzchołka, czyli w zbiorze $\\left(-\\infty ,\\frac{1}{2}\\right\\rangle$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono wykres funkcji $f$ określonej na zbiorze $\\langle -2,5)$.\n[[FIG:p-2022sierpienpoprawkowapodstawowa-f12]]\nFunkcja $g$ jest określona za pomocą funkcji $f$ następująco: $g(x)=f(x-1)$. Wykres funkcji $g$ można otrzymać poprzez odpowiednie przesunięcie wykresu funkcji $f$. Dziedziną funkcji $g$ jest zbiór",
+    "options": {
+      "A": "$\\langle 0,2)$",
+      "B": "$\\langle -1,6)$",
+      "C": "$\\langle -3,4)$",
+      "D": "$\\langle 1,3)$"
+    },
+    "answer": "B",
+    "solution": "Wykres funkcji $g(x)=f(x-1)$ powstaje przez przesunięcie wykresu funkcji $f$ o $1$ jednostkę w prawo.\nDziedzina przesuwa się tak samo: z $\\langle -2,5)$ otrzymujemy $\\langle -2+1,5+1)=\\langle -1,6)$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są ciągi $a_{n}=3n$ oraz $b_{n}=4n-2$, określone dla każdej liczby naturalnej $n\\ge 1$. Liczba $10$",
+    "options": {
+      "A": "jest wyrazem ciągu $(a_{n})$ i jest wyrazem ciągu $(b_{n})$.",
+      "B": "jest wyrazem ciągu $(a_{n})$ i nie jest wyrazem ciągu $(b_{n})$.",
+      "C": "nie jest wyrazem ciągu $(a_{n})$ i jest wyrazem ciągu $(b_{n})$.",
+      "D": "nie jest wyrazem ciągu $(a_{n})$ i nie jest wyrazem ciągu $(b_{n})$."
+    },
+    "answer": "C",
+    "solution": "Sprawdzamy, czy numer wyrazu równego $10$ jest liczbą naturalną.\nCiąg $(a_{n})$: $3n=10$, więc $n=\\frac{10}{3}$. To nie jest liczba naturalna, więc $10$ nie jest wyrazem ciągu $(a_{n})$.\nCiąg $(b_{n})$: $4n-2=10$, więc $4n=12$ i $n=3$. Zatem $b_{3}=10$, czyli $10$ jest wyrazem ciągu $(b_{n})$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "14",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest ciąg geometryczny $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$. Drugi wyraz tego ciągu oraz iloraz ciągu $(a_{n})$ są równe $2$. Suma pięciu początkowych kolejnych wyrazów tego ciągu jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$11$",
+      "C": "$21$",
+      "D": "$31$"
+    },
+    "answer": "D",
+    "solution": "Pierwszy wyraz: $a_{1}=a_{2}:q=2:2=1$.\nKolejne wyrazy powstają przez mnożenie przez $2$: $1$, $2$, $4$, $8$, $16$.\n$1+2+4+8+16=31$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W ciągu dwóch godzin trzy jednakowe maszyny produkują razem $1200$ guzików. Ile guzików wyprodukuje pięć takich maszyn w ciągu jednej godziny? Przyjmij, że maszyny pracują z taką samą, stałą wydajnością.",
+    "options": {
+      "A": "$800$",
+      "B": "$900$",
+      "C": "$1000$",
+      "D": "$1500$"
+    },
+    "answer": "C",
+    "solution": "Trzy maszyny w ciągu jednej godziny produkują $1200:2=600$ guzików.\nJedna maszyna w ciągu jednej godziny produkuje $600:3=200$ guzików.\nPięć maszyn w ciągu jednej godziny wyprodukuje $5\\cdot 200=1000$ guzików.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Trójkąt prostokątny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Przyprostokątna $AC$ trójkąta prostokątnego $ABC$ ma długość $6$, a przeciwprostokątna $AB$ ma długość $3\\sqrt{5}$. Wtedy tangens kąta ostrego $CAB$ tego trójkąta jest równy",
+    "options": {
+      "A": "$\\frac{\\sqrt{5}}{5}$",
+      "B": "$\\frac{2\\sqrt{5}}{5}$",
+      "C": "$\\frac{1}{2}$",
+      "D": "$2$"
+    },
+    "answer": "C",
+    "solution": "Drugą przyprostokątną obliczamy z twierdzenia Pitagorasa:\n$|BC|^{2}=\\left(3\\sqrt{5}\\right)^{2}-6^{2}$\n$|BC|^{2}=45-36=9$\n$|BC|=3$\nTangens kąta $CAB$ to stosunek przyprostokątnej leżącej naprzeciw tego kąta do przyprostokątnej do niego przyległej:\n$\\frac{|BC|}{|AC|}=\\frac{3}{6}=\\frac{1}{2}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Nie istnieje kąt ostry $\\alpha$ taki, że",
+    "options": {
+      "A": "$\\sin \\alpha =\\frac{1}{3}$ i $\\cos \\alpha =\\frac{2}{3}$",
+      "B": "$\\sin \\alpha =\\frac{5}{13}$ i $\\cos \\alpha =\\frac{12}{13}$",
+      "C": "$\\sin \\alpha =\\frac{3}{5}$ i $\\cos \\alpha =\\frac{4}{5}$",
+      "D": "$\\sin \\alpha =\\frac{9}{15}$ i $\\cos \\alpha =\\frac{12}{15}$"
+    },
+    "answer": "A",
+    "solution": "Dla każdego kąta zachodzi $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$. Sprawdzamy sumę kwadratów w każdej odpowiedzi:\nA. $\\frac{1}{9}+\\frac{4}{9}=\\frac{5}{9}\\ne 1$\nB. $\\frac{25}{169}+\\frac{144}{169}=1$\nC. $\\frac{9}{25}+\\frac{16}{25}=1$\nD. $\\frac{81}{225}+\\frac{144}{225}=1$\nKąt opisany w odpowiedzi A nie istnieje.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "18",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wierzchołki $A$, $B$, $C$ czworokąta $ABSC$ leżą na okręgu o środku $S$. Kąt $ABS$ ma miarę $40^{\\circ}$ (zobacz rysunek), a przekątna $BC$ jest dwusieczną tego kąta.\n[[FIG:p-2022sierpienpoprawkowapodstawowa-f18]]\nMiara kąta $ASC$ jest równa",
+    "options": {
+      "A": "$30^{\\circ}$",
+      "B": "$40^{\\circ}$",
+      "C": "$50^{\\circ}$",
+      "D": "$60^{\\circ}$"
+    },
+    "answer": "B",
+    "solution": "Przekątna $BC$ jest dwusieczną kąta $ABS$, więc $|\\measuredangle ABC|=40^{\\circ}:2=20^{\\circ}$.\nKąt wpisany $ABC$ i kąt środkowy $ASC$ są oparte na tym samym łuku $AC$, więc $|\\measuredangle ASC|=2\\cdot 20^{\\circ}=40^{\\circ}$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A$ oraz $B$ leżą na okręgu o środku $S$. Kąt środkowy $ASB$ ma miarę $100^{\\circ}$. Prosta $l$ jest styczna do tego okręgu w punkcie $A$ i tworzy z cięciwą $AB$ okręgu kąt o mierze $\\alpha$ (zobacz rysunek).\n[[FIG:p-2022sierpienpoprawkowapodstawowa-f19]]\nWtedy",
+    "options": {
+      "A": "$\\alpha =40^{\\circ}$",
+      "B": "$\\alpha =45^{\\circ}$",
+      "C": "$\\alpha =50^{\\circ}$",
+      "D": "$\\alpha =60^{\\circ}$"
+    },
+    "answer": "C",
+    "solution": "Odcinki $SA$ i $SB$ są promieniami, więc trójkąt $ASB$ jest równoramienny:\n$|\\measuredangle SAB|=\\frac{180^{\\circ}-100^{\\circ}}{2}$\n$=40^{\\circ}$\nStyczna jest prostopadła do promienia poprowadzonego do punktu styczności, więc kąt między promieniem $SA$ a prostą $l$ jest prosty.\n$\\alpha =90^{\\circ}-40^{\\circ}=50^{\\circ}$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "20",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Pole prostokąta jest równe $16$, a przekątne tego prostokąta przecinają się pod kątem ostrym $\\alpha$, takim, że $\\sin \\alpha =0{,}2$. Długość przekątnej tego prostokąta jest równa",
+    "options": {
+      "A": "$4\\sqrt{5}$",
+      "B": "$4\\sqrt{10}$",
+      "C": "$80$",
+      "D": "$160$"
+    },
+    "answer": "B",
+    "solution": "Pole czworokąta wypukłego o przekątnych $e$ i $f$ przecinających się pod kątem $\\alpha$ to $P=\\frac{1}{2}ef\\sin \\alpha$. Przekątne prostokąta są równe, więc $e=f=d$.\n$\\frac{1}{2}d^{2}\\cdot 0{,}2=16$\n$0{,}1d^{2}=16$\n$d^{2}=160$\n$d=\\sqrt{160}=4\\sqrt{10}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "21",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Proste o równaniach $y=\\frac{2}{3}x-3$ oraz $y=(2m-1)x+1$ są prostopadłe, gdy",
+    "options": {
+      "A": "$m=-\\frac{5}{4}$",
+      "B": "$m=-\\frac{1}{4}$",
+      "C": "$m=\\frac{5}{6}$",
+      "D": "$m=\\frac{5}{4}$"
+    },
+    "answer": "B",
+    "solution": "Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$:\n$\\frac{2}{3}(2m-1)=-1$\n$2m-1=-\\frac{3}{2}$\n$2m=-\\frac{1}{2}$\n$m=-\\frac{1}{4}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "22",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A=(1,-3)$ oraz $C=(-2,4)$ są końcami przekątnej $AC$ rombu $ABCD$. Środek przekątnej $BD$ tego rombu ma współrzędne",
+    "options": {
+      "A": "$\\left(-\\frac{1}{2},\\frac{1}{2}\\right)$",
+      "B": "$\\left(\\frac{1}{2},-\\frac{3}{2}\\right)$",
+      "C": "$(-1,2)$",
+      "D": "$(-1,1)$"
+    },
+    "answer": "A",
+    "solution": "Przekątne rombu przecinają się w połowie, więc środek przekątnej $BD$ jest też środkiem przekątnej $AC$.\nPierwsza współrzędna środka: $\\frac{1+(-2)}{2}=-\\frac{1}{2}$.\nDruga współrzędna środka: $\\frac{-3+4}{2}=\\frac{1}{2}$.\nSzukany punkt to $\\left(-\\frac{1}{2},\\frac{1}{2}\\right)$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A=(-6,5)$, $B=(5,7)$, $C=(10,-3)$ są wierzchołkami równoległoboku $ABCD$. Długość przekątnej $BD$ tego równoległoboku jest równa",
+    "options": {
+      "A": "$3\\sqrt{5}$",
+      "B": "$4\\sqrt{5}$",
+      "C": "$6\\sqrt{5}$",
+      "D": "$8\\sqrt{5}$"
+    },
+    "answer": "C",
+    "solution": "Przekątne równoległoboku przecinają się w połowie. Wyznaczamy środek $S$ przekątnej $AC$: $\\frac{-6+10}{2}=2$ oraz $\\frac{5+(-3)}{2}=1$, więc $S=(2,1)$.\nPunkt $S$ jest też środkiem przekątnej $BD$, więc $|BD|=2|BS|$.\n$|BS|=\\sqrt{(-3)^{2}+(-6)^{2}}$\n$|BS|=\\sqrt{45}=3\\sqrt{5}$\n$|BD|=2\\cdot 3\\sqrt{5}=6\\sqrt{5}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "24",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Obrazem prostej o równaniu $y=2x+5$ w symetrii osiowej względem osi $Ox$ jest prosta o równaniu",
+    "options": {
+      "A": "$y=2x-5$",
+      "B": "$y=-2x-5$",
+      "C": "$y=-2x+5$",
+      "D": "$y=2x+5$"
+    },
+    "answer": "B",
+    "solution": "W symetrii względem osi $Ox$ punkt $(x,y)$ przechodzi na punkt $(x,-y)$: pierwsza współrzędna się nie zmienia, a druga zmienia znak.\nBierzemy dwa punkty prostej: $(0,5)$ i $(-1,3)$. Ich obrazy to $(0,-5)$ i $(-1,-3)$.\nSzukana prosta ma równanie $y=ax+b$. Z punktu $(0,-5)$ mamy $b=-5$, a z punktu $(-1,-3)$ mamy $-3=-a-5$, więc $a=-2$.\nProsta ma równanie $y=-2x-5$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "25",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W graniastosłupie prawidłowym stosunek liczby wszystkich krawędzi do liczby wszystkich ścian jest równy $7:3$. Podstawą tego graniastosłupa jest",
+    "options": {
+      "A": "trójkąt.",
+      "B": "pięciokąt.",
+      "C": "siedmiokąt.",
+      "D": "ośmiokąt."
+    },
+    "answer": "C",
+    "solution": "Graniastosłup, którego podstawą jest $n$-kąt, ma $3n$ krawędzi oraz $n+2$ ściany ($n$ bocznych i $2$ podstawy).\n$\\frac{3n}{n+2}=\\frac{7}{3}$\n$9n=7n+14$\n$2n=14$\n$n=7$\nPodstawą jest siedmiokąt.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Średnia arytmetyczna zestawu liczb $a$, $b$, $c$, $d$ jest równa $20$. Wtedy średnia arytmetyczna zestawu liczb $a-10,\\ b+30,\\ c,\\ d$ jest równa",
+    "options": {
+      "A": "$10$",
+      "B": "$20$",
+      "C": "$25$",
+      "D": "$30$"
+    },
+    "answer": "C",
+    "solution": "Suma czterech liczb o średniej $20$ jest równa $a+b+c+d=4\\cdot 20=80$.\nSuma liczb w drugim zestawie jest o $-10+30=20$ większa, czyli jest równa $100$.\nŚrednia: $100:4=25$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "27",
+    "page": 14,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wszystkich trzycyfrowych liczb naturalnych większych od $300$ o wszystkich cyfrach parzystych jest",
+    "options": {
+      "A": "$6\\cdot 10\\cdot 10$",
+      "B": "$3\\cdot 10\\cdot 10$",
+      "C": "$6\\cdot 5\\cdot 5$",
+      "D": "$3\\cdot 5\\cdot 5$"
+    },
+    "answer": "D",
+    "solution": "Cyfry parzyste to $0$, $2$, $4$, $6$, $8$.\nLiczba ma być większa od $300$, więc parzystą cyfrą setek może być $4$, $6$ lub $8$ – są $3$ możliwości.\nCyfrę dziesiątek i cyfrę jedności wybieramy dowolnie spośród $5$ cyfr parzystych.\nZ reguły mnożenia takich liczb jest $3\\cdot 5\\cdot 5$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "28",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego do sześciu. Niech $p$ oznacza prawdopodobieństwo otrzymania w drugim rzucie liczby oczek podzielnej przez $3$. Wtedy",
+    "options": {
+      "A": "$p=\\frac{1}{18}$",
+      "B": "$p=\\frac{1}{6}$",
+      "C": "$p=\\frac{1}{3}$",
+      "D": "$p=\\frac{2}{3}$"
+    },
+    "answer": "C",
+    "solution": "Wszystkich wyników dwóch rzutów jest $6\\cdot 6=36$.\nW pierwszym rzucie może wypaść dowolna z $6$ liczb oczek, a w drugim – $3$ lub $6$, czyli $2$ możliwości. Sprzyjających wyników jest $6\\cdot 2=12$.\n$p=\\frac{12}{36}=\\frac{1}{3}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "29",
+    "page": 16,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność $3x^{2}-8x\\ge 3$.",
+    "options": null,
+    "answer": "$x\\in \\left(-\\infty ,-\\frac{1}{3}\\right\\rangle \\cup \\langle 3,+\\infty )$",
+    "solution": "Przenosimy wszystko na lewą stronę: $3x^{2}-8x-3\\ge 0$.\n$\\Delta =(-8)^{2}-4\\cdot 3\\cdot (-3)$\n$=100$\n$\\sqrt{\\Delta }=10$\n$x_{1}=\\frac{8-10}{6}=-\\frac{1}{3}$, $x_{2}=\\frac{8+10}{6}=3$\nWspółczynnik przy $x^{2}$ jest dodatni, więc ramiona paraboli są skierowane w górę. Trójmian ma wartości nieujemne poza przedziałem między pierwiastkami oraz w samych pierwiastkach.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{1}{3}\\right\\rangle \\cup \\langle 3,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "30",
+    "page": 17,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Trójwyrazowy ciąg $(x,\\ y-4,\\ y)$ jest arytmetyczny. Suma wszystkich wyrazów tego ciągu jest równa $6$. Oblicz wszystkie wyrazy tego ciągu.",
+    "options": null,
+    "answer": "$(-2,\\ 2,\\ 6)$",
+    "solution": "Różnica ciągu jest równa różnicy trzeciego i drugiego wyrazu: $r=y-(y-4)=4$.\nOznaczmy pierwszy wyraz przez $x$. Kolejne wyrazy to $x$, $x+4$, $x+8$.\n$x+x+4+x+8=6$\n$3x=-6$\n$x=-2$\nPozostałe wyrazy: $-2+4=2$ oraz $-2+8=6$.\nOdpowiedź: Wyrazy tego ciągu to $-2$, $2$, $6$.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "31",
+    "page": 18,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $a$ różnej od $0$ i każdej liczby rzeczywistej $b$ różnej od $0$ spełniona jest nierówność\n$2a^{2}-4ab+5b^{2}>0$",
+    "options": null,
+    "answer": "",
+    "solution": "Przekształcamy lewą stronę nierówności, wydzielając kwadrat różnicy:\n$2a^{2}-4ab+5b^{2}$\n$=2\\left(a^{2}-2ab+b^{2}\\right)+3b^{2}$\n$=2(a-b)^{2}+3b^{2}$\nKwadrat liczby rzeczywistej jest nieujemny, więc $2(a-b)^{2}\\ge 0$.\nZ założenia $b\\ne 0$, więc $3b^{2}>0$.\nSuma liczby nieujemnej i liczby dodatniej jest dodatnia, zatem $2a^{2}-4ab+5b^{2}>0$, co należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "32",
+    "page": 19,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie $\\frac{4}{x+2}=x-1$.",
+    "options": null,
+    "answer": "$x=-3$ lub $x=2$",
+    "solution": "Mianownik nie może być równy $0$, więc $x\\ne -2$.\nMnożymy obie strony przez $x+2$:\n$4=(x-1)(x+2)$\n$4=x^{2}+x-2$\n$x^{2}+x-6=0$\n$\\Delta =1^{2}-4\\cdot 1\\cdot (-6)=25$, $\\sqrt{\\Delta }=5$\n$x_{1}=\\frac{-1-5}{2}=-3$, $x_{2}=\\frac{-1+5}{2}=2$\nObie liczby są różne od $-2$, więc obie są rozwiązaniami równania.\nOdpowiedź: $x=-3$ lub $x=2$.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "33",
+    "page": 20,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest trójkąt równoboczny $ABC$ o boku długości $24$. Punkt $E$ leży na boku $AB$, a punkt $F$ – na boku $BC$ tego trójkąta. Odcinek $EF$ jest równoległy do boku $AC$ i przechodzi przez środek $S$ wysokości $CD$ trójkąta $ABC$ (zobacz rysunek). Oblicz długość odcinka $EF$.\n[[FIG:p-2022sierpienpoprawkowapodstawowa-f33]]",
+    "options": null,
+    "answer": "$|EF|=18$",
+    "solution": "Wysokość trójkąta równobocznego dzieli podstawę na połowy, więc $|AD|=|DB|=12$.\nOdcinek $ES$ jest równoległy do $AC$, więc trójkąty $EDS$ i $ADC$ są podobne (mają równe kąty).\nPunkt $S$ jest środkiem wysokości $CD$, więc skala podobieństwa jest równa $\\frac{|DS|}{|DC|}=\\frac{1}{2}$.\n$|ED|=\\frac{1}{2}|AD|=6$\n$|EB|=|ED|+|DB|$\n$=6+12=18$\nOdcinek $EF$ jest równoległy do $AC$, więc trójkąt $EBF$ ma takie same kąty jak trójkąt $ABC$, czyli jest równoboczny. Zatem $|EF|=|EB|=18$.\nOdpowiedź: $|EF|=18$.",
+    "has_figure": true,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "34",
+    "page": 21,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Ze zbioru pięciu liczb $\\{-5,-4,1,2,3\\}$ losujemy kolejno ze zwracaniem dwa razy po jednej liczbie. Zdarzenie $A$ polega na wylosowaniu dwóch liczb, których iloczyn jest ujemny. Oblicz prawdopodobieństwo zdarzenia $A$.",
+    "options": null,
+    "answer": "$P(A)=\\frac{12}{25}$",
+    "solution": "Losujemy dwa razy ze zwracaniem, więc wszystkich wyników (uporządkowanych par) jest $|\\Omega |=5\\cdot 5=25$.\nIloczyn dwóch liczb jest ujemny, gdy jedna z nich jest ujemna, a druga dodatnia. W zbiorze są $2$ liczby ujemne i $3$ dodatnie.\nPierwsza liczba ujemna, druga dodatnia: $2\\cdot 3=6$ wyników.\nPierwsza liczba dodatnia, druga ujemna: $3\\cdot 2=6$ wyników.\nZatem $|A|=6+6=12$.\n$P(A)=\\frac{|A|}{|\\Omega |}=\\frac{12}{25}$\nOdpowiedź: $P(A)=\\frac{12}{25}$.",
+    "has_figure": false,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022sierpienpoprawkowapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Sierpień 2022 (poprawkowy, formuła 2015)",
+    "number": "35",
+    "page": 22,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest graniastosłup prosty $ABCDEFGH$, którego podstawą jest prostokąt $ABCD$. W tym graniastosłupie $|BD|=15$, a ponadto $|CD|=3+|BC|$ oraz $|\\measuredangle CDG|=60^{\\circ}$ (zobacz rysunek). Oblicz objętość i pole powierzchni bocznej tego graniastosłupa.\n[[FIG:p-2022sierpienpoprawkowapodstawowa-f35]]",
+    "options": null,
+    "answer": "$V=1296\\sqrt{3}$, $P_{b}=504\\sqrt{3}$",
+    "solution": "Oznaczmy $|BC|=x$, wtedy $|CD|=x+3$. Trójkąt $BCD$ jest prostokątny, więc z twierdzenia Pitagorasa:\n$x^{2}+(x+3)^{2}=15^{2}$\n$2x^{2}+6x-216=0$\n$x^{2}+3x-108=0$\n$\\Delta =9+432=441$, $\\sqrt{\\Delta }=21$\n$x_{1}=\\frac{-3-21}{2}=-12$, $x_{2}=\\frac{-3+21}{2}=9$\nDługość jest dodatnia, więc $|BC|=9$ i $|CD|=12$.\nTrójkąt $CDG$ jest prostokątny (kąt prosty przy wierzchołku $C$), a $|CG|=h$ jest wysokością graniastosłupa:\n$\\frac{h}{12}=\\operatorname{tg}60^{\\circ}=\\sqrt{3}$\n$h=12\\sqrt{3}$\nObjętość: $V=9\\cdot 12\\cdot 12\\sqrt{3}=1296\\sqrt{3}$.\nPole powierzchni bocznej to obwód podstawy pomnożony przez wysokość: $P_{b}=2(9+12)\\cdot 12\\sqrt{3}=504\\sqrt{3}$.\nOdpowiedź: $V=1296\\sqrt{3}$, $P_{b}=504\\sqrt{3}$.",
+    "has_figure": true,
+    "_note": "CKE, 23 sierpnia 2022 (EMAP-P0-100-2208); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

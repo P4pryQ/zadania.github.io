@@ -1,0 +1,820 @@
+{
+  "p-2020wrzesienpoprawkowapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(\\sqrt{5}+2\\sqrt{3}\\right)^{2}$ jest równa",
+    "options": {
+      "A": "$11$",
+      "B": "$17$",
+      "C": "$17+4\\sqrt{15}$",
+      "D": "$17+2\\sqrt{15}$"
+    },
+    "answer": "C",
+    "solution": "Stosujemy wzór $(a+b)^{2}=a^{2}+2ab+b^{2}$. Obliczamy kolejne składniki:\n$(\\sqrt{5})^{2}=5$\n$2\\cdot \\sqrt{5}\\cdot 2\\sqrt{3}=4\\sqrt{15}$\n$(2\\sqrt{3})^{2}=12$\nSuma tych składników, czyli $5+4\\sqrt{15}+12$, jest równa $17+4\\sqrt{15}$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczbę $\\sqrt[4]{9\\cdot \\sqrt{3}}$ można zapisać w postaci",
+    "options": {
+      "A": "$3^{\\frac{5}{8}}$",
+      "B": "$3^{\\frac{11}{4}}$",
+      "C": "$3^{\\frac{1}{4}}$",
+      "D": "$3^{\\frac{9}{8}}$"
+    },
+    "answer": "A",
+    "solution": "Zapisujemy liczbę pod pierwiastkiem jako potęgę liczby $3$:\n$9\\cdot \\sqrt{3}=3^{2}\\cdot 3^{\\frac{1}{2}}=3^{\\frac{5}{2}}$\nPierwiastek czwartego stopnia to potęga o wykładniku $\\frac{1}{4}$, a wykładniki mnożymy:\n$\\left(3^{\\frac{5}{2}}\\right)^{\\frac{1}{4}}=3^{\\frac{5}{8}}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $2\\log 5+3\\log 2$ jest równa",
+    "options": {
+      "A": "$\\log (2\\cdot 5)+\\log (3\\cdot 2)$",
+      "B": "$\\log 2^{5}+\\log 3^{2}$",
+      "C": "$2\\cdot 3\\log (5\\cdot 2)$",
+      "D": "$\\log (5^{2}\\cdot 2^{3})$"
+    },
+    "answer": "D",
+    "solution": "Czynniki przed logarytmami zapisujemy jako wykładniki:\n$2\\log 5=\\log 5^{2}$\n$3\\log 2=\\log 2^{3}$\nSuma logarytmów o tej samej podstawie to logarytm iloczynu:\n$\\log 5^{2}+\\log 2^{3}=\\log (5^{2}\\cdot 2^{3})$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Najmniejszą liczbą całkowitą spełniającą nierówność $\\frac{5(4-x)}{2}<x$ jest liczba",
+    "options": {
+      "A": "$1$",
+      "B": "$2$",
+      "C": "$3$",
+      "D": "$4$"
+    },
+    "answer": "C",
+    "solution": "Mnożymy obie strony przez $2$:\n$5(4-x)<2x$\n$20-5x<2x$\n$-7x<-20$\nDzielimy przez liczbę ujemną, więc zmieniamy znak nierówności:\n$x>\\frac{20}{7}=2\\frac{6}{7}$\nNajmniejszą liczbą całkowitą większą od $2\\frac{6}{7}$ jest $3$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W zestawie $250$ liczb występują jedynie liczby $4$ i $2$. Liczba $4$ występuje $128$ razy, a liczba $2$ występuje $122$ razy. Przyjęto przybliżenie średniej arytmetycznej zestawu tych wszystkich liczb do liczby $3$. Błąd bezwzględny tego przybliżenia jest równy",
+    "options": {
+      "A": "$0{,}024$",
+      "B": "$0{,}24$",
+      "C": "$0{,}0024$",
+      "D": "$0{,}00024$"
+    },
+    "answer": "A",
+    "solution": "Obliczamy sumę wszystkich liczb:\n$128\\cdot 4+122\\cdot 2=756$\nŚrednia arytmetyczna:\n$\\frac{756}{250}=3{,}024$\nBłąd bezwzględny to odległość między liczbą i jej przybliżeniem:\n$3{,}024-3=0{,}024$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "6",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na początku miesiąca komputer kosztował $3500$ zł. W drugiej dekadzie tego miesiąca cenę komputera obniżono o $10\\%$, a w trzeciej dekadzie cena tego komputera została jeszcze raz obniżona, tym razem o $15\\%$. Innych zmian ceny tego komputera w tym miesiącu już nie było. Cena komputera na koniec miesiąca była równa",
+    "options": {
+      "A": "$3272{,}50$ zł",
+      "B": "$2625$ zł",
+      "C": "$2677{,}50$ zł",
+      "D": "$2800$ zł"
+    },
+    "answer": "C",
+    "solution": "Po obniżce o $10\\%$ zostaje $90\\%$ ceny:\n$0{,}9\\cdot 3500=3150$\nPo drugiej obniżce zostaje $85\\%$ nowej ceny:\n$0{,}85\\cdot 3150=2677{,}5$\nNa koniec miesiąca komputer kosztował $2677{,}50$ zł.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcje liniowe $f$ i $g$ określone wzorami $f(x)=-4x+12$ i $g(x)=-2x+k+3$ mają wspólne miejsce zerowe. Stąd wynika, że",
+    "options": {
+      "A": "$k=-6$",
+      "B": "$k=-3$",
+      "C": "$k=3$",
+      "D": "$k=6$"
+    },
+    "answer": "C",
+    "solution": "Obliczamy miejsce zerowe funkcji $f$:\n$-4x+12=0$\n$x=3$\nLiczba $3$ jest też miejscem zerowym funkcji $g$, więc $g(3)=0$:\n$-2\\cdot 3+k+3=0$\n$k-3=0$\n$k=3$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wartości funkcji kwadratowej $f$ określonej wzorem $f(x)=-(x+9)^{2}+m$ jest przedział $(-\\infty ,-5\\rangle$. Wtedy",
+    "options": {
+      "A": "$m=5$",
+      "B": "$m=-5$",
+      "C": "$m=-9$",
+      "D": "$m=9$"
+    },
+    "answer": "B",
+    "solution": "Wzór funkcji jest w postaci kanonicznej, więc wierzchołkiem paraboli jest punkt $(-9,m)$.\nWspółczynnik przy $(x+9)^{2}$ jest ujemny, więc ramiona paraboli są skierowane w dół i największą wartością funkcji jest $m$. Zbiorem wartości jest przedział $(-\\infty ,m\\rangle$.\nPorównujemy go z przedziałem $(-\\infty ,-5\\rangle$ i otrzymujemy $m=-5$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Osią symetrii wykresu funkcji kwadratowej $f$ określonej wzorem $f(x)=\\frac{1}{3}x^{2}+4x+7$ jest prosta o równaniu",
+    "options": {
+      "A": "$x=-6$",
+      "B": "$y=-6$",
+      "C": "$x=-2$",
+      "D": "$y=-2$"
+    },
+    "answer": "A",
+    "solution": "Oś symetrii paraboli to pionowa prosta $x=p$, gdzie $p$ jest pierwszą współrzędną wierzchołka:\n$p=-\\frac{b}{2a}$\n$p=-\\frac{4}{2\\cdot \\frac{1}{3}}$\n$=-4\\cdot \\frac{3}{2}=-6$\nOś symetrii ma równanie $x=-6$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "10",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$ określonej wzorem $f(x)=ax^{2}+bx+c$.\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f10]]\nStąd wynika, że",
+    "options": {
+      "A": "$\\begin{cases}a<0\\\\ c<0\\end{cases}$",
+      "B": "$\\begin{cases}a<0\\\\ c>0\\end{cases}$",
+      "C": "$\\begin{cases}a>0\\\\ c<0\\end{cases}$",
+      "D": "$\\begin{cases}a>0\\\\ c>0\\end{cases}$"
+    },
+    "answer": "D",
+    "solution": "Ramiona paraboli są skierowane w górę, więc $a>0$.\nLiczba $c$ to wartość funkcji dla $x=0$, bo $f(0)=c$. Wykres przecina oś $Oy$ nad osią $Ox$, więc $c>0$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "11",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Rozwiązaniem równania $\\frac{x^{2}-3x}{x^{2}+x}=0$ jest liczba",
+    "options": {
+      "A": "$-3$",
+      "B": "$0$",
+      "C": "$3$",
+      "D": "$9$"
+    },
+    "answer": "C",
+    "solution": "Ułamek jest równy $0$, gdy licznik jest równy $0$, a mianownik jest różny od $0$.\nLicznik:\n$x^{2}-3x=0$\n$x(x-3)=0$\n$x=0$ lub $x=3$\nSprawdzamy mianownik $x^{2}+x$.\nDla $x=0$ jest równy $0$, więc ta liczba nie należy do dziedziny.\nDla $x=3$ jest równy $12$, więc ta liczba jest rozwiązaniem.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Do okręgu o środku w punkcie $S=(2,4)$ należy punkt $P=(1,3)$. Długość tego okręgu jest równa",
+    "options": {
+      "A": "$4\\pi \\sqrt{2}$",
+      "B": "$3\\pi \\sqrt{2}$",
+      "C": "$2\\pi \\sqrt{2}$",
+      "D": "$\\pi \\sqrt{2}$"
+    },
+    "answer": "C",
+    "solution": "Promień okręgu to odległość punktu $P$ od środka $S$:\n$r^{2}=(1-2)^{2}+(3-4)^{2}$\n$=2$\n$r=\\sqrt{2}$\nDługość okręgu jest równa $2\\pi r$, czyli $2\\pi \\sqrt{2}$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $l$ jest równoległa do prostej $y=-\\frac{1}{2}x+2$. Na prostej $l$ leży punkt $P=(0,7)$. Zatem równanie prostej $l$ ma postać",
+    "options": {
+      "A": "$y=2x$",
+      "B": "$y=2x+7$",
+      "C": "$y=-\\frac{1}{2}x$",
+      "D": "$y=-\\frac{1}{2}x+7$"
+    },
+    "answer": "D",
+    "solution": "Proste równoległe mają równe współczynniki kierunkowe, więc współczynnik kierunkowy prostej $l$ jest równy $-\\frac{1}{2}$.\nPunkt $P=(0,7)$ leży na osi $Oy$, więc wyraz wolny jest równy $7$.\nProsta $l$ ma równanie $y=-\\frac{1}{2}x+7$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "14",
+    "page": 6,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkt $S=(4,8)$ jest środkiem odcinka $PQ$, którego koniec $P$ leży na osi $Oy$, a koniec $Q$ – na osi $Ox$. Wynika stąd, że",
+    "options": {
+      "A": "$P=(0,16)$ i $Q=(8,0)$",
+      "B": "$P=(0,8)$ i $Q=(16,0)$",
+      "C": "$P=(0,4)$ i $Q=(4,0)$",
+      "D": "$P=(0,8)$ i $Q=(8,0)$"
+    },
+    "answer": "A",
+    "solution": "Punkt $P$ leży na osi $Oy$, więc $P=(0,y)$. Punkt $Q$ leży na osi $Ox$, więc $Q=(x,0)$.\nWspółrzędne środka odcinka to średnie arytmetyczne współrzędnych jego końców:\n$\\frac{0+x}{2}=4$, czyli $x=8$\n$\\frac{y+0}{2}=8$, czyli $y=16$\nZatem $P=(0,16)$ i $Q=(8,0)$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "15",
+    "page": 6,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Przyprostokątna $AC$ trójkąta prostokątnego $ABC$ ma długość $6$, a wysokość $CD$ dzieli go na dwa takie trójkąty $ADC$ i $CDB$, że pole trójkąta $ADC$ jest $4$ razy większe od pola trójkąta $CDB$ (zobacz rysunek).\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f15]]\nPrzyprostokątna $BC$ trójkąta prostokątnego $ABC$ jest równa",
+    "options": {
+      "A": "$1{,}5$",
+      "B": "$2$",
+      "C": "$2{,}5$",
+      "D": "$3$"
+    },
+    "answer": "D",
+    "solution": "Wysokość poprowadzona z wierzchołka kąta prostego dzieli trójkąt na dwa trójkąty podobne, więc trójkąty $ADC$ i $CDB$ są podobne.\nStosunek pól figur podobnych jest równy kwadratowi skali podobieństwa:\n$k^{2}=4$\n$k=2$\nPrzeciwprostokątną trójkąta $ADC$ jest $AC$, a przeciwprostokątną trójkąta $CDB$ jest $BC$. Zatem\n$\\frac{|AC|}{|BC|}=2$\n$|BC|=\\frac{6}{2}=3$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $P=(-3,4)$ i $O=(0,0)$ leżą na jednej prostej. Kąt $\\alpha$ jest kątem nachylenia tej prostej do osi $Ox$ (zobacz rysunek).\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f16]]\nWtedy tangens kąta $\\alpha$ jest równy",
+    "options": {
+      "A": "$-\\frac{3}{4}$",
+      "B": "$-\\frac{4}{3}$",
+      "C": "$\\frac{4}{3}$",
+      "D": "$\\frac{3}{4}$"
+    },
+    "answer": "B",
+    "solution": "Tangens kąta nachylenia prostej do osi $Ox$ jest równy jej współczynnikowi kierunkowemu:\n$\\operatorname{tg}\\alpha =\\frac{4-0}{-3-0}=-\\frac{4}{3}$\nWynik jest ujemny, bo kąt $\\alpha$ jest rozwarty.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\sin \\alpha =\\frac{2\\sqrt{5}}{5}$. Wtedy",
+    "options": {
+      "A": "$\\cos \\alpha =\\frac{5}{2\\sqrt{5}}$",
+      "B": "$\\cos \\alpha =\\frac{\\sqrt{5}}{5}$",
+      "C": "$\\cos \\alpha =\\frac{1}{5}$",
+      "D": "$\\cos \\alpha =\\frac{4}{5}$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy kwadrat sinusa:\n$\\sin ^{2}\\alpha =\\frac{4\\cdot 5}{25}=\\frac{20}{25}$\nKorzystamy z jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$\\cos ^{2}\\alpha =1-\\frac{20}{25}=\\frac{5}{25}$\nKąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\frac{\\sqrt{5}}{5}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "18",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla każdej liczby naturalnej $n\\ge 1$, są dane dwa wyrazy: $a_{1}=2$ i $a_{2}=5$. Stąd wynika, że $n$-ty wyraz tego ciągu jest określony wzorem",
+    "options": {
+      "A": "$a_{n}=3n-1$",
+      "B": "$a_{n}=3n+2$",
+      "C": "$a_{n}=2n+3$",
+      "D": "$a_{n}=2n-1$"
+    },
+    "answer": "A",
+    "solution": "Różnica ciągu jest równa $r=5-2=3$. Ze wzoru na $n$-ty wyraz $a_{n}=a_{1}+(n-1)r$:\n$a_{n}=2+(n-1)\\cdot 3$\n$a_{n}=2+3n-3$\n$a_{n}=3n-1$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "19",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\left(\\frac{1}{2}\\right)^{x}$ dla wszystkich liczb rzeczywistych $x$. Funkcja $f$ dla argumentu $x=-3$ przyjmuje wartość",
+    "options": {
+      "A": "$\\frac{1}{6}$",
+      "B": "$\\frac{1}{8}$",
+      "C": "$6$",
+      "D": "$8$"
+    },
+    "answer": "D",
+    "solution": "Podstawiamy $x=-3$. Potęga o wykładniku ujemnym to potęga odwrotności:\n$f(-3)=\\left(\\frac{1}{2}\\right)^{-3}=2^{3}$\n$=8$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "20",
+    "page": 10,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wielkości $x$ i $y$ są odwrotnie proporcjonalne (zobacz tabelę).\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f20]]\nStąd wynika, że",
+    "options": {
+      "A": "$a=6$, $b=22{,}5$",
+      "B": "$a=\\frac{4}{3}$, $b=6$",
+      "C": "$a=3$, $b=96$",
+      "D": "$a=2$, $b=9$"
+    },
+    "answer": "D",
+    "solution": "Iloczyn wielkości odwrotnie proporcjonalnych jest stały. Obliczamy go ze środkowej kolumny:\n$3\\cdot 24=72$\nPierwsza kolumna:\n$36a=72$\n$a=2$\nOstatnia kolumna:\n$8b=72$\n$b=9$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "21",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W prostokątnym układzie współrzędnych na płaszczyźnie parę prostych prostopadłych opisują równania",
+    "options": {
+      "A": "$y=2x$ i $y=-\\frac{1}{2}$",
+      "B": "$y=-2x$ i $y=\\frac{1}{2}x$",
+      "C": "$y=2x$ i $y=\\frac{1}{2}x$",
+      "D": "$y=2$ i $y=-2x$"
+    },
+    "answer": "B",
+    "solution": "Proste o równaniach $y=a_{1}x+b_{1}$ i $y=a_{2}x+b_{2}$ są prostopadłe, gdy $a_{1}\\cdot a_{2}=-1$. Obliczamy iloczyn współczynników kierunkowych w każdej parze.\nA. $2\\cdot 0=0$, bo prosta $y=-\\frac{1}{2}$ jest pozioma\nB. $-2\\cdot \\frac{1}{2}=-1$\nC. $2\\cdot \\frac{1}{2}=1$\nD. $0\\cdot (-2)=0$, bo prosta $y=2$ jest pozioma\nWarunek spełnia tylko para B.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "22",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są punkty $A=(4,1)$, $B=(1,3)$, $C=(4,-1)$. Pole trójkąta $ABC$ jest równe",
+    "options": {
+      "A": "$3$",
+      "B": "$6$",
+      "C": "$8$",
+      "D": "$16$"
+    },
+    "answer": "A",
+    "solution": "Punkty $A$ i $C$ mają tę samą pierwszą współrzędną, więc bok $AC$ jest pionowy. Jego długość to $1-(-1)=2$.\nWysokość opuszczona z punktu $B$ na prostą $AC$ jest pozioma. Jej długość to różnica pierwszych współrzędnych: $4-1=3$.\n$P=\\frac{1}{2}\\cdot 2\\cdot 3=3$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "23",
+    "page": 10,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ile jest wszystkich liczb naturalnych czterocyfrowych mniejszych od $2020$ i podzielnych przez $4$?",
+    "options": {
+      "A": "$506$",
+      "B": "$505$",
+      "C": "$256$",
+      "D": "$255$"
+    },
+    "answer": "D",
+    "solution": "Najmniejsza taka liczba to $1000$, bo $1000=4\\cdot 250$.\nLiczba $2020$ dzieli się przez $4$, ale szukane liczby są od niej mniejsze. Największa z nich to $2016=4\\cdot 504$.\nSzukane liczby to $4\\cdot 250$, $4\\cdot 251$, …, $4\\cdot 504$. Jest ich tyle, ile liczb od $250$ do $504$:\n$504-250+1=255$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "24",
+    "page": 10,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są graniastosłup i ostrosłup o takich samych podstawach. Liczba wszystkich wierzchołków tego graniastosłupa jest o $9$ większa od liczby wszystkich wierzchołków tego ostrosłupa. Podstawą każdej z tych brył jest",
+    "options": {
+      "A": "dziewięciokąt.",
+      "B": "ośmiokąt.",
+      "C": "osiemnastokąt.",
+      "D": "dziesięciokąt."
+    },
+    "answer": "D",
+    "solution": "Oznaczmy przez $n$ liczbę boków podstawy.\nGraniastosłup ma $2n$ wierzchołków, po $n$ w każdej podstawie. Ostrosłup ma $n+1$ wierzchołków: $n$ w podstawie i jeden na górze.\n$2n=(n+1)+9$\n$n=10$\nPodstawą jest dziesięciokąt.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "25",
+    "page": 10,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Pole powierzchni całkowitej sześcianu jest równe $12$. Suma długości wszystkich krawędzi tego sześcianu jest równa",
+    "options": {
+      "A": "$6\\sqrt{2}$",
+      "B": "$3\\sqrt{2}$",
+      "C": "$12\\sqrt{2}$",
+      "D": "$8\\sqrt{2}$"
+    },
+    "answer": "C",
+    "solution": "Powierzchnia sześcianu składa się z $6$ kwadratów o boku $a$:\n$6a^{2}=12$\n$a^{2}=2$\n$a=\\sqrt{2}$\nSześcian ma $12$ krawędzi, więc suma ich długości jest równa $12\\sqrt{2}$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "26",
+    "page": 12,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$-2x^{2}+5x+3\\le 0$",
+    "options": null,
+    "answer": "$\\left(-\\infty ,-\\frac{1}{2}\\right\\rangle \\cup \\langle 3,+\\infty )$",
+    "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =5^{2}-4\\cdot (-2)\\cdot 3=49$, $\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{-5-7}{-4}=3$, $x_{2}=\\frac{-5+7}{-4}=-\\frac{1}{2}$\nRamiona paraboli są skierowane w dół, więc trójmian jest niedodatni na zewnątrz miejsc zerowych, razem z nimi.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{1}{2}\\right\\rangle \\cup \\langle 3,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "28",
+    "page": 14,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla dowolnych różnych liczb rzeczywistych $a$ i $b$ prawdziwa jest nierówność\n$a(a+b)+b^{2}>3ab$",
+    "options": null,
+    "answer": "",
+    "solution": "Przekształcamy nierówność równoważnie:\n$a^{2}+ab+b^{2}>3ab$\n$a^{2}-2ab+b^{2}>0$\n$(a-b)^{2}>0$\nLiczby $a$ i $b$ są różne, więc $a-b\\ne 0$. Kwadrat liczby różnej od zera jest dodatni, więc ostatnia nierówność jest prawdziwa.\nPrzekształcenia były równoważne, więc prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "29",
+    "page": 15,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Dwa okręgi o promieniach $r=2$ i $R=6$ są styczne zewnętrznie i są styczne do wspólnej prostej $k$. Wykaż, że prosta $l$ przechodząca przez środki $S$ i $P$ tych okręgów przecina prostą $k$ pod kątem $\\alpha =30^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f29]]",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy przez $A$ i $B$ punkty styczności prostej $k$ z mniejszym i większym okręgiem. Promień poprowadzony do punktu styczności jest prostopadły do stycznej, więc $SA\\perp k$ i $PB\\perp k$. Ponadto $|SA|=2$ i $|PB|=6$.\nPrzez punkt $S$ prowadzimy prostą równoległą do prostej $k$. Przecina ona odcinek $PB$ w punkcie $E$. Czworokąt $ABES$ jest prostokątem, więc $|EB|=|SA|=2$ i\n$|PE|=6-2=4$\nOkręgi są styczne zewnętrznie, więc odległość ich środków jest równa sumie promieni:\n$|SP|=2+6=8$\nTrójkąt $SEP$ ma kąt prosty przy $E$, więc\n$\\sin |\\measuredangle PSE|=\\frac{|PE|}{|SP|}=\\frac{4}{8}$\n$=\\frac{1}{2}$\nKąt $PSE$ jest ostry, więc ma miarę $30^{\\circ}$.\nProsta $SE$ jest równoległa do prostej $k$, więc kąt $PSE$ i kąt $\\alpha$ są kątami odpowiadającymi i mają równe miary. Zatem $\\alpha =30^{\\circ}$. To należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "30",
+    "page": 16,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$(x^{3}+8)(x^{2}-9)=0$",
+    "options": null,
+    "answer": "$x=-3$, $x=-2$, $x=3$",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{3}+8=0$\n$x^{3}=-8$\n$x=-2$\nDrugi czynnik:\n$x^{2}-9=0$\n$x^{2}=9$\n$x=3$ lub $x=-3$\nOdpowiedź: $x=-3$ lub $x=-2$, lub $x=3$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "31",
+    "page": 17,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "W pudełku jest $8$ kul, z czego $5$ białych i $3$ czarne. Do tego pudełka dołożono $n$ kul białych. Doświadczenie polega na losowaniu jednej kuli z tego pudełka. Prawdopodobieństwo, że będzie to kula biała, jest równe $\\frac{11}{12}$. Oblicz $n$.",
+    "options": null,
+    "answer": "$n=28$",
+    "solution": "Po dołożeniu $n$ kul białych w pudełku jest $5+n$ kul białych, a wszystkich kul jest $8+n$. Zatem\n$\\frac{5+n}{8+n}=\\frac{11}{12}$\nMnożymy na krzyż:\n$12(5+n)=11(8+n)$\n$60+12n=88+11n$\n$n=28$\nOdpowiedź: $n=28$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "32",
+    "page": 18,
+    "points": 4,
+    "section": "Trygonometria",
+    "topic": "Trójkąt prostokątny",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest trójkąt równoramienny $ABC$, w którym podstawa $AB$ ma długość $12$, a każde z ramion $AC$ i $BC$ ma długość równą $10$. Punkt $D$ jest środkiem ramienia $BC$ (zobacz rysunek).\n[[FIG:p-2020wrzesienpoprawkowapodstawowa-f32]]\nOblicz sinus kąta $\\alpha$, jaki środkowa $AD$ tworzy z ramieniem $AC$ trójkąta $ABC$.",
+    "options": null,
+    "answer": "$\\sin \\alpha =\\frac{24}{5\\sqrt{97}}$",
+    "solution": "Pole trójkąta $ACD$ obliczymy na dwa sposoby.\nNiech $E$ będzie środkiem podstawy $AB$. Odcinek $CE$ jest wysokością trójkąta $ABC$ i $|AE|=6$. Z twierdzenia Pitagorasa:\n$|CE|^{2}=10^{2}-6^{2}=64$\n$|CE|=8$\nPole trójkąta $ABC$:\n$P=\\frac{1}{2}\\cdot 12\\cdot 8=48$\nŚrodkowa $AD$ dzieli trójkąt na dwa trójkąty o równych polach, więc pole trójkąta $ACD$ jest równe $24$.\nObliczamy długość środkowej $AD$. Niech $F$ będzie spodkiem wysokości trójkąta $ABD$ opuszczonej z punktu $D$ na bok $AB$. Trójkąty $FBD$ i $EBC$ są podobne, a punkt $D$ jest środkiem boku $BC$, więc\n$|DF|=\\frac{1}{2}|CE|=4$\n$|FB|=\\frac{1}{2}|EB|=3$\nZatem $|AF|=12-3=9$. Z twierdzenia Pitagorasa dla trójkąta $AFD$:\n$|AD|^{2}=9^{2}+4^{2}=97$\n$|AD|=\\sqrt{97}$\nPole trójkąta $ACD$ to także połowa iloczynu boków $AC$ i $AD$ oraz sinusa kąta między nimi:\n$\\frac{1}{2}\\cdot 10\\cdot \\sqrt{97}\\cdot \\sin \\alpha =24$\n$\\sin \\alpha =\\frac{24}{5\\sqrt{97}}$\nOdpowiedź: $\\sin \\alpha =\\frac{24}{5\\sqrt{97}}$, czyli $\\frac{24\\sqrt{97}}{485}$.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "33",
+    "page": 20,
+    "points": 4,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Pole powierzchni bocznej stożka jest trzy razy większe od pola jego podstawy. Wysokość tego stożka jest równa $12$. Oblicz objętość tego stożka.",
+    "options": null,
+    "answer": "$72\\pi$",
+    "solution": "Oznaczmy promień podstawy przez $r$, a tworzącą przez $l$. Z warunku na pola:\n$\\pi rl=3\\pi r^{2}$\n$l=3r$\nPromień, wysokość i tworząca tworzą trójkąt prostokątny. Z twierdzenia Pitagorasa:\n$r^{2}+12^{2}=(3r)^{2}$\n$144=8r^{2}$\n$r^{2}=18$\nObliczamy objętość:\n$V=\\frac{1}{3}\\pi r^{2}h$\n$V=\\frac{1}{3}\\pi \\cdot 18\\cdot 12=72\\pi$\nOdpowiedź: objętość stożka jest równa $72\\pi$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020wrzesienpoprawkowapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)",
+    "number": "34",
+    "page": 22,
+    "points": 5,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Prosta o równaniu $y=-2x+7$ jest symetralną odcinka $PQ$, gdzie $P=(4,5)$. Oblicz współrzędne punktu $Q$.",
+    "options": null,
+    "answer": "$Q=\\left(-\\frac{4}{5},\\frac{13}{5}\\right)$",
+    "solution": "Symetralna przechodzi przez środek $M$ odcinka $PQ$ i jest do niego prostopadła. Odcinek $PM$ jest więc prostopadły do tej prostej, czyli $M$ to jej punkt leżący najbliżej punktu $P$.\nKażdy punkt tej prostej ma postać $X=(x,-2x+7)$. Kwadrat jego odległości od punktu $P$ jest równy $|PX|^{2}=(x-4)^{2}+(-2x+7-5)^{2}$.\nOpuszczamy nawiasy: $x^{2}-8x+16+4x^{2}-8x+4$. Po uporządkowaniu:\n$|PX|^{2}=5x^{2}-16x+20$\nTo funkcja kwadratowa z dodatnim współczynnikiem przy $x^{2}$, więc najmniejszą wartość ma w wierzchołku:\n$x=\\frac{16}{2\\cdot 5}=\\frac{8}{5}$\nDruga współrzędna punktu $M$:\n$y=-2\\cdot \\frac{8}{5}+7=\\frac{19}{5}$\nZatem $M=\\left(\\frac{8}{5},\\frac{19}{5}\\right)$.\nPunkt $M$ jest środkiem odcinka $PQ$. Oznaczmy $Q=(a,b)$:\n$\\frac{4+a}{2}=\\frac{8}{5}$\n$a=\\frac{16}{5}-4=-\\frac{4}{5}$\n$\\frac{5+b}{2}=\\frac{19}{5}$\n$b=\\frac{38}{5}-5=\\frac{13}{5}$\nOdpowiedź: $Q=\\left(-\\frac{4}{5},\\frac{13}{5}\\right)$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2020, termin poprawkowy (MMA-P1_1P-204); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

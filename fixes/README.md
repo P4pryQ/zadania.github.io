@@ -45,6 +45,36 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 `fixes_41.json` – podpunkty z kropką w 5 zadaniach: złączone zdania urwane w połowie linii. Samo dzielenie na linie robi strona (`splitBullets` w `src/app.js`): każde `$\bullet$` w treści i rozwiązaniu zaczyna nową linię, więc w danych nie trzeba tego poprawiać.
 `fixes_42.json` – usunięte zasady oceniania dla egzaminatorów z 4 rozwiązań (w trzech obrazki z samym tekstem przepisano na LaTeX) i stopka tabelki punktów z 2 treści. Nowa kontrola w `clean_tasks.py`: `zasady_oceniania`. „Uwagi” z innymi sposobami rozwiązania zostają.
 `fixes_43.json` – 3 treści z rozsypaną tabelką odpowiedzi lub luźnymi napisami z rysunku; rysunek działki (czerwiec 2023, zad. 33) narysowany od nowa: `p-2023czerwiecmaturapodstawowa-f33.png`.
+
+`fixes_44.json` – podstawowy, maj 2022 (formuła 2015, `EMAP-P0-100-2205`): 35 zadań z rysunkami `p-2022majmaturapodstawowa-f*.png`. Wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania napisane ręcznie.
+
+`fixes_45.json` – podstawowy, czerwiec 2022 (termin dodatkowy, formuła 2015, `EMAP-P0-100-2206`): 35 zadań z rysunkami `p-2022czerwiecmaturapodstawowa-f*.png`, tak samo jak wyżej.
+
+`fixes_46.json` – podstawowy, sierpień 2022 (poprawkowy, formuła 2015, `EMAP-P0-100-2208`): 35 zadań z rysunkami `p-2022sierpienpoprawkowapodstawowa-f*.png`, tak samo jak wyżej.
+
+`fixes_47.json` – 35 nowych zadań: wrzesień 2022 (arkusz diagnostyczny CKE, poziom podstawowy, formuła 2023).
+
+`fixes_48.json` – 35 nowych zadań: grudzień 2022 (próbny CKE, formuła 2023). Zad. 5 pominięte, bo jest już jako p-2023sierpienpoprawkowapodstawowa-30.
+
+`fixes_49.json` – 35 nowych zadań: marzec 2021 (próbny CKE, formuła 2015).
+
+`fixes_50.json` – 35 nowych zadań: maj 2021 (główny, formuła 2015).
+
+`fixes_51.json` – 35 nowych zadań: czerwiec 2021 (dodatkowy, formuła 2015).
+
+`fixes_52.json` – 34 nowe zadania: sierpień 2021 (poprawkowy, formuła 2015); zad. 3 pominięte (powtórka p-2025majmaturastarapodstawowa-1).
+
+`fixes_53.json` – 34 nowe zadania: kwiecień 2020 (próbny CKE, formuła 2015).
+
+`fixes_54.json` – 34 nowe zadania: czerwiec 2020 (termin główny, formuła 2015).
+
+`fixes_55.json` – 3 nowe zadania (24, 25, 27): czerwiec 2020, stara matura; pozostałe zadania tego arkusza pominięte. Mają etykietę formuły 2015.
+
+`fixes_56.json` – 34 nowe zadania: lipiec 2020 (termin dodatkowy, formuła 2015).
+
+`fixes_57.json` – 33 nowe zadania: wrzesień 2020 (termin poprawkowy, formuła 2015); zad. 27 pominięte, bo to samo co p-2020lipiecmaturapodstawowa-30.
+
+`fixes_58.json` – poprawki istniejących zadań: arkusz przykładowy CKE 2023 (poziom podstawowy) porównany z oryginałem (rysunki `p-2023przykladowyarkuszckepodstawowa-f*.png` w zad. 8, 10, 11, 21, 27, 30, wzory i podziały linii), klamry funkcji określonych kilkoma wzorami w 6 zadaniach, 8 zmienionych działów i tematów (także w innych arkuszach).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.
 `fixes_34.json` – 47 zadań otwartych, w których answer był zdaniem z zasad oceniania: sam wynik; przy okazji usunięte resztki arkusza i zasady oceniania z rozwiązań. `fixes_35.json` – błędy OCR w opcjach i treści (m.in. zgubione podstawy logarytmów i wykładniki), sprawdzone z arkuszami CKE.

@@ -336,7 +336,7 @@ def add_skills(clean):
 
 
 def add_core(clean):
-    """Dopisuje zadaniom z formuły 2015 pole "core" ({"s": "poza"|"granica", "w": powód}) z podstawa2023.json. Zwraca błędy."""
+    """Dopisuje zadaniom pole "core" ({"s": "poza"|"granica", "w": powód}) z podstawa2023.json. Zwraca błędy."""
     if not CORE.exists():
         return []
     try:
@@ -349,8 +349,6 @@ def add_core(clean):
             for tid in ids:
                 if tid not in by:
                     errors.append(f"{CORE.name}: nie ma zadania '{tid}' (scalone zadanie 2015 ma id wersji 2023)")
-                elif "2015" not in by[tid]["formulas"]:
-                    errors.append(f"{CORE.name}: '{tid}' nie należy do formuły 2015")
                 elif "core" in by[tid]:
                     errors.append(f"{CORE.name}: '{tid}' wpisane dwa razy")
                 else:

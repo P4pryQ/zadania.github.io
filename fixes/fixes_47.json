@@ -1,0 +1,860 @@
+{
+  "p-2022wrzesienprobnapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "1",
+    "page": 4,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $\\left(1+3\\cdot 2^{-1}\\right)^{-2}$ jest równa",
+    "options": {
+      "A": "$\\frac{25}{4}$",
+      "B": "$\\frac{4}{25}$",
+      "C": "$\\frac{36}{49}$",
+      "D": "$\\frac{40}{9}$"
+    },
+    "answer": "B",
+    "solution": "Najpierw obliczamy wartość w nawiasie. Ponieważ $2^{-1}=\\frac{1}{2}$, więc\n$1+3\\cdot \\frac{1}{2}=\\frac{5}{2}$\nPotęga o wykładniku $-2$ to kwadrat odwrotności:\n$\\left(\\frac{5}{2}\\right)^{-2}=\\left(\\frac{2}{5}\\right)^{2}=\\frac{4}{25}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "2",
+    "page": 4,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $2\\log _{5}5+1-\\frac{1}{2}\\log _{5}625$ jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$5$",
+      "C": "$10$",
+      "D": "$25$"
+    },
+    "answer": "A",
+    "solution": "$\\log _{5}5=1$, bo $5^{1}=5$.\n$\\log _{5}625=4$, bo $5^{4}=625$.\n$2\\cdot 1+1-\\frac{1}{2}\\cdot 4=3-2$\n$=1$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "3",
+    "page": 5,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wszystkich różnych liczb naturalnych czterocyfrowych, które są nieparzyste i podzielne przez $25$, jest",
+    "options": {
+      "A": "$9\\cdot 9\\cdot 2$",
+      "B": "$9\\cdot 10\\cdot 2$",
+      "C": "$9\\cdot 9\\cdot 4$",
+      "D": "$9\\cdot 10\\cdot 4$"
+    },
+    "answer": "B",
+    "solution": "Liczba jest podzielna przez $25$, gdy jej dwie ostatnie cyfry to $00$, $25$, $50$ albo $75$. Liczba ma być nieparzysta, więc zostają końcówki $25$ i $75$.\nCyfra tysięcy: $9$ możliwości (bez zera).\nCyfra setek: $10$ możliwości.\nKońcówka: $2$ możliwości.\nZ reguły mnożenia takich liczb jest $9\\cdot 10\\cdot 2$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "4",
+    "page": 5,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdej liczby rzeczywistej $x\\ne 1$ wyrażenie $\\frac{2}{x-1}-5$ jest równe",
+    "options": {
+      "A": "$\\frac{-5x+1}{x-1}$",
+      "B": "$\\frac{-5x+7}{x-1}$",
+      "C": "$\\frac{-5x+3}{x-1}$",
+      "D": "$\\frac{-5x-3}{x-1}$"
+    },
+    "answer": "B",
+    "solution": "Sprowadzamy oba składniki do wspólnego mianownika $x-1$:\n$\\frac{2}{x-1}-\\frac{5(x-1)}{x-1}$\nOdejmujemy liczniki. Przed nawiasem stoi minus, więc zmieniają się znaki:\n$2-5(x-1)=2-5x+5$\n$=-5x+7$\nWyrażenie jest więc równe $\\frac{-5x+7}{x-1}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "5",
+    "page": 6,
+    "points": 2,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Uzupełnij zdanie. Wybierz dwie właściwe odpowiedzi spośród oznaczonych literami A–F i wpisz te litery w wykropkowanych miejscach.\nDla każdej liczby rzeczywistej $x$ i dla każdej liczby rzeczywistej $y$ wyrażenie $9-\\left(x^{2}-2xy+y^{2}\\right)$ jest równe wyrażeniom oznaczonym literami: ……… oraz ……… .\nA. $[3-(x-2y)]^{2}$\nB. $[3+(x-2y)]^{2}$\nC. $[3-(x+2y)]^{2}$\nD. $[3-(x-y)]\\cdot [3+(x-y)]$\nE. $[3-(x+2y)]\\cdot [3+(x+2y)]$\nF. $-[(x-y)-3]\\cdot [(x-y)+3]$",
+    "options": null,
+    "answer": "D, F",
+    "solution": "W nawiasie jest kwadrat różnicy: $x^{2}-2xy+y^{2}=(x-y)^{2}$. Wyrażenie jest więc równe $3^{2}-(x-y)^{2}$.\nStosujemy wzór $a^{2}-b^{2}=(a-b)(a+b)$ dla $a=3$ i $b=x-y$:\n$[3-(x-y)]\\cdot [3+(x-y)]$\nTo jest odpowiedź D.\nSprawdzamy odpowiedź F, korzystając z tego samego wzoru:\nIloczyn nawiasów to $(x-y)^{2}-3^{2}$, a po zmianie znaku mamy\n$9-(x-y)^{2}$\nTo jest to samo wyrażenie, więc odpowiedź F też jest poprawna.\nPozostałe odpowiedzi odpadają. Dla $x=0$ i $y=1$ dane wyrażenie ma wartość $9-1=8$, a wyrażenia A, B, C i E mają kolejno wartości $25$, $1$, $1$ i $5$.\nOdpowiedź: D, F.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone",
+    "_ignore": [
+      "otwarte_z_abcd"
+    ]
+  },
+  "p-2022wrzesienprobnapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "6",
+    "page": 7,
+    "points": 3,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$3x^{3}-6x^{2}-27x+54=0$\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$x=-3$, $x=2$, $x=3$",
+    "solution": "Dzielimy obie strony równania przez $3$:\n$x^{3}-2x^{2}-9x+18=0$\nGrupujemy wyrazy i wyłączamy wspólny czynnik $(x-2)$:\n$x^{2}(x-2)-9(x-2)=0$\n$(x-2)\\left(x^{2}-9\\right)=0$\nStosujemy wzór na różnicę kwadratów:\n$(x-2)(x-3)(x+3)=0$\nIloczyn jest równy $0$, gdy jeden z czynników jest równy $0$:\n$x=2$ lub $x=3$ lub $x=-3$\nOdpowiedź: rozwiązaniami równania są liczby $-3$, $2$ i $3$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "7",
+    "page": 8,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Równanie\n$\\frac{(x^{2}+x)(x+3)(x-1)}{x^{2}-1}=0$\nma w zbiorze liczb rzeczywistych dokładnie",
+    "options": {
+      "A": "jedno rozwiązanie: $x=-3$.",
+      "B": "dwa rozwiązania: $x=-3$, $x=0$.",
+      "C": "trzy rozwiązania: $x=-3$, $x=-1$, $x=0$.",
+      "D": "cztery rozwiązania: $x=-3$, $x=-1$, $x=0$, $x=1$."
+    },
+    "answer": "B",
+    "solution": "Mianownik nie może być równy $0$:\n$x^{2}-1\\ne 0$, więc $x\\ne -1$ i $x\\ne 1$.\nUłamek jest równy $0$, gdy jego licznik jest równy $0$. Zapisujemy licznik w postaci iloczynowej:\n$x(x+1)(x+3)(x-1)=0$\n$x=0$ lub $x=-1$ lub $x=-3$ lub $x=1$\nLiczby $-1$ i $1$ odrzucamy, bo zerują mianownik. Zostają dwa rozwiązania: $x=-3$ i $x=0$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "8",
+    "page": 8,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Wartość bezwzględna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Spośród nierówności A–D wybierz tę, której zbiór wszystkich rozwiązań zaznaczono na osi liczbowej.\n[[FIG:p-2022wrzesienprobnapodstawowa-f8]]",
+    "options": {
+      "A": "$|x+2|\\le 2$",
+      "B": "$|x-2|\\le 2$",
+      "C": "$|x+2|\\ge 2$",
+      "D": "$|x-2|\\ge 2$"
+    },
+    "answer": "C",
+    "solution": "Na osi zaznaczono liczby $x\\le -4$ oraz $x\\ge 0$.\nŚrodek między $-4$ i $0$ to $-2$, a odległość każdej z tych liczb od $-2$ jest równa $2$.\nZaznaczono więc liczby, których odległość od $-2$ jest równa co najmniej $2$. Odległość $x$ od $-2$ to $|x-(-2)|=|x+2|$, zatem\n$|x+2|\\ge 2$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "9",
+    "page": 9,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Klient banku wypłacił z bankomatu kwotę $1040$ zł. Bankomat wydał kwotę w banknotach o nominałach $20$ zł, $50$ zł oraz $100$ zł. Banknotów $100$-złotowych było dwa razy więcej niż $50$-złotowych, a banknotów $20$-złotowych było o $2$ mniej niż $50$-złotowych.\nNiech $x$ oznacza liczbę banknotów $50$-złotowych, a $y$ – liczbę banknotów $20$-złotowych, które otrzymał ten klient.\nPoprawny układ równań prowadzący do obliczenia liczb $x$ i $y$ to",
+    "options": {
+      "A": "$\\begin{cases}20y+50x+100\\cdot 2x=1040\\\\ y=x-2\\end{cases}$",
+      "B": "$\\begin{cases}20y+50x+50x\\cdot 2=1040\\\\ y=x-2\\end{cases}$",
+      "C": "$\\begin{cases}20y+50x+100\\cdot 2x=1040\\\\ x=y-2\\end{cases}$",
+      "D": "$\\begin{cases}20y+50x+50x\\cdot 2=1040\\\\ x=y-2\\end{cases}$"
+    },
+    "answer": "A",
+    "solution": "Banknotów $50$-złotowych jest $x$, a $100$-złotowych dwa razy więcej, czyli $2x$.\nŁączna kwota to suma wartości banknotów $20$-, $50$- i $100$-złotowych:\n$20y+50x+100\\cdot 2x=1040$\nBanknotów $20$-złotowych jest o $2$ mniej niż $50$-złotowych:\n$y=x-2$\nOba te równania zawiera tylko układ A.\nSprawdzenie: $x=4$ i $y=2$ daje $40+200+800=1040$ zł.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-10.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "10.1",
+    "page": 10,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono wykres funkcji $f$ określonej dla każdego $x\\in [-5,4)$. Na tym wykresie zaznaczono punkty o współrzędnych całkowitych.\n[[FIG:p-2022wrzesienprobnapodstawowa-f10]]\nZapisz zbiór wartości funkcji $f$.",
+    "options": null,
+    "answer": "$[-4,4]$",
+    "solution": "Zbiór wartości odczytujemy z osi $Oy$.\nNajniższy punkt wykresu to $(1,-4)$, więc najmniejsza wartość funkcji jest równa $-4$.\nNajwyższy punkt wykresu to $(-1,4)$, więc największa wartość funkcji jest równa $4$.\nMiędzy tymi punktami wykres jest linią ciągłą, więc funkcja przyjmuje też wszystkie wartości pośrednie.\nOdpowiedź: zbiorem wartości funkcji $f$ jest przedział $[-4,4]$.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-10.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "10.2",
+    "page": 10,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono wykres funkcji $f$ określonej dla każdego $x\\in [-5,4)$. Na tym wykresie zaznaczono punkty o współrzędnych całkowitych.\n[[FIG:p-2022wrzesienprobnapodstawowa-f10]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Dla każdego argumentu z przedziału $(-4,-2)$ funkcja $f$ przyjmuje wartości ujemne.\n2. Funkcja $f$ ma trzy miejsca zerowe.",
+    "options": null,
+    "answer": "F, P",
+    "solution": "1. Punkt $(-3,-2)$ leży pod osią $Ox$, a punkt $(-2,1)$ nad nią. Wykres przecina więc oś $Ox$ między $-3$ a $-2$ i tuż przed argumentem $-2$ funkcja ma już wartości dodatnie. Stwierdzenie jest fałszywe.\n2. Wykres ma z osią $Ox$ trzy punkty wspólne: dla $x=-4$, dla pewnego $x$ między $-3$ a $-2$ oraz dla $x=0$. Punkt $(4,0)$ nie należy do wykresu (puste kółko). Stwierdzenie jest prawdziwe.\nOdpowiedź: F, P.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-10.3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "10.3",
+    "page": 11,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono wykres funkcji $f$ określonej dla każdego $x\\in [-5,4)$. Na tym wykresie zaznaczono punkty o współrzędnych całkowitych.\n[[FIG:p-2022wrzesienprobnapodstawowa-f10]]\nNajmniejsza wartość funkcji $f$ w przedziale $[-4,0]$ jest równa",
+    "options": {
+      "A": "$(-4)$",
+      "B": "$(-3)$",
+      "C": "$(-2)$",
+      "D": "$0$"
+    },
+    "answer": "C",
+    "solution": "Patrzymy tylko na część wykresu dla argumentów od $-4$ do $0$.\nNajniższy punkt tej części to $(-3,-2)$, więc najmniejsza wartość jest równa $-2$.\nWartość $-4$ funkcja przyjmuje dla $x=1$, czyli poza tym przedziałem.\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "11",
+    "page": 11,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Okręgi",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W kartezjańskim układzie współrzędnych $(x,y)$ dane są: punkt $A=(8,11)$ oraz okrąg o równaniu $(x-3)^{2}+(y+1)^{2}=25$.\nOdległość punktu $A$ od środka tego okręgu jest równa",
+    "options": {
+      "A": "$25$",
+      "B": "$13$",
+      "C": "$\\sqrt{125}$",
+      "D": "$\\sqrt{265}$"
+    },
+    "answer": "B",
+    "solution": "Okrąg o równaniu $(x-a)^{2}+(y-b)^{2}=r^{2}$ ma środek $(a,b)$, więc środkiem danego okręgu jest punkt $S=(3,-1)$.\nObliczamy odległość punktów $A=(8,11)$ i $S=(3,-1)$:\n$8-3=5$ oraz $11-(-1)=12$\n$|AS|=\\sqrt{5^{2}+12^{2}}$\n$=\\sqrt{169}=13$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-12.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "12.1",
+    "page": 12,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Basen ma długość $25$ m. W najpłytszym miejscu jego głębokość jest równa $1{,}2$ m. Przekrój podłużny tego basenu przedstawiono poglądowo na rysunku.\nGłębokość $y$ basenu zmienia się wraz z odległością $x$ od brzegu w sposób opisany funkcją:\n$y=ax+b$ dla $0\\le x\\le 15$ m\n$y=0{,}18x-0{,}9$ dla $15$ m $\\le x\\le 25$ m\nOdległość $x$ jest mierzona od płytszego brzegu w poziomie na powierzchni wody (zobacz rysunek). Wielkości $x$ i $y$ są wyrażone w metrach.\n[[FIG:p-2022wrzesienprobnapodstawowa-f12]]\nNajwiększa głębokość basenu jest równa",
+    "options": {
+      "A": "$5{,}4$ m",
+      "B": "$3{,}6$ m",
+      "C": "$2{,}2$ m",
+      "D": "$1{,}8$ m"
+    },
+    "answer": "B",
+    "solution": "Z rysunku widać, że basen jest najgłębszy przy drugim brzegu, czyli dla $x=25$.\nDla $x$ od $15$ do $25$ obowiązuje wzór $y=0{,}18x-0{,}9$. Podstawiamy $x=25$:\n$0{,}18\\cdot 25-0{,}9=4{,}5-0{,}9$\n$=3{,}6$\nNajwiększa głębokość basenu to $3{,}6$ m.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-12.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "12.2",
+    "page": 13,
+    "points": 2,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Basen ma długość $25$ m. W najpłytszym miejscu jego głębokość jest równa $1{,}2$ m. Przekrój podłużny tego basenu przedstawiono poglądowo na rysunku.\nGłębokość $y$ basenu zmienia się wraz z odległością $x$ od brzegu w sposób opisany funkcją:\n$y=ax+b$ dla $0\\le x\\le 15$ m\n$y=0{,}18x-0{,}9$ dla $15$ m $\\le x\\le 25$ m\nOdległość $x$ jest mierzona od płytszego brzegu w poziomie na powierzchni wody (zobacz rysunek). Wielkości $x$ i $y$ są wyrażone w metrach.\n[[FIG:p-2022wrzesienprobnapodstawowa-f12]]\nOblicz wartość współczynnika $a$ oraz wartość współczynnika $b$.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$a=0{,}04$, $b=1{,}2$",
+    "solution": "Przy płytszym brzegu, czyli dla $x=0$, głębokość jest równa $1{,}2$ m:\n$a\\cdot 0+b=1{,}2$, więc $b=1{,}2$.\nDla $x=15$ oba wzory muszą dać tę samą głębokość. Obliczamy ją z drugiego wzoru:\n$0{,}18\\cdot 15-0{,}9=2{,}7-0{,}9$\n$=1{,}8$\nPodstawiamy $x=15$ i $y=1{,}8$ do pierwszego wzoru:\n$15a+1{,}2=1{,}8$\n$15a=0{,}6$\n$a=0{,}04$\nOdpowiedź: $a=0{,}04$, $b=1{,}2$.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-13.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "13.1",
+    "page": 14,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-(x-1)^{2}+2$.\nWykresem funkcji $f$ jest parabola, której wierzchołek ma współrzędne",
+    "options": {
+      "A": "$(1,2)$",
+      "B": "$(-1,2)$",
+      "C": "$(1,-2)$",
+      "D": "$(-1,-2)$"
+    },
+    "answer": "A",
+    "solution": "Wzór jest zapisany w postaci kanonicznej $f(x)=a(x-p)^{2}+q$, a wierzchołkiem paraboli jest wtedy punkt $(p,q)$.\nTutaj $p=1$ i $q=2$, więc wierzchołek ma współrzędne $(1,2)$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-13.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "13.2",
+    "page": 14,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=-(x-1)^{2}+2$.\nZbiorem wartości funkcji $f$ jest przedział",
+    "options": {
+      "A": "$(-\\infty ,2]$",
+      "B": "$(-\\infty ,2)$",
+      "C": "$(2,+\\infty )$",
+      "D": "$[2,+\\infty )$"
+    },
+    "answer": "A",
+    "solution": "Wierzchołkiem paraboli jest punkt $(1,2)$. Współczynnik przy $(x-1)^{2}$ jest równy $-1$, więc ramiona paraboli są skierowane w dół.\nNajwiększą wartością funkcji jest więc $2$ (przyjmowana dla $x=1$), a najmniejszej nie ma.\nZbiorem wartości jest przedział $(-\\infty ,2]$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-14.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "14.1",
+    "page": 15,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=\\frac{7^{n}}{21}$ dla każdej liczby naturalnej $n\\ge 1$.\nPięćdziesiątym wyrazem ciągu $(a_{n})$ jest",
+    "options": {
+      "A": "$\\frac{7^{49}}{3}$",
+      "B": "$\\frac{7^{50}}{3}$",
+      "C": "$\\frac{7^{51}}{3}$",
+      "D": "$\\frac{7^{52}}{3}$"
+    },
+    "answer": "A",
+    "solution": "Podstawiamy $n=50$ i skracamy ułamek przez $7$ (mianownik to $21=7\\cdot 3$):\n$a_{50}=\\frac{7^{50}}{21}=\\frac{7^{50}}{7\\cdot 3}=\\frac{7^{49}}{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-14.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "14.2",
+    "page": 15,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "pf",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=\\frac{7^{n}}{21}$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest geometryczny.\n2. Suma trzech początkowych wyrazów ciągu $(a_{n})$ jest równa $20$.",
+    "options": null,
+    "answer": "P, F",
+    "solution": "1. Dzielimy wyraz ciągu przez wyraz poprzedni:\n$\\frac{a_{n+1}}{a_{n}}=\\frac{7^{n+1}}{21}\\cdot \\frac{21}{7^{n}}=7$\nIloraz jest stały, więc ciąg jest geometryczny. Stwierdzenie jest prawdziwe.\n2. Trzy początkowe wyrazy to $\\frac{7}{21}=\\frac{1}{3}$, $\\frac{49}{21}=\\frac{7}{3}$ i $\\frac{343}{21}=\\frac{49}{3}$. Ich suma:\n$\\frac{1+7+49}{3}=\\frac{57}{3}=19$\nSuma jest równa $19$, a nie $20$. Stwierdzenie jest fałszywe.\nOdpowiedź: P, F.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "15",
+    "page": 16,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dana jest prosta $k$ o równaniu $y=3x+b$, przechodząca przez punkt $A=(-1,3)$.\nWspółczynnik $b$ w równaniu tej prostej jest równy",
+    "options": {
+      "A": "$0$",
+      "B": "$6$",
+      "C": "$(-10)$",
+      "D": "$8$"
+    },
+    "answer": "B",
+    "solution": "Punkt $A=(-1,3)$ leży na prostej, więc jego współrzędne spełniają równanie $y=3x+b$:\n$3=3\\cdot (-1)+b$\n$3=-3+b$\n$b=6$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-16.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "16.1",
+    "page": 16,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=3n-1$ dla każdej liczby naturalnej $n\\ge 1$.\nDokończ zdanie tak, aby było prawdziwe. Wybierz odpowiedź A, B albo C oraz jej uzasadnienie 1., 2. albo 3.\nCiąg $(a_{n})$ jest [A. rosnący / B. malejący / C. stały], ponieważ dla każdej liczby naturalnej $n\\ge 1$\n1. $a_{n+1}-a_{n}=-1$\n2. $a_{n+1}-a_{n}=0$\n3. $a_{n+1}-a_{n}=3$",
+    "options": null,
+    "answer": "A, 3",
+    "solution": "Obliczamy różnicę kolejnych wyrazów. Najpierw zapisujemy wyraz $a_{n+1}$:\n$a_{n+1}=3(n+1)-1$\n$=3n+2$\nOd tego odejmujemy $a_{n}=3n-1$:\n$3n+2-(3n-1)=3$\nRóżnica jest zawsze równa $3$, czyli jest dodatnia. Każdy następny wyraz jest większy od poprzedniego, więc ciąg jest rosnący.\nOdpowiedź: A, 3.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-16.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "16.2",
+    "page": 17,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=3n-1$ dla każdej liczby naturalnej $n\\ge 1$.\nNajmniejszą wartością $n$, dla której wyraz $a_{n}$ jest większy od $25$, jest",
+    "options": {
+      "A": "$8$",
+      "B": "$9$",
+      "C": "$7$",
+      "D": "$26$"
+    },
+    "answer": "B",
+    "solution": "Rozwiązujemy nierówność $a_{n}>25$:\n$3n-1>25$\n$3n>26$\n$n>8\\frac{2}{3}$\nNajmniejsza liczba naturalna większa od $8\\frac{2}{3}$ to $9$.\nSprawdzenie: $a_{8}=23$, $a_{9}=26$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-16.3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "16.3",
+    "page": 17,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=3n-1$ dla każdej liczby naturalnej $n\\ge 1$.\nSuma $n$ początkowych wyrazów ciągu $(a_{n})$ jest równa $57$ dla $n$ równego",
+    "options": {
+      "A": "$6$",
+      "B": "$23$",
+      "C": "$5$",
+      "D": "$11$"
+    },
+    "answer": "A",
+    "solution": "Ciąg jest arytmetyczny, jego pierwszy wyraz to $a_{1}=3\\cdot 1-1=2$. Stosujemy wzór na sumę $S_{n}=\\frac{a_{1}+a_{n}}{2}\\cdot n$:\n$\\frac{2+3n-1}{2}\\cdot n=57$\n$(3n+1)\\cdot n=114$\n$3n^{2}+n-114=0$\n$\\Delta =1+1368=1369$, $\\sqrt{\\Delta }=37$\n$n=\\frac{-1+37}{6}=6$ (drugie rozwiązanie jest ujemne).\nSprawdzenie: $2+5+8+11+14+17=57$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "17",
+    "page": 18,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dane są:\n• prosta $k$ o równaniu $y=\\frac{1}{2}x+5$\n• prosta $l$ o równaniu $y-1=-2x$.\nProste $k$ i $l$",
+    "options": {
+      "A": "się pokrywają.",
+      "B": "nie mają punktów wspólnych.",
+      "C": "są prostopadłe.",
+      "D": "przecinają się pod kątem $30^{\\circ}$."
+    },
+    "answer": "C",
+    "solution": "Zapisujemy równanie prostej $l$ w postaci kierunkowej: $y=-2x+1$.\nWspółczynniki kierunkowe prostych $k$ i $l$ to $\\frac{1}{2}$ i $-2$. Mnożymy je:\n$\\frac{1}{2}\\cdot (-2)=-1$\nIloczyn współczynników kierunkowych jest równy $-1$, więc proste są prostopadłe.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "18",
+    "page": 18,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $(1-\\cos 20^{\\circ})\\cdot (1+\\cos 20^{\\circ})-\\sin ^{2}20^{\\circ}$ jest równa",
+    "options": {
+      "A": "$(-1)$",
+      "B": "$0$",
+      "C": "$1$",
+      "D": "$20$"
+    },
+    "answer": "B",
+    "solution": "Stosujemy wzór $(a-b)(a+b)=a^{2}-b^{2}$:\n$1-\\cos ^{2}20^{\\circ}-\\sin ^{2}20^{\\circ}$\nZ jedynki trygonometrycznej $1-\\cos ^{2}20^{\\circ}=\\sin ^{2}20^{\\circ}$, więc\n$\\sin ^{2}20^{\\circ}-\\sin ^{2}20^{\\circ}=0$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "19",
+    "page": 19,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W pojemniku są wyłącznie kule białe i czerwone. Stosunek liczby kul białych do liczby kul czerwonych jest równy $4:5$. Z pojemnika losujemy jedną kulę.\nPrawdopodobieństwo wylosowania kuli białej jest równe",
+    "options": {
+      "A": "$\\frac{4}{9}$",
+      "B": "$\\frac{4}{5}$",
+      "C": "$\\frac{1}{9}$",
+      "D": "$\\frac{1}{4}$"
+    },
+    "answer": "A",
+    "solution": "Oznaczmy liczbę kul białych przez $4x$, a czerwonych przez $5x$. Wszystkich kul jest wtedy $4x+5x=9x$.\nPrawdopodobieństwo wylosowania kuli białej:\n$\\frac{4x}{9x}=\\frac{4}{9}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "20",
+    "page": 19,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$ oraz $C$ leżą na okręgu o środku w punkcie $O$. Kąt $ABO$ ma miarę $40^{\\circ}$, a kąt $OBC$ ma miarę $10^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2022wrzesienprobnapodstawowa-f20]]\nMiara kąta $ACO$ jest równa",
+    "options": {
+      "A": "$30^{\\circ}$",
+      "B": "$40^{\\circ}$",
+      "C": "$50^{\\circ}$",
+      "D": "$60^{\\circ}$"
+    },
+    "answer": "B",
+    "solution": "Kąt wpisany $ABC$ ma miarę $40^{\\circ}+10^{\\circ}=50^{\\circ}$.\nKąt środkowy $AOC$ jest oparty na tym samym łuku, więc jest dwa razy większy:\n$|\\measuredangle AOC|=2\\cdot 50^{\\circ}$\n$=100^{\\circ}$\nTrójkąt $AOC$ jest równoramienny, bo $OA$ i $OC$ to promienie okręgu. Kąty przy podstawie $AC$ są więc równe:\n$|\\measuredangle ACO|=\\frac{180^{\\circ}-100^{\\circ}}{2}$\n$=40^{\\circ}$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "21",
+    "page": 20,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Dany jest trójkąt $ABC$ o bokach długości $6$, $7$ oraz $8$. Oblicz cosinus największego kąta tego trójkąta.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$\\frac{1}{4}$",
+    "solution": "Największy kąt leży naprzeciw najdłuższego boku, czyli boku o długości $8$. Oznaczmy ten kąt przez $\\gamma $ i zastosujmy twierdzenie cosinusów:\n$8^{2}=6^{2}+7^{2}-2\\cdot 6\\cdot 7\\cos \\gamma $\n$64=36+49-84\\cos \\gamma $\n$84\\cos \\gamma =21$\n$\\cos \\gamma =\\frac{21}{84}=\\frac{1}{4}$\nOdpowiedź: cosinus największego kąta jest równy $\\frac{1}{4}$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "22",
+    "page": 21,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W trójkącie $ABC$ bok $AB$ ma długość $4$, a bok $BC$ ma długość $4{,}6$. Dwusieczna kąta $ABC$ przecina bok $AC$ w punkcie $D$ takim, że $|AD|=3{,}2$ (zobacz rysunek).\n[[FIG:p-2022wrzesienprobnapodstawowa-f22]]\nOdcinek $CD$ ma długość",
+    "options": {
+      "A": "$\\frac{64}{23}$",
+      "B": "$\\frac{16}{5}$",
+      "C": "$\\frac{23}{4}$",
+      "D": "$\\frac{92}{25}$"
+    },
+    "answer": "D",
+    "solution": "Z twierdzenia o dwusiecznej: dwusieczna kąta $ABC$ dzieli bok $AC$ na odcinki proporcjonalne do pozostałych boków trójkąta:\n$\\frac{|CD|}{|AD|}=\\frac{|BC|}{|AB|}$\n$\\frac{|CD|}{3{,}2}=\\frac{4{,}6}{4}$\n$|CD|=\\frac{3{,}2\\cdot 4{,}6}{4}$\n$=0{,}8\\cdot 4{,}6$\n$|CD|=3{,}68=\\frac{368}{100}=\\frac{92}{25}$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "23",
+    "page": 22,
+    "points": 4,
+    "section": "Optymalizacja",
+    "topic": "Zadania optymalizacyjne",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rodzinna firma stolarska produkuje małe wiatraki ogrodowe. Na podstawie analizy rzeczywistych wpływów i wydatków stwierdzono, że:\n• przychód $P$ (w złotych) z tygodniowej sprzedaży $x$ wiatraków można opisać funkcją $P(x)=251x$\n• koszt $K$ (w złotych) produkcji $x$ wiatraków w ciągu jednego tygodnia można określić funkcją $K(x)=x^{2}+21x+170$.\nTygodniowo w zakładzie można wyprodukować co najwyżej $150$ wiatraków.\nOblicz, ile tygodniowo wiatraków należy sprzedać, aby zysk zakładu w ciągu jednego tygodnia był największy. Oblicz ten największy zysk.\nZapisz obliczenia.\nWskazówka: przyjmij, że zysk jest różnicą przychodu i kosztów.",
+    "options": null,
+    "answer": "$115$ wiatraków, zysk $13\\,055$ zł",
+    "solution": "Zysk $Z$ to różnica przychodu i kosztów:\n$Z(x)=P(x)-K(x)$\n$251x-(x^{2}+21x+170)$\n$=-x^{2}+230x-170$\nLiczba wiatraków $x$ jest całkowita i spełnia warunek $0\\le x\\le 150$.\nFunkcja $Z$ jest kwadratowa, a współczynnik przy $x^{2}$ jest ujemny, więc największą wartość przyjmuje w wierzchołku paraboli:\n$x=\\frac{-230}{2\\cdot (-1)}=115$\nLiczba $115$ jest całkowita i należy do przedziału $[0,150]$, więc zysk jest wtedy największy.\nObliczamy ten zysk, podstawiając $x=115$:\n$115^{2}=13\\,225$ oraz $230\\cdot 115=26\\,450$\n$26\\,450-13\\,225=13\\,225$\n$13\\,225-170=13\\,055$\nOdpowiedź: należy sprzedać $115$ wiatraków, a największy tygodniowy zysk to $13\\,055$ zł.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-24.1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "24.1",
+    "page": 24,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Firma $\\mathcal{F}$ zatrudnia $160$ osób. Rozkład płac brutto pracowników tej firmy przedstawia poniższy diagram. Na osi poziomej podano – wyrażoną w złotych – miesięczną płacę brutto, a na osi pionowej podano liczbę pracowników firmy $\\mathcal{F}$, którzy otrzymują płacę miesięczną w danej wysokości.\n[[FIG:p-2022wrzesienprobnapodstawowa-f24]]\nŚrednia miesięczna płaca brutto w firmie $\\mathcal{F}$ jest równa",
+    "options": {
+      "A": "$4\\,593{,}75$ zł",
+      "B": "$4\\,800{,}00$ zł",
+      "C": "$5\\,360{,}00$ zł",
+      "D": "$2\\,399{,}33$ zł"
+    },
+    "answer": "A",
+    "solution": "Mnożymy każdą płacę przez liczbę osób, które ją otrzymują:\n$75\\cdot 4000=300\\,000$\n$50\\cdot 4800=240\\,000$\n$20\\cdot 5000=100\\,000$\n$10\\cdot 6000=60\\,000$\n$5\\cdot 7000=35\\,000$\nSuma wszystkich płac to $735\\,000$ zł. Dzielimy ją przez liczbę pracowników:\n$735\\,000:160=4593{,}75$\nŚrednia płaca jest równa $4593{,}75$ zł.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-24.2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "24.2",
+    "page": 25,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Firma $\\mathcal{F}$ zatrudnia $160$ osób. Rozkład płac brutto pracowników tej firmy przedstawia poniższy diagram. Na osi poziomej podano – wyrażoną w złotych – miesięczną płacę brutto, a na osi pionowej podano liczbę pracowników firmy $\\mathcal{F}$, którzy otrzymują płacę miesięczną w danej wysokości.\n[[FIG:p-2022wrzesienprobnapodstawowa-f24]]\nMediana miesięcznej płacy pracowników firmy $\\mathcal{F}$ jest równa",
+    "options": {
+      "A": "$4\\,000$ zł",
+      "B": "$4\\,800$ zł",
+      "C": "$5\\,000$ zł",
+      "D": "$5\\,500$ zł"
+    },
+    "answer": "B",
+    "solution": "Pracowników jest $160$ (liczba parzysta), więc mediana to średnia płac osób na miejscach $80$ i $81$, gdy płace ustawimy od najmniejszej do największej.\nMiejsca od $1$ do $75$ zajmują osoby z płacą $4000$ zł, a miejsca od $76$ do $125$ osoby z płacą $4800$ zł.\nOsoby na miejscach $80$ i $81$ zarabiają po $4800$ zł, więc mediana jest równa $4800$ zł.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-24.3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "24.3",
+    "page": 25,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Firma $\\mathcal{F}$ zatrudnia $160$ osób. Rozkład płac brutto pracowników tej firmy przedstawia poniższy diagram. Na osi poziomej podano – wyrażoną w złotych – miesięczną płacę brutto, a na osi pionowej podano liczbę pracowników firmy $\\mathcal{F}$, którzy otrzymują płacę miesięczną w danej wysokości.\n[[FIG:p-2022wrzesienprobnapodstawowa-f24]]\nLiczba pracowników firmy $\\mathcal{F}$, których miesięczna płaca brutto nie przewyższa $5\\,000$ zł, stanowi (w zaokrągleniu do $1\\%$)",
+    "options": {
+      "A": "$91\\%$ liczby wszystkich pracowników tej firmy.",
+      "B": "$78\\%$ liczby wszystkich pracowników tej firmy.",
+      "C": "$53\\%$ liczby wszystkich pracowników tej firmy.",
+      "D": "$22\\%$ liczby wszystkich pracowników tej firmy."
+    },
+    "answer": "A",
+    "solution": "Płaca nie przewyższa $5000$ zł, czyli jest równa $4000$ zł, $4800$ zł albo $5000$ zł. Takich pracowników jest\n$75+50+20=145$\nObliczamy, jaki to procent wszystkich $160$ pracowników:\n$\\frac{145}{160}\\cdot 100\\%=90{,}625\\%$\nPo zaokrągleniu do $1\\%$ to $91\\%$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "25",
+    "page": 26,
+    "points": 3,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Każda z krawędzi podstawy trójkątnej ostrosłupa ma długość $10\\sqrt{3}$, a każda jego krawędź boczna ma długość $15$. Oblicz wysokość tego ostrosłupa.\nZapisz obliczenia.",
+    "options": null,
+    "answer": "$5\\sqrt{5}$",
+    "solution": "Podstawą ostrosłupa jest trójkąt równoboczny o boku $a=10\\sqrt{3}$. Wszystkie krawędzie boczne są równe, więc spodek wysokości jest środkiem okręgu opisanego na podstawie.\nObliczamy promień $R$ tego okręgu:\n$R=\\frac{a\\sqrt{3}}{3}=\\frac{10\\sqrt{3}\\cdot \\sqrt{3}}{3}$\n$=10$\nWysokość $H$, promień $R$ i krawędź boczna tworzą trójkąt prostokątny, w którym krawędź boczna jest przeciwprostokątną. Z twierdzenia Pitagorasa:\n$H^{2}+10^{2}=15^{2}$\n$H^{2}=225-100=125$\n$H=\\sqrt{125}=5\\sqrt{5}$\nOdpowiedź: wysokość ostrosłupa jest równa $5\\sqrt{5}$.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2022wrzesienprobnapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2023"
+    ],
+    "sheet": "Wrzesień 2022 (próbny CKE)",
+    "number": "26",
+    "page": 27,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby naturalnej $n$ liczba $10n^{2}+30n+8$ przy dzieleniu przez $5$ daje resztę $3$.",
+    "options": null,
+    "answer": "",
+    "solution": "Zapisujemy liczbę $8$ jako $5+3$ i wyłączamy $5$ przed nawias:\n$10n^{2}+30n+8$\n$=10n^{2}+30n+5+3$\n$=5\\left(2n^{2}+6n+1\\right)+3$\nLiczba $n$ jest naturalna, więc $2n^{2}+6n+1$ jest liczbą całkowitą. Zatem $5\\left(2n^{2}+6n+1\\right)$ jest wielokrotnością liczby $5$.\nDana liczba jest o $3$ większa od wielokrotności liczby $5$, a $3$ jest mniejsze od $5$. Przy dzieleniu przez $5$ daje więc resztę $3$, co należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, wrzesień 2022, arkusz diagnostyczny (MMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

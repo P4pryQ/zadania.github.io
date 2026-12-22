@@ -1,0 +1,877 @@
+{
+  "p-2022majmaturapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(2\\sqrt{8}-3\\sqrt{2}\\right)^{2}$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$1$",
+      "C": "$26$",
+      "D": "$14$"
+    },
+    "answer": "A",
+    "solution": "$2\\sqrt{8}=2\\cdot 2\\sqrt{2}=4\\sqrt{2}$\n$\\left(4\\sqrt{2}-3\\sqrt{2}\\right)^{2}=\\left(\\sqrt{2}\\right)^{2}$\n$=2$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dodatnie liczby $x$ i $y$ spełniają warunek $2x=3y$. Wynika stąd, że wartość wyrażenia $\\frac{x^{2}+y^{2}}{x\\cdot y}$ jest równa",
+    "options": {
+      "A": "$\\frac{2}{3}$",
+      "B": "$\\frac{13}{6}$",
+      "C": "$\\frac{6}{13}$",
+      "D": "$\\frac{3}{2}$"
+    },
+    "answer": "B",
+    "solution": "Z warunku $2x=3y$ mamy $\\frac{x}{y}=\\frac{3}{2}$ oraz $\\frac{y}{x}=\\frac{2}{3}$.\n$\\frac{x^{2}+y^{2}}{x\\cdot y}=\\frac{x}{y}+\\frac{y}{x}$\n$\\frac{3}{2}+\\frac{2}{3}=\\frac{9+4}{6}=\\frac{13}{6}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $4\\log _{4}2+2\\log _{4}8$ jest równa",
+    "options": {
+      "A": "$6\\log _{4}10$",
+      "B": "$16$",
+      "C": "$5$",
+      "D": "$6\\log _{4}16$"
+    },
+    "answer": "C",
+    "solution": "$4\\log _{4}2=\\log _{4}2^{4}$\n$=\\log _{4}16=2$\n$2\\log _{4}8=\\log _{4}8^{2}$\n$=\\log _{4}64=3$\n$2+3=5$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Cena działki po kolejnych dwóch obniżkach, za każdym razem o $10\\%$ w odniesieniu do ceny obowiązującej w danym momencie, jest równa $78\\,732$ zł. Cena tej działki przed obiema obniżkami była, w zaokrągleniu do $1$ zł, równa",
+    "options": {
+      "A": "$98\\,732$ zł",
+      "B": "$97\\,200$ zł",
+      "C": "$95\\,266$ zł",
+      "D": "$94\\,478$ zł"
+    },
+    "answer": "B",
+    "solution": "Niech $x$ oznacza cenę przed obniżkami (w zł). Po każdej obniżce o $10\\%$ zostaje $90\\%$ ceny, więc\n$x\\cdot 0{,}9\\cdot 0{,}9=78\\,732$\n$0{,}81x=78\\,732$\n$x=97\\,200$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $3^{2+\\frac{1}{4}}$ jest równa",
+    "options": {
+      "A": "$3^{2}\\cdot \\sqrt[4]{3}$",
+      "B": "$\\sqrt[4]{3^{3}}$",
+      "C": "$3^{2}+\\sqrt[4]{3}$",
+      "D": "$3^{2}+\\sqrt{3^{4}}$"
+    },
+    "answer": "A",
+    "solution": "Przy mnożeniu potęg o tej samej podstawie wykładniki się dodaje, więc $3^{2+\\frac{1}{4}}=3^{2}\\cdot 3^{\\frac{1}{4}}=3^{2}\\cdot \\sqrt[4]{3}$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "6",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Rozwiązaniem układu równań $\\begin{cases} 11x-11y=1 \\\\ 22x+22y=-1 \\end{cases}$ jest para liczb: $x=x_{0}$, $y=y_{0}$. Wtedy",
+    "options": {
+      "A": "$x_{0}>0$ i $y_{0}>0$",
+      "B": "$x_{0}>0$ i $y_{0}<0$",
+      "C": "$x_{0}<0$ i $y_{0}>0$",
+      "D": "$x_{0}<0$ i $y_{0}<0$"
+    },
+    "answer": "B",
+    "solution": "Pierwsze równanie mnożymy przez $2$: $22x-22y=2$.\nDodajemy je do drugiego równania: $44x=1$, więc $x_{0}=\\frac{1}{44}>0$.\nOdejmujemy je od drugiego równania: $44y=-3$, więc $y_{0}=-\\frac{3}{44}<0$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $\\frac{2}{5}-\\frac{x}{3}>\\frac{x}{5}$ jest przedział",
+    "options": {
+      "A": "$(-\\infty ,0)$",
+      "B": "$(0,+\\infty )$",
+      "C": "$\\left(-\\infty ,\\frac{3}{4}\\right)$",
+      "D": "$\\left(\\frac{3}{4},+\\infty \\right)$"
+    },
+    "answer": "C",
+    "solution": "Mnożymy obie strony nierówności przez $15$:\n$6-5x>3x$\n$-8x>-6$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x<\\frac{3}{4}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Iloczyn wszystkich rozwiązań równania $2x\\left(x^{2}-9\\right)(x+1)=0$ jest równy",
+    "options": {
+      "A": "$(-3)$",
+      "B": "$3$",
+      "C": "$0$",
+      "D": "$9$"
+    },
+    "answer": "C",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x=0$ lub $x^{2}-9=0$ lub $x+1=0$\nRozwiązaniami są liczby $0$, $-3$, $3$, $-1$. Jednym z nich jest $0$, więc ich iloczyn jest równy $0$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono wykres funkcji $f$.\n[[FIG:p-2022majmaturapodstawowa-f9]]\nIloczyn $f(-3)\\cdot f(0)\\cdot f(4)$ jest równy",
+    "options": {
+      "A": "$(-12)$",
+      "B": "$(-8)$",
+      "C": "$0$",
+      "D": "$16$"
+    },
+    "answer": "B",
+    "solution": "Odczytujemy z wykresu: $f(-3)=-2$, $f(0)=1$, $f(4)=4$.\nIloczyn: $-2\\cdot 1\\cdot 4=-8$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku 1. przedstawiono wykres funkcji $f$ określonej na zbiorze $\\langle -4,5\\rangle$.\nRysunek 1.\n[[FIG:p-2022majmaturapodstawowa-f10a]]\nFunkcję $g$ określono za pomocą funkcji $f$. Wykres funkcji $g$ przedstawiono na rysunku 2.\nRysunek 2.\n[[FIG:p-2022majmaturapodstawowa-f10b]]\nWynika stąd, że",
+    "options": {
+      "A": "$g(x)=f(x)-2$",
+      "B": "$g(x)=f(x-2)$",
+      "C": "$g(x)=f(x)+2$",
+      "D": "$g(x)=f(x+2)$"
+    },
+    "answer": "D",
+    "solution": "Wykres funkcji $f$ ma najwyższy punkt $(0,2)$, a wykres funkcji $g$ ma najwyższy punkt $(-2,2)$. Lewy koniec wykresu przesunął się z $(-4,1)$ do $(-6,1)$, a prawy z $(5,-3)$ do $(3,-3)$.\nWykres funkcji $g$ powstał więc przez przesunięcie wykresu funkcji $f$ o $2$ jednostki w lewo, czyli $g(x)=f(x+2)$.\nSprawdzenie: $g(-2)=f(0)=2$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "11",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Miejscem zerowym funkcji liniowej $f$ określonej wzorem $f(x)=-\\frac{1}{3}(x+3)+5$ jest liczba",
+    "options": {
+      "A": "$(-3)$",
+      "B": "$\\frac{9}{2}$",
+      "C": "$5$",
+      "D": "$12$"
+    },
+    "answer": "D",
+    "solution": "$-\\frac{1}{3}(x+3)+5=0$\n$\\frac{1}{3}(x+3)=5$\n$x+3=15$\n$x=12$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "12",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wykresem funkcji kwadratowej $f(x)=3x^{2}+bx+c$ jest parabola o wierzchołku w punkcie $W=(-3,2)$. Wzór tej funkcji w postaci kanonicznej to",
+    "options": {
+      "A": "$f(x)=3(x-3)^{2}+2$",
+      "B": "$f(x)=3(x+3)^{2}+2$",
+      "C": "$f(x)=(x-3)^{2}+2$",
+      "D": "$f(x)=(x+3)^{2}+2$"
+    },
+    "answer": "B",
+    "solution": "Postać kanoniczna to $f(x)=a(x-p)^{2}+q$, gdzie $(p,q)$ jest wierzchołkiem paraboli.\nZe wzoru funkcji $a=3$, a z położenia wierzchołka $p=-3$ i $q=2$.\n$f(x)=3\\left(x-(-3)\\right)^{2}+2$\n$=3(x+3)^{2}+2$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "13",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=\\frac{2n^{2}-30n}{n}$ dla każdej liczby naturalnej $n\\ge 1$. Wtedy $a_{7}$ jest równy",
+    "options": {
+      "A": "$(-196)$",
+      "B": "$(-32)$",
+      "C": "$(-26)$",
+      "D": "$(-16)$"
+    },
+    "answer": "D",
+    "solution": "$a_{7}=\\frac{2\\cdot 7^{2}-30\\cdot 7}{7}$\n$=\\frac{98-210}{7}=\\frac{-112}{7}$\n$=-16$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "14",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla każdej liczby naturalnej $n\\ge 1$, $a_{5}=-31$ oraz $a_{10}=-66$. Różnica tego ciągu jest równa",
+    "options": {
+      "A": "$(-7)$",
+      "B": "$(-19{,}4)$",
+      "C": "$7$",
+      "D": "$19{,}4$"
+    },
+    "answer": "A",
+    "solution": "$a_{10}=a_{5}+5r$\n$-66=-31+5r$\n$5r=-35$\n$r=-7$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wszystkie wyrazy nieskończonego ciągu geometrycznego $(a_{n})$, określonego dla każdej liczby naturalnej $n\\ge 1$, są dodatnie i $9a_{5}=4a_{3}$. Wtedy iloraz tego ciągu jest równy",
+    "options": {
+      "A": "$\\frac{2}{3}$",
+      "B": "$\\frac{3}{2}$",
+      "C": "$\\frac{2}{9}$",
+      "D": "$\\frac{9}{2}$"
+    },
+    "answer": "A",
+    "solution": "$a_{5}=a_{3}\\cdot q^{2}$, więc $9a_{3}q^{2}=4a_{3}$.\nWyraz $a_{3}$ jest dodatni, więc można przez niego podzielić: $q^{2}=\\frac{4}{9}$.\nWszystkie wyrazy są dodatnie, więc $q>0$, czyli $q=\\frac{2}{3}$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\cos 12^{\\circ}\\cdot \\sin 78^{\\circ}+\\sin 12^{\\circ}\\cdot \\cos 78^{\\circ}$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{2}$",
+      "B": "$\\frac{\\sqrt{2}}{2}$",
+      "C": "$\\frac{\\sqrt{3}}{2}$",
+      "D": "$1$"
+    },
+    "answer": "D",
+    "solution": "Kąty $12^{\\circ}$ i $78^{\\circ}$ są kątami ostrymi tego samego trójkąta prostokątnego, bo $12^{\\circ}+78^{\\circ}=90^{\\circ}$. Dlatego $\\sin 78^{\\circ}=\\cos 12^{\\circ}$ oraz $\\cos 78^{\\circ}=\\sin 12^{\\circ}$.\nWyrażenie jest równe $\\cos ^{2}12^{\\circ}+\\sin ^{2}12^{\\circ}=1$ (jedynka trygonometryczna).\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "17",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $C$ leżą na okręgu o środku $S$. Punkt $D$ jest punktem przecięcia cięciwy $AC$ i średnicy okręgu poprowadzonej z punktu $B$. Miara kąta $BSC$ jest równa $\\alpha$, a miara kąta $ADB$ jest równa $\\gamma$ (zobacz rysunek).\n[[FIG:p-2022majmaturapodstawowa-f17]]\nWtedy kąt $ABD$ ma miarę",
+    "options": {
+      "A": "$\\frac{\\alpha}{2}+\\gamma-180^{\\circ}$",
+      "B": "$180^{\\circ}-\\frac{\\alpha}{2}-\\gamma$",
+      "C": "$180^{\\circ}-\\alpha-\\gamma$",
+      "D": "$\\alpha+\\gamma-180^{\\circ}$"
+    },
+    "answer": "B",
+    "solution": "Kąt wpisany $BAC$ i kąt środkowy $BSC$ są oparte na tym samym łuku $BC$, więc $|\\measuredangle BAC|=\\frac{\\alpha}{2}$.\nPunkt $D$ leży na cięciwie $AC$, więc $|\\measuredangle BAD|=\\frac{\\alpha}{2}$.\nSuma kątów trójkąta $ABD$ jest równa $180^{\\circ}$, więc $|\\measuredangle ABD|=180^{\\circ}-\\frac{\\alpha}{2}-\\gamma$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "18",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $P$ leżą na okręgu o środku $S$ i promieniu $6$. Czworokąt $ASBP$ jest rombem, w którym kąt ostry $PAS$ ma miarę $60^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2022majmaturapodstawowa-f18]]\nPole zakreskowanej na rysunku figury jest równe",
+    "options": {
+      "A": "$6\\pi$",
+      "B": "$9\\pi$",
+      "C": "$10\\pi$",
+      "D": "$12\\pi$"
+    },
+    "answer": "D",
+    "solution": "Zakreskowana figura to wycinek koła o kącie środkowym $ASB$.\nSąsiednie kąty rombu mają razem $180^{\\circ}$, więc $|\\measuredangle ASB|=180^{\\circ}-60^{\\circ}=120^{\\circ}$.\n$P=\\frac{120^{\\circ}}{360^{\\circ}}\\cdot \\pi\\cdot 6^{2}$\n$=\\frac{1}{3}\\cdot 36\\pi=12\\pi$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "19",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wysokość trójkąta równobocznego jest równa $6\\sqrt{3}$. Pole tego trójkąta jest równe",
+    "options": {
+      "A": "$3\\sqrt{3}$",
+      "B": "$4\\sqrt{3}$",
+      "C": "$27\\sqrt{3}$",
+      "D": "$36\\sqrt{3}$"
+    },
+    "answer": "D",
+    "solution": "Wysokość trójkąta równobocznego o boku $a$ jest równa $\\frac{a\\sqrt{3}}{2}$.\n$\\frac{a\\sqrt{3}}{2}=6\\sqrt{3}$, więc $a=12$.\n$P=\\frac{1}{2}\\cdot 12\\cdot 6\\sqrt{3}$\n$=36\\sqrt{3}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "20",
+    "page": 12,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Boki równoległoboku mają długości $6$ i $10$, a kąt rozwarty między tymi bokami ma miarę $120^{\\circ}$. Pole tego równoległoboku jest równe",
+    "options": {
+      "A": "$30\\sqrt{3}$",
+      "B": "$30$",
+      "C": "$60\\sqrt{3}$",
+      "D": "$60$"
+    },
+    "answer": "A",
+    "solution": "Pole równoległoboku o bokach $a$, $b$ i kącie $\\alpha$ między nimi to $P=ab\\sin \\alpha$.\n$P=6\\cdot 10\\cdot \\sin 120^{\\circ}$\n$=60\\cdot \\frac{\\sqrt{3}}{2}=30\\sqrt{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "21",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A=(-2,6)$ oraz $B=(3,b)$ leżą na prostej, która przechodzi przez początek układu współrzędnych. Wtedy $b$ jest równe",
+    "options": {
+      "A": "$9$",
+      "B": "$(-9)$",
+      "C": "$(-4)$",
+      "D": "$4$"
+    },
+    "answer": "B",
+    "solution": "Prosta przechodząca przez początek układu współrzędnych ma równanie $y=ax$.\nZ punktu $A$: $6=-2a$, więc $a=-3$.\nZ punktu $B$: $b=-3\\cdot 3=-9$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "22",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są cztery proste $k$, $l$, $m$, $n$ o równaniach:\n$k$: $y=-x+1$\n$l$: $y=\\frac{2}{3}x+1$\n$m$: $y=-\\frac{3}{2}x+4$\n$n$: $y=-\\frac{2}{3}x-1$\nWśród tych prostych prostopadłe są",
+    "options": {
+      "A": "proste $k$ oraz $l$.",
+      "B": "proste $k$ oraz $n$.",
+      "C": "proste $l$ oraz $m$.",
+      "D": "proste $m$ oraz $n$."
+    },
+    "answer": "C",
+    "solution": "Dwie proste o równaniach kierunkowych są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$.\n$k$ i $l$: $-1\\cdot \\frac{2}{3}=-\\frac{2}{3}$\n$k$ i $n$: $-1\\cdot \\left(-\\frac{2}{3}\\right)=\\frac{2}{3}$\n$l$ i $m$: $\\frac{2}{3}\\cdot \\left(-\\frac{3}{2}\\right)=-1$\n$m$ i $n$: $-\\frac{3}{2}\\cdot \\left(-\\frac{2}{3}\\right)=1$\nProstopadłe są proste $l$ oraz $m$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $K=(4,-10)$ i $L=(b,2)$ są końcami odcinka $KL$. Pierwsza współrzędna środka odcinka $KL$ jest równa $(-12)$. Wynika stąd, że",
+    "options": {
+      "A": "$b=-28$",
+      "B": "$b=-14$",
+      "C": "$b=-24$",
+      "D": "$b=-10$"
+    },
+    "answer": "A",
+    "solution": "Pierwsza współrzędna środka odcinka to średnia arytmetyczna pierwszych współrzędnych jego końców:\n$\\frac{4+b}{2}=-12$\n$4+b=-24$\n$b=-28$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "24",
+    "page": 14,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A=(-4,4)$ i $B=(4,0)$ są sąsiednimi wierzchołkami kwadratu $ABCD$. Przekątna tego kwadratu ma długość",
+    "options": {
+      "A": "$4\\sqrt{10}$",
+      "B": "$4\\sqrt{2}$",
+      "C": "$4\\sqrt{5}$",
+      "D": "$4\\sqrt{7}$"
+    },
+    "answer": "A",
+    "solution": "Punkty $A$ i $B$ są sąsiednimi wierzchołkami, więc odcinek $AB$ jest bokiem kwadratu:\n$|AB|=\\sqrt{8^{2}+(-4)^{2}}$\n$|AB|=\\sqrt{64+16}=\\sqrt{80}$\nPrzekątna kwadratu jest $\\sqrt{2}$ razy dłuższa od boku:\n$d=\\sqrt{80}\\cdot \\sqrt{2}=\\sqrt{160}$\n$=4\\sqrt{10}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "25",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Podstawą graniastosłupa prostego jest romb o przekątnych długości $7$ cm i $10$ cm. Wysokość tego graniastosłupa jest krótsza od dłuższej przekątnej rombu o $2$ cm. Wtedy objętość graniastosłupa jest równa",
+    "options": {
+      "A": "$560\\ \\text{cm}^{3}$",
+      "B": "$280\\ \\text{cm}^{3}$",
+      "C": "$\\frac{280}{3}\\ \\text{cm}^{3}$",
+      "D": "$\\frac{560}{3}\\ \\text{cm}^{3}$"
+    },
+    "answer": "B",
+    "solution": "Pole podstawy (rombu): $P_{p}=\\frac{1}{2}\\cdot 7\\cdot 10=35\\ \\text{cm}^{2}$.\nWysokość graniastosłupa: $H=10-2=8\\ \\text{cm}$.\nObjętość: $V=P_{p}\\cdot H=35\\cdot 8=280\\ \\text{cm}^{3}$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $a$. Punkty $E$, $F$, $G$, $B$ są wierzchołkami ostrosłupa $EFGB$ (zobacz rysunek).\n[[FIG:p-2022majmaturapodstawowa-f26]]\nPole powierzchni całkowitej ostrosłupa $EFGB$ jest równe",
+    "options": {
+      "A": "$a^{2}$",
+      "B": "$\\frac{3\\sqrt{3}}{2}\\cdot a^{2}$",
+      "C": "$\\frac{3}{2}a^{2}$",
+      "D": "$\\frac{3+\\sqrt{3}}{2}\\cdot a^{2}$"
+    },
+    "answer": "D",
+    "solution": "Ściany $EFG$, $EFB$ i $FGB$ są połowami kwadratowych ścian sześcianu, więc ich łączne pole jest równe $3\\cdot \\frac{1}{2}a^{2}=\\frac{3}{2}a^{2}$.\nBoki ściany $EGB$ są przekątnymi ścian sześcianu. Jest to więc trójkąt równoboczny o boku $a\\sqrt{2}$ i polu $\\frac{\\left(a\\sqrt{2}\\right)^{2}\\sqrt{3}}{4}=\\frac{\\sqrt{3}}{2}a^{2}$.\n$P_{c}=\\frac{3}{2}a^{2}+\\frac{\\sqrt{3}}{2}a^{2}$\n$=\\frac{3+\\sqrt{3}}{2}\\cdot a^{2}$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "27",
+    "page": 14,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wszystkich różnych liczb naturalnych czterocyfrowych nieparzystych podzielnych przez $5$ jest",
+    "options": {
+      "A": "$9\\cdot 8\\cdot 7\\cdot 2$",
+      "B": "$9\\cdot 10\\cdot 10\\cdot 1$",
+      "C": "$9\\cdot 10\\cdot 10\\cdot 2$",
+      "D": "$9\\cdot 9\\cdot 8\\cdot 1$"
+    },
+    "answer": "B",
+    "solution": "Liczba podzielna przez $5$ ma cyfrę jedności $0$ lub $5$. Liczba ma być nieparzysta, więc cyfrą jedności może być tylko $5$ – jest $1$ możliwość.\nCyfrę tysięcy wybieramy na $9$ sposobów (nie może być zerem), a cyfry setek i dziesiątek – każdą na $10$ sposobów.\nZ reguły mnożenia takich liczb jest $9\\cdot 10\\cdot 10\\cdot 1$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "28",
+    "page": 14,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Średnia arytmetyczna zestawu sześciu liczb: $2x,\\ 4,\\ 6,\\ 8,\\ 11,\\ 13$, jest równa $5$. Wynika stąd, że",
+    "options": {
+      "A": "$x=-1$",
+      "B": "$x=7$",
+      "C": "$x=-6$",
+      "D": "$x=6$"
+    },
+    "answer": "C",
+    "solution": "Suma sześciu liczb jest równa $6\\cdot 5=30$:\n$2x+(4+6+8+11+13)=30$, czyli\n$2x+42=30$\n$2x=-12$\n$x=-6$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "29",
+    "page": 16,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność $3x^{2}-2x-9\\ge 7$.",
+    "options": null,
+    "answer": "$x\\in (-\\infty ,-2\\rangle \\cup \\left\\langle \\frac{8}{3},+\\infty \\right)$",
+    "solution": "Przenosimy wszystko na lewą stronę: $3x^{2}-2x-16\\ge 0$.\n$\\Delta =(-2)^{2}-4\\cdot 3\\cdot (-16)$\n$=196$\n$\\sqrt{\\Delta }=14$\n$x_{1}=\\frac{2-14}{6}=-2$, $x_{2}=\\frac{2+14}{6}=\\frac{8}{3}$\nWspółczynnik przy $x^{2}$ jest dodatni, więc ramiona paraboli są skierowane w górę. Trójmian ma wartości nieujemne poza przedziałem między pierwiastkami oraz w samych pierwiastkach.\nOdpowiedź: $x\\in (-\\infty ,-2\\rangle \\cup \\left\\langle \\frac{8}{3},+\\infty \\right)$.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "30",
+    "page": 17,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla każdej liczby naturalnej $n\\ge 1$, $a_{1}=-1$ i $a_{4}=8$. Oblicz sumę stu początkowych kolejnych wyrazów tego ciągu.",
+    "options": null,
+    "answer": "$S_{100}=14\\,750$",
+    "solution": "Obliczamy różnicę ciągu: $a_{4}=a_{1}+3r$, czyli $8=-1+3r$, więc $r=3$.\nObliczamy setny wyraz: $a_{100}=a_{1}+99r=-1+99\\cdot 3=296$.\nObliczamy sumę:\n$S_{100}=\\frac{a_{1}+a_{100}}{2}\\cdot 100$\n$S_{100}=\\frac{-1+296}{2}\\cdot 100$\n$=295\\cdot 50=14\\,750$\nOdpowiedź: Suma stu początkowych wyrazów tego ciągu jest równa $14\\,750$.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "31",
+    "page": 18,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdej liczby rzeczywistej $a$ i każdej liczby rzeczywistej $b$ takich, że $a\\ne b$, spełniona jest nierówność\n$\\frac{a^{2}+b^{2}}{2}>\\left(\\frac{a+b}{2}\\right)^{2}$",
+    "options": null,
+    "answer": "",
+    "solution": "Przekształcamy nierówność równoważnie:\n$\\frac{a^{2}+b^{2}}{2}>\\frac{a^{2}+2ab+b^{2}}{4}$\nMnożymy obie strony przez $4$:\n$2a^{2}+2b^{2}>a^{2}+2ab+b^{2}$\n$a^{2}-2ab+b^{2}>0$\n$(a-b)^{2}>0$\nZ założenia $a\\ne b$, więc $a-b\\ne 0$, a kwadrat liczby różnej od zera jest dodatni. Ostatnia nierówność jest więc prawdziwa.\nPrzekształcenia były równoważne, zatem prawdziwa jest także nierówność $\\frac{a^{2}+b^{2}}{2}>\\left(\\frac{a+b}{2}\\right)^{2}$, co należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "32",
+    "page": 19,
+    "points": 2,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha =2$. Oblicz wartość wyrażenia $\\sin ^{2}\\alpha$.",
+    "options": null,
+    "answer": "$\\sin ^{2}\\alpha =\\frac{4}{5}$",
+    "solution": "Z warunku $\\frac{\\sin \\alpha }{\\cos \\alpha }=2$ mamy $\\sin \\alpha =2\\cos \\alpha$, czyli $\\cos \\alpha =\\frac{1}{2}\\sin \\alpha$.\nPodstawiamy do jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$\\sin ^{2}\\alpha +\\frac{1}{4}\\sin ^{2}\\alpha =1$\n$\\frac{5}{4}\\sin ^{2}\\alpha =1$\n$\\sin ^{2}\\alpha =\\frac{4}{5}$\nOdpowiedź: $\\sin ^{2}\\alpha =\\frac{4}{5}$.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "33",
+    "page": 20,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Dwusieczna kąta $BAC$ przecina bok $BC$ w takim punkcie $D$, że trójkąty $ABC$ i $BDA$ są podobne (zobacz rysunek). Oblicz miarę kąta $BAC$.\n[[FIG:p-2022majmaturapodstawowa-f33]]",
+    "options": null,
+    "answer": "$|\\measuredangle BAC|=72^{\\circ}$",
+    "solution": "Oznaczmy $|\\measuredangle BAC|=2\\alpha$. Półprosta $AD$ jest dwusieczną, więc $|\\measuredangle BAD|=|\\measuredangle DAC|=\\alpha$.\nTrójkąt $ABC$ jest równoramienny ($|AC|=|BC|$), więc $|\\measuredangle ABC|=2\\alpha$.\nTrójkąt $BDA$ jest podobny do trójkąta $ABC$, więc ma dwa równe kąty $2\\alpha$. Kąt $ABD$ ma miarę $2\\alpha$, a kąt $BAD$ ma miarę $\\alpha$, więc drugim kątem o mierze $2\\alpha$ jest kąt $ADB$.\nSuma kątów trójkąta $ABD$: $\\alpha +2\\alpha +2\\alpha =180^{\\circ}$, więc $\\alpha =36^{\\circ}$.\n$|\\measuredangle BAC|=2\\alpha =72^{\\circ}$\nOdpowiedź: Kąt $BAC$ ma miarę $72^{\\circ}$.",
+    "has_figure": true,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "34",
+    "page": 21,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Ze zbioru dziewięcioelementowego $M=\\{1,2,3,4,5,6,7,8,9\\}$ losujemy kolejno ze zwracaniem dwa razy po jednej liczbie. Zdarzenie $A$ polega na wylosowaniu dwóch liczb ze zbioru $M$, których iloczyn jest równy $24$. Oblicz prawdopodobieństwo zdarzenia $A$.",
+    "options": null,
+    "answer": "$P(A)=\\frac{4}{81}$",
+    "solution": "Losujemy dwa razy ze zwracaniem, więc wszystkich wyników (uporządkowanych par) jest $|\\Omega |=9\\cdot 9=81$.\nIloczyn $24$ dają pary: $(3,8)$, $(8,3)$, $(4,6)$, $(6,4)$, więc $|A|=4$.\n$P(A)=\\frac{|A|}{|\\Omega |}=\\frac{4}{81}$\nOdpowiedź: $P(A)=\\frac{4}{81}$.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  },
+  "p-2022majmaturapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Maj 2022 (główny, formuła 2015)",
+    "number": "35",
+    "page": 22,
+    "points": 5,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Wykres funkcji kwadratowej $f$ określonej wzorem $f(x)=ax^{2}+bx+c$ ma z prostą o równaniu $y=6$ dokładnie jeden punkt wspólny. Punkty $A=(-5,0)$ i $B=(3,0)$ należą do wykresu funkcji $f$. Oblicz wartości współczynników $a$, $b$ oraz $c$.",
+    "options": null,
+    "answer": "$a=-\\frac{3}{8}$, $b=-\\frac{3}{4}$, $c=\\frac{45}{8}$",
+    "solution": "Prosta $y=6$ jest równoległa do osi $Ox$ i ma z parabolą dokładnie jeden punkt wspólny, więc przechodzi przez jej wierzchołek. Druga współrzędna wierzchołka jest równa $q=6$.\nLiczby $-5$ i $3$ są miejscami zerowymi funkcji, więc pierwsza współrzędna wierzchołka jest ich średnią: $p=\\frac{-5+3}{2}=-1$.\nZapisujemy wzór w postaci iloczynowej: $f(x)=a(x+5)(x-3)$.\nPodstawiamy wierzchołek $(-1,6)$: $6=a\\cdot 4\\cdot (-4)$, więc $a=-\\frac{6}{16}=-\\frac{3}{8}$.\nPrzekształcamy do postaci ogólnej:\n$f(x)=-\\frac{3}{8}\\left(x^{2}+2x-15\\right)$\n$=-\\frac{3}{8}x^{2}-\\frac{3}{4}x+\\frac{45}{8}$\nOdpowiedź: $a=-\\frac{3}{8}$, $b=-\\frac{3}{4}$, $c=\\frac{45}{8}$.",
+    "has_figure": false,
+    "_note": "CKE, 5 maja 2022 (EMAP-P0-100-2205); wyniki zgodne z zasadami oceniania CKE (wersja A), rozwiązania sprawdzone"
+  }
+}

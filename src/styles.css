@@ -177,6 +177,7 @@ button,select,input[type=search],input[type=number],input[type=text],textarea{fo
 .lnk{min-height:40px;padding:8px 10px;font-size:.85rem}
 .chk{min-height:40px;padding:4px 6px}.chk input{width:22px;height:22px}
 summary{padding:6px 0}details{padding:6px 12px}
+.card details{padding:0 12px}.card details[open]{padding-bottom:8px}.card summary{padding:12px 0}
 .rd{min-height:40px}.secr{min-height:44px;font-size:.86rem}
 .learn input[type=checkbox]{width:22px;height:22px;vertical-align:middle}
 .mb button{min-height:42px;min-width:44px;font-size:1rem}.swk,.blk{font-size:16px}
@@ -243,7 +244,15 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 /* podobne zadania */
 .simb{margin-right:auto;font-size:.84rem;padding:6px 12px;min-height:36px}.simb[aria-expanded="true"]{border-color:var(--ac);color:var(--ac);background:var(--acbg)}
 .sim{margin:-4px 0 18px;padding:2px 0 0 14px;border-left:3px solid var(--ac)}.simh{display:flex;align-items:center;justify-content:space-between;gap:8px}.simy{margin:6px 0 5px;font-size:.84rem;color:var(--mut)}.simw{border-color:var(--ac);color:var(--ac)}
-@media (max-width:640px){.sim{padding-left:8px}.simb{min-height:44px}.foot{flex-wrap:wrap}}
+.simm{display:block;width:100%;min-height:44px;margin:4px 0;border-color:var(--ac);color:var(--ac)}.simz{display:block;margin:0 auto}
+.simn{display:none}.sim.all .simm{display:none}
+@media (min-width:641px){.sim:not(.all) .simr{display:none}}
+/* telefon: jedno podobne zadanie naraz, krótsze nagłówki kart (dział i temat są takie jak w zadaniu powyżej) */
+@media (max-width:640px){.sim{padding-left:0;border-left:0;border-top:3px solid var(--ac);padding-top:6px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 58px)}.simi:not(.on),.simm,.simc{display:none}
+.simn{display:flex;align-items:center;gap:4px}.simn button{min-width:48px;min-height:44px;padding:0;font-size:1.4rem;line-height:1;color:var(--ac)}.simn button:disabled{color:var(--mut);opacity:.4}.simn span{min-width:44px;text-align:center;font-size:.9rem}
+.sim>.simn{justify-content:center;gap:12px}.sim>.simn button{flex:1 1 0}.simh b{font-size:.95rem}.simh .lnk{padding:8px 4px}.simy{line-height:1.4}.sim .card{margin-bottom:10px}
+.sim .bds .bd:nth-child(1),.sim .bds .bd:nth-child(4),.sim .bds .bd:nth-child(5),.sim .bds .bd:nth-child(6){display:none}}
+@media (max-width:640px){.simb{min-height:44px}.foot{flex-wrap:wrap}}
 .bd.cor{font-weight:600}.bd.poza{color:var(--bad);border-color:var(--bad);background:var(--badbg)}.bd.granica{color:var(--ac);border-color:var(--ac);background:var(--acbg)}.corn{margin:8px 0 0;padding-left:10px;border-left:3px solid var(--bd2);font-size:.84rem;color:var(--mut)}
 /* telefon: notka mówi to samo co plakietka, więc zostaje sama notka w kolorze plakietki */
 @media (max-width:640px){.bd.cor{display:none}.corn{margin-top:8px;padding:6px 10px;border-radius:0 8px 8px 0;line-height:1.45;color:var(--tx)}.bds:has(.poza)+.corn{border-color:var(--bad);background:var(--badbg)}.bds:has(.granica)+.corn{border-color:var(--ac);background:var(--acbg)}#fC button{padding-left:3px;padding-right:3px}}

@@ -1,0 +1,841 @@
+{
+  "p-2020czerwiecmaturapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Wyrażenia algebraiczne",
+    "topic": "Przekształcanie wyrażeń",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $x^{2}-6x+9$ dla $x=\\sqrt{3}+3$ jest równa",
+    "options": {
+      "A": "$1$",
+      "B": "$3$",
+      "C": "$1+2\\sqrt{3}$",
+      "D": "$1-2\\sqrt{3}$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy wyrażenie jako kwadrat różnicy:\n$x^{2}-6x+9=(x-3)^{2}$\nPodstawiamy $x=\\sqrt{3}+3$:\n$(\\sqrt{3}+3-3)^{2}=(\\sqrt{3})^{2}$\n$=3$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\frac{2^{50}\\cdot 3^{40}}{36^{10}}$ jest równa",
+    "options": {
+      "A": "$6^{70}$",
+      "B": "$6^{45}$",
+      "C": "$2^{30}\\cdot 3^{20}$",
+      "D": "$2^{10}\\cdot 3^{20}$"
+    },
+    "answer": "C",
+    "solution": "Rozkładamy mianownik na potęgi liczb $2$ i $3$:\n$36^{10}=(2^{2}\\cdot 3^{2})^{10}$\n$=2^{20}\\cdot 3^{20}$\nPrzy dzieleniu potęg o tej samej podstawie odejmujemy wykładniki:\n$2^{50-20}\\cdot 3^{40-20}=2^{30}\\cdot 3^{20}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\log _{5}\\sqrt{125}$ jest równa",
+    "options": {
+      "A": "$\\frac{2}{3}$",
+      "B": "$2$",
+      "C": "$3$",
+      "D": "$\\frac{3}{2}$"
+    },
+    "answer": "D",
+    "solution": "Zapisujemy liczbę logarytmowaną jako potęgę liczby $5$:\n$\\sqrt{125}=(5^{3})^{\\frac{1}{2}}=5^{\\frac{3}{2}}$\nLogarytm to wykładnik, do którego trzeba podnieść $5$:\n$\\log _{5}5^{\\frac{3}{2}}=\\frac{3}{2}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Cenę $x$ pewnego towaru obniżono o $20\\%$ i otrzymano cenę $y$. Aby przywrócić cenę $x$, nową cenę $y$ należy podnieść o",
+    "options": {
+      "A": "$25\\%$",
+      "B": "$20\\%$",
+      "C": "$15\\%$",
+      "D": "$12\\%$"
+    },
+    "answer": "A",
+    "solution": "Po obniżce o $20\\%$ zostaje $80\\%$ ceny:\n$y=0{,}8x$\nWyznaczamy $x$:\n$x=\\frac{y}{0{,}8}=1{,}25y$\nCena $x$ to $125\\%$ ceny $y$, więc cenę $y$ trzeba podnieść o $25\\%$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem wszystkich rozwiązań nierówności $3(1-x)>2(3x-1)-12x$ jest przedział",
+    "options": {
+      "A": "$\\left(-\\frac{5}{3},+\\infty \\right)$",
+      "B": "$\\left(-\\infty ,\\frac{5}{3}\\right)$",
+      "C": "$\\left(\\frac{5}{3},+\\infty \\right)$",
+      "D": "$\\left(-\\infty ,-\\frac{5}{3}\\right)$"
+    },
+    "answer": "A",
+    "solution": "Opuszczamy nawiasy i porządkujemy:\n$3-3x>6x-2-12x$\n$3-3x>-6x-2$\n$3x>-5$\n$x>-\\frac{5}{3}$\nZbiorem rozwiązań jest przedział $\\left(-\\frac{5}{3},+\\infty \\right)$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "6",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Suma wszystkich rozwiązań równania $x(x-3)(x+2)=0$ jest równa",
+    "options": {
+      "A": "$0$",
+      "B": "$1$",
+      "C": "$2$",
+      "D": "$3$"
+    },
+    "answer": "B",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x=0$ lub $x-3=0$, lub $x+2=0$\nRozwiązaniami są liczby $0$, $3$ i $-2$. Ich suma:\n$0+3+(-2)=1$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=a(x-1)(x-3)$. Na rysunku przedstawiono fragment paraboli będącej wykresem tej funkcji. Wierzchołkiem tej paraboli jest punkt $W=(2,1)$.\n[[FIG:p-2020czerwiecmaturapodstawowa-f7]]\nWspółczynnik $a$ we wzorze funkcji $f$ jest równy",
+    "options": {
+      "A": "$1$",
+      "B": "$2$",
+      "C": "$-2$",
+      "D": "$-1$"
+    },
+    "answer": "D",
+    "solution": "Punkt $W=(2,1)$ należy do wykresu, więc $f(2)=1$. Podstawiamy do wzoru funkcji:\n$a(2-1)(2-3)=1$\n$-a=1$\n$a=-1$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=a(x-1)(x-3)$. Na rysunku przedstawiono fragment paraboli będącej wykresem tej funkcji. Wierzchołkiem tej paraboli jest punkt $W=(2,1)$.\n[[FIG:p-2020czerwiecmaturapodstawowa-f7]]\nNajwiększa wartość funkcji $f$ w przedziale $\\langle 1,4\\rangle$ jest równa",
+    "options": {
+      "A": "$-3$",
+      "B": "$0$",
+      "C": "$1$",
+      "D": "$2$"
+    },
+    "answer": "C",
+    "solution": "Ramiona paraboli są skierowane w dół, więc funkcja ma największą wartość w wierzchołku $W=(2,1)$.\nPierwsza współrzędna wierzchołka, czyli $2$, należy do przedziału $\\langle 1,4\\rangle$. Największa wartość funkcji w tym przedziale to druga współrzędna wierzchołka, czyli $1$.\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja kwadratowa $f$ jest określona wzorem $f(x)=a(x-1)(x-3)$. Na rysunku przedstawiono fragment paraboli będącej wykresem tej funkcji. Wierzchołkiem tej paraboli jest punkt $W=(2,1)$.\n[[FIG:p-2020czerwiecmaturapodstawowa-f7]]\nOsią symetrii paraboli będącej wykresem funkcji $f$ jest prosta o równaniu",
+    "options": {
+      "A": "$x=1$",
+      "B": "$x=2$",
+      "C": "$y=1$",
+      "D": "$y=2$"
+    },
+    "answer": "B",
+    "solution": "Oś symetrii paraboli jest prostą pionową, która przechodzi przez wierzchołek.\nWierzchołkiem jest punkt $W=(2,1)$, więc oś symetrii ma równanie $x=2$.\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Równanie $x(x-2)=(x-2)^{2}$ w zbiorze liczb rzeczywistych",
+    "options": {
+      "A": "nie ma rozwiązań.",
+      "B": "ma dokładnie jedno rozwiązanie: $x=2$.",
+      "C": "ma dokładnie jedno rozwiązanie: $x=0$.",
+      "D": "ma dwa różne rozwiązania: $x=1$ i $x=2$."
+    },
+    "answer": "B",
+    "solution": "Opuszczamy nawiasy po obu stronach:\n$x^{2}-2x=x^{2}-4x+4$\nWyrazy $x^{2}$ się redukują:\n$2x=4$\n$x=2$\nRównanie ma dokładnie jedno rozwiązanie: $x=2$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji liniowej $f$ określonej wzorem $f(x)=ax+b$.\n[[FIG:p-2020czerwiecmaturapodstawowa-f11]]\nWspółczynniki $a$ oraz $b$ we wzorze funkcji $f$ spełniają zależność",
+    "options": {
+      "A": "$a+b>0$",
+      "B": "$a+b=0$",
+      "C": "$a\\cdot b>0$",
+      "D": "$a\\cdot b<0$"
+    },
+    "answer": "D",
+    "solution": "Funkcja jest malejąca, więc $a<0$.\nProsta przecina oś $Oy$ nad osią $Ox$, więc $b>0$.\nIloczyn liczby ujemnej i dodatniej jest ujemny, więc $a\\cdot b<0$.\nOdpowiedzi A i B są fałszywe, bo $a+b=f(1)=-1$, co widać na wykresie.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=4^{-x}+1$ dla każdej liczby rzeczywistej $x$. Liczba $f\\left(\\frac{1}{2}\\right)$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{2}$",
+      "B": "$\\frac{3}{2}$",
+      "C": "$3$",
+      "D": "$17$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy potęgę dla $x=\\frac{1}{2}$:\n$4^{-\\frac{1}{2}}=\\frac{1}{\\sqrt{4}}=\\frac{1}{2}$\nDodajemy $1$:\n$f\\left(\\frac{1}{2}\\right)=\\frac{1}{2}+1=\\frac{3}{2}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Proste o równaniach $y=(m-2)x$ oraz $y=\\frac{3}{4}x+7$ są równoległe. Wtedy",
+    "options": {
+      "A": "$m=-\\frac{5}{4}$",
+      "B": "$m=\\frac{2}{3}$",
+      "C": "$m=\\frac{11}{4}$",
+      "D": "$m=\\frac{10}{3}$"
+    },
+    "answer": "C",
+    "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$m-2=\\frac{3}{4}$\n$m=2+\\frac{3}{4}=\\frac{11}{4}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "14",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=2n^{2}$ dla $n\\ge 1$. Różnica $a_{5}-a_{4}$ jest równa",
+    "options": {
+      "A": "$4$",
+      "B": "$20$",
+      "C": "$36$",
+      "D": "$18$"
+    },
+    "answer": "D",
+    "solution": "Obliczamy oba wyrazy:\n$a_{5}=2\\cdot 5^{2}=50$\n$a_{4}=2\\cdot 4^{2}=32$\nOdejmujemy:\n$50-32=18$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla $n\\ge 1$, czwarty wyraz jest równy $3$, a różnica tego ciągu jest równa $5$. Suma $a_{1}+a_{2}+a_{3}+a_{4}$ jest równa",
+    "options": {
+      "A": "$-42$",
+      "B": "$-36$",
+      "C": "$-18$",
+      "D": "$6$"
+    },
+    "answer": "C",
+    "solution": "Każdy wcześniejszy wyraz jest o $5$ mniejszy od następnego:\n$a_{4}=3$\n$a_{3}=3-5=-2$\n$a_{2}=-2-5=-7$\n$a_{1}=-7-5=-12$\nDodajemy wyrazy:\n$-12-7-2+3=-18$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkt $A=\\left(\\frac{1}{3},-1\\right)$ należy do wykresu funkcji liniowej $f$ określonej wzorem $f(x)=3x+b$. Wynika stąd, że",
+    "options": {
+      "A": "$b=2$",
+      "B": "$b=1$",
+      "C": "$b=-1$",
+      "D": "$b=-2$"
+    },
+    "answer": "D",
+    "solution": "Podstawiamy współrzędne punktu $A$ do wzoru funkcji:\n$3\\cdot \\frac{1}{3}+b=-1$\n$1+b=-1$\n$b=-2$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $A$, $B$, $C$, $D$ leżą na okręgu o środku w punkcie $O$. Kąt środkowy $DOC$ ma miarę $118^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2020czerwiecmaturapodstawowa-f17]]\nMiara kąta $ABC$ jest równa",
+    "options": {
+      "A": "$59^{\\circ}$",
+      "B": "$48^{\\circ}$",
+      "C": "$62^{\\circ}$",
+      "D": "$31^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Odcinki $AD$ i $BC$ przecinają się w punkcie $O$, więc kąty $AOB$ i $DOC$ są wierzchołkowe i mają równe miary:\n$|\\measuredangle AOB|=118^{\\circ}$\nOdcinki $OA$ i $OB$ to promienie okręgu, więc trójkąt $AOB$ jest równoramienny. Kąty przy podstawie $AB$ są równe:\n$(180^{\\circ}-118^{\\circ}):2=31^{\\circ}$\nPunkt $O$ leży na odcinku $BC$, więc kąt $ABC$ to ten sam kąt co $ABO$. Ma miarę $31^{\\circ}$.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "18",
+    "page": 8,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta przechodząca przez punkty $A=(3,-2)$ i $B=(-1,6)$ jest określona równaniem",
+    "options": {
+      "A": "$y=-2x+4$",
+      "B": "$y=-2x-8$",
+      "C": "$y=2x+8$",
+      "D": "$y=2x-4$"
+    },
+    "answer": "A",
+    "solution": "Obliczamy współczynnik kierunkowy prostej $AB$:\n$a=\\frac{6-(-2)}{-1-3}=\\frac{8}{-4}$\n$=-2$\nProsta ma równanie $y=-2x+b$. Podstawiamy współrzędne punktu $A$:\n$-2=-2\\cdot 3+b$\n$b=4$\nRównanie prostej to $y=-2x+4$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Trójkąt prostokątny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest trójkąt prostokątny o kątach ostrych $\\alpha$ i $\\beta$ (zobacz rysunek).\n[[FIG:p-2020czerwiecmaturapodstawowa-f19]]\nWyrażenie $2\\cos \\alpha -\\sin \\beta$ jest równe",
+    "options": {
+      "A": "$2\\sin \\beta$",
+      "B": "$\\cos \\alpha$",
+      "C": "$0$",
+      "D": "$2$"
+    },
+    "answer": "B",
+    "solution": "Oznaczmy przez $a$ długość poziomej przyprostokątnej, a przez $c$ długość przeciwprostokątnej.\nTa przyprostokątna leży przy kącie $\\alpha$ i naprzeciw kąta $\\beta$, więc\n$\\cos \\alpha =\\frac{a}{c}$\n$\\sin \\beta =\\frac{a}{c}$\nZatem $\\sin \\beta =\\cos \\alpha$ i\n$2\\cos \\alpha -\\cos \\alpha =\\cos \\alpha$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "20",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkt $B$ jest obrazem punktu $A=(-3,5)$ w symetrii względem początku układu współrzędnych. Długość odcinka $AB$ jest równa",
+    "options": {
+      "A": "$2\\sqrt{34}$",
+      "B": "$8$",
+      "C": "$\\sqrt{34}$",
+      "D": "$12$"
+    },
+    "answer": "A",
+    "solution": "W symetrii względem początku układu współrzędnych obie współrzędne zmieniają znak, więc $B=(3,-5)$.\nObliczamy długość odcinka:\n$|AB|^{2}=(3+3)^{2}+(-5-5)^{2}$, czyli $36+100=136$\n$|AB|=\\sqrt{136}=\\sqrt{4\\cdot 34}$\n$|AB|=2\\sqrt{34}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "21",
+    "page": 10,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ile jest wszystkich dwucyfrowych liczb naturalnych utworzonych z cyfr: $1$, $3$, $5$, $7$, $9$, w których cyfry się nie powtarzają?",
+    "options": {
+      "A": "$10$",
+      "B": "$15$",
+      "C": "$20$",
+      "D": "$25$"
+    },
+    "answer": "C",
+    "solution": "Cyfrę dziesiątek wybieramy na $5$ sposobów. Cyfra jedności musi być inna, więc zostają $4$ możliwości.\nZ reguły mnożenia:\n$5\\cdot 4=20$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "22",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Pole prostokąta $ABCD$ jest równe $90$. Na bokach $AB$ i $CD$ wybrano – odpowiednio – punkty $P$ i $R$, takie, że $\\frac{|AP|}{|PB|}=\\frac{|CR|}{|RD|}=\\frac{3}{2}$ (zobacz rysunek).\n[[FIG:p-2020czerwiecmaturapodstawowa-f22]]\nPole czworokąta $APCR$ jest równe",
+    "options": {
+      "A": "$36$",
+      "B": "$40$",
+      "C": "$54$",
+      "D": "$60$"
+    },
+    "answer": "C",
+    "solution": "Odcinki $AP$ i $PB$ są w stosunku $3:2$, więc $|AP|=\\frac{3}{5}|AB|$. Tak samo $|CR|=\\frac{3}{5}|CD|$.\nOdcinki $AP$ i $CR$ są równe i równoległe, więc czworokąt $APCR$ jest równoległobokiem. Jego wysokość opuszczona na bok $AP$ jest równa bokowi $BC$ prostokąta:\n$P=|AP|\\cdot |BC|$\n$P=\\frac{3}{5}\\cdot |AB|\\cdot |BC|$\n$P=\\frac{3}{5}\\cdot 90=54$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Cztery liczby: $2$, $3$, $a$, $8$, tworzące zestaw danych, są uporządkowane rosnąco. Mediana tego zestawu czterech danych jest równa medianie zestawu pięciu danych: $5$, $3$, $6$, $8$, $2$. Zatem",
+    "options": {
+      "A": "$a=7$",
+      "B": "$a=6$",
+      "C": "$a=5$",
+      "D": "$a=4$"
+    },
+    "answer": "A",
+    "solution": "Porządkujemy zestaw pięciu danych: $2$, $3$, $5$, $6$, $8$. Mediana to środkowa liczba, czyli $5$.\nMediana czterech uporządkowanych liczb to średnia dwóch środkowych:\n$\\frac{3+a}{2}=5$\n$3+a=10$\n$a=7$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "24",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Przekątna sześcianu ma długość $4\\sqrt{3}$. Pole powierzchni tego sześcianu jest równe",
+    "options": {
+      "A": "$96$",
+      "B": "$24\\sqrt{3}$",
+      "C": "$192$",
+      "D": "$16\\sqrt{3}$"
+    },
+    "answer": "A",
+    "solution": "Przekątna sześcianu o krawędzi $a$ ma długość $a\\sqrt{3}$:\n$a\\sqrt{3}=4\\sqrt{3}$\n$a=4$\nPowierzchnia sześcianu składa się z $6$ kwadratów o boku $a$:\n$6\\cdot 4^{2}=96$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "25",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dwa stożki o takich samych podstawach połączono podstawami w taki sposób jak na rysunku. Stosunek wysokości tych stożków jest równy $3:2$. Objętość stożka o krótszej wysokości jest równa $12\\text{ cm}^{3}$.\n[[FIG:p-2020czerwiecmaturapodstawowa-f25]]\nObjętość bryły utworzonej z połączonych stożków jest równa",
+    "options": {
+      "A": "$20\\text{ cm}^{3}$",
+      "B": "$30\\text{ cm}^{3}$",
+      "C": "$39\\text{ cm}^{3}$",
+      "D": "$52{,}5\\text{ cm}^{3}$"
+    },
+    "answer": "B",
+    "solution": "Stożki mają takie same podstawy, więc ich objętości są w takim samym stosunku jak wysokości, czyli $3:2$.\nObjętość wyższego stożka:\n$V=\\frac{3}{2}\\cdot 12=18$\nObjętość całej bryły:\n$18+12=30$, czyli $30\\text{ cm}^{3}$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$2(x-1)(x+3)>x-1$",
+    "options": null,
+    "answer": "$\\left(-\\infty ,-\\frac{5}{2}\\right)\\cup (1,+\\infty )$",
+    "solution": "Przenosimy wszystko na lewą stronę i porządkujemy:\n$2(x^{2}+2x-3)-x+1>0$\n$2x^{2}+4x-6-x+1>0$\n$2x^{2}+3x-5>0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =3^{2}-4\\cdot 2\\cdot (-5)=49$, $\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{-3-7}{4}=-\\frac{5}{2}$, $x_{2}=\\frac{-3+7}{4}=1$\nRamiona paraboli są skierowane w górę, więc trójmian jest dodatni na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{5}{2}\\right)\\cup (1,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "27",
+    "page": 15,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$(x^{2}-1)(x^{2}-2x)=0$",
+    "options": null,
+    "answer": "$x=-1$, $x=0$, $x=1$, $x=2$",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{2}-1=0$\n$x^{2}=1$\n$x=1$ lub $x=-1$\nDrugi czynnik:\n$x^{2}-2x=0$\n$x(x-2)=0$\n$x=0$ lub $x=2$\nOdpowiedź: $x=-1$ lub $x=0$, lub $x=1$, lub $x=2$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "28",
+    "page": 16,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla każdych dwóch różnych liczb rzeczywistych $a$ i $b$ prawdziwa jest nierówność\n$a(a-2b)+2b^{2}>0$",
+    "options": null,
+    "answer": "",
+    "solution": "Przekształcamy lewą stronę nierówności:\n$a(a-2b)+2b^{2}$\n$=a^{2}-2ab+b^{2}+b^{2}$\n$=(a-b)^{2}+b^{2}$\nLiczby $a$ i $b$ są różne, więc $a-b\\ne 0$ i $(a-b)^{2}>0$.\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc $b^{2}\\ge 0$.\nSuma liczby dodatniej i nieujemnej jest dodatnia, więc $(a-b)^{2}+b^{2}>0$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "29",
+    "page": 17,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Trójkąt $ABC$ jest równoboczny. Punkt $E$ leży na wysokości $CD$ tego trójkąta oraz $|CE|=\\frac{3}{4}|CD|$. Punkt $F$ leży na boku $BC$ i odcinek $EF$ jest prostopadły do $BC$ (zobacz rysunek).\n[[FIG:p-2020czerwiecmaturapodstawowa-f29]]\nWykaż, że $|CF|=\\frac{9}{16}|CB|$.",
+    "options": null,
+    "answer": "",
+    "solution": "Wysokość trójkąta równobocznego dzieli kąt przy wierzchołku $C$ na połowy, więc\n$|\\measuredangle DCB|=30^{\\circ}$\nTrójkąt $CDB$ ma kąt prosty przy $D$, więc\n$\\frac{|CD|}{|CB|}=\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}$\n$|CD|=\\frac{\\sqrt{3}}{2}|CB|$\nTrójkąt $CFE$ ma kąt prosty przy $F$ i ten sam kąt $30^{\\circ}$ przy wierzchołku $C$, więc\n$\\frac{|CF|}{|CE|}=\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}$\n$|CF|=\\frac{\\sqrt{3}}{2}|CE|$\nPodstawiamy $|CE|=\\frac{3}{4}|CD|$, a potem $|CD|=\\frac{\\sqrt{3}}{2}|CB|$:\n$|CF|=\\frac{\\sqrt{3}}{2}\\cdot \\frac{3}{4}|CD|$\n$|CF|=\\frac{\\sqrt{3}}{2}\\cdot \\frac{3}{4}\\cdot \\frac{\\sqrt{3}}{2}|CB|$\n$|CF|=\\frac{9}{16}|CB|$\nTo należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "30",
+    "page": 18,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rzucamy dwa razy symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że co najmniej jeden raz wypadnie ścianka z pięcioma oczkami.",
+    "options": null,
+    "answer": "$\\frac{11}{36}$",
+    "solution": "Wszystkich wyników dwóch rzutów jest $|\\Omega |=6\\cdot 6=36$. Są jednakowo prawdopodobne.\nWypisujemy wyniki, w których co najmniej raz wypadła piątka:\npiątka w pierwszym rzucie: $(5,1)$, $(5,2)$, $(5,3)$, $(5,4)$, $(5,5)$, $(5,6)$\npiątka tylko w drugim rzucie: $(1,5)$, $(2,5)$, $(3,5)$, $(4,5)$, $(6,5)$\nJest ich $|A|=6+5=11$. Zatem\n$P(A)=\\frac{11}{36}$\nOdpowiedź: $P(A)=\\frac{11}{36}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "31",
+    "page": 19,
+    "points": 2,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Kąt $\\alpha$ jest ostry i spełnia warunek $\\frac{2\\sin \\alpha +3\\cos \\alpha }{\\cos \\alpha }=4$. Oblicz tangens kąta $\\alpha$.",
+    "options": null,
+    "answer": "$\\operatorname{tg}\\alpha =\\frac{1}{2}$",
+    "solution": "Mnożymy obie strony przez $\\cos \\alpha$. Kąt $\\alpha$ jest ostry, więc $\\cos \\alpha >0$:\n$2\\sin \\alpha +3\\cos \\alpha =4\\cos \\alpha$\n$2\\sin \\alpha =\\cos \\alpha$\nDzielimy obie strony przez $2\\cos \\alpha$:\n$\\frac{\\sin \\alpha }{\\cos \\alpha }=\\frac{1}{2}$\nIloraz sinusa i cosinusa tego samego kąta to tangens.\nOdpowiedź: $\\operatorname{tg}\\alpha =\\frac{1}{2}$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "32",
+    "page": 20,
+    "points": 4,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest kwadrat $ABCD$, w którym $A=\\left(5,-\\frac{5}{3}\\right)$. Przekątna $BD$ tego kwadratu jest zawarta w prostej o równaniu $y=\\frac{4}{3}x$. Oblicz współrzędne punktu przecięcia przekątnych $AC$ i $BD$ oraz pole kwadratu $ABCD$.",
+    "options": null,
+    "answer": "$S=\\left(1,\\frac{4}{3}\\right)$, $P=50$",
+    "solution": "Oznaczmy punkt przecięcia przekątnych przez $S$. Przekątne kwadratu są prostopadłe, więc odcinek $AS$ jest prostopadły do prostej $BD$. Zatem $S$ to punkt prostej $BD$ leżący najbliżej punktu $A$.\nKażdy punkt prostej $BD$ ma postać $X=\\left(x,\\frac{4}{3}x\\right)$. Kwadrat jego odległości od punktu $A$ jest równy $|AX|^{2}=(x-5)^{2}+\\left(\\frac{4}{3}x+\\frac{5}{3}\\right)^{2}$.\nPo podniesieniu do kwadratu i uporządkowaniu otrzymujemy $|AX|^{2}=\\frac{25}{9}x^{2}-\\frac{50}{9}x+\\frac{250}{9}$.\nTo funkcja kwadratowa z dodatnim współczynnikiem przy $x^{2}$, więc najmniejszą wartość ma w wierzchołku:\n$x=\\frac{50}{9}:\\frac{50}{9}=1$\nDruga współrzędna punktu $S$ to $\\frac{4}{3}\\cdot 1=\\frac{4}{3}$, więc $S=\\left(1,\\frac{4}{3}\\right)$.\nObliczamy długość odcinka $AS$, czyli połowy przekątnej:\n$|AS|^{2}=(1-5)^{2}+\\left(\\frac{4}{3}+\\frac{5}{3}\\right)^{2}$, czyli\n$|AS|^{2}=16+9=25$\n$|AS|=5$\nPrzekątna kwadratu ma długość $2\\cdot 5=10$. Pole kwadratu to połowa iloczynu przekątnych:\n$P=\\frac{10\\cdot 10}{2}=50$\nOdpowiedź: przekątne przecinają się w punkcie $S=\\left(1,\\frac{4}{3}\\right)$, a pole kwadratu jest równe $50$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "33",
+    "page": 22,
+    "points": 4,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Wszystkie wyrazy ciągu geometrycznego $(a_{n})$, określonego dla $n\\ge 1$, są dodatnie. Wyrazy tego ciągu spełniają warunek $6a_{1}-5a_{2}+a_{3}=0$. Oblicz iloraz $q$ tego ciągu należący do przedziału $\\left\\langle 2\\sqrt{2},3\\sqrt{2}\\right\\rangle$.",
+    "options": null,
+    "answer": "$q=3$",
+    "solution": "Zapisujemy wyrazy za pomocą $a_{1}$ i ilorazu $q$:\n$a_{2}=a_{1}q$, $a_{3}=a_{1}q^{2}$\nPodstawiamy do warunku:\n$6a_{1}-5a_{1}q+a_{1}q^{2}=0$\nWyrazy ciągu są dodatnie, więc $a_{1}\\ne 0$ i możemy podzielić obie strony przez $a_{1}$:\n$q^{2}-5q+6=0$\n$\\Delta =25-24=1$, $\\sqrt{\\Delta }=1$\n$q_{1}=\\frac{5-1}{2}=2$, $q_{2}=\\frac{5+1}{2}=3$\nSprawdzamy, który iloraz należy do przedziału. Porównujemy kwadraty liczb dodatnich:\n$(2\\sqrt{2})^{2}=8$ i $(3\\sqrt{2})^{2}=18$\n$2^{2}=4<8$, więc liczba $2$ nie należy do przedziału.\n$3^{2}=9$ leży między $8$ i $18$, więc liczba $3$ należy do przedziału.\nOdpowiedź: $q=3$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, formuła 2015)",
+    "number": "34",
+    "page": 24,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Dany jest ostrosłup prawidłowy czworokątny $ABCDS$, którego krawędź boczna ma długość $6$ (zobacz rysunek). Ściana boczna tego ostrosłupa jest nachylona do płaszczyzny podstawy pod kątem, którego tangens jest równy $\\sqrt{7}$. Oblicz objętość tego ostrosłupa.\n[[FIG:p-2020czerwiecmaturapodstawowa-f34]]",
+    "options": null,
+    "answer": "$\\frac{32\\sqrt{7}}{3}$",
+    "solution": "Oznaczmy: $a$ – krawędź podstawy, $H$ – wysokość ostrosłupa, $O$ – środek podstawy, $M$ – środek krawędzi $BC$.\nKąt nachylenia ściany bocznej $BCS$ do podstawy to kąt $SMO$. W trójkącie prostokątnym $SOM$ mamy $|OM|=\\frac{a}{2}$, więc\n$\\frac{H}{\\frac{a}{2}}=\\sqrt{7}$\n$H=\\frac{a\\sqrt{7}}{2}$\nOdcinek $OC$ to połowa przekątnej podstawy, czyli $|OC|=\\frac{a\\sqrt{2}}{2}$. Z twierdzenia Pitagorasa dla trójkąta $SOC$:\n$H^{2}+|OC|^{2}=6^{2}$\n$\\frac{7a^{2}}{4}+\\frac{2a^{2}}{4}=36$\n$\\frac{9a^{2}}{4}=36$\n$a^{2}=16$\n$a=4$\nZatem\n$H=\\frac{4\\sqrt{7}}{2}=2\\sqrt{7}$\nObliczamy objętość:\n$V=\\frac{1}{3}a^{2}H$\n$V=\\frac{1}{3}\\cdot 16\\cdot 2\\sqrt{7}$\n$=\\frac{32\\sqrt{7}}{3}$\nOdpowiedź: objętość ostrosłupa jest równa $\\frac{32\\sqrt{7}}{3}$.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny (MMA-P1_1P-202, wersja X); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

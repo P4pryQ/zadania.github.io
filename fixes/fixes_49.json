@@ -1,0 +1,877 @@
+{
+  "p-2021marzecprobnapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(\\sqrt{6}-\\sqrt{2}\\right)^{2}-2\\sqrt{3}$ jest równa",
+    "options": {
+      "A": "$8-6\\sqrt{3}$",
+      "B": "$8-2\\sqrt{3}$",
+      "C": "$4-2\\sqrt{3}$",
+      "D": "$8-4\\sqrt{3}$"
+    },
+    "answer": "A",
+    "solution": "Stosujemy wzór $(a-b)^{2}=a^{2}-2ab+b^{2}$ dla $a=\\sqrt{6}$ i $b=\\sqrt{2}$:\n$a^{2}=6$, $b^{2}=2$\n$2ab=2\\sqrt{12}=4\\sqrt{3}$\nKwadrat różnicy jest równy $6-4\\sqrt{3}+2=8-4\\sqrt{3}$. Odejmujemy jeszcze $2\\sqrt{3}$:\n$8-4\\sqrt{3}-2\\sqrt{3}=8-6\\sqrt{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $2\\log _{5}4-3\\log _{5}\\frac{1}{2}$ jest równa",
+    "options": {
+      "A": "$-\\log _{5}\\frac{7}{2}$",
+      "B": "$7\\log _{5}2$",
+      "C": "$-\\log _{5}2$",
+      "D": "$\\log _{5}2$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy obie liczby logarytmowane jako potęgi liczby $2$:\n$\\log _{5}4=\\log _{5}2^{2}$, czyli $2\\log _{5}2$\n$\\log _{5}\\frac{1}{2}=\\log _{5}2^{-1}$, czyli $-\\log _{5}2$\nPodstawiamy:\n$4\\log _{5}2+3\\log _{5}2$\n$=7\\log _{5}2$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Medyczna maseczka ochronna wielokrotnego użytku z wymiennymi filtrami wskutek podwyżki zdrożała o $40\\%$ i kosztuje obecnie $106{,}40$ zł. Cena maseczki przed podwyżką była równa",
+    "options": {
+      "A": "$63{,}84$ zł",
+      "B": "$65{,}40$ zł",
+      "C": "$76{,}00$ zł",
+      "D": "$66{,}40$ zł"
+    },
+    "answer": "C",
+    "solution": "Oznaczmy cenę przed podwyżką przez $x$. Po podwyżce o $40\\%$ cena jest równa $1{,}4x$:\n$1{,}4x=106{,}40$\n$x=106{,}40:1{,}4=76$\nPrzed podwyżką maseczka kosztowała $76$ zł.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dla każdej dodatniej liczby $b$ wyrażenie $\\left(\\sqrt[2]{b}\\cdot \\sqrt[4]{b}\\right)^{\\frac{1}{3}}$ jest równe",
+    "options": {
+      "A": "$b^{2}$",
+      "B": "$b^{0{,}25}$",
+      "C": "$b^{\\frac{8}{3}}$",
+      "D": "$b^{\\frac{4}{3}}$"
+    },
+    "answer": "B",
+    "solution": "Zapisujemy pierwiastki jako potęgi i dodajemy wykładniki:\n$b^{\\frac{1}{2}}\\cdot b^{\\frac{1}{4}}=b^{\\frac{1}{2}+\\frac{1}{4}}=b^{\\frac{3}{4}}$\nPrzy potęgowaniu potęgi mnożymy wykładniki:\n$\\left(b^{\\frac{3}{4}}\\right)^{\\frac{1}{3}}=b^{\\frac{1}{4}}=b^{0{,}25}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Para liczb $x=1$, $y=-3$ spełnia układ równań\n$\\begin{cases}x-y=a^{2}\\\\ (1+a)x-3y=-4a\\end{cases}$\nWtedy $a$ jest równe",
+    "options": {
+      "A": "$2$",
+      "B": "$-2$",
+      "C": "$\\sqrt{2}$",
+      "D": "$-\\sqrt{2}$"
+    },
+    "answer": "B",
+    "solution": "Podstawiamy $x=1$ i $y=-3$ do drugiego równania:\n$1+a+9=-4a$\n$5a=-10$\n$a=-2$\nSprawdzamy pierwsze równanie: $x-y=1-(-3)=4$ oraz $a^{2}=(-2)^{2}=4$. Zgadza się, więc $a=-2$.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "6",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Iloczyn wszystkich rozwiązań równania $2(x-4)(x^{2}-1)=0$ jest równy",
+    "options": {
+      "A": "$-8$",
+      "B": "$-4$",
+      "C": "$4$",
+      "D": "$8$"
+    },
+    "answer": "B",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x-4=0$, więc $x=4$\n$x^{2}-1=0$, więc $x=1$ lub $x=-1$\nIloczyn rozwiązań:\n$4\\cdot 1\\cdot (-1)=-4$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "7",
+    "page": 2,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Zbiorem rozwiązań nierówności $\\frac{12-5x}{2}<3\\left(1-\\frac{1}{2}x\\right)+7x$ jest",
+    "options": {
+      "A": "$\\left(-\\infty ,\\frac{2}{7}\\right)$",
+      "B": "$\\left(\\frac{2}{7},+\\infty \\right)$",
+      "C": "$\\left(-\\infty ,\\frac{3}{8}\\right)$",
+      "D": "$\\left(\\frac{3}{8},+\\infty \\right)$"
+    },
+    "answer": "D",
+    "solution": "Mnożymy obie strony nierówności przez $2$:\n$12-5x<6-3x+14x$\n$12-5x<6+11x$\n$-16x<-6$\nDzielimy przez liczbę ujemną, więc znak nierówności się zmienia:\n$x>\\frac{6}{16}=\\frac{3}{8}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja liniowa",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja liniowa $f(x)=(a-1)x+3$ osiąga wartość najmniejszą równą $3$. Wtedy",
+    "options": {
+      "A": "$a=-1$",
+      "B": "$a=0$",
+      "C": "$a=1$",
+      "D": "$a=3$"
+    },
+    "answer": "C",
+    "solution": "Funkcja liniowa rosnąca albo malejąca przyjmuje wszystkie wartości rzeczywiste, więc nie ma wartości najmniejszej.\nWartość najmniejszą ma tylko funkcja liniowa stała, czyli taka, której współczynnik kierunkowy jest równy $0$:\n$a-1=0$\n$a=1$\nWtedy $f(x)=3$ dla każdego $x$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na wykresie przedstawiono wykres funkcji $f$.\n[[FIG:p-2021marzecprobnapodstawowa-f9]]\nWskaż zdanie prawdziwe.",
+    "options": {
+      "A": "Dziedziną funkcji $f$ jest przedział $(-4,5)$.",
+      "B": "Funkcja $f$ ma dwa miejsca zerowe.",
+      "C": "Funkcja $f$ dla argumentu $1$ przyjmuje wartość $(-1)$.",
+      "D": "Zbiorem wartości funkcji $f$ jest przedział $(-4,5\\rangle$."
+    },
+    "answer": "D",
+    "solution": "Sprawdzamy kolejne zdania:\nA. Wykres zaczyna się przy $x=-3$ (puste kółko), a kończy przy $x=5$ (pełne kółko). Dziedziną jest $(-3,5\\rangle$, więc zdanie jest fałszywe.\nB. Wykres ma z osią $Ox$ tylko jeden punkt wspólny, dla $x=4$. Punkt $(-2,0)$ nie należy do wykresu (puste kółko). Zdanie jest fałszywe.\nC. Dla $x=1$ funkcja przyjmuje wartość dodatnią, a nie $-1$. Zdanie jest fałszywe.\nD. Lewa część wykresu daje wartości większe od $-4$ i mniejsze od $0$, a prawa wszystkie wartości od $0$ do $5$. Razem to przedział $(-4,5\\rangle$, więc zdanie jest prawdziwe.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "10",
+    "page": 4,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Własności funkcji i wykresy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{8x-7}{2x^{2}+1}$ dla każdej liczby rzeczywistej $x$. Wartość funkcji $f$ dla argumentu $1$ jest równa",
+    "options": {
+      "A": "$\\frac{1}{5}$",
+      "B": "$\\frac{1}{3}$",
+      "C": "$1$",
+      "D": "$2$"
+    },
+    "answer": "B",
+    "solution": "Podstawiamy $x=1$ do wzoru funkcji:\n$f(1)=\\frac{8\\cdot 1-7}{2\\cdot 1^{2}+1}=\\frac{1}{3}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(x,y,z)$ jest geometryczny. Iloczyn wszystkich wyrazów tego ciągu jest równy $64$. Stąd wynika, że $y$ jest równe",
+    "options": {
+      "A": "$3\\cdot 64$",
+      "B": "$\\frac{64}{3}$",
+      "C": "$4$",
+      "D": "$3$"
+    },
+    "answer": "C",
+    "solution": "W ciągu geometrycznym kwadrat środkowego wyrazu jest równy iloczynowi wyrazów sąsiednich: $y^{2}=x\\cdot z$.\nPodstawiamy to do iloczynu wszystkich wyrazów:\n$x\\cdot y\\cdot z=y\\cdot y^{2}=y^{3}$\n$y^{3}=64$\n$y=4$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$, określony dla każdej liczby naturalnej $n\\ge 1$, jest arytmetyczny. Różnica tego ciągu jest równa $5$, a pierwszy wyraz tego ciągu jest równy $(-3)$. Wtedy iloraz $\\frac{a_{4}}{a_{2}}$ jest równy",
+    "options": {
+      "A": "$\\frac{5}{3}$",
+      "B": "$2$",
+      "C": "$6$",
+      "D": "$25$"
+    },
+    "answer": "C",
+    "solution": "Stosujemy wzór $a_{n}=a_{1}+(n-1)r$ dla $a_{1}=-3$ i $r=5$:\n$a_{2}=-3+5=2$\n$a_{4}=-3+3\\cdot 5=12$\n$\\frac{a_{4}}{a_{2}}=\\frac{12}{2}=6$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Trójkąt $ABC$ jest wpisany w okrąg o środku $O$. Miara kąta $CAO$ jest równa $70^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2021marzecprobnapodstawowa-f13]]\nWtedy miara kąta $ABC$ jest równa",
+    "options": {
+      "A": "$20^{\\circ}$",
+      "B": "$25^{\\circ}$",
+      "C": "$30^{\\circ}$",
+      "D": "$35^{\\circ}$"
+    },
+    "answer": "A",
+    "solution": "Odcinki $OA$ i $OC$ to promienie okręgu, więc trójkąt $AOC$ jest równoramienny i kąt $ACO$ też ma miarę $70^{\\circ}$. Zatem\n$|\\measuredangle AOC|=180^{\\circ}-2\\cdot 70^{\\circ}$\n$|\\measuredangle AOC|=40^{\\circ}$\nKąt wpisany $ABC$ jest oparty na tym samym łuku co kąt środkowy $AOC$, więc jest dwa razy mniejszy:\n$|\\measuredangle ABC|=20^{\\circ}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "14",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciągi $(a_{n})$, $(b_{n})$ oraz $(c_{n})$ są określone dla każdej liczby naturalnej $n\\ge 1$ następująco:\n• $a_{n}=6n^{2}-n^{3}$\n• $b_{n}=2n+13$\n• $c_{n}=2^{n}$\nWskaż zdanie prawdziwe.",
+    "options": {
+      "A": "Ciąg $(a_{n})$ jest arytmetyczny.",
+      "B": "Ciąg $(b_{n})$ jest arytmetyczny.",
+      "C": "Ciąg $(c_{n})$ jest arytmetyczny.",
+      "D": "Wśród ciągów $(a_{n})$, $(b_{n})$, $(c_{n})$ nie ma ciągu arytmetycznego."
+    },
+    "answer": "B",
+    "solution": "Ciąg jest arytmetyczny, gdy różnica każdych dwóch kolejnych wyrazów jest taka sama.\nCiąg $(a_{n})$: $a_{1}=5$, $a_{2}=16$, $a_{3}=27$, $a_{4}=32$. Różnice to $11$, $11$ i $5$, więc ciąg nie jest arytmetyczny.\nCiąg $(b_{n})$: $b_{n+1}=2n+15$, więc $b_{n+1}-b_{n}=2$. Różnica jest stała, więc ciąg jest arytmetyczny.\nCiąg $(c_{n})$: $c_{1}=2$, $c_{2}=4$, $c_{3}=8$. Różnice to $2$ i $4$, więc ciąg nie jest arytmetyczny.\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciągi (ogólne, rekurencyjne)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=(-2)^{n}\\cdot n+1$ dla każdej liczby naturalnej $n\\ge 1$. Wtedy trzeci wyraz tego ciągu jest równy",
+    "options": {
+      "A": "$-24$",
+      "B": "$-17$",
+      "C": "$-32$",
+      "D": "$-23$"
+    },
+    "answer": "D",
+    "solution": "Podstawiamy $n=3$:\n$a_{3}=(-2)^{3}\\cdot 3+1$\n$a_{3}=-8\\cdot 3+1=-23$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "W romb o boku $2\\sqrt{3}$ i kącie $60^{\\circ}$ wpisano okrąg. Promień tego okręgu jest równy",
+    "options": {
+      "A": "$3$",
+      "B": "$\\frac{1}{2}$",
+      "C": "$\\frac{3}{4}$",
+      "D": "$\\frac{3}{2}$"
+    },
+    "answer": "D",
+    "solution": "Okrąg wpisany w romb jest styczny do dwóch równoległych boków, więc jego średnica jest równa wysokości rombu.\nWysokość rombu obliczamy z sinusa kąta $60^{\\circ}$:\n$h=2\\sqrt{3}\\cdot \\sin 60^{\\circ}$\n$h=2\\sqrt{3}\\cdot \\frac{\\sqrt{3}}{2}=3$\nPromień jest równy połowie średnicy: $r=\\frac{3}{2}$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "17",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Przez punkt przecięcia wysokości trójkąta równobocznego $ABC$ poprowadzono prostą $DE$ równoległą do podstawy $AB$ (zobacz rysunek).\n[[FIG:p-2021marzecprobnapodstawowa-f17]]\nStosunek pola trójkąta $ABC$ do pola trójkąta $CDE$ jest równy",
+    "options": {
+      "A": "$9:4$",
+      "B": "$4:1$",
+      "C": "$4:9$",
+      "D": "$3:2$"
+    },
+    "answer": "A",
+    "solution": "Punkt przecięcia wysokości trójkąta równobocznego dzieli każdą wysokość w stosunku $2:1$, licząc od wierzchołka. Wysokość trójkąta $CDE$ poprowadzona z wierzchołka $C$ jest więc równa $\\frac{2}{3}$ wysokości trójkąta $ABC$.\nProste $DE$ i $AB$ są równoległe, więc trójkąty $ABC$ i $DEC$ są podobne. Skala podobieństwa trójkąta $ABC$ do trójkąta $DEC$ jest równa $\\frac{3}{2}$.\nStosunek pól jest równy kwadratowi skali:\n$\\left(\\frac{3}{2}\\right)^{2}=\\frac{9}{4}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "18",
+    "page": 8,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Końcami odcinka $PR$ są punkty $P=(4,7)$ i $R=(-2,-3)$. Odległość punktu $T=(3,-1)$ od środka odcinka $PR$ jest równa",
+    "options": {
+      "A": "$\\sqrt{3}$",
+      "B": "$\\sqrt{13}$",
+      "C": "$\\sqrt{17}$",
+      "D": "$6\\sqrt{2}$"
+    },
+    "answer": "B",
+    "solution": "Współrzędne środka $S$ odcinka to średnie współrzędnych jego końców:\n$S=\\left(\\frac{4-2}{2},\\frac{7-3}{2}\\right)$\n$=(1,2)$\nObliczamy odległość punktów $T=(3,-1)$ i $S=(1,2)$:\n$|TS|=\\sqrt{(-2)^{2}+3^{2}}$\n$=\\sqrt{13}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry oraz $\\sin \\alpha =\\frac{4}{5}$. Wtedy",
+    "options": {
+      "A": "$\\cos \\alpha =\\frac{1}{5}$",
+      "B": "$\\cos \\alpha =-\\frac{1}{5}$",
+      "C": "$\\cos \\alpha =-\\frac{3}{5}$",
+      "D": "$\\cos \\alpha =\\frac{3}{5}$"
+    },
+    "answer": "D",
+    "solution": "Korzystamy z jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$\\cos ^{2}\\alpha =1-\\left(\\frac{4}{5}\\right)^{2}=\\frac{9}{25}$\nKąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\frac{3}{5}$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "20",
+    "page": 10,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Trójkąt prostokątny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dane są punkty $M=(6,0)$, $N=(6,8)$ oraz $O=(0,0)$. Tangens kąta ostrego $MON$ jest równy",
+    "options": {
+      "A": "$\\frac{4}{3}$",
+      "B": "$\\frac{6}{10}$",
+      "C": "$\\frac{3}{4}$",
+      "D": "$\\frac{8}{10}$"
+    },
+    "answer": "A",
+    "solution": "Odcinek $OM$ leży na osi $Ox$, a odcinek $MN$ jest do niej prostopadły. Trójkąt $OMN$ jest więc prostokątny (kąt prosty przy $M$), a $|OM|=6$ i $|MN|=8$.\nTangens kąta $MON$ to stosunek przyprostokątnej leżącej naprzeciw tego kąta do przyprostokątnej leżącej przy nim:\n$\\operatorname{tg}\\measuredangle MON=\\frac{8}{6}=\\frac{4}{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "21",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Proste o równaniach $y=3ax-2$ i $y=2x+3a$ są prostopadłe. Wtedy $a$ jest równe",
+    "options": {
+      "A": "$\\frac{2}{3}$",
+      "B": "$-\\frac{1}{6}$",
+      "C": "$\\frac{3}{2}$",
+      "D": "$-5$"
+    },
+    "answer": "B",
+    "solution": "Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$. Tutaj są to $3a$ i $2$:\n$3a\\cdot 2=-1$\n$6a=-1$\n$a=-\\frac{1}{6}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "22",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest trapez $ABCD$, w którym boki $AB$ i $CD$ są równoległe oraz $C=(3,5)$. Wierzchołki $A$ i $B$ tego trapezu leżą na prostej o równaniu $y=5x+3$. Wtedy bok $CD$ tego trapezu zawiera się w prostej o równaniu",
+    "options": {
+      "A": "$y=3x+5$",
+      "B": "$y=-\\frac{1}{5}x+3$",
+      "C": "$y=5x-10$",
+      "D": "$y=-\\frac{1}{5}x+\\frac{28}{5}$"
+    },
+    "answer": "C",
+    "solution": "Proste $AB$ i $CD$ są równoległe, więc mają ten sam współczynnik kierunkowy $5$. Prosta $CD$ ma więc równanie $y=5x+b$.\nPunkt $C=(3,5)$ leży na tej prostej:\n$5=5\\cdot 3+b$\n$b=-10$\nProsta $CD$ ma równanie $y=5x-10$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "23",
+    "page": 10,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "W trapezie równoramiennym $ABCD$ podstawy $AB$ i $CD$ mają długości równe odpowiednio $a$ i $b$ (przy czym $a>b$). Miara kąta ostrego trapezu jest równa $30^{\\circ}$. Wtedy wysokość tego trapezu jest równa",
+    "options": {
+      "A": "$\\frac{a-b}{2}\\cdot \\sqrt{3}$",
+      "B": "$\\frac{a-b}{6}\\cdot \\sqrt{3}$",
+      "C": "$\\frac{a+b}{2}$",
+      "D": "$\\frac{a+b}{4}$"
+    },
+    "answer": "B",
+    "solution": "Wysokości poprowadzone z wierzchołków $C$ i $D$ odcinają od podstawy $AB$ dwa równe odcinki. Każdy z nich ma długość $\\frac{a-b}{2}$.\nPowstaje trójkąt prostokątny z kątem $30^{\\circ}$, w którym wysokość $h$ leży naprzeciw tego kąta, a odcinek $\\frac{a-b}{2}$ przy nim:\n$\\frac{h}{\\frac{a-b}{2}}=\\operatorname{tg}30^{\\circ}$\n$=\\frac{\\sqrt{3}}{3}$\n$h=\\frac{a-b}{2}\\cdot \\frac{\\sqrt{3}}{3}$\n$=\\frac{a-b}{6}\\cdot \\sqrt{3}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "24",
+    "page": 10,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Przekątna sześcianu ma długość $5\\sqrt{3}$. Wtedy objętość tego sześcianu jest równa",
+    "options": {
+      "A": "$125$",
+      "B": "$75$",
+      "C": "$375\\sqrt{3}$",
+      "D": "$125\\sqrt{3}$"
+    },
+    "answer": "A",
+    "solution": "Przekątna sześcianu o krawędzi $a$ ma długość $a\\sqrt{3}$, więc\n$a\\sqrt{3}=5\\sqrt{3}$\n$a=5$\nObjętość sześcianu: $V=5^{3}=125$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "25",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Ostrosłupy prawidłowe trójkątne $O_{1}$ i $O_{2}$ mają takie same wysokości. Długość krawędzi podstawy ostrosłupa $O_{1}$ jest trzy razy dłuższa od długości krawędzi podstawy ostrosłupa $O_{2}$. Stosunek objętości ostrosłupa $O_{1}$ do objętości ostrosłupa $O_{2}$ jest równy",
+    "options": {
+      "A": "$3:1$",
+      "B": "$1:3$",
+      "C": "$9:1$",
+      "D": "$1:9$"
+    },
+    "answer": "C",
+    "solution": "Podstawy obu ostrosłupów to trójkąty równoboczne, więc są podobne w skali $3$. Stosunek ich pól jest równy kwadratowi skali, czyli $3^{2}=9$.\nObjętość ostrosłupa to $\\frac{1}{3}P_{p}\\cdot H$. Wysokości są takie same, więc stosunek objętości jest równy stosunkowi pól podstaw: $9:1$.\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "26",
+    "page": 12,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Wszystkich liczb naturalnych trzycyfrowych parzystych, w których cyfra $7$ występuje dokładnie jeden raz, jest",
+    "options": {
+      "A": "$85$",
+      "B": "$90$",
+      "C": "$100$",
+      "D": "$150$"
+    },
+    "answer": "A",
+    "solution": "Liczba parzysta ma cyfrę jedności $0$, $2$, $4$, $6$ albo $8$, czyli jest na to $5$ możliwości. Cyfra $7$ może więc być tylko cyfrą setek albo dziesiątek.\nSiódemka jest cyfrą setek: cyfra dziesiątek jest różna od $7$, czyli ma $9$ możliwości. Takich liczb jest $9\\cdot 5=45$.\nSiódemka jest cyfrą dziesiątek: cyfra setek jest różna od $0$ i od $7$, czyli ma $8$ możliwości. Takich liczb jest $8\\cdot 5=40$.\nRazem: $45+40=85$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "27",
+    "page": 12,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ze zbioru liczb naturalnych dwucyfrowych losujemy jedną liczbę. Prawdopodobieństwo zdarzenia polegającego na tym, że wylosowana liczba jest podzielna przez $5$, jest równe",
+    "options": {
+      "A": "$\\frac{2}{5}$",
+      "B": "$\\frac{5}{100}$",
+      "C": "$\\frac{5}{90}$",
+      "D": "$\\frac{18}{90}$"
+    },
+    "answer": "D",
+    "solution": "Liczb dwucyfrowych jest $90$ (od $10$ do $99$).\nLiczba jest podzielna przez $5$, gdy jej cyfrą jedności jest $0$ albo $5$. Cyfra dziesiątek ma $9$ możliwości, więc takich liczb jest $9\\cdot 2=18$.\nPrawdopodobieństwo jest równe $\\frac{18}{90}$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "28",
+    "page": 12,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $x$ jest dodatnia. Mediana zestawu czterech liczb: $1+x$, $1+2x$, $4+3x$, $1$, jest równa $10$. Wtedy",
+    "options": {
+      "A": "$x=6$",
+      "B": "$x=5{,}5$",
+      "C": "$x=2{,}5$",
+      "D": "$x=1$"
+    },
+    "answer": "A",
+    "solution": "Liczba $x$ jest dodatnia, więc liczby ustawione od najmniejszej do największej to:\n$1$, $1+x$, $1+2x$, $4+3x$\nMediana czterech liczb to średnia dwóch środkowych:\n$\\frac{1+x+1+2x}{2}=10$\n$2+3x=20$\n$x=6$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "29",
+    "page": 14,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$3x(x+1)>x^{2}+x+24$",
+    "options": null,
+    "answer": "$(-\\infty ,-4)\\cup (3,+\\infty )$",
+    "solution": "Przenosimy wszystko na lewą stronę:\n$3x^{2}+3x-x^{2}-x-24>0$\n$2x^{2}+2x-24>0$\n$x^{2}+x-12>0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =1^{2}-4\\cdot 1\\cdot (-12)=49$, $\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{-1-7}{2}=-4$, $x_{2}=\\frac{-1+7}{2}=3$\nRamiona paraboli są skierowane w górę, więc trójmian jest dodatni na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in (-\\infty ,-4)\\cup (3,+\\infty )$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "30",
+    "page": 15,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$\\frac{6x-1}{3x-2}=3x+2$",
+    "options": null,
+    "answer": "$x=-\\frac{1}{3}$, $x=1$",
+    "solution": "Mianownik nie może być równy $0$, więc $x\\ne \\frac{2}{3}$.\nMnożymy obie strony równania przez $3x-2$:\n$6x-1=(3x+2)(3x-2)$\n$6x-1=9x^{2}-4$\n$9x^{2}-6x-3=0$\n$3x^{2}-2x-1=0$\n$\\Delta =(-2)^{2}-4\\cdot 3\\cdot (-1)=16$, $\\sqrt{\\Delta }=4$\n$x_{1}=\\frac{2-4}{6}=-\\frac{1}{3}$, $x_{2}=\\frac{2+4}{6}=1$\nObie liczby są różne od $\\frac{2}{3}$, więc obie są rozwiązaniami.\nOdpowiedź: $x=-\\frac{1}{3}$ lub $x=1$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "31",
+    "page": 16,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Dany jest trójkąt prostokątny, którego przyprostokątne mają długości $a$ i $b$. Punkt $O$ leży na przeciwprostokątnej tego trójkąta i jest środkiem okręgu stycznego do przyprostokątnych tego trójkąta (zobacz rysunek). Wykaż, że promień $r$ tego okręgu jest równy $\\frac{ab}{a+b}$.\n[[FIG:p-2021marzecprobnapodstawowa-f31]]",
+    "options": null,
+    "answer": "",
+    "solution": "Obliczymy pole trójkąta na dwa sposoby.\nTrójkąt jest prostokątny, a jego przyprostokątne mają długości $a$ i $b$, więc\n$P=\\frac{1}{2}ab$\nPołączmy punkt $O$ z wierzchołkiem kąta prostego. Odcinek ten dzieli trójkąt na dwa mniejsze trójkąty: jeden ma bok $a$, a drugi bok $b$.\nPromień okręgu poprowadzony do punktu styczności jest prostopadły do stycznej. W obu mniejszych trójkątach wysokość opuszczona z punktu $O$ na przyprostokątną jest więc równa $r$. Zatem\n$P=\\frac{1}{2}ar+\\frac{1}{2}br$\nPorównujemy oba wzory na pole:\n$\\frac{1}{2}ab=\\frac{1}{2}ar+\\frac{1}{2}br$\n$ab=ar+br$\n$ab=r(a+b)$\nLiczba $a+b$ jest dodatnia, więc możemy przez nią podzielić:\n$r=\\frac{ab}{a+b}$\nTo należało wykazać.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "32",
+    "page": 17,
+    "points": 2,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Kąt $\\alpha$ jest ostry i $\\sin \\alpha +\\cos \\alpha =\\frac{7}{5}$. Oblicz wartość wyrażenia $2\\sin \\alpha \\cos \\alpha$.",
+    "options": null,
+    "answer": "$\\frac{24}{25}$",
+    "solution": "Podnosimy obie strony równości do kwadratu:\n$(\\sin \\alpha +\\cos \\alpha )^{2}=\\frac{49}{25}$\nPo lewej stronie stosujemy wzór na kwadrat sumy. Składniki $\\sin ^{2}\\alpha$ i $\\cos ^{2}\\alpha$ dają razem $1$ (jedynka trygonometryczna), więc\n$1+2\\sin \\alpha \\cos \\alpha =\\frac{49}{25}$\n$2\\sin \\alpha \\cos \\alpha =\\frac{49}{25}-1$\n$=\\frac{24}{25}$\nOdpowiedź: wartość wyrażenia jest równa $\\frac{24}{25}$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "33",
+    "page": 18,
+    "points": 2,
+    "section": "Planimetria",
+    "topic": "Czworokąty",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest czworokąt $ABCD$, w którym $|BC|=|CD|=|AD|=13$ (zobacz rysunek). Przekątna $BD$ tego czworokąta ma długość $10$ i jest prostopadła do boku $AD$. Oblicz pole czworokąta $ABCD$.\n[[FIG:p-2021marzecprobnapodstawowa-f33]]",
+    "options": null,
+    "answer": "$125$",
+    "solution": "Przekątna $BD$ dzieli czworokąt na dwa trójkąty: $ABD$ i $BCD$.\nTrójkąt $ABD$ jest prostokątny (kąt prosty przy $D$), więc jego pole jest równe\n$\\frac{1}{2}\\cdot 13\\cdot 10=65$\nTrójkąt $BCD$ jest równoramienny: ma ramiona długości $13$ i podstawę $BD$ długości $10$. Wysokość $h$ opuszczona na podstawę dzieli ją na połowy, więc z twierdzenia Pitagorasa:\n$h^{2}+5^{2}=13^{2}$\n$h^{2}=169-25=144$\n$h=12$\nPole trójkąta $BCD$ jest równe\n$\\frac{1}{2}\\cdot 10\\cdot 12=60$\nPole czworokąta to suma pól obu trójkątów: $65+60=125$.\nOdpowiedź: pole czworokąta $ABCD$ jest równe $125$.",
+    "has_figure": true,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "34",
+    "page": 19,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Funkcja kwadratowa $f(x)=x^{2}+bx+c$ nie ma miejsc zerowych. Wykaż, że $1+c>b$.",
+    "options": null,
+    "answer": "",
+    "solution": "Współczynnik przy $x^{2}$ jest równy $1$, czyli jest dodatni, więc ramiona paraboli są skierowane w górę.\nFunkcja nie ma miejsc zerowych, więc parabola leży w całości nad osią $Ox$. To znaczy, że $f(x)>0$ dla każdej liczby rzeczywistej $x$.\nW szczególności $f(-1)>0$. Obliczamy tę wartość:\n$f(-1)=1-b+c$\nZatem\n$1-b+c>0$\n$1+c>b$\nTo należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2021marzecprobnapodstawowa-35": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Marzec 2021 (próbny, formuła 2015)",
+    "number": "35",
+    "page": 20,
+    "points": 5,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Rosnący ciąg arytmetyczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Suma pierwszych pięciu wyrazów tego ciągu jest równa $10$. Wyrazy $a_{3}$, $a_{5}$, $a_{13}$ tworzą – w podanej kolejności – ciąg geometryczny. Wyznacz wzór na $n$-ty wyraz ciągu arytmetycznego $(a_{n})$.",
+    "options": null,
+    "answer": "$a_{n}=3n-7$",
+    "solution": "Oznaczmy różnicę ciągu przez $r$. Ciąg jest rosnący, więc $r>0$.\nSuma pięciu pierwszych wyrazów ciągu arytmetycznego to $5\\cdot a_{3}$, bo $a_{3}$ jest wyrazem środkowym:\n$5a_{3}=10$\n$a_{3}=2$\nPozostałe wyrazy zapisujemy za pomocą $a_{3}$ i $r$:\n$a_{5}=a_{3}+2r=2+2r$\n$a_{13}=a_{3}+10r=2+10r$\nWyrazy $a_{3}$, $a_{5}$, $a_{13}$ tworzą ciąg geometryczny, więc $a_{5}^{2}=a_{3}\\cdot a_{13}$:\n$(2+2r)^{2}=2(2+10r)$\n$4+8r+4r^{2}=4+20r$\n$4r^{2}-12r=0$\n$4r(r-3)=0$\n$r=0$ lub $r=3$\nCiąg jest rosnący, więc $r=3$. Obliczamy pierwszy wyraz:\n$a_{1}=a_{3}-2r=2-6$\n$=-4$\nZapisujemy wzór na $n$-ty wyraz:\n$a_{n}=-4+(n-1)\\cdot 3$\n$a_{n}=3n-7$\nSprawdzenie: $a_{3}=2$, $a_{5}=8$, $a_{13}=32$, a te liczby tworzą ciąg geometryczny o ilorazie $4$.\nOdpowiedź: $a_{n}=3n-7$.",
+    "has_figure": false,
+    "_note": "CKE, marzec 2021, egzamin próbny (EMAP-P0-100); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

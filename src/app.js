@@ -26,7 +26,7 @@ const JUNK_LINES = [/^brudnopis$/i,/nie podlega ocenie/i,/^matematyka$/i,/^pozio
    ===================================================================== */
 const TASKS = JSON.parse(document.getElementById("tasks-data").textContent);
 const IMAGES = JSON.parse(document.getElementById("images-data").textContent);
-const MONTHS = {Marzec:3,Maj:5,Czerwiec:6,"Sierpień":8,"Grudzień":12};
+const MONTHS = {Marzec:3,"Kwiecień":4,Maj:5,Czerwiec:6,Lipiec:7,"Sierpień":8,"Wrzesień":9,"Grudzień":12};
 const DIFF_RANK = {"łatwe":0,"średnie":1,"trudne":2};
 const $ = id => document.getElementById(id);
 const byId = {};
@@ -67,6 +67,22 @@ function imgHTML(im){if(!im)return"";const a=Array.isArray(im)?im:[im,0,0];
 function splitBullets(l){if(!/\\bullet|•/.test(l))return[l];
   return l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?x.replace(/^\$\s*\\bullet(?![a-zA-Z])\s*([^$]*)\$$/,(_,r)=>"\n• "+(r.trim()?"$"+r.trim()+"$":"")):x.replace(/•\s*/g,"\n• ")).join("")
     .split("\n").map(x=>x.trim()).filter(x=>x&&x!=="•")}
+/* długi wzór w zdaniu: dzielony przed znakami relacji i strzałkami, a bardzo długi także przed „+”, „−”, „·” (poza nawiasami i układami), żeby na telefonie mógł przejść
+   do następnej linii zamiast wystawać poza kartę; „$a=b=c$” → „$a$ $=b$ $=c$” */
+const mathLen=s=>s.replace(/\\(?:sin|cos|tg|operatorname|log|iff|Rightarrow|Leftrightarrow)(?![a-z])/g,"###").replace(/\\[a-zA-Z]+/g,"#").replace(/[{}^_\s]/g,"").length;
+function splitMath(s,rel,min){const out=[];let d=0,cur="",m;
+  const re=/\\(?:left|right)\s*(?:\\[a-zA-Z{}|]+|.)|\\(?:begin|end)(?=\{)|\\[a-zA-Z]+|\\.|[\s\S]/g;
+  while((m=re.exec(s))){const x=m[0];
+    if(/^\\left(?![a-z])/.test(x)||x==="\\begin"||/^[{(\[]$/.test(x))d++;
+    else if(/^\\right(?![a-z])/.test(x)||x==="\\end"||/^[})\]]$/.test(x))d--;
+    else if(d===0&&rel.test(x)&&cur.trim()&&mathLen(cur)>=min&&!/(?:\\(?:not|displaystyle|cdot)|[=<>+\-])\s*$/.test(cur)){out.push(cur.trim());cur=""}
+    cur+=x}
+  return d===0?out.concat(cur.trim()):[s]}
+function breakMath(l){return l.replace(/\$([^$]*)\$/g,(all,s)=>{if(mathLen(s)<20)return all;
+  if(/^\([^()]*\)(?:,\s*\([^()]*\))+$/.test(s))return s.split(/(?<=\)),/).map(x=>"$"+x.trim()+"$").join(", ");   // lista par (1,2),(1,8),…
+  const p=splitMath(s,/^(?:[=<>]|\\(?:approx|ne|le|ge|Rightarrow|Leftrightarrow|implies|iff))$/,1)
+    .flatMap(x=>mathLen(x)>24?splitMath(x,/^(?:[+\-]|\\cdot)$/,12):[x]);
+  return p.length<2?all:p.map(x=>"$"+x+"$").join(" ")})}
 function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).map(l=>{
   const li=l.startsWith("• ");if(li)l=l.slice(2).trim();
   const m=l.match(/^\[\[FIG:([^\]]+)\]\]$/);
@@ -74,6 +90,7 @@ function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).map(l=>{
   const eq=!li&&/^\$[^$]*\$$/.test(l);
   /* wzór w osobnej linii z ułamkiem/granicą/symbolem Newtona/sumą/całką – w trybie wyświetlanym (większy, czytelniejszy) */
   if(eq&&TALL_MATH.test(l)&&!/\\displaystyle/.test(l))l="$\\displaystyle "+l.slice(1);
+  if(!eq)l=breakMath(l);
   /* blk(k) – HTML k-tej luki („……”) poza wzorami $…$ (pola do wpisania w trybie nauki i arkuszu) */
   return '<div class="ln'+(eq?" eq":"")+(li?" li":"")+'">'+(blk&&!eq?l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?esc(x):esc(x).replace(BLANK_RE,()=>blk(k++))).join(""):esc(l))+"</div>";}).join("")}
 /* zadania z kilkoma wykropkowanymi miejscami: osobne pole w miejscu każdej luki
@@ -122,7 +139,7 @@ function lazyTypeset(cards){
     clearTimeout(mjTimer);mjTimer=setTimeout(()=>{const b=mjBatch;mjBatch=[];typeset(b)},60)},{rootMargin:"800px 0px"});
   cards.forEach(c=>mjIO.observe(c))}
 function plural(n){return n===1?"zadanie":(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?"zadania":"zadań"}
-function optionsHTML(t){return t.options?'<div class="opts">'+["A","B","C","D"].map(k=>'<div class="opt"><b>'+k+'.</b><span>'+esc(t.options[k])+"</span></div>").join("")+"</div>":""}
+function optionsHTML(t){return t.options?'<div class="opts">'+["A","B","C","D"].map(k=>'<div class="opt"><b>'+k+'.</b><span>'+esc(breakMath(String(t.options[k])))+"</span></div>").join("")+"</div>":""}
 /* zadania prawda/fałsz: treść kończy się stwierdzeniami „1. …”, „2. …” (tyle, ile odpowiedzi w answer) */
 const PF_NAME={P:"Prawda",F:"Fałsz"};
 function pfParts(t){if(t.type!=="pf")return null;const n=String(t.answer||"").split(",").length,ls=cleanLines(t.question);
@@ -332,7 +349,7 @@ async function initRemote(){try{
    ===================================================================== */
 const ALL="wszystkie";
 const FORMULAS=["2023","2015"];
-/* t.core (podstawa2023.json): zadanie z formuły 2015 poza podstawą programową 2023 („poza”) albo na jej granicy („granica”) */
+/* t.core (podstawa2023.json): zadanie (z obu formuł) poza podstawą programową 2023 („poza”) albo na jej granicy („granica”) */
 const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"poza podstawą 2023",granica:"na granicy podstawy 2023"};
 const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza":F.core===CORE_F[2]?s==="poza":F.core===CORE_F[3]?s==="granica":true};
 const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
@@ -366,25 +383,38 @@ function applyFilters(){if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.rando
   filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only;
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);$("sN").max=filtered.length||1;updateProgress()}
 /* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
-   Potem liczą się poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
-   tylko uzupełniają listę do SIM_FILL, więc bywa krótsza niż SIM_MAX. Pomijane: zadania rozszerzone przy podstawowych, niemal identyczne zadania (t.same) i części tego samego zadania. */
-const SIM_MAX=5,SIM_STUDY=3,SIM_FILL=3,skillN={};
+   Potem liczą się podobieństwo treści (wspólne słowa, dzięki temu w dużej grupie nie wracają ciągle te same zadania), poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
+   tylko uzupełniają listę do SIM_FILL, więc bywa krótsza niż SIM_MAX. Pomijane: zadania rozszerzone przy podstawowych, niemal identyczne zadania (t.same) i części tego samego zadania.
+   Żeby nie podpowiadać samych najnowszych arkuszy, take() miesza lata: 2020–2022 i od 2023 (najwyżej 2 z 3 i 3 z 5 z jednej grupy, o ile druga ma zadanie tego samego poziomu, niewiele słabsze).
+   Pod zadaniem widać najpierw SIM_SHOW zadań, resztę odsłania przycisk „Pokaż jeszcze”; na telefonie widać jedno zadanie naraz (‹ 1 z 5 ›). Wzory w ukrytych składają się dopiero po odsłonięciu. */
+const SIM_MAX=5,SIM_STUDY=3,SIM_FILL=3,SIM_SHOW=3,skillN={};
 TASKS.forEach(t=>(t.skills||[]).forEach(s=>{skillN[s]=(skillN[s]||0)+1}));
 const skillW=s=>1/Math.sqrt(skillN[s]);
-function similarTo(t,max,skip){const own=t.skills||[],tot=own.reduce((a,s)=>a+skillW(s),0),sib=x=>x.level+"|"+x.sheet+"|"+x.number.split(".")[0];
-  let c=!own.length?[]:TASKS.filter(x=>x!==t&&x.skills&&(t.level==="rozszerzony"||x.level===t.level)&&!(t.same||[]).includes(x.id)&&sib(x)!==sib(t)&&!(skip&&skip.has(x.id))).map(x=>{
+const sib=x=>x.sibKey||(x.sibKey=x.level+"|"+x.sheet+"|"+x.number.split(".")[0]),
+  simOk=(t,x)=>x!==t&&!!x.skills&&(t.level==="rozszerzony"||x.level===t.level)&&x.skills.some(s=>t.skills.includes(s))&&!(t.same||[]).includes(x.id)&&sib(x)!==sib(t);
+const simWords={},wordsOf=t=>simWords[t.id]||(simWords[t.id]=new Set(t.question.replace(/\[\[FIG:[^\]]*\]\]/g," ").toLowerCase().match(/[a-ząćęłńóśźż]{2,}|\^|\d+/g)||[])),
+  textSim=(a,b)=>{const x=wordsOf(a),y=wordsOf(b);let n=0;x.forEach(w=>{if(y.has(w))n++});return n/(x.size+y.size-n||1)};
+function similarTo(t,max,skip){const own=t.skills||[],tot=own.reduce((a,s)=>a+skillW(s),0);
+  let c=!own.length?[]:TASKS.filter(x=>simOk(t,x)&&!(skip&&skip.has(x.id))).map(x=>{
     const why=own.filter(s=>x.skills.includes(s)),sim=why.reduce((a,s)=>a+skillW(s),0)/tot;
-    return{t:x,why,sim,sc:sim+(x.level===t.level?.3:0)+(x.difficulty===t.difficulty?.15:0)+(x.type===t.type?.1:0)+(x.formulas.some(f=>t.formulas.includes(f))?.05:0)-(isDone(x.id)?.5:0)}}).filter(x=>x.why.length);
+    return{t:x,why,sim,sc:sim+textSim(t,x)*.4+(x.level===t.level?.3:0)+(x.difficulty===t.difficulty?.15:0)+(x.type===t.type?.1:0)+(x.formulas.some(f=>t.formulas.includes(f))?.05:0)-(isDone(x.id)?.5:0)-(x.core&&x.core.s==="poza"&&!(t.core&&t.core.s==="poza")?.3:0)}}).filter(x=>x.why.length);
   const best=Math.max(0,...c.map(x=>x.sim));c.sort((a,b)=>b.sc-a.sc||b.t.sheetKey-a.t.sheetKey||a.t.i-b.t.i);
-  const out=[],take=(l,n)=>{for(const x of l){if(out.length>=n)break;if(!out.some(y=>(y.t.same||[]).includes(x.t.id)||sib(y.t)===sib(x.t)))out.push(x)}};
+  const out=[],era=x=>x.t.sheetKey<202300,take=(l,n)=>{l=l.slice();while(l.length&&out.length<n){const a=l[0],full=out.filter(y=>era(y)===era(a)).length>=(out.length<3?2:3),
+    j=full?l.findIndex(x=>era(x)!==era(a)&&x.t.level===a.t.level&&x.sim>=a.sim*.7):0,x=l.splice(Math.max(0,j),1)[0];if(!out.some(y=>(y.t.same||[]).includes(x.t.id)||sib(y.t)===sib(x.t)))out.push(x)}};
   take(c.filter(x=>x.sim>=best/2),max);take(c.filter(x=>x.sim<best/2&&x.sim>=.15),Math.min(max,SIM_FILL));
   return out}
-const simCache={},hasSimilar=t=>!!t.skills&&(simCache[t.id]!==undefined?simCache[t.id]:(simCache[t.id]=similarTo(t,1).length>0));
+const simCache={},hasSimilar=t=>!!t.skills&&(simCache[t.id]!==undefined?simCache[t.id]:(simCache[t.id]=TASKS.some(x=>simOk(t,x))));
+const simHTML=(x,i)=>'<div class="simi'+(i?"":" on")+(i<SIM_SHOW?"":" simr")+'"><p class="simy">'+(x.why.length>1?"wspólne: ":"też: ")+esc(x.why.join(" · "))+"</p>"+cardHTML(x.t,true)+"</div>",
+  simNav=n=>n<2?"":'<div class="simn"><button data-simn="-1" disabled aria-label="Poprzednie podobne zadanie">‹</button><span aria-live="polite">1 z '+n+'</span><button data-simn="1" aria-label="Następne podobne zadanie">›</button></div>';
 function toggleSimilar(b){const c=b.closest(".card"),old=c.nextElementSibling;
   if(old&&old.classList.contains("sim")){clearMath(old);old.remove();b.setAttribute("aria-expanded","false");return}
   const l=similarTo(byId[c.dataset.id],SIM_MAX),w=document.createElement("section");w.className="sim";w.setAttribute("aria-label","Podobne zadania");
-  w.innerHTML='<div class="simh"><b>Podobne zadania ('+l.length+')</b><button class="lnk" data-simx>Zwiń</button></div>'+l.map(x=>'<p class="simy">'+(x.why.length>1?"wspólne: ":"też: ")+esc(x.why.join(" · "))+"</p>"+cardHTML(x.t,true)).join("");
+  w.innerHTML='<div class="simh"><b>Podobne zadania<span class="simc"> ('+l.length+')</span></b>'+simNav(l.length)+'<button class="lnk" data-simx>Zwiń</button></div>'+l.map(simHTML).join("")+(l.length>SIM_SHOW?'<button class="simm" data-simm>Pokaż jeszcze '+(l.length-SIM_SHOW)+"</button>":"")+simNav(l.length)+'<button class="lnk simz" data-simx>Zwiń podobne zadania</button>';
   c.after(w);b.setAttribute("aria-expanded","true");lazyTypeset([...w.querySelectorAll(".card")])}
+function moreSimilar(b){const w=b.closest(".sim"),k=w.children[1+SIM_SHOW].querySelector(".chk input");w.classList.add("all");k.focus({preventScroll:true})}
+function stepSimilar(b){const w=b.closest(".sim"),l=[...w.querySelectorAll(".simi")],i=l.findIndex(x=>x.classList.contains("on"))+ +b.dataset.simn;if(!l[i])return;
+  l.forEach((x,k)=>x.classList.toggle("on",k===i));w.querySelectorAll(".simn").forEach(n=>{n.children[0].disabled=i===0;n.children[1].textContent=(i+1)+" z "+l.length;n.children[2].disabled=i===l.length-1});
+  w.scrollIntoView({block:"start"})}
 function closeSimilar(w){const c=w.previousElementSibling,b=c.querySelector("[data-sim]");toggleSimilar(b);b.focus({preventScroll:true});if(c.getBoundingClientRect().bottom<80)c.scrollIntoView({block:"nearest"})}
 function cardHTML(t,inSim){
   const dn=isDone(t.id),tabs=[],src=(F.sheet&&SHEETS[F.sheet].items.get(t.id))||{sheet:t.sheet,number:t.number,page:t.page},rv=inReview(t.id);
@@ -404,7 +434,7 @@ function bindList(){
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
   $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);const on=e.target.checked;
     document.querySelectorAll('#list .card[data-id="'+CSS.escape(c.dataset.id)+'"]').forEach(x=>{x.classList.toggle("dn",on);x.querySelector(".chk input").checked=on});updateProgress()});
-  $("list").addEventListener("click",e=>{const sb=e.target.closest("[data-sim]");if(sb){toggleSimilar(sb);return}const sx=e.target.closest("[data-simx]");if(sx){closeSimilar(sx.closest(".sim"));return}
+  $("list").addEventListener("click",e=>{const sb=e.target.closest("[data-sim]");if(sb){toggleSimilar(sb);return}const sn=e.target.closest("[data-simn]");if(sn){stepSimilar(sn);return}const sm=e.target.closest("[data-simm]");if(sm){moreSimilar(sm);return}const sx=e.target.closest("[data-simx]");if(sx){closeSimilar(sx.closest(".sim"));return}
     const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
     const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});

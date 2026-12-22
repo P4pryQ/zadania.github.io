@@ -1,0 +1,75 @@
+{
+  "p-2020czerwiecmaturastarapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "24",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest sześcian $ABCDEFGH$. Sinus kąta $\\alpha$ nachylenia przekątnej $HB$ tego sześcianu do płaszczyzny podstawy $ABCD$ (zobacz rysunek) jest równy\n[[FIG:p-2020czerwiecmaturastarapodstawowa-f24]]",
+    "options": {
+      "A": "$\\frac{\\sqrt{3}}{3}$",
+      "B": "$\\frac{\\sqrt{6}}{3}$",
+      "C": "$\\frac{\\sqrt{2}}{2}$",
+      "D": "$\\frac{\\sqrt{6}}{2}$"
+    },
+    "answer": "A",
+    "solution": "Oznaczmy krawędź sześcianu przez $a$. Trójkąt $HDB$ ma kąt prosty przy wierzchołku $D$, a kąt $\\alpha$ leży przy wierzchołku $B$.\nNaprzeciw kąta $\\alpha$ leży krawędź $|HD|=a$. Przeciwprostokątna to przekątna sześcianu $|HB|=a\\sqrt{3}$. Zatem\n$\\sin \\alpha =\\frac{a}{a\\sqrt{3}}=\\frac{1}{\\sqrt{3}}$\n$\\sin \\alpha =\\frac{\\sqrt{3}}{3}$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, stara matura (MMA-P1_1P-202); tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturastarapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "25",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dany jest stożek o objętości $18\\pi$, którego przekrojem osiowym jest trójkąt $ABC$ (zobacz rysunek). Kąt $CBA$ jest kątem nachylenia tworzącej $l$ tego stożka do płaszczyzny jego podstawy. Tangens kąta $CBA$ jest równy $2$.\n[[FIG:p-2020czerwiecmaturastarapodstawowa-f25]]\nWynika stąd, że wysokość $h$ tego stożka jest równa",
+    "options": {
+      "A": "$12$",
+      "B": "$6$",
+      "C": "$4$",
+      "D": "$2$"
+    },
+    "answer": "B",
+    "solution": "Oznaczmy promień podstawy przez $r$. Tangens kąta $CBA$ to stosunek wysokości do promienia:\n$\\frac{h}{r}=2$\n$h=2r$\nPodstawiamy do wzoru na objętość stożka:\n$\\frac{1}{3}\\pi r^{2}\\cdot 2r=18\\pi$\n$\\frac{2}{3}r^{3}=18$\n$r^{3}=27$\n$r=3$\nWysokość stożka:\n$h=2\\cdot 3=6$\nOdpowiedź B.",
+    "has_figure": true,
+    "_note": "CKE, czerwiec 2020, termin główny, stara matura (MMA-P1_1P-202); tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020czerwiecmaturastarapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Czerwiec 2020 (główny, stara matura)",
+    "number": "27",
+    "page": 15,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$x^{3}-9x^{2}-4x+36=0$",
+    "options": null,
+    "answer": "$x=-2$, $x=2$, $x=9$",
+    "solution": "Grupujemy wyrazy i wyłączamy wspólne czynniki przed nawias:\n$x^{2}(x-9)-4(x-9)=0$\n$(x-9)(x^{2}-4)=0$\n$(x-9)(x-2)(x+2)=0$\nIloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x=9$ lub $x=2$, lub $x=-2$\nOdpowiedź: $x=-2$ lub $x=2$, lub $x=9$.",
+    "has_figure": false,
+    "_note": "CKE, czerwiec 2020, termin główny, stara matura (MMA-P1_1P-202); tylko zadania, których nie ma w arkuszu formuły 2015; wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}

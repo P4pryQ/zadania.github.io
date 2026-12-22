@@ -1,0 +1,108 @@
+{
+ "p-2023przykladowyarkuszckepodstawowa-8": {
+  "question": "Spośród rysunków A–D wybierz ten, na którym prawidłowo zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających nierówność:\n$|x+1|\\le 2$\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f8]]",
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  }
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.1": {
+  "question": "Dana jest funkcja kwadratowa $f$, której fragment wykresu przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku. Wierzchołek paraboli, która jest wykresem funkcji $f$, oraz punkty przecięcia paraboli z osiami układu współrzędnych mają współrzędne całkowite.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f10]]\nFunkcja $g$ jest określona za pomocą funkcji $f$ następująco: $g(x)=f(x-2)$.\nWykres funkcji $g$ przedstawiono na rysunku\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f101]]",
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "solution": "Z wykresu $f$: miejsca zerowe $-1$ i $3$, wierzchołek $(1,8)$, $f(0)=6$.\nWykres $y=f(x-2)$ powstaje przez przesunięcie wykresu $f$ o 2 jednostki w prawo: punkt $(x,y)$ przechodzi na punkt $(x+2,y)$.\nWierzchołek wykresu $g$ to $(3,8)$, a miejsca zerowe to $1$ i $5$.\nTaki wykres jest na rysunku D. (Pułapka: C to przesunięcie w lewo, czyli wykres $y=f(x+2)$.)\nOdpowiedź D."
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.2": {
+  "question": "Dana jest funkcja kwadratowa $f$, której fragment wykresu przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku. Wierzchołek paraboli, która jest wykresem funkcji $f$, oraz punkty przecięcia paraboli z osiami układu współrzędnych mają współrzędne całkowite.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f10]]\nWyznacz i zapisz zbiór wszystkich rozwiązań nierówności $f(x)\\le 0$.",
+  "solution": "Z wykresu: miejsca zerowe funkcji $f$ to $-1$ i $3$, wierzchołek paraboli $(1,8)$ – ramiona skierowane ku dołowi.\nNierówność $f(x)\\le 0$ spełniają argumenty, dla których wykres leży na osi $Ox$ lub pod nią, czyli na zewnątrz przedziału między miejscami zerowymi (z końcami).\nZbiór rozwiązań: $(-\\infty ,-1]\\cup [3,+\\infty )$."
+ },
+ "p-2023przykladowyarkuszckepodstawowa-10.3": {
+  "question": "Dana jest funkcja kwadratowa $f$, której fragment wykresu przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku. Wierzchołek paraboli, która jest wykresem funkcji $f$, oraz punkty przecięcia paraboli z osiami układu współrzędnych mają współrzędne całkowite.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f10]]\nWyznacz wzór funkcji kwadratowej $f$ w postaci kanonicznej.\nZapisz obliczenia."
+ },
+ "p-2023przykladowyarkuszckepodstawowa-11": {
+  "question": "Dana jest funkcja liniowa $f$ określona wzorem $f(x)=ax+b$, gdzie $a$ i $b$ są liczbami rzeczywistymi. Wykres funkcji $f$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f11]]\nWspółczynniki $a$ i $b$ we wzorze funkcji $f$ spełniają warunki",
+  "has_figure": true
+ },
+ "p-2023przykladowyarkuszckepodstawowa-13.2": {
+  "question": "Czas $T$ półtrwania leku w organizmie to czas, po którym masa leku w organizmie zmniejsza się o połowę – po przyjęciu jednorazowej dawki.\nPrzyjmij, że po przyjęciu jednej dawki masa $m$ leku w organizmie zmienia się w czasie zgodnie z zależnością wykładniczą\n$m(t)=m_{0}\\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}}$\ngdzie:\n$m_{0}$ – masa przyjętej dawki leku, $T$ – czas półtrwania leku, $t$ – czas liczony od momentu przyjęcia dawki.\nW przypadku przyjęcia kilku(nastu) dawek powyższa zależność pozwala obliczyć, ile leku pozostało w danym momencie w organizmie z każdej poprzednio przyjętej dawki. W ten sposób obliczone masy leku z przyjętych poprzednich dawek sumują się i dają informację o całkowitej aktualnej masie leku w organizmie.\nPacjent otrzymuje co 4 dni o tej samej godzinie dawkę $m_{0}=100$ mg leku L. Czas półtrwania tego leku w organizmie jest równy $T=4$ doby.\nOblicz masę leku L w organizmie tego pacjenta tuż przed przyjęciem jedenastej dawki tego leku. Wynik podaj w zaokrągleniu do 0,1 mg.\nZapisz obliczenia."
+ },
+ "p-2023przykladowyarkuszckepodstawowa-19": {
+  "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dana jest prosta $k$ o równaniu $y=-3x+1$.\nDokończ zdania. Wybierz odpowiedź spośród A–D oraz odpowiedź spośród E–H.\n19.1. Jedną z prostych równoległych do prostej $k$ jest prosta o równaniu\nA. $y=3x+2$\nB. $y=-3x+2$\nC. $y=\\frac{1}{3}x+1$\nD. $y=-\\frac{1}{3}x+1$\n19.2. Jedną z prostych prostopadłych do prostej $k$ jest prosta o równaniu\nE. $y=\\frac{1}{3}x+2$\nF. $y=-\\frac{1}{3}x+2$\nG. $y=3x+1$\nH. $y=-3x+1$"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-21": {
+  "question": "Odcinek $AB$ jest średnicą okręgu o środku w punkcie $O$ i promieniu $r=8$ (zobacz rysunek). Cięciwa $AC$ ma długość $8\\sqrt{3}$.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f21]]\nMiara kąta $BAC$ jest równa"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-23": {
+  "topic": "Podobieństwo i twierdzenia"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-27": {
+  "question": "Dany jest graniastosłup prawidłowy trójkątny $ABCDEF$ (zobacz rysunek).\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f27]]\nNa którym z rysunków A–D prawidłowo narysowano, oznaczono i podpisano kąt $\\alpha$ pomiędzy ścianą boczną $ACFD$ i przekątną $AE$ ściany bocznej $ABED$ tego graniastosłupa?\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f271]]"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-30.1": {
+  "question": "W pewnej grupie 100 uczniów przeprowadzono sondaż dotyczący dziennego czasu korzystania z komputera. Wyniki sondażu przedstawia poniższy diagram. Na osi poziomej podano – wyrażony w godzinach – dzienny czas korzystania przez ucznia z komputera.\nNa osi pionowej przedstawiono liczbę uczniów, którzy dziennie korzystają z komputera przez określony czas.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f30]]\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Mediana dziennego czasu korzystania przez ucznia z komputera jest równa 2,25 godziny.\n2. Połowa z tej grupy uczniów korzysta dziennie z komputera przez mniej niż 2,5 godziny."
+ },
+ "p-2023przykladowyarkuszckepodstawowa-30.2": {
+  "question": "W pewnej grupie 100 uczniów przeprowadzono sondaż dotyczący dziennego czasu korzystania z komputera. Wyniki sondażu przedstawia poniższy diagram. Na osi poziomej podano – wyrażony w godzinach – dzienny czas korzystania przez ucznia z komputera.\nNa osi pionowej przedstawiono liczbę uczniów, którzy dziennie korzystają z komputera przez określony czas.\n[[FIG:p-2023przykladowyarkuszckepodstawowa-f30]]\nDominanta dziennego czasu korzystania przez ucznia z komputera jest równa"
+ },
+ "p-2025sierpienpoprawkowapodstawowa-12.1": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}-2x-10 & \\text{dla } x\\in (-5,-3]\\\\ x-1 & \\text{dla } x\\in (-3,4]\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:kowapodstawowaa-p523-0]]\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Miejscem zerowym funkcji $f$ jest liczba ……… .\n2. Wartość wyrażenia $f(-2)+3\\cdot f(2)$ jest równa ……… ."
+ },
+ "p-2026czerwiecmaturapodstawowa-12.1": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}\\frac{4}{3}x+\\frac{14}{3} & \\text{dla } x\\in [-5,-2)\\\\ \\frac{3}{4}x+\\frac{3}{2} & \\text{dla } x\\in [-2,2]\\\\ -3x+9 & \\text{dla } x\\in (2,4)\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p556-0]]\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Funkcja $f$ ma dokładnie ……… miejsca zerowe.\n2. Funkcja $f$ osiąga największą wartość dla argumentu ……… .",
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy"
+ },
+ "p-2026czerwiecmaturapodstawowa-12.2": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}\\frac{4}{3}x+\\frac{14}{3} & \\text{dla } x\\in [-5,-2)\\\\ \\frac{3}{4}x+\\frac{3}{2} & \\text{dla } x\\in [-2,2]\\\\ -3x+9 & \\text{dla } x\\in (2,4)\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p556-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dziedziną funkcji $f$ jest przedział ………………… .\n2. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości nieujemne,\njest przedział ………………… ."
+ },
+ "p-2026majmaturapodstawowa-12.1": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}x+2 & \\text{dla } x\\in [-4,2]\\\\ -x+5 & \\text{dla } x\\in (2,5)\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:turapodstawowaa-p593-0]]\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Rozwiązaniem równania $f(x)=3$ jest liczba ……… .\n2. Największa wartość funkcji $f$ w przedziale $[2,3]$ jest równa ……… .",
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy"
+ },
+ "p-2026marzecprobnapodstawowa-11.3": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}x+5 & \\text{dla } x\\in [-4,-2)\\\\ x+3 & \\text{dla } x\\in [-2,1]\\\\ -2x+5 & \\text{dla } x\\in (1,3]\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:obnapodstawowaa-p628-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Dziedziną funkcji $f$ jest przedział …………………… .\n2. Zbiorem wszystkich rozwiązań nierówności $f(x)<1$ jest przedział ………………… ."
+ },
+ "p-2026sierpienpoprawkowapodstawowa-11": {
+  "question": "Funkcja $f$ jest określona następująco:\n$f(x)=\\begin{cases}1 & \\text{dla } x\\in (-5,-3]\\\\ -x-2 & \\text{dla } x\\in (-3,1]\\\\ x-4 & \\text{dla } x\\in (1,5)\\end{cases}$\nWykres funkcji $y=f(x)$ przedstawiono w kartezjańskim układzie współrzędnych $(x,y)$ na rysunku poniżej.\n[[FIG:kowapodstawowaa-p666-0]]\nUzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n1. Zbiorem wartości funkcji $f$ jest przedział …………………… .\n2. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje wartości ujemne, jest\nprzedział …………………… .\n3. Zbiorem wszystkich argumentów, dla których funkcja $f$ przyjmuje największą wartość,\njest przedział …………………… ."
+ },
+ "p-2024majmaturapodstawowa-14.4": {
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej $f$ (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osiami układu współrzędnych mają obie współrzędne całkowite.\n[[FIG:p-2024majmaturapodstawowa-f14]]\nFunkcje kwadratowe $g$ oraz $h$ są określone za pomocą funkcji $f$ następująco: $g(x)=f(x+3)$, $h(x)=f(-x)$.\nNa rysunkach A–F przedstawiono, w kartezjańskim układzie współrzędnych $(x,y)$, fragmenty wykresów różnych funkcji – w tym fragment wykresu funkcji $g$ oraz fragment wykresu funkcji $h$.\nUzupełnij tabelę. Każdej z funkcji $g$ oraz $h$ przyporządkuj fragment jej wykresu.\nWpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–F.\nFragment wykresu funkcji $y=g(x)$ przedstawiono na rysunku\nFragment wykresu funkcji $y=h(x)$ przedstawiono na rysunku\n[[FIG:turapodstawowaa-p353-0]]\n[[FIG:turapodstawowaa-p354-0]]"
+ },
+ "r-2023majmaturarozszerzona-8": {
+  "solution": "Sposób I\nOznaczmy $\\alpha =|\\measuredangle BAC|$. Zgodnie z warunkami zadana $\\sin \\alpha =\\frac{1}{4}$ .\nObliczamy długość $a$ boku $AB$. Korzystamy z twierdzenia sinusów w trójkącie $ABC$ i otrzymujemy\n[[FIG:zonaodpowiedzik-p87-0]]\n$\\frac{|AB|}{\\sin 60^{\\circ}}=\\frac{|BC|}{\\sin \\alpha}$\n$\\frac{|AB|}{\\frac{\\sqrt{3}}{2}}=\\frac{4}{\\frac{1}{4}}$\nStąd $|AB|=8\\sqrt{3}$.\nPonieważ w czworokąt $ABCD$ można wpisać okrąg, więc prawdziwa jest zależność\n$|AB|+|CD|=|BC|+|AD|$\nZatem obwód $Ob_{ABCD}$ czworokąta jest równy\n$Ob_{ABCD}=2\\cdot (|AB|+|CD|)=16\\sqrt{3}+10$\n[[FIG:zonaodpowiedzik-p87-1]]\n$P=\\frac{1}{2}\\cdot |BC|\\cdot |AC|\\cdot \\sin 60^{\\circ}=\\frac{1}{2}\\cdot 4\\cdot |AC|\\cdot \\frac{\\sqrt{3}}{2}$\n$P=\\frac{1}{2}\\cdot |AC|\\cdot |AB|\\cdot \\frac{1}{4}$\n[[FIG:zonaodpowiedzik-p87-2]]\nPonieważ w czworokąt $ABCD$ można wpisać okrąg, więc prawdziwa jest zależność\n$|AB|+|CD|=|BC|+|AD|$\nZatem obwód $Ob_{ABCD}$ czworokąta jest równy\n$Ob_{ABCD}=2\\cdot (|AB|+|CD|)=16\\sqrt{3}+10$\nSposób III\nOznaczmy $\\alpha =|\\measuredangle BAC|$. Zgodnie z warunkami zadania $\\sin \\alpha =\\frac{1}{4}$ . Obliczamy długość $a$ boku $AB$.\n[[FIG:zonaodpowiedzik-p87-3]]\nProwadzimy wysokość $BE$ trójkąta $ABC$.\nTrójkąt prostokątny $BCE$ ma kąty ostre $30^{\\circ}$ i $60^{\\circ}$, więc jest „połową” trójkąta równobocznego o boku długości 4. Zatem\n$|EB|=\\frac{4\\sqrt{3}}{2}=2\\sqrt{3}$\nZ definicji sinusa w trójkącie prostokątnym $ABE$ otrzymujemy\n$\\sin \\alpha =\\frac{|EB|}{|AB|}$\nczyli\n$\\frac{1}{4}=\\frac{2\\sqrt{3}}{|AB|}$\nStąd $|AB|=8\\sqrt{3}$.\nCzworokąt $ABCD$ jest opisany na okręgu, więc $|AB|+|CD|=|BC|+|AD|$.\nZatem obwód $Ob_{ABCD}$ czworokąta jest równy\n$Ob_{ABCD}=2\\cdot (|AB|+|CD|)=16\\sqrt{3}+10$"
+ },
+ "p-2023sierpienpoprawkowapodstawowa-32": {
+  "solution": "Z diagramu: 4800 zł – 10 osób, 5100 – 36, 5500 – 5, 5900 – 25, 6400 – 18, 7500 – 4, 8600 – 2 (razem 100).\nŚrednia ważona: $\\bar{x}=\\frac{w_{1}x_{1}+\\ldots +w_{n}x_{n}}{w_{1}+\\ldots +w_{n}}=\\frac{569\\,000}{100}=5690$ zł.\nOdpowiedź A."
+ },
+ "r-2026czerwiecmaturarozszerzona-7": {
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny"
+ },
+ "p-2026sierpienpoprawkowapodstawowa-15": {
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny"
+ },
+ "p-2026marzecprobnapodstawowa-9": {
+  "section": "Równania i nierówności",
+  "topic": "Układy równań"
+ },
+ "p-2023grudzienprobnapodstawowa-27": {
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)"
+ },
+ "p-2024czerwiecmaturapodstawowa-9": {
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń"
+ },
+ "p-2024czerwiecmaturapodstawowa-32": {
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa"
+ }
+}

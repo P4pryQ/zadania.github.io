@@ -1,52 +1,143 @@
 {
- "_opis": "Zadania z formuły 2015 (także wspólne z formułą 2023) sprawdzone z podstawą programową matematyki dla liceum i technikum (Dz.U. 2024 poz. 1019, plik Podstawa-programowa.pdf). „poza”: treść wykracza poza podstawę na tym poziomie; „granica”: treści nie ma wprost albo da się ją obejść. Powód -> lista id. Zadania tylko z formuły 2023 nie były sprawdzane.",
- "poza": {
-  "Wyznaczanie równania prostej prostopadłej jest teraz tylko w zakresie rozszerzonym (IX.4).": [
-   "p-2023majmaturastarapodstawowa-34",
-   "p-2025czerwiecmaturastarapodstawowa-34",
-   "p-2023czerwiecmaturapodstawowa-26"
-  ],
-  "Równania wymierne typu „ułamek = 0” z wielomianami w postaci iloczynowej są teraz tylko w zakresie rozszerzonym (III.7).": [
-   "p-2024czerwiecmaturastarapodstawowa-8",
-   "p-2023majmaturapodstawowa-8",
-   "p-2024majmaturapodstawowa-7",
-   "p-2024sierpienpoprawkowapodstawowa-6"
-  ],
-  "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1); na podstawowym zostały same przesunięcia.": [
-   "p-2023sierpienpoprawkowastarapodstawowa-13"
-  ],
-  "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum.": [
-   "p-2025czerwiecmaturastarapodstawowa-1"
-  ],
-  "Wykresu funkcji y = f(a·x) (rozciąganie wzdłuż osi Ox) nie ma w podstawie; zostały przesunięcia oraz −f(x) i f(−x).": [
-   "r-2023czerwiecmaturastararozszerzona-4"
-  ],
-  "Podstawa wymaga szukania tylko pierwiastków całkowitych wielomianu (II.3), a tu pierwiastkiem jest ułamek.": [
-   "r-2023majmaturastararozszerzona-5"
-  ]
- },
- "granica": {
-  "Typowe rozwiązanie używa równania prostej prostopadłej (tylko zakres rozszerzony, IX.4). Da się to obejść, korzystając z odległości punktów.": [
-   "p-2023czerwiecmaturastarapodstawowa-36",
-   "p-2023sierpienpoprawkowastarapodstawowa-36",
-   "p-2024czerwiecmaturastarapodstawowa-36",
-   "p-2025majmaturastarapodstawowa-34",
-   "p-2025sierpienpoprawkowastarapodstawowa-34"
-  ],
-  "Podstawa wymienia obrazy okręgów i wielokątów w symetrii (IX.5), a nie wprost obrazy prostych. Da się to zrobić, przekształcając dwa punkty prostej.": [
-   "p-2023majmaturastarapodstawowa-25",
-   "p-2024czerwiecmaturastarapodstawowa-22",
-   "p-2025czerwiecmaturastarapodstawowa-21"
-  ],
-  "Zakres podstawowy obejmuje wzajemne położenie prostych (IX.1), ale prosta prostopadła jest wymieniona wprost dopiero w rozszerzonym (IX.4).": [
-   "p-2024majmaturapodstawowa-23"
-  ],
-  "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; zbiór wartości da się ustalić z własności wartości bezwzględnej.": [
-   "r-2024majmaturastararozszerzona-3"
-  ],
-  "Wzoru na odległość punktu od prostej nie ma wprost w podstawie, ale jest w karcie wzorów.": [
-   "r-2024majmaturastararozszerzona-1",
-   "r-2024czerwiecmaturarozszerzona-11"
-  ]
- }
+  "_opis": "Zadania z obu formuł (2015 i 2023) sprawdzone z podstawą programową matematyki dla liceum i technikum (Dz.U. 2024 poz. 1019, plik Podstawa-programowa.pdf). „poza”: treść wykracza poza podstawę na tym poziomie; „granica”: treści nie ma wprost albo da się ją obejść. Powód -> lista id.",
+  "poza": {
+    "Wyznaczanie równania prostej prostopadłej jest teraz tylko w zakresie rozszerzonym (IX.4).": [
+      "p-2023majmaturastarapodstawowa-34",
+      "p-2025czerwiecmaturastarapodstawowa-34",
+      "p-2023czerwiecmaturapodstawowa-26"
+    ],
+    "Równania wymierne typu „ułamek = 0” z wielomianami w postaci iloczynowej są teraz tylko w zakresie rozszerzonym (III.7).": [
+      "p-2024czerwiecmaturastarapodstawowa-8",
+      "p-2023majmaturapodstawowa-8",
+      "p-2024majmaturapodstawowa-7",
+      "p-2024sierpienpoprawkowapodstawowa-6",
+      "p-2022wrzesienprobnapodstawowa-7",
+      "p-2022grudzienprobnapodstawowa-12",
+      "p-2021czerwiecmaturapodstawowa-8",
+      "p-2020wrzesienpoprawkowapodstawowa-11",
+      "p-2023czerwiecmaturapodstawowa-10",
+      "p-2023przykladowyarkuszckepodstawowa-7",
+      "p-2023sierpienpoprawkowapodstawowa-8"
+    ],
+    "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1); na podstawowym zostały same przesunięcia.": [
+      "p-2023sierpienpoprawkowastarapodstawowa-13",
+      "p-2023sierpienpoprawkowapodstawowa-14.3",
+      "p-2024majmaturapodstawowa-14.4"
+    ],
+    "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum.": [
+      "p-2025czerwiecmaturastarapodstawowa-1",
+      "p-2020lipiecmaturapodstawowa-4",
+      "p-2020wrzesienpoprawkowapodstawowa-5"
+    ],
+    "Wykresu funkcji y = f(a·x) (rozciąganie wzdłuż osi Ox) nie ma w podstawie; zostały przesunięcia oraz −f(x) i f(−x).": [
+      "r-2023czerwiecmaturastararozszerzona-4"
+    ],
+    "Podstawa wymaga szukania tylko pierwiastków całkowitych wielomianu (II.3), a tu pierwiastkiem jest ułamek.": [
+      "r-2023majmaturastararozszerzona-5"
+    ],
+    "Dodawanie i odejmowanie wyrażeń wymiernych jest teraz tylko w zakresie rozszerzonym (II.6); na podstawowym zostało mnożenie i dzielenie.": [
+      "p-2022wrzesienprobnapodstawowa-4",
+      "p-2022grudzienprobnapodstawowa-4",
+      "p-2023sierpienpoprawkowapodstawowa-7"
+    ],
+    "Rozkład wielomianu metodą grupowania wyrazów jest teraz tylko w zakresie rozszerzonym (II.2, III.1).": [
+      "p-2022wrzesienprobnapodstawowa-6",
+      "p-2020czerwiecmaturastarapodstawowa-27",
+      "p-2023czerwiecmaturapodstawowa-9",
+      "p-2023grudzienprobnapodstawowa-9",
+      "p-2023majmaturapodstawowa-9",
+      "p-2023sierpienpoprawkowapodstawowa-9",
+      "p-2024czerwiecmaturapodstawowa-10",
+      "p-2024majmaturapodstawowa-9",
+      "p-2024sierpienpoprawkowapodstawowa-7"
+    ],
+    "Odchylenia standardowego nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2).": [
+      "p-2022grudzienprobnapodstawowa-33"
+    ],
+    "Wariancji nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2).": [
+      "p-2020lipiecmaturapodstawowa-24"
+    ]
+  },
+  "granica": {
+    "Typowe rozwiązanie używa równania prostej prostopadłej (tylko zakres rozszerzony, IX.4). Da się to obejść, korzystając z odległości punktów.": [
+      "p-2023czerwiecmaturastarapodstawowa-36",
+      "p-2023sierpienpoprawkowastarapodstawowa-36",
+      "p-2024czerwiecmaturastarapodstawowa-36",
+      "p-2025majmaturastarapodstawowa-34",
+      "p-2025sierpienpoprawkowastarapodstawowa-34",
+      "p-2022czerwiecmaturapodstawowa-35",
+      "p-2020czerwiecmaturapodstawowa-32",
+      "p-2020kwiecienprobnapodstawowa-33",
+      "p-2020wrzesienpoprawkowapodstawowa-34",
+      "p-2024czerwiecmaturapodstawowa-24"
+    ],
+    "Podstawa wymienia obrazy okręgów i wielokątów w symetrii (IX.5), a nie wprost obrazy prostych. Da się to zrobić, przekształcając dwa punkty prostej.": [
+      "p-2023majmaturastarapodstawowa-25",
+      "p-2024czerwiecmaturastarapodstawowa-22",
+      "p-2025czerwiecmaturastarapodstawowa-21",
+      "p-2022sierpienpoprawkowapodstawowa-24",
+      "p-2021czerwiecmaturapodstawowa-24"
+    ],
+    "Zakres podstawowy obejmuje wzajemne położenie prostych (IX.1), ale prosta prostopadła jest wymieniona wprost dopiero w rozszerzonym (IX.4).": [
+      "p-2024majmaturapodstawowa-23",
+      "p-2022majmaturapodstawowa-22",
+      "p-2022czerwiecmaturapodstawowa-22",
+      "p-2022sierpienpoprawkowapodstawowa-21",
+      "p-2022wrzesienprobnapodstawowa-17",
+      "p-2022grudzienprobnapodstawowa-28",
+      "p-2021marzecprobnapodstawowa-21",
+      "p-2021sierpienpoprawkowapodstawowa-22",
+      "p-2020lipiecmaturapodstawowa-12",
+      "p-2020wrzesienpoprawkowapodstawowa-21",
+      "p-2023grudzienprobnapodstawowa-18",
+      "p-2023majmaturapodstawowa-23",
+      "p-2023przykladowyarkuszckepodstawowa-19",
+      "p-2023sierpienpoprawkowapodstawowa-27"
+    ],
+    "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; zbiór wartości da się ustalić z własności wartości bezwzględnej.": [
+      "r-2024majmaturastararozszerzona-3"
+    ],
+    "Wzoru na odległość punktu od prostej nie ma wprost w podstawie, ale jest w karcie wzorów.": [
+      "r-2024majmaturastararozszerzona-1",
+      "r-2024czerwiecmaturarozszerzona-11"
+    ],
+    "Podstawa nie wymienia zależności sin(90° − α) = cos α, ale można ją odczytać z definicji w trójkącie prostokątnym (VII.1).": [
+      "p-2022majmaturapodstawowa-16",
+      "p-2022czerwiecmaturapodstawowa-16"
+    ],
+    "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, porównując miejsca zerowe obu parabol.": [
+      "p-2022czerwiecmaturapodstawowa-8"
+    ],
+    "Nierówności z wartością bezwzględną są teraz tylko w zakresie rozszerzonym (III.4). Zadanie da się rozwiązać z interpretacji geometrycznej, która jest w podstawowym (I.7).": [
+      "p-2022wrzesienprobnapodstawowa-8",
+      "p-2023czerwiecmaturapodstawowa-1",
+      "p-2023grudzienprobnapodstawowa-4",
+      "p-2023majmaturapodstawowa-1",
+      "p-2023przykladowyarkuszckepodstawowa-8",
+      "p-2023sierpienpoprawkowapodstawowa-1",
+      "p-2024majmaturapodstawowa-1",
+      "p-2024sierpienpoprawkowapodstawowa-1"
+    ],
+    "Rozkład wielomianu metodą grupowania jest teraz tylko w zakresie rozszerzonym (II.2). Zadanie da się rozwiązać, mnożąc nawiasy w odpowiedziach.": [
+      "p-2022grudzienprobnapodstawowa-11"
+    ],
+    "Punkty wspólne prostej i okręgu są teraz tylko w zakresie rozszerzonym (IX.1). Zadanie da się rozwiązać, podstawiając punkty z odpowiedzi do równania okręgu (IX.4).": [
+      "p-2022grudzienprobnapodstawowa-27"
+    ],
+    "Czworokąty opisane na okręgu są teraz tylko w zakresie rozszerzonym (VIII.1). W rombie wystarczy zauważyć, że średnica okręgu jest równa wysokości.": [
+      "p-2021marzecprobnapodstawowa-16"
+    ],
+    "Równania wymierne są wymienione w zakresie rozszerzonym (III.2), ale podstawowy też wymaga przekształcania takich równań, np. 5/(x+1) = (x+3)/(2x−1) (III.1).": [
+      "p-2022sierpienpoprawkowapodstawowa-32",
+      "p-2021marzecprobnapodstawowa-30",
+      "p-2021majmaturapodstawowa-32",
+      "p-2021sierpienpoprawkowapodstawowa-30",
+      "p-2020lipiecmaturapodstawowa-6",
+      "p-2026czerwiecmaturastarapodstawowa-27",
+      "p-2023sierpienpoprawkowastarapodstawowa-34",
+      "p-2025sierpienpoprawkowastarapodstawowa-28",
+      "p-2026czerwiecmaturapodstawowa-8",
+      "p-2025sierpienpoprawkowapodstawowa-8"
+    ]
+  }
 }

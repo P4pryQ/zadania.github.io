@@ -1,0 +1,841 @@
+{
+  "p-2020kwiecienprobnapodstawowa-1": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "1",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Niech $a=-2$, $b=3$. Wartość wyrażenia $a^{b}-b^{a}$ jest równa",
+    "options": {
+      "A": "$\\frac{73}{9}$",
+      "B": "$\\frac{71}{9}$",
+      "C": "$-\\frac{73}{9}$",
+      "D": "$-\\frac{71}{9}$"
+    },
+    "answer": "C",
+    "solution": "Obliczamy obie potęgi:\n$a^{b}=(-2)^{3}=-8$\n$b^{a}=3^{-2}=\\frac{1}{9}$\nOdejmujemy:\n$-8-\\frac{1}{9}=-\\frac{73}{9}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-2": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "2",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $9^{9}\\cdot 81^{2}$ jest równa",
+    "options": {
+      "A": "$81^{4}$",
+      "B": "$81$",
+      "C": "$9^{13}$",
+      "D": "$9^{36}$"
+    },
+    "answer": "C",
+    "solution": "Zapisujemy drugą potęgę jako potęgę liczby $9$:\n$81^{2}=(9^{2})^{2}=9^{4}$\nPrzy mnożeniu potęg o tej samej podstawie dodajemy wykładniki:\n$9^{9}\\cdot 9^{4}=9^{13}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-3": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "3",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Logarytmy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wartość wyrażenia $\\log _{4}8+5\\log _{4}2$ jest równa",
+    "options": {
+      "A": "$2$",
+      "B": "$4$",
+      "C": "$2+\\log _{4}5$",
+      "D": "$1+\\log _{4}10$"
+    },
+    "answer": "B",
+    "solution": "Czynnik $5$ przed logarytmem zapisujemy jako wykładnik:\n$5\\log _{4}2=\\log _{4}2^{5}$, czyli $\\log _{4}32$\nSuma logarytmów o tej samej podstawie to logarytm iloczynu:\n$\\log _{4}8+\\log _{4}32=\\log _{4}256$\n$\\log _{4}256=4$, bo $4^{4}=256$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-4": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "4",
+    "page": 2,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Dane są dwa koła. Promień pierwszego koła jest większy od promienia drugiego koła o $30\\%$. Wynika stąd, że pole pierwszego koła jest większe od pola drugiego koła",
+    "options": {
+      "A": "o mniej niż $50\\%$, ale więcej niż $40\\%$.",
+      "B": "o mniej niż $60\\%$, ale więcej niż $50\\%$.",
+      "C": "dokładnie o $60\\%$.",
+      "D": "o więcej niż $60\\%$."
+    },
+    "answer": "D",
+    "solution": "Oznaczmy promień drugiego koła przez $r$. Promień pierwszego koła jest równy $1{,}3r$.\nPole drugiego koła: $\\pi r^{2}$.\nPole pierwszego koła:\n$\\pi \\cdot (1{,}3r)^{2}=1{,}69\\pi r^{2}$\nPole pierwszego koła to $169\\%$ pola drugiego, czyli jest większe o $69\\%$. To więcej niż $60\\%$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-5": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "5",
+    "page": 2,
+    "points": 1,
+    "section": "Liczby i potęgi",
+    "topic": "Działania na liczbach",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Liczba $\\left(2\\sqrt{7}-5\\right)^{2}\\cdot \\left(2\\sqrt{7}+5\\right)^{2}$ jest równa",
+    "options": {
+      "A": "$9$",
+      "B": "$3$",
+      "C": "$2809$",
+      "D": "$28-20\\sqrt{7}$"
+    },
+    "answer": "A",
+    "solution": "Iloczyn kwadratów jest równy kwadratowi iloczynu, więc najpierw mnożymy nawiasy. Stosujemy wzór $(a-b)(a+b)=a^{2}-b^{2}$:\n$(2\\sqrt{7})^{2}-5^{2}=28-25$\n$=3$\nPodnosimy wynik do kwadratu:\n$3^{2}=9$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-6": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "6",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Wskaż rysunek, na którym jest przedstawiony zbiór wszystkich liczb $x$ spełniających warunek: $11\\le 2x-7\\le 15$.\n[[FIG:p-2020kwiecienprobnapodstawowa-f6]]",
+    "options": {
+      "A": "rysunek A",
+      "B": "rysunek B",
+      "C": "rysunek C",
+      "D": "rysunek D"
+    },
+    "answer": "D",
+    "solution": "Do wszystkich trzech części nierówności dodajemy $7$:\n$18\\le 2x\\le 22$\nDzielimy wszystko przez $2$:\n$9\\le x\\le 11$\nZbiorem rozwiązań jest przedział $\\langle 9,11\\rangle$. Jest on zaznaczony na rysunku D.\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-7": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "7",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Układy równań",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Rozważmy treść następującego zadania:\n„Obwód prostokąta o bokach długości $a$ i $b$ jest równy $60$. Jeden z boków tego prostokąta jest o $10$ dłuższy od drugiego. Oblicz długości boków tego prostokąta”.\nKtóry układ równań opisuje zależności między długościami boków tego prostokąta?",
+    "options": {
+      "A": "$\\begin{cases}2(a+b)=60\\\\ a+10=b\\end{cases}$",
+      "B": "$\\begin{cases}2a+b=60\\\\ 10b=a\\end{cases}$",
+      "C": "$\\begin{cases}2ab=60\\\\ a-b=10\\end{cases}$",
+      "D": "$\\begin{cases}2(a+b)=60\\\\ 10a=b\\end{cases}$"
+    },
+    "answer": "A",
+    "solution": "Obwód prostokąta to suma długości wszystkich boków, czyli $2(a+b)$. Zatem $2(a+b)=60$.\nJeden bok jest o $10$ dłuższy od drugiego. Jeśli dłuższy jest bok $b$, to $a+10=b$.\nOba równania zawiera układ A. W odpowiedzi D drugie równanie oznacza bok $10$ razy dłuższy, a nie dłuższy o $10$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-8": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "8",
+    "page": 4,
+    "points": 1,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Rozwiązaniem równania $\\frac{x+1}{x+2}=3$, gdzie $x\\ne -2$, jest liczba należąca do przedziału",
+    "options": {
+      "A": "$(-2,1)$",
+      "B": "$\\langle 1,+\\infty )$",
+      "C": "$(-\\infty ,-5)$",
+      "D": "$\\langle -5,-2)$"
+    },
+    "answer": "D",
+    "solution": "Mnożymy obie strony równania przez $x+2$:\n$x+1=3(x+2)$\n$x+1=3x+6$\n$-2x=5$\n$x=-\\frac{5}{2}$\nLiczba $-2{,}5$ jest większa od $-5$ i mniejsza od $-2$, więc należy do przedziału $\\langle -5,-2)$.\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-9": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "9",
+    "page": 4,
+    "points": 1,
+    "section": "Procenty i zadania tekstowe",
+    "topic": "Procenty i zadania z kontekstem",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Linę o długości $100$ metrów rozcięto na trzy części, których długości pozostają w stosunku $3:4:5$. Stąd wynika, że najdłuższa z tych części ma długość",
+    "options": {
+      "A": "$41\\frac{2}{3}$ metra.",
+      "B": "$33\\frac{1}{3}$ metra.",
+      "C": "$60$ metrów.",
+      "D": "$25$ metrów."
+    },
+    "answer": "A",
+    "solution": "Długości części to $3x$, $4x$ i $5x$. Razem dają $100$ metrów:\n$3x+4x+5x=100$\n$12x=100$\n$x=\\frac{100}{12}=\\frac{25}{3}$\nNajdłuższa część ma długość\n$5x=\\frac{125}{3}=41\\frac{2}{3}$\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-10": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "10",
+    "page": 6,
+    "points": 1,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "średnie",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono fragment wykresu funkcji kwadratowej $f$ określonej wzorem $f(x)=x^{2}+bx+c$.\n[[FIG:p-2020kwiecienprobnapodstawowa-f10]]\nWspółczynniki $b$ i $c$ – we wzorze funkcji $f$ – spełniają warunki:",
+    "options": {
+      "A": "$b<0$ i $c>0$",
+      "B": "$b<0$ i $c<0$",
+      "C": "$b>0$ i $c>0$",
+      "D": "$b>0$ i $c<0$"
+    },
+    "answer": "A",
+    "solution": "Liczba $c$ to wartość funkcji dla $x=0$, bo $f(0)=c$. Wykres przecina oś $Oy$ nad osią $Ox$, więc $c>0$.\nPierwsza współrzędna wierzchołka paraboli jest równa $p=-\\frac{b}{2}$. Z rysunku wierzchołek leży na prawo od osi $Oy$, więc $p>0$:\n$-\\frac{b}{2}>0$\n$b<0$\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-11": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "11",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest ciąg arytmetyczny $(a_{n})$, określony dla $n\\ge 1$, w którym są dane: $a_{1}=2$ i $a_{2}=9$. Wtedy $a_{n}=79$ dla",
+    "options": {
+      "A": "$n=10$",
+      "B": "$n=11$",
+      "C": "$n=12$",
+      "D": "$n=13$"
+    },
+    "answer": "C",
+    "solution": "Różnica ciągu jest równa $r=9-2=7$. Ze wzoru na $n$-ty wyraz:\n$a_{n}=2+(n-1)\\cdot 7$\nRozwiązujemy równanie:\n$2+7(n-1)=79$\n$7(n-1)=77$\n$n-1=11$\n$n=12$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-12": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "12",
+    "page": 6,
+    "points": 1,
+    "section": "Ciągi",
+    "topic": "Ciąg geometryczny",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest trzywyrazowy ciąg geometryczny o wyrazach dodatnich: $(81,3x,4)$. Stąd wynika, że",
+    "options": {
+      "A": "$x=18$",
+      "B": "$x=6$",
+      "C": "$x=\\frac{85}{6}$",
+      "D": "$x=\\frac{6}{85}$"
+    },
+    "answer": "B",
+    "solution": "W ciągu geometrycznym kwadrat środkowego wyrazu jest równy iloczynowi wyrazów sąsiednich:\n$(3x)^{2}=81\\cdot 4=324$\nWyrazy ciągu są dodatnie, więc\n$3x=18$\n$x=6$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-13": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "13",
+    "page": 6,
+    "points": 1,
+    "section": "Trygonometria",
+    "topic": "Wartości funkcji i tożsamości",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Kąt $\\alpha$ jest ostry i spełniona jest równość $\\sin \\alpha =\\frac{2\\sqrt{6}}{7}$. Stąd wynika, że",
+    "options": {
+      "A": "$\\cos \\alpha =\\frac{24}{49}$",
+      "B": "$\\cos \\alpha =\\frac{5}{7}$",
+      "C": "$\\cos \\alpha =\\frac{25}{49}$",
+      "D": "$\\cos \\alpha =\\frac{5\\sqrt{6}}{7}$"
+    },
+    "answer": "B",
+    "solution": "Obliczamy kwadrat sinusa:\n$\\sin ^{2}\\alpha =\\frac{4\\cdot 6}{49}=\\frac{24}{49}$\nKorzystamy z jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$:\n$\\cos ^{2}\\alpha =1-\\frac{24}{49}=\\frac{25}{49}$\nKąt $\\alpha$ jest ostry, więc jego cosinus jest dodatni:\n$\\cos \\alpha =\\frac{5}{7}$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-14": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "14",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Okręgi i koła",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na okręgu o środku w punkcie $O$ leżą punkty $A$, $B$ i $C$ (zobacz rysunek). Kąt $ABC$ ma miarę $121^{\\circ}$, a kąt $BOC$ ma miarę $40^{\\circ}$.\n[[FIG:p-2020kwiecienprobnapodstawowa-f14]]\nKąt $AOB$ ma miarę",
+    "options": {
+      "A": "$59^{\\circ}$",
+      "B": "$50^{\\circ}$",
+      "C": "$81^{\\circ}$",
+      "D": "$78^{\\circ}$"
+    },
+    "answer": "D",
+    "solution": "Odcinki $OA$, $OB$ i $OC$ to promienie okręgu, więc trójkąty $BOC$ i $AOB$ są równoramienne.\nTrójkąt $BOC$: kąt $OBC$ ma miarę $(180^{\\circ}-40^{\\circ}):2=70^{\\circ}$.\nKąt $ABC$ składa się z kątów $OBC$ i $ABO$, więc kąt $ABO$ ma miarę $121^{\\circ}-70^{\\circ}=51^{\\circ}$.\nTrójkąt $AOB$: kąty przy podstawie $AB$ mają po $51^{\\circ}$, więc\n$|\\measuredangle AOB|=180^{\\circ}-2\\cdot 51^{\\circ}$\n$|\\measuredangle AOB|=78^{\\circ}$\nOdpowiedź D.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-15": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "15",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Podobieństwo i twierdzenia",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "W trójkącie $ABC$ punkt $D$ leży na boku $BC$, a punkt $E$ leży na boku $AC$. Odcinek $DE$ jest równoległy do boku $AB$, a ponadto $|AE|=|DE|=4$, $|AB|=6$ (zobacz rysunek).\n[[FIG:p-2020kwiecienprobnapodstawowa-f15]]\nOdcinek $CE$ ma długość",
+    "options": {
+      "A": "$\\frac{16}{3}$",
+      "B": "$\\frac{8}{3}$",
+      "C": "$8$",
+      "D": "$6$"
+    },
+    "answer": "C",
+    "solution": "Odcinki $DE$ i $AB$ są równoległe, więc trójkąty $EDC$ i $ABC$ są podobne. Oznaczmy $|CE|=x$. Wtedy $|CA|=x+4$ i\n$\\frac{x}{x+4}=\\frac{4}{6}$\n$6x=4(x+4)$\n$2x=16$\n$x=8$\nOdpowiedź C.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-16": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "16",
+    "page": 8,
+    "points": 1,
+    "section": "Planimetria",
+    "topic": "Trójkąty",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest trójkąt równoboczny, którego pole powierzchni jest równe $6\\sqrt{3}$. Bok tego trójkąta ma długość",
+    "options": {
+      "A": "$3\\sqrt{2}$",
+      "B": "$2\\sqrt{3}$",
+      "C": "$2\\sqrt{6}$",
+      "D": "$6\\sqrt{2}$"
+    },
+    "answer": "C",
+    "solution": "Pole trójkąta równobocznego o boku $a$ jest równe $\\frac{a^{2}\\sqrt{3}}{4}$:\n$\\frac{a^{2}\\sqrt{3}}{4}=6\\sqrt{3}$\n$a^{2}=24$\n$a=\\sqrt{24}=2\\sqrt{6}$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-17": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "17",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Punkty $B=(-2,4)$ i $C=(5,1)$ są sąsiednimi wierzchołkami kwadratu $ABCD$. Pole tego kwadratu jest równe",
+    "options": {
+      "A": "$29$",
+      "B": "$40$",
+      "C": "$58$",
+      "D": "$74$"
+    },
+    "answer": "C",
+    "solution": "Punkty $B$ i $C$ są sąsiednimi wierzchołkami, więc odcinek $BC$ jest bokiem kwadratu. Pole kwadratu to kwadrat długości boku:\n$|BC|^{2}=(5+2)^{2}+(1-4)^{2}$\n$|BC|^{2}=49+9=58$\nOdpowiedź C.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-18": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "18",
+    "page": 10,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Ostrosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Na rysunku przedstawiono ostrosłup prawidłowy czworokątny $ABCDS$ o podstawie $ABCD$.\n[[FIG:p-2020kwiecienprobnapodstawowa-f18]]\nKąt nachylenia krawędzi bocznej $SA$ ostrosłupa do płaszczyzny podstawy $ABCD$ to",
+    "options": {
+      "A": "$\\measuredangle SAO$",
+      "B": "$\\measuredangle SAB$",
+      "C": "$\\measuredangle SOA$",
+      "D": "$\\measuredangle ASB$"
+    },
+    "answer": "A",
+    "solution": "Kąt między odcinkiem a płaszczyzną to kąt między tym odcinkiem i jego rzutem prostokątnym na tę płaszczyznę.\nOdcinek $SO$ jest wysokością ostrosłupa, więc rzutem punktu $S$ na podstawę jest punkt $O$. Punkt $A$ leży w płaszczyźnie podstawy, więc rzutem krawędzi $SA$ jest odcinek $OA$.\nSzukany kąt jest między odcinkami $SA$ i $OA$, czyli jest to kąt $SAO$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-19": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "19",
+    "page": 10,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Graniastosłup ma $14$ wierzchołków. Liczba wszystkich krawędzi tego graniastosłupa jest równa",
+    "options": {
+      "A": "$14$",
+      "B": "$21$",
+      "C": "$28$",
+      "D": "$26$"
+    },
+    "answer": "B",
+    "solution": "Graniastosłup, którego podstawa ma $n$ boków, ma $2n$ wierzchołków, po $n$ w każdej podstawie:\n$2n=14$\n$n=7$\nKrawędzi jest $3n$: po $n$ w każdej podstawie i $n$ bocznych:\n$3\\cdot 7=21$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-20": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "20",
+    "page": 10,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $k$ przechodzi przez punkt $A=(4,-4)$ i jest prostopadła do osi $Ox$. Prosta $k$ ma równanie",
+    "options": {
+      "A": "$x-4=0$",
+      "B": "$x-y=0$",
+      "C": "$y+4=0$",
+      "D": "$x+y=0$"
+    },
+    "answer": "A",
+    "solution": "Prosta prostopadła do osi $Ox$ jest pionowa. Wszystkie jej punkty mają tę samą pierwszą współrzędną.\nPunkt $A$ ma pierwszą współrzędną równą $4$, więc prosta ma równanie $x=4$, czyli $x-4=0$.\nOdpowiedź A.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-21": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "21",
+    "page": 12,
+    "points": 1,
+    "section": "Geometria analityczna",
+    "topic": "Proste i odcinki",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Prosta $l$ jest nachylona do osi $Ox$ pod kątem $30^{\\circ}$ i przecina oś $Oy$ w punkcie $\\left(0,-\\sqrt{3}\\right)$ (zobacz rysunek).\n[[FIG:p-2020kwiecienprobnapodstawowa-f21]]\nProsta $l$ ma równanie",
+    "options": {
+      "A": "$y=\\frac{\\sqrt{3}}{3}x-\\sqrt{3}$",
+      "B": "$y=\\frac{\\sqrt{3}}{3}x+\\sqrt{3}$",
+      "C": "$y=\\frac{1}{2}x-\\sqrt{3}$",
+      "D": "$y=\\frac{1}{2}x+\\sqrt{3}$"
+    },
+    "answer": "A",
+    "solution": "Współczynnik kierunkowy prostej jest równy tangensowi kąta nachylenia do osi $Ox$:\n$a=\\operatorname{tg}30^{\\circ}=\\frac{\\sqrt{3}}{3}$\nProsta przecina oś $Oy$ w punkcie $\\left(0,-\\sqrt{3}\\right)$, więc wyraz wolny jest równy $-\\sqrt{3}$.\nRównanie prostej to $y=\\frac{\\sqrt{3}}{3}x-\\sqrt{3}$.\nOdpowiedź A.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-22": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "22",
+    "page": 12,
+    "points": 1,
+    "section": "Stereometria",
+    "topic": "Bryły obrotowe",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Dany jest stożek o wysokości $6$ i tworzącej $3\\sqrt{5}$. Objętość tego stożka jest równa",
+    "options": {
+      "A": "$36\\pi$",
+      "B": "$18\\pi$",
+      "C": "$108\\pi$",
+      "D": "$54\\pi$"
+    },
+    "answer": "B",
+    "solution": "Promień podstawy, wysokość i tworząca tworzą trójkąt prostokątny. Z twierdzenia Pitagorasa:\n$r^{2}+6^{2}=(3\\sqrt{5})^{2}$\n$r^{2}=45-36=9$\nObliczamy objętość stożka:\n$V=\\frac{1}{3}\\pi r^{2}h$\n$V=\\frac{1}{3}\\pi \\cdot 9\\cdot 6=18\\pi$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-23": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "23",
+    "page": 12,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Statystyka (średnia, mediana, dominanta)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Średnia arytmetyczna zestawu ośmiu danych: $x$, $2$, $4$, $6$, $8$, $10$, $12$, $14$ jest równa $9$. Wtedy mediana tego zestawu danych jest równa",
+    "options": {
+      "A": "$8$",
+      "B": "$9$",
+      "C": "$10$",
+      "D": "$16$"
+    },
+    "answer": "B",
+    "solution": "Suma ośmiu liczb jest równa ich średniej pomnożonej przez $8$, czyli $9\\cdot 8=72$.\nSuma podanych liczb: $2+4+6+8+10+12+14=56$. Zatem\n$x=72-56=16$\nUstawiamy liczby od najmniejszej do największej:\n$2$, $4$, $6$, $8$, $10$, $12$, $14$, $16$\nMediana ośmiu liczb to średnia dwóch środkowych, czyli czwartej i piątej:\n$\\frac{8+10}{2}=9$\nOdpowiedź B.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-24": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "24",
+    "page": 12,
+    "points": 1,
+    "section": "Kombinatoryka",
+    "topic": "Zliczanie (reguła mnożenia, wybory)",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Ile jest wszystkich czterocyfrowych liczb naturalnych mniejszych niż $2017$?",
+    "options": {
+      "A": "$2016$",
+      "B": "$2017$",
+      "C": "$1016$",
+      "D": "$1017$"
+    },
+    "answer": "D",
+    "solution": "Najmniejsza liczba czterocyfrowa to $1000$, a największa mniejsza od $2017$ to $2016$.\nLiczb od $1000$ do $2016$, razem z obiema, jest\n$2016-1000+1=1017$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-25": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "25",
+    "page": 12,
+    "points": 1,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "abcd",
+    "question": "Z pudełka, w którym jest tylko $6$ kul białych i $n$ kul czarnych, losujemy jedną kulę. Prawdopodobieństwo wylosowania kuli białej jest równe $\\frac{1}{3}$. Liczba kul czarnych jest równa",
+    "options": {
+      "A": "$n=9$",
+      "B": "$n=2$",
+      "C": "$n=18$",
+      "D": "$n=12$"
+    },
+    "answer": "D",
+    "solution": "Wszystkich kul jest $6+n$, a białych jest $6$. Prawdopodobieństwo wylosowania kuli białej jest równe $\\frac{1}{3}$:\n$\\frac{6}{6+n}=\\frac{1}{3}$\n$6+n=18$\n$n=12$\nOdpowiedź D.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-26": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "26",
+    "page": 14,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Nierówności",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż nierówność\n$2x^{2}+x-6\\le 0$",
+    "options": null,
+    "answer": "$\\left\\langle -2,\\frac{3}{2}\\right\\rangle$",
+    "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =1^{2}-4\\cdot 2\\cdot (-6)=49$, $\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{-1-7}{4}=-2$, $x_{2}=\\frac{-1+7}{4}=\\frac{3}{2}$\nRamiona paraboli są skierowane w górę, więc trójmian jest niedodatni między miejscami zerowymi, razem z nimi.\nOdpowiedź: $x\\in \\left\\langle -2,\\frac{3}{2}\\right\\rangle$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-27": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "27",
+    "page": 15,
+    "points": 2,
+    "section": "Równania i nierówności",
+    "topic": "Równania",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Rozwiąż równanie\n$(x^{2}-6)(3x+2)=0$",
+    "options": null,
+    "answer": "$x=-\\sqrt{6}$, $x=-\\frac{2}{3}$, $x=\\sqrt{6}$",
+    "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{2}-6=0$\n$x^{2}=6$\n$x=\\sqrt{6}$ lub $x=-\\sqrt{6}$\nDrugi czynnik:\n$3x+2=0$\n$x=-\\frac{2}{3}$\nOdpowiedź: $x=-\\sqrt{6}$ lub $x=-\\frac{2}{3}$, lub $x=\\sqrt{6}$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-28": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "28",
+    "page": 16,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Algebra i liczby",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Wykaż, że dla dowolnej dodatniej liczby rzeczywistej $x$ prawdziwa jest nierówność\n$4x+\\frac{1}{x}\\ge 4$",
+    "options": null,
+    "answer": "",
+    "solution": "Liczba $x$ jest dodatnia, więc możemy pomnożyć obie strony nierówności przez $x$ bez zmiany znaku nierówności:\n$4x^{2}+1\\ge 4x$\n$4x^{2}-4x+1\\ge 0$\nPo lewej stronie jest kwadrat różnicy:\n$(2x-1)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc ta nierówność jest prawdziwa.\nWszystkie przekształcenia były równoważne dla $x>0$, więc prawdziwa jest też nierówność z treści zadania. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-29": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "29",
+    "page": 17,
+    "points": 2,
+    "section": "Dowody",
+    "topic": "Geometria",
+    "difficulty": "średnie",
+    "type": "proof",
+    "question": "Dany jest trójkąt prostokątny $ABC$, w którym $|\\measuredangle ACB|=90^{\\circ}$ i $|\\measuredangle ABC|=60^{\\circ}$. Niech $D$ oznacza punkt wspólny wysokości poprowadzonej z wierzchołka $C$ kąta prostego i przeciwprostokątnej $AB$ tego trójkąta. Wykaż, że $|AD|:|DB|=3:1$.",
+    "options": null,
+    "answer": "",
+    "solution": "Oznaczmy $|DB|=x$, gdzie $x>0$.\nOdcinek $CD$ jest wysokością, więc trójkąt $DBC$ jest prostokątny (kąt prosty przy $D$). Jego kąt przy wierzchołku $B$ ma miarę $60^{\\circ}$, więc\n$\\cos 60^{\\circ}=\\frac{|DB|}{|BC|}$\n$\\frac{1}{2}=\\frac{x}{|BC|}$\n$|BC|=2x$\nTrójkąt $ABC$ też jest prostokątny (kąt prosty przy $C$) i ma ten sam kąt przy wierzchołku $B$:\n$\\cos 60^{\\circ}=\\frac{|BC|}{|AB|}$\n$\\frac{1}{2}=\\frac{2x}{|AB|}$\n$|AB|=4x$\nPunkt $D$ leży na odcinku $AB$, więc\n$|AD|=|AB|-|DB|$\n$|AD|=4x-x=3x$\nZatem $|AD|:|DB|=3x:x=3:1$. To należało wykazać.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-30": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "30",
+    "page": 18,
+    "points": 2,
+    "section": "Prawdopodobieństwo i statystyka",
+    "topic": "Prawdopodobieństwo klasyczne",
+    "difficulty": "łatwe",
+    "type": "open",
+    "question": "Ze zbioru liczb $\\{1,2,4,5,10\\}$ losujemy dwa razy po jednej liczbie ze zwracaniem. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że iloraz pierwszej wylosowanej liczby przez drugą wylosowaną liczbę jest liczbą całkowitą.",
+    "options": null,
+    "answer": "$\\frac{12}{25}$",
+    "solution": "Losujemy ze zwracaniem, więc wszystkich par (pierwsza liczba, druga liczba) jest $|\\Omega |=5\\cdot 5=25$. Są jednakowo prawdopodobne.\nIloraz jest liczbą całkowitą, gdy pierwsza liczba dzieli się przez drugą. Wypisujemy takie pary według drugiej liczby:\ndruga liczba $1$: $(1,1)$, $(2,1)$, $(4,1)$, $(5,1)$, $(10,1)$\ndruga liczba $2$: $(2,2)$, $(4,2)$, $(10,2)$\ndruga liczba $4$: $(4,4)$\ndruga liczba $5$: $(5,5)$, $(10,5)$\ndruga liczba $10$: $(10,10)$\nJest ich $|A|=5+3+1+2+1=12$. Zatem\n$P(A)=\\frac{12}{25}$\nOdpowiedź: $P(A)=\\frac{12}{25}$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-31": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "31",
+    "page": 19,
+    "points": 2,
+    "section": "Ciągi",
+    "topic": "Ciąg arytmetyczny",
+    "difficulty": "średnie",
+    "type": "open",
+    "question": "Dany jest ciąg arytmetyczny $(a_{n})$, określony dla $n\\ge 1$, w którym spełniona jest równość $a_{21}+a_{24}+a_{27}+a_{30}=100$. Oblicz sumę $a_{25}+a_{26}$.",
+    "options": null,
+    "answer": "$50$",
+    "solution": "Oznaczmy różnicę ciągu przez $r$. Zapisujemy wyrazy z danej równości za pomocą $a_{25}$ i $a_{26}$:\n$a_{21}=a_{25}-4r$\n$a_{24}=a_{25}-r$\n$a_{27}=a_{26}+r$\n$a_{30}=a_{26}+4r$\nPo dodaniu wszystkich czterech wyrazów składniki z $r$ się redukują, bo $-4r-r+r+4r=0$. Zostaje\n$2a_{25}+2a_{26}=100$\n$a_{25}+a_{26}=50$\nOdpowiedź: $a_{25}+a_{26}=50$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-32": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "32",
+    "page": 20,
+    "points": 4,
+    "section": "Funkcje",
+    "topic": "Funkcja kwadratowa",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Funkcja kwadratowa $f$ określona wzorem $f(x)=ax^{2}+bx+c$ ma dwa miejsca zerowe: $x_{1}=-2$ i $x_{2}=6$. Wykres funkcji $f$ przechodzi przez punkt $A=(1,-5)$. Oblicz najmniejszą wartość funkcji $f$.",
+    "options": null,
+    "answer": "$-\\frac{16}{3}$",
+    "solution": "Znamy miejsca zerowe, więc zapisujemy wzór funkcji w postaci iloczynowej:\n$f(x)=a(x+2)(x-6)$\nPunkt $A=(1,-5)$ należy do wykresu, więc $f(1)=-5$:\n$a\\cdot 3\\cdot (-5)=-5$\n$-15a=-5$\n$a=\\frac{1}{3}$\nWspółczynnik $a$ jest dodatni, więc ramiona paraboli są skierowane w górę i funkcja ma najmniejszą wartość w wierzchołku. Pierwsza współrzędna wierzchołka leży w połowie między miejscami zerowymi:\n$p=\\frac{-2+6}{2}=2$\nObliczamy najmniejszą wartość:\n$f(2)=\\frac{1}{3}\\cdot 4\\cdot (-4)$\n$=-\\frac{16}{3}$\nOdpowiedź: najmniejsza wartość funkcji $f$ jest równa $-\\frac{16}{3}$.",
+    "has_figure": false,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-33": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "33",
+    "page": 22,
+    "points": 4,
+    "section": "Geometria analityczna",
+    "topic": "Punkty i figury na płaszczyźnie",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Punkt $C=(0,0)$ jest wierzchołkiem trójkąta prostokątnego $ABC$, którego wierzchołek $A$ leży na osi $Ox$, a wierzchołek $B$ na osi $Oy$ układu współrzędnych. Prosta zawierająca wysokość tego trójkąta opuszczoną z wierzchołka $C$ przecina przeciwprostokątną $AB$ w punkcie $D=(3,4)$.\n[[FIG:p-2020kwiecienprobnapodstawowa-f33]]\nOblicz współrzędne wierzchołków $A$ i $B$ tego trójkąta oraz długość przeciwprostokątnej $AB$.",
+    "options": null,
+    "answer": "$A=\\left(\\frac{25}{3},0\\right)$, $B=\\left(0,\\frac{25}{4}\\right)$, $|AB|=\\frac{125}{12}$",
+    "solution": "Obliczamy kwadrat długości wysokości $CD$:\n$|CD|^{2}=3^{2}+4^{2}=25$\nPunkt $A$ leży na osi $Ox$, więc $A=(x,0)$. Trójkąt $CDA$ ma kąt prosty przy $D$, więc z twierdzenia Pitagorasa $|CD|^{2}+|DA|^{2}=|CA|^{2}$:\n$25+(x-3)^{2}+4^{2}=x^{2}$\n$25+x^{2}-6x+9+16=x^{2}$\n$6x=50$\n$x=\\frac{25}{3}$\nPunkt $B$ leży na osi $Oy$, więc $B=(0,y)$. Trójkąt $CDB$ też ma kąt prosty przy $D$, więc $|CD|^{2}+|DB|^{2}=|CB|^{2}$:\n$25+3^{2}+(y-4)^{2}=y^{2}$\n$25+9+y^{2}-8y+16=y^{2}$\n$8y=50$\n$y=\\frac{25}{4}$\nObliczamy długość przeciwprostokątnej z twierdzenia Pitagorasa dla trójkąta $ABC$:\n$|AB|^{2}=\\left(\\frac{25}{3}\\right)^{2}+\\left(\\frac{25}{4}\\right)^{2}$\n$|AB|^{2}=\\frac{625}{9}+\\frac{625}{16}$\n$|AB|^{2}=\\frac{15625}{144}$\n$|AB|=\\frac{125}{12}$\nOdpowiedź: $A=\\left(\\frac{25}{3},0\\right)$, $B=\\left(0,\\frac{25}{4}\\right)$, $|AB|=\\frac{125}{12}$.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  },
+  "p-2020kwiecienprobnapodstawowa-34": {
+    "_new": true,
+    "level": "podstawowy",
+    "formulas": [
+      "2015"
+    ],
+    "sheet": "Kwiecień 2020 (próbny, formuła 2015)",
+    "number": "34",
+    "page": 24,
+    "points": 5,
+    "section": "Stereometria",
+    "topic": "Graniastosłupy",
+    "difficulty": "trudne",
+    "type": "open",
+    "question": "Podstawą graniastosłupa prostego $ABCDEF$ jest trójkąt prostokątny $ABC$, w którym $|\\measuredangle ACB|=90^{\\circ}$ (zobacz rysunek). Stosunek długości przyprostokątnej $AC$ tego trójkąta do długości przyprostokątnej $BC$ jest równy $4:3$. Punkt $S$ jest środkiem okręgu opisanego na trójkącie $ABC$, a długość odcinka $SC$ jest równa $5$. Pole ściany bocznej $BEFC$ graniastosłupa jest równe $48$. Oblicz objętość tego graniastosłupa.\n[[FIG:p-2020kwiecienprobnapodstawowa-f34]]",
+    "options": null,
+    "answer": "$192$",
+    "solution": "Środek okręgu opisanego na trójkącie prostokątnym leży w połowie przeciwprostokątnej, a odcinek $SC$ jest promieniem tego okręgu. Zatem\n$|AB|=2\\cdot 5=10$\nStosunek przyprostokątnych jest równy $4:3$, więc $|AC|=4x$ i $|BC|=3x$. Z twierdzenia Pitagorasa:\n$(4x)^{2}+(3x)^{2}=10^{2}$\n$25x^{2}=100$\n$x^{2}=4$\n$x=2$\nZatem $|AC|=8$ i $|BC|=6$.\nObliczamy pole podstawy:\n$P_{p}=\\frac{1}{2}\\cdot 8\\cdot 6=24$\nŚciana boczna $BEFC$ jest prostokątem o bokach $|BC|=6$ i $H$, gdzie $H$ to wysokość graniastosłupa:\n$6H=48$\n$H=8$\nObliczamy objętość:\n$V=24\\cdot 8=192$\nOdpowiedź: objętość graniastosłupa jest równa $192$.",
+    "has_figure": true,
+    "_note": "CKE, kwiecień 2020, egzamin próbny (MMA_1P); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+  }
+}
