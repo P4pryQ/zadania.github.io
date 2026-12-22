@@ -243,7 +243,7 @@ function sameAnswer(user,correct){
   const x=numVal(a),y=numVal(b); return x!==null&&y!==null&&Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x),Math.abs(y))}
 
 /* =====================================================================
-   4. POSTĘP („Zrobione”): localStorage (bez kont i backendu)
+   4. POSTĘP („Zrobione”): localStorage (bez kont; synchronizacja między urządzeniami – sekcja 7e)
       - zapisywana jest tablica unikalnych id zadań (nigdy indeksów listy),
       - każdy dostęp do localStorage jest w try/catch – zablokowany storage
         (tryb prywatny, brak miejsca, sandbox) nie psuje reszty strony,
@@ -263,7 +263,7 @@ function loadDone(){
   done=new Set(parseIds(raw))}
 function saveDone(){storageOk=store.set(DONE_KEY,JSON.stringify([...done]));return storageOk}
 function saveRemote(){if(!dbRef||!dbReady)return;clearTimeout(dbTimer);dbTimer=setTimeout(()=>{dbRef.set({done:[...done],results,updated:Date.now()}).catch(()=>{})},400)}
-function setDone(id,v){if(v)done.add(id);else done.delete(id);saveDone();saveRemote()}
+function setDone(id,v){if(v)done.add(id);else done.delete(id);saveDone();saveRemote();syncMark("d:"+id)}
 function isDone(id){return done.has(id)}
 /* licznik liczy tylko id istniejących zadań (stare id z usuniętych zadań zostają w zapisie, ale nie zawyżają postępu) */
 function doneCount(){let n=0;TASKS.forEach(t=>{if(done.has(t.id))n++});return n}
@@ -284,7 +284,7 @@ let results={};
 function loadResults(){try{const r=JSON.parse(store.get(RES_KEY)||"{}");results=r&&typeof r==="object"&&!Array.isArray(r)?r:{}}catch(e){results={}}}
 function saveResults(){store.set(RES_KEY,JSON.stringify(results));saveRemote()}
 /* again=true: poprawka oceny tej samej próby (np. „inny zapis – zaliczam”), bez zwiększania liczby prób */
-function recordResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;results[id]=r;saveResults()}
+function recordResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;delete r.u;results[id]=r;saveResults();syncMark("r:"+id)}
 const inReview=id=>!!results[id]&&results[id].ok===0&&!results[id].skip;
 const reviewTasks=()=>TASKS.filter(t=>inReview(t.id));
 let resetArmed=null;
@@ -293,7 +293,7 @@ function bindDone(){
   const disarm=()=>{clearTimeout(resetArmed);resetArmed=null;b.textContent=label;b.classList.remove("dng")};
   b.onclick=()=>{
     if(!resetArmed){b.textContent="Na pewno? Kliknij ponownie ("+doneCount()+")";b.classList.add("dng");resetArmed=setTimeout(disarm,4000);return}
-    disarm();done.clear();saveDone();saveRemote();refreshDoneUI()};
+    disarm();const ids=[...done];done.clear();saveDone();syncMark(...ids.map(id=>"d:"+id));saveRemote();refreshDoneUI()};
   $("sU").addEventListener("change",savePrefs);
   /* zmiana w innej karcie przeglądarki */
   window.addEventListener("storage",e=>{if(e.key===DONE_KEY){done=new Set(parseIds(e.newValue||"[]"));refreshDoneUI()}
@@ -372,7 +372,7 @@ function bindList(){
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
   $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);c.classList.toggle("dn",e.target.checked);updateProgress()});
   $("list").addEventListener("click",e=>{const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
-    const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;saveResults()}if(F.status==="do powtórki")applyFilters();else{const c=ur.closest(".card"),w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;clearMath(c);c.replaceWith(n);typeset(n);updateProgress()}return}
+    const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
   $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fA").onchange=e=>{F.sheet=e.target.value;applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};$("fG").onchange=e=>{F.figure=e.target.value;applyFilters()};
@@ -388,6 +388,7 @@ function clearHash(){if(location.hash){try{history.replaceState(null,"",location
 function applyHash(){const m=location.hash.match(/^#z=(.+)$/);if(!m)return false;let id="";try{id=decodeURIComponent(m[1])}catch(e){}
   if(!byId[id])return false;F={...DEFAULT_FILTERS,only:id};applyFilters();
   setTimeout(()=>{const c=document.querySelector('#list [data-id="'+CSS.escape(id)+'"]');if(c)c.scrollIntoView({block:"start"})},50);return true}
+function redrawCard(c){const w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;clearMath(c);c.replaceWith(n);typeset(n)}
 async function copyText(txt){try{await navigator.clipboard.writeText(txt);return true}catch(e){
   const a=document.createElement("textarea");a.value=txt;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}a.remove();return ok}}
 
@@ -659,8 +660,10 @@ let histMem=null;                              // historia w pamięci – localS
 function rawHist(){if(histMem)return histMem;try{const a=JSON.parse(store.get(HIST_KEY)||"[]");histMem=Array.isArray(a)?a.filter(e=>e&&e.hid):[]}catch(e){histMem=[]}return histMem}
 function histWrite(a){histMem=a;store.set(HIST_KEY,JSON.stringify(a))}
 function loadHist(){return rawHist().filter(e=>SHEETS[e.k]&&Array.isArray(e.ids)&&e.ids.some(id=>byId[id]))}
-function histPut(x){const a=rawHist().slice(),c=JSON.parse(JSON.stringify(x));["hist","i","paused","away"].forEach(k=>delete c[k]);const i=a.findIndex(e=>e.hid===c.hid);if(i>=0)a[i]=c;else a.push(c);histWrite(a)}
-function histDel(hid){histWrite(rawHist().filter(e=>e.hid!==hid))}
+function histPut(x){const a=rawHist().slice(),c=JSON.parse(JSON.stringify(x));["hist","i","paused","away"].forEach(k=>delete c[k]);const i=a.findIndex(e=>e.hid===c.hid),bare=o=>JSON.stringify({...o,mt:undefined});
+  if(i>=0&&bare(a[i])===bare(c))return;   // bez zmian (mt = chwila ostatniej zmiany, dla synchronizacji)
+  c.mt=Date.now();if(i>=0)a[i]=c;else a.push(c);histWrite(a);syncMark("h:"+c.hid)}
+function histDel(hid){histWrite(rawHist().filter(e=>e.hid!==hid));syncMark("h:"+hid)}
 function examPct(x){let p=0,m=0;x.ids.forEach(id=>{if(byId[id]){p+=(x.pts&&x.pts[id])||0;m+=byId[id].points}});return{p,m,pct:m?Math.round(100*p/m):0}}
 function passHTML(level,pct){return level==="podstawowy"?(pct>=PASS_PCT?'<span class="hz ok">✓ zdany</span>':'<span class="hz bad">✗ niezdany</span>'):'<span class="hz">bez progu</span>'}
 /* arkusz ukończony przed dodaniem historii (wynik jeszcze w EXAM_KEY) – dopisz go raz */
@@ -787,6 +790,173 @@ function aiApplyExam(ids){const st=$("xAiSt");if(!st){renderExamResult();return}
   if(nodes.length)typeset(nodes)}
 /* telefon odzyskał zasięg / wrócono do aplikacji – ponów ocenę arkusza, która nie doszła z powodu sieci */
 function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&&navigator.onLine!==false&&$("xAiSt"))aiExam(true)}
+
+/* =====================================================================
+   7e. SYNCHRONIZACJA MIĘDZY URZĄDZENIAMI (bez kont – kod łączący; serwer: ai-worker/src/sync.js)
+      - przesyłane: zrobione zadania, wyniki (z „do powtórki”), historia arkuszy z odpowiedziami;
+        NIE: rozpoczęty arkusz, filtry, identyfikator urządzenia dla ocen AI, dane edytora,
+      - każda zmiana trafia do kolejki SYNC_Q_KEY {klucz: chwila zmiany}; klucze: d:<id>, r:<id>, h:<hid>,
+      - wysyłane są tylko zmiany z kolejki, odbierane tylko nowsze niż SYNC.rev; konflikty rozstrzyga serwer (nowsza zmiana),
+      - przy łączeniu wszystko, co jest w urządzeniu, trafia do kolejki – postępy się sumują,
+      - wysyłka: start strony, kilka sekund po zmianie, wyjście z karty i powrót, odzyskanie internetu (bez odpytywania w tle),
+      - dane z serwera są przepisywane pole po polu (syncClean*) – kod mógł dać ktoś obcy.
+   ===================================================================== */
+const SYNC_KEY="cke_sync_v1";                  // localStorage: {code, rev, at, start} – jest = synchronizacja włączona
+const SYNC_Q_KEY="cke_sync_q_v1";              // localStorage: kolejka niewysłanych zmian
+const SYNC_ABC="0123456789ABCDEFGHJKMNPQRSTVWXYZ";   // bez I, L, O, U – mylą się przy przepisywaniu
+let syncBusy=false,syncAgain=false,syncT=0,syncErr="",syncMsg="",syncLast=0,syncFails=0;
+const readObj=k=>{try{const o=JSON.parse(store.get(k)||"null");return o&&typeof o==="object"&&!Array.isArray(o)?o:null}catch(e){return null}};
+const syncState=()=>{const s=readObj(SYNC_KEY);return s&&syncCode(s.code)?s:null};
+const syncQueue=()=>readObj(SYNC_Q_KEY)||{};
+const syncPutQueue=q=>store.set(SYNC_Q_KEY,JSON.stringify(q));
+/* kod z pola: także cały link, małe litery, spacje, O zamiast 0, I/L zamiast 1 */
+function syncCode(v){let s=String(v||"");const m=s.match(/sync=([^&\s]+)/i);if(m)s=m[1];
+  s=s.toUpperCase().replace(/[\s\-–—]/g,"").replace(/O/g,"0").replace(/[IL]/g,"1");return/^[0-9A-HJKMNP-TV-Z]{16}$/.test(s)?s:""}
+const syncFmt=c=>c.match(/.{4}/g).join("-");
+function syncNewCode(){return[...crypto.getRandomValues(new Uint8Array(16))].map(b=>SYNC_ABC[b&31]).join("")}
+const syncLink=c=>location.href.split("#")[0]+"#sync="+syncFmt(c);
+
+/* zapisz zmianę do kolejki (nic nie robi, gdy synchronizacja jest wyłączona) */
+function syncMark(...keys){if(!keys.length||!syncState())return;const q=syncQueue();keys.forEach(k=>{q[k]=Math.max(Date.now(),(q[k]||0)+1)});syncPutQueue(q);syncSoon(4000);syncButton()}
+function syncSoon(ms){clearTimeout(syncT);syncT=setTimeout(()=>syncRun(),ms)}
+function syncAll(){const q={},now=Date.now();done.forEach(id=>{q["d:"+id]=now});
+  Object.keys(results).forEach(id=>{const r=results[id];if(r)q["r:"+id]=r.u||r.t||1});
+  rawHist().forEach(e=>{q["h:"+e.hid]=e.mt||e.end||e.hid});return q}
+function syncItem(k,t){const id=k.slice(2);
+  if(k[0]==="d")return{k,t,v:done.has(id)?1:0};
+  if(k[0]==="r")return results[id]?{k,t,v:results[id]}:null;
+  return{k,t,v:rawHist().find(e=>String(e.hid)===id)||null}}
+
+const syncId=id=>typeof id==="string"&&/^[\w.-]{1,120}$/.test(id)&&!(id in Object.prototype);
+const syncNum=v=>typeof v==="number"&&isFinite(v)?v:0;
+const syncStr=v=>typeof v==="string"?v.slice(0,20000):"";
+function syncMap(o,f){const r={};if(o&&typeof o==="object")Object.keys(o).forEach(id=>{if(syncId(id)){const v=f(o[id]);if(v!==undefined)r[id]=v}});return r}
+function syncCleanRes(v){const r={n:syncNum(v.n),ok:v.ok?1:0,t:syncNum(v.t)};if(v.skip)r.skip=1;if(v.u)r.u=syncNum(v.u);return r}
+function syncCleanExam(v){const x={k:syncStr(v.k),ids:(Array.isArray(v.ids)?v.ids:[]).filter(syncId),hid:syncNum(v.hid),start:syncNum(v.start),end:syncNum(v.end),dur:syncNum(v.dur),done:true,timeUp:!!v.timeUp,
+    ans:syncMap(v.ans,a=>Array.isArray(a)?a.slice(0,30).map(syncStr):syncStr(a)),pts:syncMap(v.pts,syncNum),auto:syncMap(v.auto,a=>a===null?null:!!a)};
+  if(v.pz)x.pz=syncNum(v.pz);if(v.mt)x.mt=syncNum(v.mt);if(v.aiTried)x.aiTried=true;if(v.aiErr){x.aiErr=syncStr(v.aiErr);x.aiNet=!!v.aiNet}
+  if(v.work)x.work=syncMap(v.work,syncStr);
+  if(v.ai)x.ai=syncMap(v.ai,o=>o&&typeof o==="object"?{id:syncStr(o.id),punkty:syncNum(o.punkty),status:syncStr(o.status),blad:syncStr(o.blad),wyjasnienie:syncStr(o.wyjasnienie),dalej:syncStr(o.dalej)}:undefined);
+  return x}
+
+/* zmiany z serwera -> pamięć urządzenia; klucze zmienione tu w międzyczasie (nadal w kolejce) zostają – pójdą w następnej wysyłce */
+function syncApply(items){const q=syncQueue();items=(Array.isArray(items)?items:[]).filter(it=>it&&typeof it.k==="string"&&!(it.k in q));if(!items.length)return true;
+  loadDone();loadResults();histMem=null;                      // inna karta mogła coś zapisać
+  let nd=0,h=rawHist().slice(),nh=0;const res=[];
+  items.forEach(it=>{const id=it.k.slice(2),v=it.v;
+    if(it.k[0]==="d"&&syncId(id)){if(v)done.add(id);else done.delete(id);nd++}
+    else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){results[id]=syncCleanRes(v);res.push(id)}
+    else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
+  let ok=true;
+  if(nd)ok=saveDone()&&ok;if(res.length)ok=store.set(RES_KEY,JSON.stringify(results))&&ok;
+  if(nh){h.sort((a,b)=>a.hid-b.hid);histMem=h;ok=store.set(HIST_KEY,JSON.stringify(h))&&ok;updExamBtn();if(HV&&!X&&!$("study").hidden)renderHistory()}
+  if(nd||res.length)syncRefresh(new Set(res));
+  return ok}
+/* ten sam arkusz otwarty na ekranie wyniku albo zapamiętany pod „Wynik arkusza” */
+function syncExam(id,e){const gone=!e||String(e.hid)!==id,x=loadExam();
+  if(x&&x.done&&String(x.hid)===id){if(gone)store.del(EXAM_KEY);else store.set(EXAM_KEY,JSON.stringify(e))}
+  if(!gone&&X&&X.done&&String(X.hid)===id&&!aiBusy)Object.assign(X,JSON.parse(JSON.stringify(e)))}
+/* odświeżenie listy bez skoku strony: pełne filtrowanie tylko na górze listy, niżej – same karty */
+function syncRefresh(res){if(F.status!==ALL&&window.scrollY<600&&$("study").hidden){applyFilters();return}
+  document.querySelectorAll("#list .card").forEach(c=>{const id=c.dataset.id,d=isDone(id);c.classList.toggle("dn",d);const i=c.querySelector(".chk input");if(i)i.checked=d;
+    if(res.has(id)&&inReview(id)!==!!c.querySelector("[data-unrev]"))redrawCard(c)});
+  updateProgress()}
+
+async function syncPost(path,body){const s=JSON.stringify(body),ac=new AbortController(),tm=setTimeout(()=>ac.abort(),30000);
+  try{if(navigator.onLine===false)throw new Error("Brak internetu – zmiany wyślą się później.");
+    let r;try{r=await fetch(AI_URL+path,{method:"POST",headers:{"Content-Type":"application/json"},body:s,signal:ac.signal,keepalive:document.hidden&&s.length<30000})}
+    catch(e){throw new Error("Brak połączenia z serwerem – zmiany wyślą się później.")}
+    let d=null;try{d=await r.json()}catch(e){}
+    if(!r.ok||!d){const e=new Error(d&&d.error||"Serwer synchronizacji jest chwilowo niedostępny.");e.gone=!!(d&&d.brak);throw e}
+    return d}
+  finally{clearTimeout(tm)}}
+/* jedna wymiana: paczki z kolejki + nowości z serwera, aż nic nie zostanie; zwraca błąd albo null */
+async function syncRun(){
+  const s0=syncState();if(!s0)return null;if(syncBusy){syncAgain=true;return null}
+  clearTimeout(syncT);syncBusy=true;syncErr="";syncUI();let err=null;
+  try{for(let i=0;i<300;i++){
+    let s=syncState();if(!s||s.code!==s0.code)break;
+    const q=syncQueue(),items=[],sent={},drop=[];let size=0;
+    for(const k of Object.keys(q)){const it=syncItem(k,q[k]),n=it?JSON.stringify(it).length:0;
+      if(!it||n>480000){drop.push(k);continue}                 // brak danych albo wpis większy niż przyjmie serwer
+      if(items.length&&(items.length>=400||size+n>400000))break;
+      items.push(it);sent[k]=q[k];size+=n}
+    const d=await syncPost("/sync",{code:s.code,start:s.start||"",rev:s.rev||0,now:Date.now(),items});
+    s=syncState();if(!s||s.code!==s0.code)break;               // w trakcie odłączono urządzenie
+    const nq=syncQueue();Object.keys(sent).forEach(k=>{if(nq[k]===sent[k])delete nq[k]});drop.forEach(k=>delete nq[k]);
+    syncPutQueue(nq);
+    if(!syncApply(d.items))throw new Error("Brak miejsca w pamięci przeglądarki – nie zapisano danych z innych urządzeń.");
+    s.rev=d.rev;s.at=Date.now();delete s.start;store.set(SYNC_KEY,JSON.stringify(s));
+    if(!d.more&&!Object.keys(nq).length)break}
+    syncLast=Date.now();syncFails=0}
+  catch(e){err=e;syncErr=e.message;
+    if(e.gone&&!(syncState()||{}).start){syncOff();syncErr="Dane tego kodu usunięto z serwera – synchronizacja jest wyłączona. Postęp w tym urządzeniu został."}}
+  syncBusy=false;
+  if(syncAgain){syncAgain=false;if(!err)syncSoon(500)}
+  // nieudana wysyłka: ponów po 5, 10, 20… s (najrzadziej co 5 min), tylko gdy karta jest widoczna i jest sieć
+  if(err&&syncState()&&!document.hidden&&navigator.onLine!==false)syncSoon(Math.min(3e5,5000*2**syncFails++));
+  syncUI();return err}
+function syncOff(){store.del(SYNC_KEY);store.del(SYNC_Q_KEY);clearTimeout(syncT)}
+/* włączenie (nowy kod) albo dołączenie; gdy się nie uda, wraca poprzedni stan */
+async function syncStart(code,start){
+  if(syncBusy){syncErr="Trwa wysyłanie zmian – spróbuj za chwilę.";syncUI();return}
+  const os=store.get(SYNC_KEY),oq=store.get(SYNC_Q_KEY);
+  loadDone();loadResults();histMem=null;
+  if(!syncPutQueue(syncAll())||!store.set(SYNC_KEY,JSON.stringify({code,rev:0,start}))){syncOff();syncErr="Przeglądarka blokuje zapis danych – synchronizacja nie zadziała (np. w trybie prywatnym).";syncUI();return}
+  const err=await syncRun(),s=syncState();
+  if(err&&s&&s.start){syncOff();if(os)store.set(SYNC_KEY,os);if(oq)store.set(SYNC_Q_KEY,oq);
+    syncErr=err.gone?"Nie ma takiego kodu. Sprawdź, czy jest dobrze przepisany.":err.message.replace(" – zmiany wyślą się później","")}
+  else if(!err){syncMsg=start==="nowy"?"Synchronizacja włączona. Wpisz ten kod na drugim urządzeniu.":"Połączono – postępy z obu urządzeń są złączone.";keepStorage()}
+  syncUI()}
+
+/* przycisk i okno */
+function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="Synchronizacja"+(on?(syncErr?" !":" ✓"):"");b.classList.toggle("on",on&&!syncErr);
+  b.title=on?(syncErr||"Postęp jest synchronizowany między urządzeniami"):"Przenieś postęp na telefon lub komputer i trzymaj go wszędzie takiego samego"}
+function syncStatus(){const s=syncState();if(syncErr)return[syncErr,"er"];if(syncBusy)return["Synchronizuję…",""];if(!s)return[syncMsg,""];
+  const n=Object.keys(syncQueue()).length;return[(syncMsg?syncMsg+" ":"")+(n?"Zmiany czekające na wysłanie: "+n+".":s.at?"Zsynchronizowano: "+fmtDate(s.at)+".":""),n?"":"ok"]}
+let syncView="";
+function syncUI(){syncButton();if($("syBg").hidden)return;const s=syncState(),view=s?"on:"+s.code:"off",box=$("syBody");
+  if(view!==syncView){syncView=view;
+    box.innerHTML=s?'<p class="appn">Wpisz ten kod na drugim urządzeniu: „Synchronizacja” → „Mam już kod”. Możesz połączyć dowolnie wiele urządzeń.</p><div class="syc" id="syCode">'+syncFmt(s.code)+'</div>'
+        +'<div class="btns"><button class="pri" data-sy="copy">Kopiuj kod</button><button data-sy="link">Kopiuj link</button><button data-sy="now">Synchronizuj teraz</button></div>'
+        +'<p class="appn"><b>Zapisz kod i nie udostępniaj go publicznie.</b> Kto go ma, widzi i może zmienić Twój postęp. Zgubionego kodu nie da się odzyskać, jeśli nie ma go już na żadnym urządzeniu.</p>'
+        +'<div class="btns"><button data-sy="off">Odłącz to urządzenie</button><button data-sy="del">Usuń dane z serwera</button></div>'
+      :'<p class="appn">Ten sam postęp na telefonie i komputerze, bez zakładania konta: zrobione zadania, wyniki, „do powtórki” i historia arkuszy. Rozpoczęty arkusz zostaje na urządzeniu, na którym go rozwiązujesz.</p>'
+        +'<div class="btns"><button class="pri" data-sy="new">Włącz i pokaż kod</button></div>'
+        +'<label for="syIn">Mam już kod z innego urządzenia</label><div class="syr"><input type="text" id="syIn" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go"><button data-sy="join">Połącz</button></div>'
+        +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane.</p>'}
+  const[m,c]=syncStatus(),st=$("sySt");st.textContent=m;st.className="st "+c;
+  box.querySelectorAll('[data-sy="new"],[data-sy="join"],[data-sy="now"],[data-sy="del"]').forEach(b=>{b.disabled=syncBusy})}
+function openSync(code){syncView="";syncMsg="";$("syBg").hidden=false;syncUI();
+  if(code){const s=syncState();
+    if(s&&s.code===code)syncMsg="To urządzenie jest już połączone tym kodem.";
+    else if(s)syncErr="To urządzenie jest połączone innym kodem. Aby użyć kodu z linku ("+syncFmt(code)+"), najpierw je odłącz.";
+    else{$("syIn").value=syncFmt(code);syncMsg="Kod z linku jest wpisany. Naciśnij „Połącz”, jeśli to Twój kod – postępy z obu urządzeń się złączą."}
+    syncUI();return}
+  if(syncState())syncRun()}
+function closeSync(){$("syBg").hidden=true;syncMsg="";if(!syncState())syncErr="";syncButton()}
+async function syncClick(b){const a=b.dataset.sy,s=syncState();syncMsg="";
+  if(a==="new")return syncStart(syncNewCode(),"nowy");
+  if(a==="join"){const c=syncCode($("syIn").value);if(!c){syncErr="Kod ma 16 znaków, np. K7QM-2XRP-9DTA-WH4C.";syncUI();$("syIn").focus();return}return syncStart(c,"dolacz")}
+  if(!s)return;
+  if(a==="copy"||a==="link"){const v=a==="copy"?syncFmt(s.code):syncLink(s.code),ok=await copyText(v),old=a==="copy"?"Kopiuj kod":"Kopiuj link";b.textContent=ok?"Skopiowano":"Nie udało się skopiować";setTimeout(()=>{b.textContent=old},2000);return}
+  if(a==="now"){syncRun();return}
+  if(a==="off"){if(!confirm("Odłączyć to urządzenie? Postęp zostanie w nim zapisany, ale nie będzie się już synchronizował."))return;syncOff();syncErr="";syncMsg="Urządzenie odłączone.";syncUI();return}
+  if(a==="del"){if(!confirm("Usunąć dane z serwera? Synchronizacja wyłączy się na wszystkich urządzeniach, a postęp zostanie w każdym z nich osobno."))return;
+    try{await syncPost("/sync/usun",{code:s.code});syncOff();syncErr="";syncMsg="Dane usunięte z serwera."}catch(e){syncErr="Nie usunięto danych: "+e.message.replace(" – zmiany wyślą się później","")}
+    syncUI()}}
+/* link …/#sync=<kod>: okno z wpisanym kodem (łączenie dopiero po kliknięciu); kod znika z paska adresu */
+function syncHash(){if(!/^#sync=/i.test(location.hash))return;const c=syncCode(location.hash);clearHash();openSync(c);if(!c){syncErr="Link zawiera niepoprawny kod.";syncUI()}}
+function initSync(){
+  $("syGo").onclick=()=>openSync();$("syClose").onclick=closeSync;$("syBg").addEventListener("click",e=>{if(e.target===$("syBg")){closeSync();return}const b=e.target.closest("[data-sy]");if(b)syncClick(b)});
+  $("syBg").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="syIn"&&!syncBusy)$("syBg").querySelector('[data-sy="join"]').click()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("syBg").hidden)closeSync()});
+  window.addEventListener("hashchange",syncHash);
+  window.addEventListener("online",()=>{syncFails=0;if(syncState())syncSoon(1500)});   // „online” bywa zgłaszane chwilę przed działającą siecią
+  window.addEventListener("storage",e=>{if(e.key===SYNC_KEY||e.key===null)syncUI()});
+  document.addEventListener("visibilitychange",()=>{if(!syncState())return;const n=Object.keys(syncQueue()).length;
+    if(document.hidden?n:n||syncErr||Date.now()-syncLast>30000)syncRun()});
+  syncButton();if(syncState())syncSoon(800);syncHash()}
 
 /* =====================================================================
    8. POWRÓT NA GÓRĘ (filtry chowają się przy przewijaniu w dół)
@@ -1097,7 +1267,7 @@ function initApp(){
   $("appIos").onclick=()=>{
     open("Aplikacja na iPhone'a / iPada",(isIOS?"":other("iPhonie lub iPadzie"))
       +'<ol class="apps"><li>Otwórz tę stronę w <b>Safari</b>.</li><li>Naciśnij <b>Udostępnij</b> <span class="shr" aria-hidden="true">⬆︎</span> (kwadrat ze strzałką – na dole ekranu, na iPadzie u góry).</li><li>Przewiń w dół i wybierz <b>„Do ekranu początkowego”</b>.</li><li>Naciśnij <b>„Dodaj”</b> – ikona <b>„Matura mat.”</b> pojawi się na ekranie początkowym.</li></ol>'
-      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej. Najlepiej od razu korzystać z aplikacji.</p>',false)};
+      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej same. Aby je przenieść, włącz w Safari „Synchronizację” (pod filtrami) i wpisz kod w aplikacji.</p>',false)};
   $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
 
 /* =====================================================================
@@ -1113,11 +1283,12 @@ function bindFilterToggle(){const b=$("fTog"),bar=document.querySelector(".bar")
   b.onclick=()=>{const o=bar.classList.toggle("open");b.setAttribute("aria-expanded",o)};
   new MutationObserver(updFilterToggle).observe($("fMore"),{subtree:true,attributes:true,attributeFilter:["aria-pressed"],childList:true});
   $("fMore").addEventListener("change",updFilterToggle);updFilterToggle()}
-const OVERLAYS=["study","rpBg","appBg"];
+const OVERLAYS=["study","rpBg","appBg","syBg"];
 const anyOpen=()=>OVERLAYS.some(id=>!$(id).hidden);
 function closeTop(){
   if(!$("rpBg").hidden){closeReport();return true}
   if(!$("appBg").hidden){$("appClose").click();return true}
+  if(!$("syBg").hidden){closeSync();return true}
   if(!$("study").hidden){
     if(X&&!X.done){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn();return true}  // jak „Przerwij”
     if(S&&S.i<S.list.length&&S.res.length&&!confirm("Zakończyć naukę? Sprawdzone zadania są już zapisane."))return false;
@@ -1208,5 +1379,5 @@ function bindFracZoom(){let pt="mouse";
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initRemote();
+bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
 

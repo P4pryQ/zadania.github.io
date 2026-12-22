@@ -21,11 +21,24 @@ LIMIT_PER_MINUTE = "12"     # wszystkie zapytania na minutę – zapas poniżej 
 # limity Gemini dla projektu strony (AI Studio): Flash 5 / min, 20 / dzień; Flash-Lite 15 / min, 500 / dzień
 MIN_GAP_SECONDS = "5"       # odstęp między zapytaniami z jednego urządzenia
 
+# synchronizacja postępu (na dobę UTC): założenia kodu i dołączenia z jednego adresu IP oraz nowe kody łącznie
+LIMIT_SYNC_IP = "60"
+LIMIT_SYNC_NEW = "500"
+
 # liczniki limitów: jeden Durable Object (SQLite – dostępny w darmowym planie)
 [[durable_objects.bindings]]
 name = "LIMITER"
 class_name = "Limiter"
 
+# synchronizacja postępu: osobny Durable Object dla każdego kodu
+[[durable_objects.bindings]]
+name = "SYNC"
+class_name = "Sync"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Limiter"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Sync"]

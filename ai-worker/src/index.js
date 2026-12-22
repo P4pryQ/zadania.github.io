@@ -6,7 +6,11 @@
                   -> {oceny:[{id, punkty, status, blad, wyjasnienie, dalej}], model}
    - GET  /limity?device=…  -> ile ocen zostało dziś (do wyświetlenia na stronie)
    - GET  /modele -> lista modeli dostępnych dla klucza (tylko lokalnie, do sprawdzenia nazw)
+   - POST /sync, /sync/usun -> synchronizacja postępu między urządzeniami (sync.js)
    Klucz Gemini tylko w sekrecie GEMINI_API_KEY. Limity: Durable Object „Limiter” (wartości w wrangler.toml). */
+
+import { Sync, handleSync } from "./sync.js";
+export { Sync };
 
 const MAX = { items: 20, question: 5000, solution: 6000, answer: 600, work: 3000, result: 300 };
 
@@ -30,6 +34,8 @@ export default {
 
     const limiter = env.LIMITER.get(env.LIMITER.idFromName("global"));
     const ip = req.headers.get("CF-Connecting-IP") || "local";
+
+    if (url.pathname === "/sync" || url.pathname.startsWith("/sync/")) return handleSync(req, env, url.pathname, ip, json, callLimiter, limiter);
 
     if (url.pathname === "/limity" && req.method === "GET") {
       const device = cleanId(url.searchParams.get("device"));
@@ -273,6 +279,13 @@ export class Limiter {
     }
     await this.load();
     const c = this.c, g = k => c[k] || 0;
+    if (m.op === "sync") {   // zakładanie kodu synchronizacji / dołączanie urządzenia
+      const k = "y:" + m.ip;
+      if (g(k) >= L.ip || (m.nowy && g("yn") >= L.nowe)) return Response.json({ ok: false });
+      c[k] = g(k) + 1; if (m.nowy) c.yn = g("yn") + 1;
+      await this.ctx.storage.put("c:" + this.day, c);
+      return Response.json({ ok: true });
+    }
     const kDev = (m.mode === "exam" ? "e:" : "s:") + m.device, kIp = "i:" + m.ip;
     if (m.op === "status") {
       return Response.json({ study: Math.max(0, L.study - g("s:" + m.device)), exam: Math.max(0, L.exam - g("e:" + m.device)), global: Math.max(0, L.global - g("g")) });

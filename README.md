@@ -28,6 +28,7 @@ python build_site.py
 - **Powiększanie ułamków, potęg, indeksów i pierwiastków** – najechanie myszą na ułamek, potęgę, indeks dolny (np. $a_n$, podstawa logarytmu) lub pierwiastek stopnia n we wzorze (na telefonie: dotknięcie) pokazuje dymek z tym wyrażeniem ok. 2,6× większym (stała `FRAC_ZOOM`, lista węzłów MathJax `ZOOM_SEL` w `src/app.js`). Przy zagnieżdżeniu powiększane jest całe zewnętrzne wyrażenie. Dymek to przycięta kopia SVG z MathJax, chowa się po zjechaniu z wyrażenia lub przewinięciu.
 - **Historia arkuszy** – przycisk „Historia arkuszy” przy arkuszu na czas. Każdy ukończony arkusz zapisuje się w localStorage (`cke_exam_hist_v1`): data, % i punkty, zdany / niezdany (podstawa: próg 30 %, stała `PASS_PCT`; rozszerzenie bez progu). „Zobacz zadania” otwiera wynik z odpowiedziami (dobre / złe, można poprawić punkty). Na górze trend % kolejnych arkuszy, osobno dla poziomu podstawowego i rozszerzonego (dymek z wynikiem po najechaniu lub dotknięciu punktu).
 - **Ocena AI zadań otwartych** – w trybie nauki i w arkuszu przy zadaniu otwartym jest pole „Twoje rozwiązanie” (obliczenia, do których udało się dojść), a przy dowodzie pole na dowód. W trybie nauki przycisk „Oceń z AI” pojawia się po niezaliczonym wyniku (przy dowodzie od razu). W arkuszu po „Zakończ i sprawdź” wszystkie niezaliczone zadania otwarte (bez luk) i dowody z treścią idą do AI w jednym zapytaniu. AI proponuje punkty (lista punktów działa dalej), wskazuje prawdopodobny błąd i pokazuje poprawne rozwiązanie od tego miejsca albo prowadzi do końca. Przyciski matematyczne (√, a/b, π…) wpisują do pola, w którym ostatnio był kursor – wyniku, rozwiązania, dowodu albo luki – i nie zabierają kursora z pola (na telefonie klawiatura się nie chowa). Komplet punktów AI może dać tylko za rozwiązanie pełne: gdy polecenie pyta o kilka wartości (np. b oraz c), a podano część, ocena to „niedokończone” i mniej niż maksimum (pilnuje tego też pośrednik). Brak obliczeń nie zeruje poprawnych wartości: strona sama sprawdza, ile wymaganych wartości z klucza podano w wyniku (`partialHits`, np. poprawne b z „b oraz c”), a pośrednik przyznaje co najmniej proporcjonalną część punktów (1 z 2 wartości przy 2 pkt = 1 pkt) i AI pokazuje, jak dojść do brakujących. Ocena zapisuje się w wyniku i w historii. Szczegóły pośrednika: sekcja „Ocena AI (Cloudflare + Gemini)”.
+- **Synchronizacja między urządzeniami** – przycisk „Synchronizacja” przy pasku postępu: jedno urządzenie dostaje kod, na drugim się go wpisuje (albo otwiera link `…/#sync=<kod>`). Postępy się sumują, potem zmiany przechodzą same. Szczegóły niżej.
 - **Lista do powtórki** – każde zadanie sprawdzone w trybie nauki lub w arkuszu zapisuje ostatni wynik (`cke_results_v1`). Błędne trafiają do statusu „do powtórki” i pod przycisk „Powtórz błędne (N)”; znikają po poprawnym rozwiązaniu albo po „Usuń z powtórki”.
 - **Postęp w działach** – panel pod paskiem postępu pokazuje dla każdego działu zrobione/wszystkie i skuteczność (ostatnia próba). Dział z co najmniej 3 sprawdzonymi zadaniami i skutecznością poniżej 60% jest oznaczony jako słaby.
 - **Sprawdzanie wyników otwartych** (`checkAnswer`):
@@ -85,6 +86,17 @@ z przyciskami „Oznacz jako załatwione” i „Usuń”. Strona nie ma serwera
 
 Zgłoszenia są zapisane w localStorage tej przeglądarki. „Eksportuj zgłoszenia (JSON)” robi kopię zapasową
 (`zgloszenia_*.json` jest w `.gitignore`, bo opisy nie powinny być publiczne).
+
+## Synchronizacja postępu
+
+Bez kont: 16-znakowy losowy kod łączy urządzenia. Klient to sekcja 7e w `src/app.js`, serwer `ai-worker/src/sync.js` (ten sam Worker co ocena AI, osobny Durable Object `Sync` dla każdego kodu).
+
+- Przesyłane: zrobione zadania, wyniki i „do powtórki”, historia arkuszy z odpowiedziami i rozwiązaniami. Nie: rozpoczęty arkusz, filtry, limity ocen AI, dane edytora.
+- Konflikt: dla każdego zadania i arkusza osobno wygrywa późniejsza zmiana. Przy łączeniu nic nie ginie – zadanie zrobione na jednym z urządzeń jest zrobione na obu.
+- Zmiany czekają w kolejce (`cke_sync_q_v1`), więc działa też bez internetu. Wysyłka: start, 4 s po zmianie, wyjście i powrót do karty, odzyskanie sieci.
+- Limity: `LIMIT_SYNC_IP` i `LIMIT_SYNC_NEW` w `wrangler.toml`, 20 MB na kod. Dane nieużywane przez rok kasują się same.
+- Wdrożenie: **najpierw** `npx wrangler deploy` w `ai-worker/`, potem strona.
+- Do zrobienia: kod QR z tym samym linkiem.
 
 ## Ocena AI (Cloudflare + Gemini)
 

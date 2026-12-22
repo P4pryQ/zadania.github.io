@@ -24,7 +24,7 @@
 <p class="sub">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne 2023–2026 · <span id="tot"></span></p>
 <div class="cd" id="cd" hidden role="timer" aria-live="off"><b id="cdN"></b><span><span id="cdT"></span><small id="cdD"></small></span></div>
 <p class="avail"><b>Wszystkie arkusze CKE z lat 2023–2026 w jednym miejscu.</b> Na stronie są zadania ze wszystkich arkuszy maturalnych CKE z matematyki z lat 2023–2026: główne, dodatkowe, poprawkowe, próbne i przykładowe, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodany arkusz: próbny arkusz CKE z 18 grudnia 2026 r., poziom podstawowy – dodany na stronę 20 grudnia 2026 r. Wybierz arkusz w filtrze „Arkusz”, aby rozwiązać go w całości.</p>
-<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie.</p>
+<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie. Chcesz mieć ten sam postęp na telefonie i komputerze? Użyj przycisku „Synchronizacja”.</p>
 
 
 <section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Te same zadania w wygodnej aplikacji: otwiera się z ikony na ekranie głównym, działa bez internetu, a zrobione zadania, wyniki i arkusze zapisują się w telefonie.</span></div></div>
@@ -42,7 +42,7 @@
 </div>
 <div class="sel"><label>Arkusz<select id="fA"></select></label><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label><label>Rysunek<select id="fG"><option value="">dowolnie</option><option value="1">z rysunkiem</option><option value="0">bez rysunku</option></select></label></div>
 </div>
-<div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span><button type="button" class="rd" id="rstDone" title="Usuwa oznaczenie „Zrobione” ze wszystkich zadań (zapis w tej przeglądarce)">Resetuj zrobione</button></span></div>
+<div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span><button type="button" class="rd" id="rstDone" title="Usuwa oznaczenie „Zrobione” ze wszystkich zadań (zapis w tej przeglądarce)">Resetuj zrobione</button><button type="button" class="rd" id="syGo">Synchronizacja</button></span></div>
 <div class="pbar"><i id="pb"></i></div>
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>
 <div class="learn"><b>Tryb nauki:</b> wylosuj <input type="number" id="sN" min="1" value="10" aria-label="Liczba zadań"> zadań z filtrów <label><input type="checkbox" id="sU"> tylko niezrobione</label> <button class="pri" id="sGo">Rozpocznij naukę</button> <button id="rvGo" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle">Powtórz błędne (0)</button></div>
@@ -68,13 +68,18 @@
 <h3 id="appT">Zainstaluj aplikację</h3><div id="appSteps"></div>
 <div class="btns"><button class="pri" id="appInst" hidden>Zainstaluj teraz</button><button id="appClose">Zamknij</button></div></div></div>
 
+<div class="mbg" id="syBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="syT">
+<h3 id="syT">Synchronizacja między urządzeniami</h3><div id="syBody"></div><div class="st" id="sySt" role="status"></div>
+<div class="btns"><button id="syClose">Zamknij</button></div></div></div>
+
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 
 <!-- tryb edytora (właściciel): ?edit=1 albo Ctrl+Shift+E -->
 <div class="edt" id="edt" hidden role="dialog" aria-label="Edytor zadań"></div>
 <button class="edfab" id="edFab" hidden>✎ Edytor</button>
 
-<script>window.MathJax={tex:{inlineMath:[["$","$"]]},svg:{fontCache:"none"},startup:{typeset:false}};</script>
+<script>/* bez \href i \require: we wzorach bywa tekst z zewnątrz (ocena AI, synchronizacja) */
+window.MathJax={tex:{inlineMath:[["$","$"]],packages:{"[-]":["require"]},autoload:{html:[]}},svg:{fontCache:"none"},startup:{typeset:false}};</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
 <!-- PLIK GENEROWANY: nie edytuj index.html ani tasks.json ręcznie. Poprawki zadań -> fixes/<id>.json, potem: python clean_tasks.py && python build_site.py -->
 <script id="tasks-data" type="application/json">{{TASKS_JSON}}</script>
