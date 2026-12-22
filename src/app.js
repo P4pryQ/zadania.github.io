@@ -83,7 +83,16 @@ function breakMath(l){return l.replace(/\$([^$]*)\$/g,(all,s)=>{if(mathLen(s)<20
   const p=splitMath(s,/^(?:[=<>]|\\(?:approx|ne|le|ge|Rightarrow|Leftrightarrow|implies|iff))$/,1)
     .flatMap(x=>mathLen(x)>24?splitMath(x,/^(?:[+\-]|\\cdot)$/,12):[x]);
   return p.length<2?all:p.map(x=>"$"+x+"$").join(" ")})}
-function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).map(l=>{
+/* odpowiedzi do wyboru wpisane w jednej linii („A. … B. … C. …”) – każda w osobnej; same podpisy rysunków „A. B.” zostają */
+function splitChoices(l){if(!/^[A-H]\. /.test(l))return[l];
+  const out=[""];let c=l.charCodeAt(0);
+  l.split(/(\$[^$]*\$)/).forEach((x,i)=>{if(i%2){out[out.length-1]+=x;return}
+    x.split(/(?<=\s)(?=[A-H]\. )/).forEach((y,j)=>{if(j&&y.charCodeAt(0)===c+1){c++;out.push(y)}else out[out.length-1]+=y})});
+  const p=out.map(x=>x.trim());return p.length>1&&p.every(x=>x.length>3)?p:[l]}
+/* wynik z kilkoma częściami („1. …; 2. …”, „a) …; b) …”) – każda część w osobnej linii (dane bez zmian: z nich korzysta sprawdzanie) */
+const answerLines=a=>String(a||"").split(/(\$[^$]*\$)/).map((x,i)=>i%2?x:x.replace(/;\s+/g,"\n")).join("");
+const partLines=a=>a.map((x,k)=>'<div class="anp"><b>'+(k+1)+".</b> "+x+"</div>").join("");
+function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).flatMap(splitChoices).map(l=>{
   const li=l.startsWith("• ");if(li)l=l.slice(2).trim();
   const m=l.match(/^\[\[FIG:([^\]]+)\]\]$/);
   if(m) return imgHTML(IMAGES[m[1]]);
@@ -193,11 +202,11 @@ function pfCardClick(b){const tr=b.closest("[data-pfc]"),tb=tr.closest("table"),
   rows.forEach(r=>r.classList.remove("good","bad"));if(got.some(x=>!x)){if(res)res.textContent="";return}
   const want=t.answer.split(",").map(x=>x.trim());let ok=0;rows.forEach((r,k)=>{const g=got[k]===want[k];ok+=g;r.classList.add(g?"good":"bad")});
   if(res){res.className="pfres "+(ok===rows.length?"good":"bad");res.textContent=ok===rows.length?"Dobrze! Wszystkie stwierdzenia ocenione poprawnie.":"Poprawnie: "+ok+" z "+rows.length+". Możesz zmienić zaznaczenie albo zajrzeć do wyniku."}}
-function pfAnswerHTML(t){return t.answer.split(",").map((x,k)=>{x=x.trim();return"<b>"+(k+1)+".</b> "+(PF_NAME[x]||esc(x))}).join(" · ")}
+function pfAnswerHTML(t){return partLines(t.answer.split(",").map(x=>PF_NAME[x.trim()]||esc(x.trim())))}
 function answerHTML(t){
   if(t.type==="pf"&&/^[PF](\s*,\s*[PF])*$/.test(String(t.answer||"").trim()))return pfAnswerHTML(t);
   if(t.type==="abcd"){const k=t.answer.trim();return "<b>"+esc(k)+".</b> "+(t.options&&t.options[k]?esc(t.options[k]):"")}
-  return rich(t.answer)||'<span class="muted">Brak odpowiedzi w bazie.</span>'}
+  return rich(answerLines(t.answer))||'<span class="muted">Brak odpowiedzi w bazie.</span>'}
 function solutionHTML(t){return t.solution?rich(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
 /* normalizacja zapisu wyniku (LaTeX z bazy i tekst wpisany przez użytkownika) */
 function normAns(s){
@@ -558,16 +567,17 @@ function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();
 function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim()),got=[...document.querySelectorAll("[data-pf]")].map(g=>{const b=g.querySelector('[aria-pressed="true"]');return b?b.dataset.v:""});
   if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}
   const ok=got.every((v,i)=>v===want[i]);document.querySelectorAll("#sCheck").forEach(b=>b.disabled=true);document.querySelectorAll("tr[data-pf]").forEach((r,k)=>{r.classList.add(got[k]===want[k]?"good":"bad");r.querySelectorAll("button").forEach(x=>x.disabled=true)});
-  finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t)+".")}
+  finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t))}
 function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,ok=!skip&&c===good.length;
   ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
-  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+bl.parts.map((x,k)=>"<b>"+(k+1)+".</b> "+partHTML(bl,x)).join(" · ")+(bl.any?" (w dowolnej kolejności)":"");
+  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partLines(bl.parts.map(x=>partHTML(bl,x)));
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb)}
 function checkOpen(skip){if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
   $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip").forEach(b=>b.disabled=true);   // przyciski matematyczne dalej działają w polu rozwiązania
   let fb=ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
-  fb+='<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
+  const al=answerLines(t.answer).split("\n");
+  fb+=al.length>1?rich(al.join("\n")):'<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
   if(!ok&&!skip)fb+='<div class="ovr">Twój wynik: <b>'+esc(v||"(pusto)")+'</b>. Jeśli to ta sama wartość, tylko zapisana inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   if(!ok)fb+=aiBarHTML(!!(String($("sWork").value).trim()||String(v).trim()));
   finishItem(ok,fb)}
@@ -725,8 +735,8 @@ function yourAnswerHTML(t,a){
   if(t.type==="proof")return a&&String(a).trim()?esc(a):'<span class="muted">dowód – oceń sam, porównując z rozwiązaniem</span>';
   if(a==null||(Array.isArray(a)?!a.some(Boolean):!String(a).trim()))return'<span class="muted">brak odpowiedzi</span>';
   if(t.type==="abcd")return"<b>"+esc(a)+".</b> "+(t.options&&t.options[a]?esc(t.options[a]):"");
-  if(t.type==="pf")return a.map((v,k)=>"<b>"+(k+1)+".</b> "+(PF_NAME[v]||"—")).join(" · ");
-  if(Array.isArray(a))return a.map((v,k)=>"<b>"+(k+1)+".</b> "+(String(v||"").trim()?esc(v):'<span class="muted">—</span>')).join(" · ");
+  if(t.type==="pf")return partLines(a.map(v=>PF_NAME[v]||"—"));
+  if(Array.isArray(a))return partLines(a.map(v=>String(v||"").trim()?esc(v):'<span class="muted">—</span>'));
   return esc(a)}
 function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
