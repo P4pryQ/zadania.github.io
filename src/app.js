@@ -332,12 +332,17 @@ async function initRemote(){try{
    ===================================================================== */
 const ALL="wszystkie";
 const FORMULAS=["2023","2015"];
-const DEFAULT_FILTERS={formula:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",figure:"",query:"",queryRaw:"",sort:"new",only:""};
+/* t.core (podstawa2023.json): zadanie z formuły 2015 poza podstawą programową 2023 („poza”) albo na jej granicy („granica”) */
+const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"poza podstawą 2023",granica:"na granicy podstawy 2023"};
+const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza":F.core===CORE_F[2]?s==="poza":F.core===CORE_F[3]?s==="granica":true};
+const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
+const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",figure:"",query:"",queryRaw:"",sort:"new",only:""};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
 function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
 function fillSelect(el,vals,first,cur){el.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=first;el.appendChild(o);vals.forEach(v=>{const p=document.createElement("option");p.value=v;p.textContent=v;el.appendChild(p)});el.value=cur||""}
 function renderControls(){
   seg("fF",[ALL,...FORMULAS],F.formula,v=>{F.formula=v;applyFilters()},v=>v===ALL?v:"formuła "+v);
+  seg("fC",CORE_F,F.core,v=>{F.core=v;applyFilters()});
   seg("fL",[ALL,"podstawowy","rozszerzony"],F.level,v=>{F.level=v;applyFilters()});
   seg("fP",[ALL,"zamknięte","otwarte","dowód"],F.kind,v=>{F.kind=v;applyFilters()});
   seg("fT",[ALL,"łatwe","średnie","trudne"],F.diff,v=>{F.diff=v;applyFilters()});
@@ -349,7 +354,7 @@ function renderControls(){
   fillSelect($("fD"),SECTIONS,"wszystkie działy",F.section);fillSelect($("fM"),topicsOf(F.section),"wszystkie tematy",F.topic);
   $("fG").value=F.figure;$("q").value=F.queryRaw;$("sortS").value=F.sort}
 function statusOk(t){return F.status===ALL||(F.status==="do powtórki"?inReview(t.id):(F.status==="zrobione")===isDone(t.id))}
-function matches(t){if(F.only)return t.id===F.only;return (F.formula===ALL||t.formulas.includes(F.formula))&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
+function matches(t){if(F.only)return t.id===F.only;return (F.formula===ALL||t.formulas.includes(F.formula))&&coreOk(t)&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
   &&(!F.figure||(F.figure==="1")===t.has_figure)&&statusOk(t)&&(!F.sheet||SHEETS[F.sheet].items.has(t.id))&&(!F.query||F.query.split(" ").every(w=>t.search.includes(w)))}
 function compare(a,b){let r=0;const s=F.sort;
   if(F.sheet&&s!=="rnd"){const it=SHEETS[F.sheet].items;r=it.get(a.id).numKey-it.get(b.id).numKey;if(r)return r}
@@ -387,7 +392,7 @@ function cardHTML(t,inSim){
   tabs.push('<details><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>");
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet)+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
-   +'<div class="bds"><span class="bd">'+esc(formulaLabel(t))+'</span><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"
+   +'<div class="bds"><span class="bd">'+esc(formulaLabel(t))+'</span><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"+coreNote(t)
    +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>'+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
@@ -467,7 +472,7 @@ function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · z
 function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
   const t=S.list[S.i],bl=blankParts(t);S.answered=false;
-  let h=head()+'<div class="card"><div class="bds" style="margin:0 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span></div>"
+  let h=head()+'<div class="card"><div class="bds" style="margin:0 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+"</div>"+coreNote(t)
    +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}

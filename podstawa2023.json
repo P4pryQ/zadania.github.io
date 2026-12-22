@@ -1,0 +1,52 @@
+{
+ "_opis": "Zadania z formuły 2015 (także wspólne z formułą 2023) sprawdzone z podstawą programową matematyki dla liceum i technikum (Dz.U. 2024 poz. 1019, plik Podstawa-programowa.pdf). „poza”: treść wykracza poza podstawę na tym poziomie; „granica”: treści nie ma wprost albo da się ją obejść. Powód -> lista id. Zadania tylko z formuły 2023 nie były sprawdzane.",
+ "poza": {
+  "Wyznaczanie równania prostej prostopadłej jest teraz tylko w zakresie rozszerzonym (IX.4).": [
+   "p-2023majmaturastarapodstawowa-34",
+   "p-2025czerwiecmaturastarapodstawowa-34",
+   "p-2023czerwiecmaturapodstawowa-26"
+  ],
+  "Równania wymierne typu „ułamek = 0” z wielomianami w postaci iloczynowej są teraz tylko w zakresie rozszerzonym (III.7).": [
+   "p-2024czerwiecmaturastarapodstawowa-8",
+   "p-2023majmaturapodstawowa-8",
+   "p-2024majmaturapodstawowa-7",
+   "p-2024sierpienpoprawkowapodstawowa-6"
+  ],
+  "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1); na podstawowym zostały same przesunięcia.": [
+   "p-2023sierpienpoprawkowastarapodstawowa-13"
+  ],
+  "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum.": [
+   "p-2025czerwiecmaturastarapodstawowa-1"
+  ],
+  "Wykresu funkcji y = f(a·x) (rozciąganie wzdłuż osi Ox) nie ma w podstawie; zostały przesunięcia oraz −f(x) i f(−x).": [
+   "r-2023czerwiecmaturastararozszerzona-4"
+  ],
+  "Podstawa wymaga szukania tylko pierwiastków całkowitych wielomianu (II.3), a tu pierwiastkiem jest ułamek.": [
+   "r-2023majmaturastararozszerzona-5"
+  ]
+ },
+ "granica": {
+  "Typowe rozwiązanie używa równania prostej prostopadłej (tylko zakres rozszerzony, IX.4). Da się to obejść, korzystając z odległości punktów.": [
+   "p-2023czerwiecmaturastarapodstawowa-36",
+   "p-2023sierpienpoprawkowastarapodstawowa-36",
+   "p-2024czerwiecmaturastarapodstawowa-36",
+   "p-2025majmaturastarapodstawowa-34",
+   "p-2025sierpienpoprawkowastarapodstawowa-34"
+  ],
+  "Podstawa wymienia obrazy okręgów i wielokątów w symetrii (IX.5), a nie wprost obrazy prostych. Da się to zrobić, przekształcając dwa punkty prostej.": [
+   "p-2023majmaturastarapodstawowa-25",
+   "p-2024czerwiecmaturastarapodstawowa-22",
+   "p-2025czerwiecmaturastarapodstawowa-21"
+  ],
+  "Zakres podstawowy obejmuje wzajemne położenie prostych (IX.1), ale prosta prostopadła jest wymieniona wprost dopiero w rozszerzonym (IX.4).": [
+   "p-2024majmaturapodstawowa-23"
+  ],
+  "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; zbiór wartości da się ustalić z własności wartości bezwzględnej.": [
+   "r-2024majmaturastararozszerzona-3"
+  ],
+  "Wzoru na odległość punktu od prostej nie ma wprost w podstawie, ale jest w karcie wzorów.": [
+   "r-2024majmaturastararozszerzona-1",
+   "r-2024czerwiecmaturarozszerzona-11"
+  ]
+ }
+}

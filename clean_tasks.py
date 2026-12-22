@@ -57,6 +57,7 @@ NEW_REQUIRED = [f for f in FIELDS if f not in ("id", "review", "formulas")]
 MERGE = FIXES / "merge_formuly.json"
 IMG_DIR = FIXES / "img"
 SKILLS = ROOT / "umiejetnosci.json"
+CORE = ROOT / "podstawa2023.json"
 IMG_MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml"}
 LEVELS = {"podstawowy", "rozszerzony"}
 FORMULAS = {"2023", "2015"}      # formuła egzaminu maturalnego
@@ -334,6 +335,29 @@ def add_skills(clean):
     return errors, [t["id"] for t in clean if t["section"] in data.get("dzialy", {}) and not t.get("skills")]
 
 
+def add_core(clean):
+    """Dopisuje zadaniom z formuły 2015 pole "core" ({"s": "poza"|"granica", "w": powód}) z podstawa2023.json. Zwraca błędy."""
+    if not CORE.exists():
+        return []
+    try:
+        data = load_json(CORE)
+    except json.JSONDecodeError as e:
+        return [f"{CORE.name}: niepoprawny JSON ({e})"]
+    by, errors = {t["id"]: t for t in clean}, []
+    for status in ("poza", "granica"):
+        for why, ids in data.get(status, {}).items():
+            for tid in ids:
+                if tid not in by:
+                    errors.append(f"{CORE.name}: nie ma zadania '{tid}' (scalone zadanie 2015 ma id wersji 2023)")
+                elif "2015" not in by[tid]["formulas"]:
+                    errors.append(f"{CORE.name}: '{tid}' nie należy do formuły 2015")
+                elif "core" in by[tid]:
+                    errors.append(f"{CORE.name}: '{tid}' wpisane dwa razy")
+                else:
+                    by[tid]["core"] = {"s": status, "w": why}
+    return errors
+
+
 def main():
     tasks = load_json(TASKS)
     images = load_images()
@@ -375,6 +399,7 @@ def main():
         print("BŁĘDY w scalaniu formuł:", *merr, sep="\n  ", file=sys.stderr)
         sys.exit(1)
     serr, untagged = add_skills(clean)
+    serr += add_core(clean)
     if serr:
         print("BŁĘDY w umiejętnościach:", *serr, sep="\n  ", file=sys.stderr)
         sys.exit(1)
