@@ -252,6 +252,11 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 @media (max-width:350px){.syb{padding:6px 9px;font-size:.76rem}}
 @media print{.syb{display:none}}
 .syc{font:600 1.25rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.04em;text-align:center;background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:12px 6px;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+#sySt{margin:0 0 8px;min-height:0}#sySt:empty{display:none}#syBody details{margin-top:8px}
+@media (max-width:640px){#syBg{padding:10px}#syBg .modal{padding:14px;max-height:calc(100dvh - 20px)}.syc{font-size:clamp(1rem,5.2vw,1.25rem);padding:10px 4px}
+.sybt button,.syr button{flex:1 1 40%}.syend{position:sticky;bottom:-14px;margin:8px -14px -14px;padding:10px 14px;background:var(--card);border-top:1px solid var(--bd)}.syend button{flex:1}}
+@media (pointer:coarse){#syBody summary{min-height:44px;padding:10px 0}#syBody details{padding:0 12px}}
+.syqr{display:block;width:min(200px,60vw);margin:6px auto 10px;border-radius:10px;border:1px solid var(--bd)}
 .syr{display:flex;gap:8px;flex-wrap:wrap}.syr input{flex:1 1 220px;min-width:0;text-transform:uppercase;font-family:ui-monospace,Consolas,monospace}.syr input::placeholder{text-transform:none}
 </style>
 </head>
@@ -307,8 +312,8 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 <div class="btns"><button class="pri" id="appInst" hidden>Zainstaluj teraz</button><button id="appClose">Zamknij</button></div></div></div>
 
 <div class="mbg" id="syBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="syT">
-<h3 id="syT">Synchronizacja między urządzeniami</h3><div id="syBody"></div><div class="st" id="sySt" role="status"></div>
-<div class="btns"><button id="syClose">Zamknij</button></div></div></div>
+<h3 id="syT">Synchronizacja między urządzeniami</h3><div class="st" id="sySt" role="status"></div><div id="syBody"></div>
+<div class="btns syend"><button id="syClose">Zamknij</button></div></div></div>
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 
@@ -1140,7 +1145,7 @@ function syncCode(v){let s=String(v||"");const m=s.match(/sync=([^&\s]+)/i);if(m
   s=s.toUpperCase().replace(/[\s\-–—]/g,"").replace(/O/g,"0").replace(/[IL]/g,"1");return/^[0-9A-HJKMNP-TV-Z]{16}$/.test(s)?s:""}
 const syncFmt=c=>c.match(/.{4}/g).join("-");
 function syncNewCode(){return[...crypto.getRandomValues(new Uint8Array(16))].map(b=>SYNC_ABC[b&31]).join("")}
-const syncLink=c=>location.href.split("#")[0]+"#sync="+syncFmt(c);
+const syncLink=c=>location.href.split(/[?#]/)[0]+"#sync="+syncFmt(c);
 
 /* zapisz zmianę do kolejki (nic nie robi, gdy synchronizacja jest wyłączona) */
 function syncMark(...keys){if(!keys.length||!syncState())return;const q=syncQueue();keys.forEach(k=>{q[k]=Math.max(Date.now(),(q[k]||0)+1)});syncPutQueue(q);syncSoon(4000);syncButton()}
@@ -1232,8 +1237,51 @@ async function syncStart(code,start){
   const err=await syncRun(),s=syncState();
   if(err&&s&&s.start){syncOff();if(os)store.set(SYNC_KEY,os);if(oq)store.set(SYNC_Q_KEY,oq);
     syncErr=err.gone?"Nie ma takiego kodu. Sprawdź, czy jest dobrze przepisany.":err.message.replace(" – zmiany wyślą się później","")}
-  else if(!err){syncMsg=start==="nowy"?"Synchronizacja włączona. Wpisz ten kod na drugim urządzeniu.":"Połączono – postępy z obu urządzeń są złączone.";keepStorage()}
+  else if(!err){syncMsg=start==="nowy"?"Synchronizacja włączona.":"Połączono – postępy z obu urządzeń są złączone.";keepStorage()}
   syncUI()}
+
+/* kod QR z linkiem (rysowany tutaj, bez zewnętrznej usługi – kod synchronizacji nigdzie nie trafia):
+   tryb bajtowy, korekcja M, wersje 1–10 (do 213 bajtów); zwraca tablicę wierszy 0/1 albo null, gdy tekst za długi */
+function qrMatrix(text){
+  const ECC=[0,10,16,26,18,24,16,18,22,22,26],BLK=[0,1,1,1,2,2,4,4,4,5,5],data=[...new TextEncoder().encode(text)];
+  const raw=v=>{let r=(16*v+128)*v+64;if(v>1){const a=Math.floor(v/7)+2;r-=(25*a-10)*a-55;if(v>6)r-=36}return r>>3};
+  let v=1;while(v<=10&&data.length+(v>9?3:2)>raw(v)-ECC[v]*BLK[v])v++;if(v>10)return null;
+  const cap=raw(v)-ECC[v]*BLK[v],bits=[],put=(x,n)=>{for(let i=n-1;i>=0;i--)bits.push(x>>>i&1)};
+  put(4,4);put(data.length,v>9?16:8);data.forEach(b=>put(b,8));put(0,Math.min(4,cap*8-bits.length));while(bits.length%8)bits.push(0);
+  const cw=[];for(let i=0;i<bits.length;i+=8)cw.push(parseInt(bits.slice(i,i+8).join(""),2));for(let p=236;cw.length<cap;p^=253)cw.push(p);
+  // Reed–Solomon w GF(256)
+  const mul=(a,b)=>{let z=0;for(let i=7;i>=0;i--){z=z<<1^(z>>>7)*285;z^=(b>>>i&1)*a}return z};
+  const el=ECC[v],gen=Array(el).fill(0);gen[el-1]=1;for(let i=0,r=1;i<el;i++,r=mul(r,2))for(let j=0;j<el;j++){gen[j]=mul(gen[j],r);if(j+1<el)gen[j]^=gen[j+1]}
+  const nb=BLK[v],short=nb-raw(v)%nb,len=Math.floor(raw(v)/nb)-el,D=[],E=[];
+  for(let i=0,k=0;i<nb;i++){const d=cw.slice(k,k+=len+(i<short?0:1)),e=Array(el).fill(0);
+    d.forEach(b=>{const f=b^e.shift();e.push(0);gen.forEach((g,j)=>{e[j]^=mul(g,f)})});D.push(d);E.push(e)}
+  const out=[];for(let i=0;i<=len;i++)D.forEach(d=>{if(i<d.length)out.push(d[i])});for(let i=0;i<el;i++)E.forEach(e=>out.push(e[i]));
+  // stałe elementy: linie, narożniki, wzory wyrównania, wersja, format
+  const n=17+4*v,M=Array.from({length:n},()=>Array(n).fill(0)),fix=M.map(r=>r.slice()),set=(x,y,d)=>{if(x>=0&&y>=0&&x<n&&y<n){M[y][x]=d?1:0;fix[y][x]=1}};
+  for(let i=0;i<n;i++){set(6,i,i%2===0);set(i,6,i%2===0)}
+  [[3,3],[n-4,3],[3,n-4]].forEach(([cx,cy])=>{for(let y=-4;y<=4;y++)for(let x=-4;x<=4;x++){const d=Math.max(Math.abs(x),Math.abs(y));set(cx+x,cy+y,d!==2&&d!==4)}});
+  if(v>1){const a=Math.floor(v/7)+2,st=Math.ceil((n-13)/(2*a-2))*2,P=[6];for(let p=n-7;P.length<a;p-=st)P.splice(1,0,p);
+    P.forEach((cx,i)=>P.forEach((cy,j)=>{if((i===0&&j===0)||(i===0&&j===a-1)||(i===a-1&&j===0))return;
+      for(let y=-2;y<=2;y++)for(let x=-2;x<=2;x++)set(cx+x,cy+y,Math.max(Math.abs(x),Math.abs(y))!==1)}))}
+  if(v>6){let r=v;for(let i=0;i<12;i++)r=r<<1^(r>>>11)*0x1F25;const b=v<<12|r;for(let i=0;i<18;i++){const x=n-11+i%3,y=Math.floor(i/3);set(x,y,b>>>i&1);set(y,x,b>>>i&1)}}
+  const fmt=m=>{let r=m;for(let i=0;i<10;i++)r=r<<1^(r>>>9)*0x537;const b=(m<<10|r)^0x5412,g=i=>b>>>i&1;   // korekcja M = bity 00
+    for(let i=0;i<=5;i++)set(8,i,g(i));set(8,7,g(6));set(8,8,g(7));set(7,8,g(8));for(let i=9;i<15;i++)set(14-i,8,g(i));
+    for(let i=0;i<8;i++)set(n-1-i,8,g(i));for(let i=8;i<15;i++)set(8,n-15+i,g(i));set(8,n-8,1)};
+  fmt(0);
+  let k=0;for(let r=n-1;r>=1;r-=2){if(r===6)r=5;for(let q=0;q<n;q++)for(let j=0;j<2;j++){const x=r-j,y=(r+1&2)===0?n-1-q:q;if(!fix[y][x]&&k<out.length*8){M[y][x]=out[k>>3]>>>(7-(k&7))&1;k++}}}
+  // maska o najmniejszej karze
+  const MASK=[(x,y)=>(x+y)%2,(x,y)=>y%2,x=>x%3,(x,y)=>(x+y)%3,(x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2,(x,y)=>x*y%2+x*y%3,(x,y)=>(x*y%2+x*y%3)%2,(x,y)=>((x+y)%2+x*y%3)%2];
+  const flip=m=>{for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(!fix[y][x]&&MASK[m](x,y)===0)M[y][x]^=1};
+  const cost=()=>{let s=0,dark=0;const T=M[0].map((_,x)=>M.map(r=>r[x]));
+    [M,T].forEach(A=>A.forEach(r=>{const t=r.join("");(t.match(/0{5,}|1{5,}/g)||[]).forEach(z=>{s+=z.length-2});for(let i=0;i+11<=n;i++){const z=t.substr(i,11);if(z==="10111010000"||z==="00001011101")s+=40}}));
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++){dark+=M[y][x];if(x&&y&&M[y][x]===M[y-1][x]&&M[y][x]===M[y][x-1]&&M[y][x]===M[y-1][x-1])s+=3}
+    return s+10*Math.floor(Math.abs(dark*20-n*n*10)/(n*n))};
+  let best=0,bc=Infinity;for(let m=0;m<8;m++){fmt(m);flip(m);const c=cost();if(c<bc){bc=c;best=m}flip(m)}
+  fmt(best);flip(best);return M}
+/* zawsze czarny na białym z marginesem 4 pól – także w ciemnym motywie, bo inaczej część aparatów go nie czyta */
+function qrSVG(text){const M=qrMatrix(text);if(!M)return"";const n=M.length+8;let d="";
+  M.forEach((r,y)=>r.forEach((c,x)=>{if(c)d+="M"+(x+4)+" "+(y+4)+"h1v1h-1z"}));
+  return'<svg class="syqr" viewBox="0 0 '+n+" "+n+'" role="img" aria-label="Kod QR z linkiem do synchronizacji" shape-rendering="crispEdges"><rect width="'+n+'" height="'+n+'" fill="#fff"/><path fill="#000" d="'+d+'"/></svg>'}
 
 /* przycisk i okno */
 function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="⇄ Synchronizacja"+(on?(syncErr?" !":" ✓"):"");b.classList.toggle("on",on&&!syncErr);
@@ -1241,16 +1289,26 @@ function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="⇄ Sync
 function syncStatus(){const s=syncState();if(syncErr)return[syncErr,"er"];if(syncBusy)return["Synchronizuję…",""];if(!s)return[syncMsg,""];
   const n=Object.keys(syncQueue()).length;return[(syncMsg?syncMsg+" ":"")+(n?"Zmiany czekające na wysłanie: "+n+".":s.at?"Zsynchronizowano: "+fmtDate(s.at)+".":""),n?"":"ok"]}
 let syncView="";
+const syncCanShare=()=>TOUCH&&!!navigator.share;               // telefon: systemowe „Udostępnij” (komunikator, e-mail) zamiast schowka
+const syncLinkLabel=()=>syncCanShare()?"Wyślij link":"Kopiuj link";
+function syncDrawQr(){const d=$("syQr"),s=syncState();if(d&&d.open&&s&&!d.querySelector("svg"))d.querySelector("div").innerHTML=qrSVG(syncLink(s.code))}
+/* pole kodu: myślniki i wielkie litery same, wklejony link zamieniany na kod (tylko przy pisaniu na końcu – kursor nie skacze) */
+function syncTyping(e){const f=e.target,c=syncCode(f.value);if(c){if(f.value!==syncFmt(c))f.value=syncFmt(c);return}
+  if(f.selectionStart!==f.value.length||e.inputType==="deleteContentBackward"||/[:/=]/.test(f.value))return;
+  f.value=(f.value.toUpperCase().replace(/[^0-9A-Z]/g,"").slice(0,16).match(/.{1,4}/g)||[]).join("-")}
 function syncUI(){syncButton();if($("syBg").hidden)return;const s=syncState(),view=s?"on:"+s.code:"off",box=$("syBody");
   if(view!==syncView){syncView=view;
-    box.innerHTML=s?'<p class="appn">Wpisz ten kod na drugim urządzeniu: „Synchronizacja” → „Mam już kod”. Możesz połączyć dowolnie wiele urządzeń.</p><div class="syc" id="syCode">'+syncFmt(s.code)+'</div>'
-        +'<div class="btns"><button class="pri" data-sy="copy">Kopiuj kod</button><button data-sy="link">Kopiuj link</button><button data-sy="now">Synchronizuj teraz</button></div>'
-        +'<p class="appn"><b>Zapisz kod i nie udostępniaj go publicznie.</b> Kto go ma, widzi i może zmienić Twój postęp. Zgubionego kodu nie da się odzyskać, jeśli nie ma go już na żadnym urządzeniu.</p>'
-        +'<div class="btns"><button data-sy="off">Odłącz to urządzenie</button><button data-sy="del">Usuń dane z serwera</button></div>'
+    // telefon: QR i rzadkie akcje zwinięte, żeby okno mieściło się na ekranie; QR rysowany dopiero po rozwinięciu
+    box.innerHTML=s?'<p class="appn">'+(TOUCH?"Wpisz ten kod na drugim urządzeniu albo wyślij na nie link.":"Zeskanuj kod QR aparatem telefonu albo przepisz kod na drugim urządzeniu.")+'</p><div class="syc" id="syCode">'+syncFmt(s.code)+'</div>'
+        +'<div class="btns sybt"><button class="pri" data-sy="copy">Kopiuj kod</button><button data-sy="link">'+syncLinkLabel()+'</button><button data-sy="now">Synchronizuj teraz</button></div>'
+        +'<details id="syQr"'+(TOUCH?"":" open")+'><summary>Kod QR</summary><div></div><p class="appn">Po zeskanowaniu naciśnij „Połącz”. Na iPhonie QR otwiera Safari – w zainstalowanej aplikacji przepisz kod ręcznie.</p></details>'
+        +'<p class="appn"><b>Zapisz kod i nie udostępniaj go publicznie.</b> Kto go ma, widzi i może zmienić Twój postęp. Zgubionego nie da się odzyskać.</p>'
+        +'<details><summary>Odłącz lub usuń dane</summary><div class="btns sybt"><button data-sy="off">Odłącz to urządzenie</button><button data-sy="del">Usuń dane z serwera</button></div></details>'
       :'<p class="appn">Ten sam postęp na telefonie i komputerze, bez zakładania konta: zrobione zadania, wyniki, „do powtórki” i historia arkuszy. Rozpoczęty arkusz zostaje na urządzeniu, na którym go rozwiązujesz.</p>'
-        +'<div class="btns"><button class="pri" data-sy="new">Włącz i pokaż kod</button></div>'
+        +'<div class="btns sybt"><button class="pri" data-sy="new">Włącz i pokaż kod</button></div>'
         +'<label for="syIn">Mam już kod z innego urządzenia</label><div class="syr"><input type="text" id="syIn" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go"><button data-sy="join">Połącz</button></div>'
         +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane.</p>'}
+  syncDrawQr();
   const[m,c]=syncStatus(),st=$("sySt");st.textContent=m;st.className="st "+c;
   box.querySelectorAll('[data-sy="new"],[data-sy="join"],[data-sy="now"],[data-sy="del"]').forEach(b=>{b.disabled=syncBusy})}
 function openSync(code){syncView="";syncMsg="";$("syBg").hidden=false;syncUI();
@@ -1265,7 +1323,8 @@ async function syncClick(b){const a=b.dataset.sy,s=syncState();syncMsg="";
   if(a==="new")return syncStart(syncNewCode(),"nowy");
   if(a==="join"){const c=syncCode($("syIn").value);if(!c){syncErr="Kod ma 16 znaków, np. K7QM-2XRP-9DTA-WH4C.";syncUI();$("syIn").focus();return}return syncStart(c,"dolacz")}
   if(!s)return;
-  if(a==="copy"||a==="link"){const v=a==="copy"?syncFmt(s.code):syncLink(s.code),ok=await copyText(v),old=a==="copy"?"Kopiuj kod":"Kopiuj link";b.textContent=ok?"Skopiowano":"Nie udało się skopiować";setTimeout(()=>{b.textContent=old},2000);return}
+  if(a==="link"&&syncCanShare()){try{await navigator.share({title:"Synchronizacja – zadania maturalne",url:syncLink(s.code)});return}catch(e){if(e.name==="AbortError")return}}
+  if(a==="copy"||a==="link"){const v=a==="copy"?syncFmt(s.code):syncLink(s.code),ok=await copyText(v),old=a==="copy"?"Kopiuj kod":syncLinkLabel();b.textContent=ok?"Skopiowano":"Nie udało się skopiować";setTimeout(()=>{b.textContent=old},2000);return}
   if(a==="now"){syncRun();return}
   if(a==="off"){if(!confirm("Odłączyć to urządzenie? Postęp zostanie w nim zapisany, ale nie będzie się już synchronizował."))return;syncOff();syncErr="";syncMsg="Urządzenie odłączone.";syncUI();return}
   if(a==="del"){if(!confirm("Usunąć dane z serwera? Synchronizacja wyłączy się na wszystkich urządzeniach, a postęp zostanie w każdym z nich osobno."))return;
@@ -1275,6 +1334,7 @@ async function syncClick(b){const a=b.dataset.sy,s=syncState();syncMsg="";
 function syncHash(){if(!/^#sync=/i.test(location.hash))return;const c=syncCode(location.hash);clearHash();openSync(c);if(!c){syncErr="Link zawiera niepoprawny kod.";syncUI()}}
 function initSync(){
   $("syGo").onclick=()=>openSync();$("syClose").onclick=closeSync;$("syBg").addEventListener("click",e=>{if(e.target===$("syBg")){closeSync();return}const b=e.target.closest("[data-sy]");if(b)syncClick(b)});
+  $("syBg").addEventListener("toggle",syncDrawQr,true);$("syBg").addEventListener("input",e=>{if(e.target.id==="syIn")syncTyping(e)});
   $("syBg").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="syIn"&&!syncBusy)$("syBg").querySelector('[data-sy="join"]').click()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("syBg").hidden)closeSync()});
   window.addEventListener("hashchange",syncHash);
