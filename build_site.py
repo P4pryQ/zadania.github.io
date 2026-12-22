@@ -110,10 +110,11 @@ def main():
         sys.exit(f"BŁĄD: brak {tasks_path} – uruchom najpierw: python clean_tasks.py")
     if tasks_path == CLEAN:
         newest = max([(ROOT / "tasks.json").stat().st_mtime, (ROOT / "images.json").stat().st_mtime]
+                     + [p.stat().st_mtime for p in [ROOT / "umiejetnosci.json"] if p.exists()]
                      + [p.stat().st_mtime for p in (ROOT / "fixes").glob("*.json")]
                      + [p.stat().st_mtime for p in (ROOT / "fixes" / "img").glob("*")])
         if CLEAN.stat().st_mtime < newest:
-            sys.exit("BŁĄD: build/tasks.clean.json jest starszy niż tasks.json / images.json / fixes/ – uruchom: python clean_tasks.py")
+            sys.exit("BŁĄD: build/tasks.clean.json jest starszy niż tasks.json / images.json / umiejetnosci.json / fixes/ – uruchom: python clean_tasks.py")
 
     tasks = json.loads(read(tasks_path))
     from clean_tasks import load_images   # images.json + rysunki z fixes/img/

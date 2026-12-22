@@ -360,24 +360,47 @@ function compare(a,b){let r=0;const s=F.sort;
 function applyFilters(){if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
   filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only;
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);$("sN").max=filtered.length||1;updateProgress()}
-function cardHTML(t){
+/* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
+   Potem liczą się poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
+   tylko uzupełniają listę do SIM_FILL, więc bywa krótsza niż SIM_MAX. Pomijane: zadania rozszerzone przy podstawowych, niemal identyczne zadania (t.same) i części tego samego zadania. */
+const SIM_MAX=5,SIM_STUDY=3,SIM_FILL=3,skillN={};
+TASKS.forEach(t=>(t.skills||[]).forEach(s=>{skillN[s]=(skillN[s]||0)+1}));
+const skillW=s=>1/Math.sqrt(skillN[s]);
+function similarTo(t,max,skip){const own=t.skills||[],tot=own.reduce((a,s)=>a+skillW(s),0),sib=x=>x.level+"|"+x.sheet+"|"+x.number.split(".")[0];
+  let c=!own.length?[]:TASKS.filter(x=>x!==t&&x.skills&&(t.level==="rozszerzony"||x.level===t.level)&&!(t.same||[]).includes(x.id)&&sib(x)!==sib(t)&&!(skip&&skip.has(x.id))).map(x=>{
+    const why=own.filter(s=>x.skills.includes(s)),sim=why.reduce((a,s)=>a+skillW(s),0)/tot;
+    return{t:x,why,sim,sc:sim+(x.level===t.level?.3:0)+(x.difficulty===t.difficulty?.15:0)+(x.type===t.type?.1:0)+(x.formulas.some(f=>t.formulas.includes(f))?.05:0)-(isDone(x.id)?.5:0)}}).filter(x=>x.why.length);
+  const best=Math.max(0,...c.map(x=>x.sim));c.sort((a,b)=>b.sc-a.sc||b.t.sheetKey-a.t.sheetKey||a.t.i-b.t.i);
+  const out=[],take=(l,n)=>{for(const x of l){if(out.length>=n)break;if(!out.some(y=>(y.t.same||[]).includes(x.t.id)||sib(y.t)===sib(x.t)))out.push(x)}};
+  take(c.filter(x=>x.sim>=best/2),max);take(c.filter(x=>x.sim<best/2&&x.sim>=.15),Math.min(max,SIM_FILL));
+  return out}
+const simCache={},hasSimilar=t=>!!t.skills&&(simCache[t.id]!==undefined?simCache[t.id]:(simCache[t.id]=similarTo(t,1).length>0));
+function toggleSimilar(b){const c=b.closest(".card"),old=c.nextElementSibling;
+  if(old&&old.classList.contains("sim")){clearMath(old);old.remove();b.setAttribute("aria-expanded","false");return}
+  const l=similarTo(byId[c.dataset.id],SIM_MAX),w=document.createElement("section");w.className="sim";w.setAttribute("aria-label","Podobne zadania");
+  w.innerHTML='<div class="simh"><b>Podobne zadania ('+l.length+')</b><button class="lnk" data-simx>Zwiń</button></div>'+l.map(x=>'<p class="simy">'+(x.why.length>1?"wspólne: ":"też: ")+esc(x.why.join(" · "))+"</p>"+cardHTML(x.t,true)).join("");
+  c.after(w);b.setAttribute("aria-expanded","true");lazyTypeset([...w.querySelectorAll(".card")])}
+function closeSimilar(w){const c=w.previousElementSibling,b=c.querySelector("[data-sim]");toggleSimilar(b);b.focus({preventScroll:true});if(c.getBoundingClientRect().bottom<80)c.scrollIntoView({block:"nearest"})}
+function cardHTML(t,inSim){
   const dn=isDone(t.id),tabs=[],src=(F.sheet&&SHEETS[F.sheet].items.get(t.id))||{sheet:t.sheet,number:t.number,page:t.page},rv=inReview(t.id);
   if(t.type!=="proof")tabs.push('<details><summary>Wynik</summary><div class="ans">'+answerHTML(t)+"</div></details>");
   tabs.push('<details><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>");
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet)+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +'<div class="bds"><span class="bd">'+esc(formulaLabel(t))+'</span><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"
-   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>'+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>'+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
-  else{const w=document.createElement("div");w.innerHTML=sl.map(cardHTML).join("");$("list").appendChild(w);lazyTypeset([...w.children])}
+  else{const w=document.createElement("div");w.innerHTML=sl.map(t=>cardHTML(t)).join("");$("list").appendChild(w);lazyTypeset([...w.children])}
   shown+=sl.length;const b=$("more");b.hidden=shown>=filtered.length;b.textContent="Pokaż więcej ("+Math.min(PAGE_SIZE,filtered.length-shown)+" z "+(filtered.length-shown)+" pozostałych)"}
 function bindList(){
   $("more").onclick=showMore;
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
-  $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);c.classList.toggle("dn",e.target.checked);updateProgress()});
-  $("list").addEventListener("click",e=>{const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
+  $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);const on=e.target.checked;
+    document.querySelectorAll('#list .card[data-id="'+CSS.escape(c.dataset.id)+'"]').forEach(x=>{x.classList.toggle("dn",on);x.querySelector(".chk input").checked=on});updateProgress()});
+  $("list").addEventListener("click",e=>{const sb=e.target.closest("[data-sim]");if(sb){toggleSimilar(sb);return}const sx=e.target.closest("[data-simx]");if(sx){closeSimilar(sx.closest(".sim"));return}
+    const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
     const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
@@ -394,7 +417,8 @@ function clearHash(){if(location.hash){try{history.replaceState(null,"",location
 function applyHash(){const m=location.hash.match(/^#z=(.+)$/);if(!m)return false;let id="";try{id=decodeURIComponent(m[1])}catch(e){}
   if(!byId[id])return false;F={...DEFAULT_FILTERS,only:id};applyFilters();
   setTimeout(()=>{const c=document.querySelector('#list [data-id="'+CSS.escape(id)+'"]');if(c)c.scrollIntoView({block:"start"})},50);return true}
-function redrawCard(c){const w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;clearMath(c);c.replaceWith(n);typeset(n)}
+function redrawCard(c){const w=document.createElement("div"),b=c.querySelector('[data-sim][aria-expanded="true"]');w.innerHTML=cardHTML(byId[c.dataset.id],!!c.closest(".sim"));const n=w.firstChild;
+  if(b){const nb=n.querySelector("[data-sim]");if(nb)nb.setAttribute("aria-expanded","true")}clearMath(c);c.replaceWith(n);typeset(n)}
 async function copyText(txt){try{await navigator.clipboard.writeText(txt);return true}catch(e){
   const a=document.createElement("textarea");a.value=txt;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}a.remove();return ok}}
 
@@ -455,8 +479,9 @@ function renderStudy(){
 function finishItem(ok,fbHTML){
   const t=S.list[S.i];S.answered=true;S.res.push({t,ok});recordResult(t.id,ok);
   document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);
+  const sim=similarTo(t,SIM_STUDY,new Set(S.list.map(x=>x.id)));S.sim=sim.map(x=>x.t);
   $("sFb").innerHTML='<div class="fb '+(ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
-   +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button></div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
+   +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button>"+(sim.length?'<button id="sSim"'+(ok?"":' class="simw"')+">Poćwicz podobne ("+sim.length+")</button>":"")+"</div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
 function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();
   document.querySelectorAll(".optb").forEach(b=>{b.disabled=true;if(b.dataset.opt===good)b.classList.add("good");else if(b.dataset.opt===k)b.classList.add("bad")});
   finishItem(k===good,k===good?"Dobrze! Poprawna odpowiedź: <b>"+good+"</b>.":"Niepoprawnie. Poprawna odpowiedź: <b>"+good+"</b>.")}
@@ -510,6 +535,7 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
     if(b.id==="sOverride"){const r=S.res[S.res.length-1];r.ok=true;recordResult(r.t.id,true,true);const fb=document.querySelector("#sFb .fb");fb.className="fb good";b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku.";return}
     if(b.id==="sAi"){aiStudy(b);return}
     if(b.id==="sNext"){S.i++;renderStudy();return}
+    if(b.id==="sSim"){S.list=[...S.list.slice(0,S.i+1),...S.sim,...S.list.slice(S.i+1)];S.i++;renderStudy();return}
     if(b.id==="sAgain"){startStudy(shuffled(S.res.filter(r=>!r.ok).map(r=>r.t)));return}
     if(b.id==="sMark"){S.res.filter(r=>r.ok).forEach(r=>setDone(r.t.id,true));b.textContent="Zapisano jako zrobione";b.disabled=true;updateProgress()}});
   /* zmiana karty w czasie arkusza: zapamiętujemy chwilę wyjścia (X.away), po powrocie pytamy, czy czas miał lecieć */
@@ -1265,7 +1291,7 @@ function openEditor(id){enableEdit(true);const ed=$("edt");
   renderEList();if(id)selectTask(id);else if(!EDIT.cur)$("eSearch").focus();updEditCount()}
 function closeEditor(){$("edt").hidden=true;EDIT.open=false;if($("study").hidden)document.body.style.overflow="";updEditCount();
   /* odśwież karty zmienionych zadań widoczne na liście */
-  document.querySelectorAll("#list .card").forEach(c=>{if(!EDIT.touched.has(c.dataset.id))return;const w=document.createElement("div");w.innerHTML=cardHTML(byId[c.dataset.id]);const n=w.firstChild;c.replaceWith(n);typeset(n)});
+  document.querySelectorAll("#list .card").forEach(c=>{if(!EDIT.touched.has(c.dataset.id))return;redrawCard(c)});
   EDIT.touched.clear()}
 function initEditor(){
   $("edFab").onclick=()=>openEditor();

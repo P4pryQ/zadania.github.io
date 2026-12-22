@@ -4,6 +4,7 @@
 Wejście:  tasks.json   (surowe dane z generatora – NIE edytuj ręcznie)
           images.json  (rysunki: id -> data URI)
           fixes/merge_formuly.json (pary identycznych zadań formuły 2015 i 2023 do scalenia)
+          umiejetnosci.json (umiejętności do przycisku „Podobne zadania” -> pola "skills" i "same")
           fixes/*.json (ręczne poprawki):
             - fixes/<id>.json       – poprawka jednego zadania (nazwa pliku = id zadania)
             - fixes/fixes_NN.json   – partia poprawek: {"<id>": {...poprawka...}, ...}
@@ -55,6 +56,7 @@ LEGACY = {"formula"}                # dawne pole: "formula": "2015" == "formulas
 NEW_REQUIRED = [f for f in FIELDS if f not in ("id", "review", "formulas")]
 MERGE = FIXES / "merge_formuly.json"
 IMG_DIR = FIXES / "img"
+SKILLS = ROOT / "umiejetnosci.json"
 IMG_MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml"}
 LEVELS = {"podstawowy", "rozszerzony"}
 FORMULAS = {"2023", "2015"}      # formuła egzaminu maturalnego
@@ -304,6 +306,34 @@ def merge_formulas(clean, fixes):
     return len(drop), errors, diffs
 
 
+def add_skills(clean):
+    """Dopisuje zadaniom "skills" (nazwy umiejętności) i "same" (id niemal identycznych zadań) z umiejetnosci.json.
+    Zwraca (błędy, id zadań z opisanych działów bez żadnej umiejętności)."""
+    if not SKILLS.exists():
+        return [], []
+    try:
+        data = load_json(SKILLS)
+    except json.JSONDecodeError as e:
+        return [f"{SKILLS.name}: niepoprawny JSON ({e})"], []
+    by, errors = {t["id"]: t for t in clean}, []
+    for section, skills in data.get("dzialy", {}).items():
+        for skill, ids in skills.items():
+            for tid in ids:
+                if tid not in by:
+                    errors.append(f"{SKILLS.name}: „{skill}” – nie ma zadania '{tid}' (scalone zadanie 2015 ma id wersji 2023)")
+                elif skill in by[tid].setdefault("skills", []):
+                    errors.append(f"{SKILLS.name}: „{skill}” – '{tid}' wpisane dwa razy")
+                else:
+                    by[tid]["skills"].append(skill)
+    for group in data.get("te_same", []):
+        for tid in group:
+            if tid not in by:
+                errors.append(f"{SKILLS.name}: te_same – nie ma zadania '{tid}'")
+            else:
+                by[tid]["same"] = sorted(set(by[tid].get("same", [])) | (set(group) - {tid}))
+    return errors, [t["id"] for t in clean if t["section"] in data.get("dzialy", {}) and not t.get("skills")]
+
+
 def main():
     tasks = load_json(TASKS)
     images = load_images()
@@ -344,6 +374,12 @@ def main():
     if merr:
         print("BŁĘDY w scalaniu formuł:", *merr, sep="\n  ", file=sys.stderr)
         sys.exit(1)
+    serr, untagged = add_skills(clean)
+    if serr:
+        print("BŁĘDY w umiejętnościach:", *serr, sep="\n  ", file=sys.stderr)
+        sys.exit(1)
+    if untagged:
+        print(f"Uwaga: {len(untagged)} zadań z opisanych działów nie ma umiejętności (bez przycisku „Podobne zadania”):", *untagged, sep="\n  ")
     kept = {t["id"] for t in clean}
     review = [r for r in review if r["id"] in kept]
     stats = Counter(c for r in review for c in r["issues"])

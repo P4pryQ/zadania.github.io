@@ -240,3 +240,7 @@ h1{font-size:1.22rem;line-height:1.3}.sub{font-size:.82rem}
 @media (pointer:coarse){#syBody summary{min-height:44px;padding:10px 0}#syBody details{padding:0 12px}}
 .syqr{display:block;width:min(200px,60vw);margin:6px auto 10px;border-radius:10px;border:1px solid var(--bd)}
 .syr{display:flex;gap:8px;flex-wrap:wrap}.syr input{flex:1 1 220px;min-width:0;text-transform:uppercase;font-family:ui-monospace,Consolas,monospace}.syr input::placeholder{text-transform:none}
+/* podobne zadania */
+.simb{margin-right:auto;font-size:.84rem;padding:6px 12px;min-height:36px}.simb[aria-expanded="true"]{border-color:var(--ac);color:var(--ac);background:var(--acbg)}
+.sim{margin:-4px 0 18px;padding:2px 0 0 14px;border-left:3px solid var(--ac)}.simh{display:flex;align-items:center;justify-content:space-between;gap:8px}.simy{margin:6px 0 5px;font-size:.84rem;color:var(--mut)}.simw{border-color:var(--ac);color:var(--ac)}
+@media (max-width:640px){.sim{padding-left:8px}.simb{min-height:44px}.foot{flex-wrap:wrap}}

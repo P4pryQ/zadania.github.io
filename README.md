@@ -5,10 +5,11 @@
 | `tasks.json` | surowe dane zadań z generatora – nie edytuj ręcznie |
 | `images.json` | rysunki do zadań (`id` → data URI), odwołania `[[FIG:id]]` w treści |
 | `fixes/` | ręczne poprawki, jeden plik na zadanie (opis w `fixes/README.md`) |
+| `umiejetnosci.json` | umiejętności zadań do przycisku „Podobne zadania” (nowemu zadaniu dopisz tu id przy 1–3 umiejętnościach; `clean_tasks.py` wypisze brakujące); `te_same` = niemal identyczne zadania, niepodpowiadane nawzajem |
 | `src/template.html` | szkielet strony z miejscami `{{STYLES}}`, `{{TASKS_JSON}}`, `{{IMAGES_JSON}}`, `{{APP_JS}}` |
 | `src/styles.css` | style |
 | `src/app.js` | logika (filtry, tryb nauki, generator arkusza, zgłoszenia) |
-| `clean_tasks.py` | `tasks.json` + `fixes/` → `build/tasks.clean.json` oraz raport `do-przegladu.json` |
+| `clean_tasks.py` | `tasks.json` + `fixes/` + `umiejetnosci.json` → `build/tasks.clean.json` oraz raport `do-przegladu.json` |
 | `build_site.py` | `src/` + `build/tasks.clean.json` + `images.json` → `index.html` + `img/` |
 | `do-oceny.json` | zgłoszenia wbudowane w stronę (np. trudność do ustalenia) – edytor dodaje je raz do listy zgłoszeń |
 | `index.html` | gotowa strona (generowana – nie edytuj ręcznie) |
