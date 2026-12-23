@@ -56,6 +56,8 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_48.json` – 35 nowych zadań: grudzień 2022 (próbny CKE, formuła 2023). Zad. 5 pominięte, bo jest już jako p-2023sierpienpoprawkowapodstawowa-30.
 
+`fixes_71.json` – 6 zadań z literami do tabeli: dopisane „……” w miejscach na odpowiedź i sama lista liter w wyniku (`B, D`), żeby strona pokazała listy wyboru.
+
 `fixes_49.json` – 35 nowych zadań: marzec 2021 (próbny CKE, formuła 2015).
 
 `fixes_50.json` – 35 nowych zadań: maj 2021 (główny, formuła 2015).

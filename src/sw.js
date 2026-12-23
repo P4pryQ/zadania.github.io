@@ -38,7 +38,8 @@ self.addEventListener("fetch", e => {
   const same = url.origin === self.location.origin;
   if (!same && url.hostname !== "cdn.jsdelivr.net") return;
 
-  if (req.mode === "navigate" || (same && /\/(index\.html)?$/.test(url.pathname))) {
+  // tylko sama strona – inne pliki otwierane w nowej karcie (np. karta wzorów PDF) idą niżej, pod własnym adresem
+  if (same && /\/(index\.html)?$/.test(url.pathname)) {
     // najpierw pamięć telefonu; sieć tylko, gdy strony jeszcze nie ma (pierwsze otwarcie)
     e.respondWith(caches.open(CACHE).then(c => c.match("./").then(hit => hit || fetch(req).then(r => {
       if (r.ok && !url.search) c.put("./", r.clone());

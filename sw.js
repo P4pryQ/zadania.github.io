@@ -5,7 +5,7 @@
      a przy instalacji pobierana jest tylko strona i pliki, których jeszcze nie ma w telefonie –
      rysunki (nazwa = skrót treści), karta wzorów i MathJax są kopiowane ze starej wersji, bez pobierania,
    - postęp ucznia (localStorage) nie jest tu ruszany – zostaje przy aktualizacjach. */
-const VERSION = "9960242df5c7";
+const VERSION = "d5ca5d0d1446";
 const CACHE = "matura-" + VERSION;
 const PRECACHE = [
 "./",
@@ -474,7 +474,8 @@ self.addEventListener("fetch", e => {
   const same = url.origin === self.location.origin;
   if (!same && url.hostname !== "cdn.jsdelivr.net") return;
 
-  if (req.mode === "navigate" || (same && /\/(index\.html)?$/.test(url.pathname))) {
+  // tylko sama strona – inne pliki otwierane w nowej karcie (np. karta wzorów PDF) idą niżej, pod własnym adresem
+  if (same && /\/(index\.html)?$/.test(url.pathname)) {
     // najpierw pamięć telefonu; sieć tylko, gdy strony jeszcze nie ma (pierwsze otwarcie)
     e.respondWith(caches.open(CACHE).then(c => c.match("./").then(hit => hit || fetch(req).then(r => {
       if (r.ok && !url.search) c.put("./", r.clone());

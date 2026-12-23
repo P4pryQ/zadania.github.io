@@ -1,0 +1,32 @@
+{
+ "p-2023czerwiecmaturapodstawowa-13.1": {
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ narysowano wykres funkcji $y=f(x)$ (zobacz rysunek).\n[[FIG:turapodstawowaa-p13-0]]\nUzupełnij tabelę. Wpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–F.\nDziedziną funkcji $f$ jest zbiór ……\nZbiorem wartości funkcji $f$ jest zbiór ……\nA. $[-3,-1]\\cup [1,3]$\nB. $(-3,3)$\nC. $(-3,-1)\\cup (1,3)$\nD. $[-5,-1]\\cup [1,5]$\nE. $(-5,5)$\nF. $(-5,-1)\\cup (1,5)$",
+  "answer": "F, A",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ },
+ "p-2023grudzienprobnapodstawowa-16": {
+  "question": "Dane są dwa kąty o miarach $\\alpha$ oraz $\\beta$, spełniające warunki:\n$\\alpha \\in (0^{\\circ},180^{\\circ})$ i $\\operatorname{tg}\\alpha =-\\frac{2}{3}$ oraz $\\beta \\in (0^{\\circ},180^{\\circ})$ i $\\cos \\beta =\\frac{1}{\\sqrt{10}}$ .\nNa rysunkach A–F w kartezjańskim układzie współrzędnych $(x,y)$ zaznaczono różne kąty\n– w tym kąt o mierze $\\alpha$ oraz kąt o mierze $\\beta$. Jedno z ramion każdego z tych kątów pokrywa się z dodatnią półosią $Ox$, a drugie przechodzi przez jeden z punktów o współrzędnych całkowitych: $A$ lub $B$, lub $C$, lub $D$, lub $E$, lub $F$.\nUzupełnij tabelę. Wpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–F.\n16.1. Kąt $\\alpha$ jest zaznaczony na rysunku ……\n16.2. Kąt $\\beta$ jest zaznaczony na rysunku ……\nA.\n[[FIG:obnapodstawowaa-p87-0]]\nC.\n[[FIG:obnapodstawowaa-p87-1]]\nE.\n[[FIG:obnapodstawowaa-p87-2]]",
+  "answer": "B, D",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-5": {
+  "question": "Dane są dwie przecinające się proste. Miary kątów utworzonych przez te proste zapisano za pomocą wyrażeń algebraicznych (zobacz rysunek).\n[[FIG:zckepodstawowaa-p178-0]]\nDokończ zdanie. Wybierz dwie odpowiedzi, tak aby dla każdej z nich dokończenie poniższego zdania było prawdziwe.\nUkładem równań, w którym zapisano prawidłowe zależności między miarami kątów utworzonych przez te proste, jest układ …… oraz ……\nA. $\\begin{cases}(\\alpha +\\beta )+\\beta =90^{\\circ}\\\\ \\alpha +\\beta =2\\alpha -\\beta\\end{cases}$\nB. $\\begin{cases}(\\alpha +\\beta )+\\beta =180^{\\circ}\\\\ \\alpha +\\beta =2\\alpha -\\beta\\end{cases}$\nC. $\\begin{cases}(\\alpha +\\beta )+\\beta =180^{\\circ}\\\\ \\beta =2\\alpha -\\beta\\end{cases}$\nD. $\\begin{cases}\\alpha +\\beta =90^{\\circ}\\\\ \\beta =2\\alpha -\\beta\\end{cases}$\nE. $\\begin{cases}\\alpha +\\beta =2\\alpha -\\beta\\\\ 180^{\\circ}-(2\\alpha -\\beta )=\\beta\\end{cases}$\nF. $\\begin{cases}3\\alpha +2\\beta =360^{\\circ}\\\\ 2\\alpha -\\beta =2\\beta\\end{cases}$",
+  "answer": "B, E",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ },
+ "p-2023przykladowyarkuszckepodstawowa-19": {
+  "question": "Na płaszczyźnie, w kartezjańskim układzie współrzędnych $(x,y)$, dana jest prosta $k$ o równaniu $y=-3x+1$.\nDokończ zdania. Wybierz odpowiedź spośród A–D oraz odpowiedź spośród E–H.\n19.1. Jedną z prostych równoległych do prostej $k$ jest prosta o równaniu ……\nA. $y=3x+2$\nB. $y=-3x+2$\nC. $y=\\frac{1}{3}x+1$\nD. $y=-\\frac{1}{3}x+1$\n19.2. Jedną z prostych prostopadłych do prostej $k$ jest prosta o równaniu ……\nE. $y=\\frac{1}{3}x+2$\nF. $y=-\\frac{1}{3}x+2$\nG. $y=3x+1$\nH. $y=-3x+1$",
+  "answer": "B, E",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ },
+ "p-2024czerwiecmaturapodstawowa-32": {
+  "question": "Właściciel sklepu z zabawkami przeprowadził lokalne badanie rynkowe dotyczące wpływu zmiany ceny zestawu klocków na liczbę kupujących ten produkt. Z badania wynika, że dzienny przychód $P$ ze sprzedaży zestawów klocków, w zależności od kwoty obniżki ceny zestawu o $x$ zł, wyraża się wzorem\n$P(x)=(70-x)(20+x)$\ngdzie $x$ jest liczbą całkowitą spełniającą warunki $x\\ge 0$ i $x\\le 60$.\nUzupełnij tabelę. Wpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–E.\n32.1. Dzienny przychód ze sprzedaży zestawów klocków będzie największy, gdy liczba $x$ jest równa ……\n32.2. Dzienny przychód ze sprzedaży zestawów klocków będzie równy 800 zł, gdy liczba $x$ jest równa ……\nA. 25 B. 30 C. 45 D. 50 E. 60",
+  "answer": "A, E",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ },
+ "p-2024majmaturapodstawowa-14.4": {
+  "question": "W kartezjańskim układzie współrzędnych $(x,y)$ przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej $f$ (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osiami układu współrzędnych mają obie współrzędne całkowite.\n[[FIG:p-2024majmaturapodstawowa-f14]]\nFunkcje kwadratowe $g$ oraz $h$ są określone za pomocą funkcji $f$ następująco: $g(x)=f(x+3)$, $h(x)=f(-x)$.\nNa rysunkach A–F przedstawiono, w kartezjańskim układzie współrzędnych $(x,y)$, fragmenty wykresów różnych funkcji – w tym fragment wykresu funkcji $g$ oraz fragment wykresu funkcji $h$.\nUzupełnij tabelę. Każdej z funkcji $g$ oraz $h$ przyporządkuj fragment jej wykresu.\nWpisz w każdą pustą komórkę tabeli właściwą odpowiedź, wybraną spośród oznaczonych literami A–F.\nFragment wykresu funkcji $y=g(x)$ przedstawiono na rysunku ……\nFragment wykresu funkcji $y=h(x)$ przedstawiono na rysunku ……\n[[FIG:turapodstawowaa-p353-0]]\n[[FIG:turapodstawowaa-p354-0]]",
+  "answer": "A, E",
+  "_note": "oznaczone miejsca na odpowiedź (w arkuszu puste komórki tabeli) – na stronie lista wyboru"
+ }
+}

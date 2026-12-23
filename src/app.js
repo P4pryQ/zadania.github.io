@@ -107,25 +107,38 @@ function rich(s,blk){let k=0;return cleanLines(s).flatMap(splitBullets).flatMap(
   return '<div class="ln'+(eq?" eq":"")+(li?" li":"")+'">'+(blk&&!eq?l.split(/(\$[^$]*\$)/).map((x,i)=>i%2?esc(x):esc(x).replace(BLANK_RE,()=>blk(k++))).join(""):esc(l))+"</div>";}).join("")}
 /* zadania z kilkoma wykropkowanymi miejscami: osobne pole w miejscu każdej luki
    - odpowiedź „1. …; 2. …”, „1) …; 2) …” albo litery „C, F”, liczba części = liczba luk w treści (inaczej zwykłe jedno pole),
-   - litery wpisywane w jednym zdaniu („… oraz …”) – w dowolnej kolejności, pozostałe – po kolei. */
+   - same litery (albo „A albo B oraz 1., 2. albo 3.”, wynik „A, 2”) – wybierane z listy; druga odmiana ma listy pod treścią (below),
+   - litery w jednym zdaniu („… oraz …”) – w dowolnej kolejności, pozostałe – po kolei. */
 const BLANK_RE=/(?:…|\.{3,})[….]*/g;
 const blankCache=new Map();
+/* litery do wyboru w kolejnych lukach: „spośród A–D oraz … spośród E–H” (osobno) albo jeden zakres „A–F” */
+function blankOpts(q,n){const all="ABCDEFGH",rg=(a,b)=>all.slice(all.indexOf(a),all.indexOf(b)+1).split("");
+  const two=q.match(/spośród ([A-H])–([A-H]) oraz odpowiedź spośród ([A-H])–([A-H])/);if(two&&n===2)return[rg(two[1],two[2]),rg(two[3],two[4])];
+  const m=q.match(/literami\s+A–([B-H])/);return Array(n).fill(rg("A",m?m[1]:"F"))}
 function blankParts(t){if(!t||t.type!=="open")return null;if(blankCache.has(t.id))return blankCache.get(t.id);
   const a=String(t.answer||"").trim();let p=null,r=null;
   if(/^1[.)]\s/.test(a))p=a.split(/;\s*(?=\d+[.)]\s)/).map(x=>x.replace(/^\d+[.)]\s+/,"").trim());
-  else if(/^[A-F](\s*,\s*[A-F])+$/.test(a))p=a.split(",").map(x=>x.trim());
+  else if(/^[A-C]\s*,\s*[1-3]$/.test(a)){const q=t.question,L=/odpowiedź A, B albo C/.test(q)?3:2,D=/1\. albo 2\./.test(q)&&!/2\. albo 3\./.test(q)?2:3;
+    r={parts:a.split(",").map(x=>x.trim()),letters:true,any:false,below:true,opts:[["A","B","C"].slice(0,L),["1","2","3"].slice(0,D)]}}
+  else if(/^[A-H](\s*,\s*[A-H])+$/.test(a))p=a.split(",").map(x=>x.trim());
   if(p&&p.length>1&&p.every(Boolean)){
     const per=cleanLines(t.question).map(l=>/^\$[^$]*\$$/.test(l)||/^\[\[FIG:/.test(l)?0:l.split(/(\$[^$]*\$)/).filter((x,i)=>!(i%2)).reduce((n,x)=>n+(x.match(BLANK_RE)||[]).length,0)),
-      n=per.reduce((x,y)=>x+y,0),letters=p.every(x=>/^[A-F]$/.test(x));
-    if(n===p.length)r={parts:p,letters,any:letters&&per.some(x=>x===n)}}
+      n=per.reduce((x,y)=>x+y,0),letters=p.every(x=>/^[A-H]$/.test(x));
+    if(n===p.length)r={parts:p,letters,any:letters&&per.some(x=>x===n),opts:letters?blankOpts(t.question,n):null}}
   blankCache.set(t.id,r);return r}
-function blankHTML(bl,k,v){return'<input type="text" class="blk'+(bl.letters?" let":"")+'" data-b="'+k+'" aria-label="Odpowiedź w miejscu '+(k+1)+'" value="'+esc(v||"")+'" autocomplete="off" autocapitalize="'+(bl.letters?"characters":"off")+'" autocorrect="off" spellcheck="false" enterkeyhint="next">'}
+function blankHTML(bl,k,v){
+  if(bl.letters){v=String(v||"").trim().toUpperCase();return'<select class="blk let" data-b="'+k+'" aria-label="Odpowiedź w miejscu '+(k+1)+'"><option value="">–</option>'+bl.opts[k].map(o=>'<option'+(o===v?" selected":"")+">"+o+"</option>").join("")+"</select>"}
+  return'<input type="text" class="blk" data-b="'+k+'" aria-label="Odpowiedź w miejscu '+(k+1)+'" value="'+esc(v||"")+'" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">'}
 const blankVals=()=>[...document.querySelectorAll("#studyBody .blk")].map(i=>i.value);
 /* które luki wypełniono dobrze (tablica true/false) */
 function blankScore(t,vals){const b=blankParts(t);
-  if(b.any){const want=new Set(b.parts),seen=new Set();return b.parts.map((_,k)=>{const v=String(vals[k]||"").toUpperCase().replace(/[^A-F]/g,"");const g=v.length===1&&want.has(v)&&!seen.has(v);seen.add(v);return g})}
+  if(b.letters&&!b.any)return b.parts.map((c,k)=>String(vals[k]||"").trim().toUpperCase()===c);
+  if(b.any){const want=new Set(b.parts),seen=new Set();return b.parts.map((_,k)=>{const v=String(vals[k]||"").toUpperCase().replace(/[^A-H]/g,"");const g=v.length===1&&want.has(v)&&!seen.has(v);seen.add(v);return g})}
   return b.parts.map((c,k)=>checkAnswer(String(vals[k]||""),c))}
-const blankHint=bl=>'<p class="xmeta">Wpisz odpowiedzi w wykropkowanych miejscach w treści'+(bl.letters?" (litery)":"")+(bl.any?", w dowolnej kolejności":"")+".</p>";
+const blankHint=(bl,av)=>bl.below?'<div class="blrow"><span>Twoja odpowiedź:</span>'+bl.parts.map((_,k)=>blankHTML(bl,k,av&&av[k])).join("<span>oraz</span>")+"</div>"
+  :'<p class="xmeta">'+(bl.letters?"Wybierz odpowiedzi z list w treści zadania":"Wpisz odpowiedzi w wykropkowanych miejscach w treści")+(bl.any?", w dowolnej kolejności":"")+".</p>";
+/* kilka części odpowiedzi: „A oraz 2” w jednej linii albo każda część w osobnej */
+const partsHTML=(bl,a)=>bl&&bl.below?a.join(" oraz "):partLines(a);
 const partHTML=(bl,x)=>bl.letters?"<b>"+esc(x)+"</b>":esc(x.indexOf("$")>=0?x:"$"+x+"$");
 let lastBlk=null;
 /* pole, do którego wpisują przyciski matematyczne: ostatnio używane (wynik, luka, rozwiązanie, dowód),
@@ -577,12 +590,12 @@ function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
   const t=S.list[S.i],bl=blankParts(t);S.answered=false;
   let h=head()+'<div class="card"><div class="bds" style="margin:0 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+"</div>"+coreNote(t)
-   +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
+   +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
   else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><textarea class="sinp swk" id="sWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – AI oceni je, wskaże błąd albo poprowadzi dalej" autocapitalize="off" spellcheck="false"></textarea>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="proof"){h+='<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
+  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="'+aiHint("wskaże błąd albo poprowadzi dalej")+'" autocapitalize="off" spellcheck="false"></textarea>')+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
+  else if(t.type==="proof"){h+=aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea>')+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML){
@@ -600,7 +613,7 @@ function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim())
   finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t))}
 function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,ok=!skip&&c===good.length;
   ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
-  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partLines(bl.parts.map(x=>partHTML(bl,x)));
+  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb)}
 function checkOpen(skip){if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
@@ -654,7 +667,7 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
   addEventListener("pagehide",()=>{if(X&&saveT)saveExam()});   // zamknięcie strony – dopisz odłożony zapis
   $("studyBody").addEventListener("keydown",e=>{if(e.key!=="Enter")return;
     if(e.target.id==="sIn"&&S&&!S.answered){e.preventDefault();checkOpen(false);return}
-    if(e.target.classList.contains("blk")){e.preventDefault();const ins=[...document.querySelectorAll("#studyBody .blk")],n=ins[ins.indexOf(e.target)+1];   // Enter: następna luka, w ostatniej – Sprawdź
+    if(e.target.classList.contains("blk")&&e.target.tagName!=="SELECT"){e.preventDefault();const ins=[...document.querySelectorAll("#studyBody .blk")],n=ins[ins.indexOf(e.target)+1];   // Enter: następna luka, w ostatniej – Sprawdź
       if(n)n.focus();else if(S&&!S.answered)checkOpen(false);else e.target.blur()}});
   $("studyBody").addEventListener("focusin",e=>{if(e.target.matches(MATH_FIELDS))lastBlk=e.target});
   /* przycisk matematyczny nie zabiera fokusu z pola – na telefonie klawiatura nie chowa się przy każdym stuknięciu */
@@ -737,8 +750,8 @@ function tickExam(){if(!X||X.done){clearInterval(xTimer);xTimer=null;return}cons
   if(el){const v=fmtTime(l);if(el.textContent!==v)el.textContent=v;el.classList.toggle("low",l<15*60000&&!X.paused&&!X.away)}if(l<=0)finishExam(true)}
 const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.every(Boolean):!!(a&&String(a).trim())};
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
-function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:a?[a]:[];
-  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span>'+(X.away?"":'<button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ i sprawdź</button>')+"</div>";
+function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:!a?[]:bl&&bl.letters?String(a).split(/[\s,;]+/):[a];
+  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span>'+(X.away?"":'<button id="xPause" aria-label="'+(X.paused?"Wznów czas":"Pauza")+'" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":'⏸<span class="xl"> Pauza</span>')+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ<span class="xl"> i sprawdź</span></button>')+"</div>";
   if(X.away){const d=Date.now()-X.away,run=X.start+X.dur-Date.now();
     h+='<div class="card xpz"><p><b>Karta z arkuszem była nieaktywna przez '+fmtTime(d)+'.</b></p><p class="xmeta">Czy w tym czasie zegar miał odliczać czas? Do wyboru licznik stoi, a zadania są ukryte.</p>'
      +'<div class="btns"><button class="pri" id="xAwayBack">Przywróć czas sprzed wyjścia<small>zostanie '+fmtTime(examLeft())+'</small></button><button id="xAwayRun">Czas leciał<small>'+(run>0?"zostanie "+fmtTime(run):"czas minął – arkusz się zakończy")+"</small></button></div></div>";
@@ -747,20 +760,20 @@ function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xI
     setHTML($("studyBody"),h);$("study").scrollTop=0;return}
   h+='<div class="xnav" aria-label="Spis zadań">'+X.ids.map((id,j)=>'<button data-xj="'+j+'" class="'+(xAnswered(id)?"an":"")+'"'+(j===X.i?' aria-current="true"':"")+">"+esc(xItem(id).number)+"</button>").join("")+"</div>";
   h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"
-   +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question,bl?k=>blankHTML(bl,k,av[k]):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
+   +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k,av[k]):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd")h+=["A","B","C","D"].map(k=>'<button class="optb'+(a===k?" sel":"")+'" data-xo="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("");
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
-  else if(t.type==="open"&&bl)h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
+  else if(t.type==="open"&&bl)h+=blankHint(bl,av)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
   else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"
-    +'<textarea class="sinp swk" id="xWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – po zakończeniu arkusza oceni je AI" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>"+aiPrivHTML(true);
-  else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"+aiPrivHTML(true);
-  h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":"Zakończ i sprawdź")+"</button></div></div>";
+    +aiField('<textarea class="sinp swk" id="xWork" rows="4" placeholder="'+aiHint("")+'" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>")+aiPrivHTML(true);
+  else if(t.type==="proof")h+=aiField('<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea>')+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"+aiPrivHTML(true);
+  h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":'Zakończ<span class="xl"> i sprawdź</span>')+"</button></div></div>";
   setHTML($("studyBody"),h);
   if(t.type==="pf"&&Array.isArray(a))document.querySelectorAll("[data-xpf]").forEach((r,k)=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===a[k])));
   typeset($("studyBody"));$("study").scrollTop=0;
   const cur=document.querySelector('.xnav [aria-current="true"]');if(cur){const nv=cur.parentNode;nv.scrollLeft=cur.offsetLeft-nv.clientWidth/2+cur.offsetWidth/2}}
 function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!=="proof").length;
-  if(!b.dataset.arm){b.dataset.arm=1;b.textContent=n?"Na pewno? Bez odpowiedzi: "+n:"Na pewno zakończyć?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent=b.id==="xEnd"?"Zakończ i sprawdź":"Zakończ i sprawdź";b.classList.remove("dng")}},4000);return}
+  if(!b.dataset.arm){const old=b.innerHTML;b.dataset.arm=1;b.textContent=n?"Na pewno? Bez odpowiedzi: "+n:"Na pewno zakończyć?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.innerHTML=old;b.classList.remove("dng")}},4000);return}
   finishExam(false)}
 function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(X.done){resultClick(b);return}
@@ -799,7 +812,7 @@ function yourAnswerHTML(t,a){
   if(a==null||(Array.isArray(a)?!a.some(Boolean):!String(a).trim()))return'<span class="muted">brak odpowiedzi</span>';
   if(t.type==="abcd")return"<b>"+esc(a)+".</b> "+(t.options&&t.options[a]?esc(t.options[a]):"");
   if(t.type==="pf")return partLines(a.map(v=>PF_NAME[v]||"—"));
-  if(Array.isArray(a))return partLines(a.map(v=>String(v||"").trim()?esc(v):'<span class="muted">—</span>'));
+  if(Array.isArray(a))return partsHTML(blankParts(t),a.map(v=>String(v||"").trim()?esc(v):'<span class="muted">—</span>'));
   return esc(a)}
 function renderExamResult(){const sh=sheetOf(X),[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
@@ -813,7 +826,7 @@ function renderExamResult(){const sh=sheetOf(X),[p,m]=examTotals(),used=(X.end||
      +(X.work&&X.work[id]&&String(X.work[id]).trim()?'<div class="xa"><b>Twoje rozwiązanie:</b><div class="awk">'+esc(X.work[id])+"</div></div>":"")
      +'<div class="aiw" data-ai="'+esc(id)+'">'+(X.ai&&X.ai[id]?aiHTML(X.ai[id],t.points):"")+"</div>"
      +(t.type==="proof"?"":'<div class="xa"><b>Poprawna:</b> '+answerHTML(t)+"</div>")
-     +(t.type==="open"&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
+     +(t.type==="open"&&!(blankParts(t)||{}).letters&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
      +'<details><summary>Treść i rozwiązanie</summary><div class="d">'+questionHTML(t,"data-none")+'</div><div class="ans">'+solutionHTML(t)+"</div></details></div>"});
   setHTML($("studyBody"),h);$("study").scrollTop=0;typesetResult()}
 /* wynik arkusza (ok. 35 kart): wzory składane w kartach blisko ekranu, a treść i rozwiązanie dopiero po otwarciu */
@@ -930,6 +943,11 @@ function aiHTML(o,max){const lines=s=>String(s||"").split("\n").map(l=>l.trim())
     +(o.wyjasnienie?'<div class="aie">'+lines(o.wyjasnienie)+"</div>":"")
     +(o.dalej?"<details open><summary>"+(o.status==="bledne"?"Poprawne rozwiązanie od tego miejsca":o.status==="niedokonczone"?"Jak dokończyć":"Rozwiązanie krok po kroku")+'</summary><div class="aid">'+lines(o.dalej)+"</div></details>":"")
     +'<div class="aim">Ocena AI może się mylić – w razie wątpliwości porównaj z rozwiązaniem.</div></div>'}
+/* podpowiedź w polu rozwiązania (tryb nauki / arkusz); na telefonie krótsza, żeby mieściła się w całości */
+const aiHint=study=>innerWidth<=640?"Twoje rozwiązanie (nieobowiązkowe) – "+(study?"AI je oceni i wskaże błąd":"po zakończeniu arkusza oceni je AI")
+  :"Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – "+(study?"AI oceni je, "+study:"po zakończeniu arkusza oceni je AI");
+/* pole, którego treść ocenia AI: znaczek w prawym górnym rogu */
+function aiField(ta){return'<div class="aifld">'+ta+'<span class="aiic" title="To pole może ocenić AI" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M10 3l2.1 5.9L18 11l-5.9 2.1L10 19l-2.1-5.9L2 11l5.9-2.1z"/><path d="M19 2l.9 2.6 2.6.9-2.6.9L19 9l-.9-2.6-2.6-.9 2.6-.9z"/></svg>AI</span></div>'}
 /* przy polach, których treść może trafić do AI */
 function aiPrivHTML(exam){return'<p class="aipr">'+(exam?"Po zakończeniu arkusza wpisana treść może zostać wysłana do oceny AI (Google Gemini).":"„Oceń z AI” wysyła wpisaną treść do Google (Gemini).")+' Nie wpisuj danych osobowych. <button type="button" class="lnk" data-priv>Prywatność</button></p>'}
 function aiBarHTML(any){return'<div class="aibar" id="sAiBox"><button id="sAi">Oceń z AI</button><span class="xmeta">'+(any?"AI oceni wpisane rozwiązanie, wskaże błąd albo poprowadzi dalej.":"Wpisz swoje obliczenia w polu „Twoje rozwiązanie” powyżej, a AI je oceni.")+"</span></div>"}
