@@ -34,6 +34,9 @@ Scalanie formuł (fixes/merge_formuly.json): {"pairs": {"<id zadania 2015>": "<i
   i postęp „Zrobione”) dostaje "formulas": ["2015", "2023"] oraz "also": [{id, formula, sheet, number, page, points}]
   z danymi arkusza 2015. Usunięcie pary z pliku cofa scalenie. Jeśli poprawka zadania 2023 sama ustawia "formulas",
   wygrywa ta poprawka.
+
+Powtórki w arkuszach (fixes/arkusze_powtorki.json): zadanie arkusza, które jest już w bazie z innego arkusza, nie jest
+  dodawane drugi raz – istniejące zadanie dostaje kolejny wpis w "also", więc arkusz jest kompletny.
 """
 import json
 import re
@@ -55,6 +58,7 @@ META = {"_ignore", "_note", "_drop", "_new"}
 LEGACY = {"formula"}                # dawne pole: "formula": "2015" == "formulas": ["2015"]
 NEW_REQUIRED = [f for f in FIELDS if f not in ("id", "review", "formulas")]
 MERGE = FIXES / "merge_formuly.json"
+REPEATS = FIXES / "arkusze_powtorki.json"
 IMG_DIR = FIXES / "img"
 SKILLS = ROOT / "umiejetnosci.json"
 CORE = ROOT / "podstawa2023.json"
@@ -147,7 +151,7 @@ def load_fixes(ids):
         return fixes, errors, files, new_ids
     loaded = []
     for p in sorted(FIXES.glob("*.json")):
-        if p == MERGE:
+        if p in (MERGE, REPEATS):
             continue
         try:
             data = load_json(p)
@@ -307,6 +311,41 @@ def merge_formulas(clean, fixes):
     return len(drop), errors, diffs
 
 
+def add_repeats(clean):
+    """Dopisuje arkuszom zadania, które są już w bazie z innego arkusza (REPEATS), i sprawdza sumę punktów. Zwraca błędy."""
+    if not REPEATS.exists():
+        return []
+    try:
+        sheets = load_json(REPEATS)["sheets"]
+    except (json.JSONDecodeError, KeyError, TypeError) as e:
+        return [f"{REPEATS.name}: niepoprawny plik ({e!r})"]
+    by, errors = {t["id"]: t for t in clean}, []
+
+    def in_sheet(sh):
+        return [(p["number"], t["points"]) for t in clean if t["level"] == sh["level"]
+                for p in [t, *t.get("also", [])] if p["sheet"] == sh["sheet"]]
+
+    for sh in sheets:
+        taken = {n for n, _ in in_sheet(sh)}
+        if not taken:
+            errors.append(f"{REPEATS.name}: nie ma arkusza „{sh['sheet']}” ({sh['level']})")
+            continue
+        for it in sh["tasks"]:
+            t = by.get(it["task"])
+            if t is None or t["level"] != sh["level"]:
+                errors.append(f"{REPEATS.name}: brak zadania '{it['task']}' na poziomie {sh['level']}")
+            elif it["number"] in taken or sh["sheet"] in {p["sheet"] for p in [t, *t.get("also", [])]}:
+                errors.append(f"{REPEATS.name}: „{sh['sheet']}” – zad. {it['number']} albo '{it['task']}' już jest w tym arkuszu")
+            else:
+                taken.add(it["number"])
+                t.setdefault("also", []).append({"id": it["task"], "formula": "2015", "sheet": sh["sheet"],
+                                                 "number": it["number"], "page": it["page"], "points": t["points"]})
+        total = sum(p for _, p in in_sheet(sh))
+        if total != sh["points"]:
+            errors.append(f"{REPEATS.name}: „{sh['sheet']}” ({sh['level']}) ma {total} pkt zamiast {sh['points']}")
+    return errors
+
+
 def add_skills(clean):
     """Dopisuje zadaniom "skills" (nazwy umiejętności) i "same" (id niemal identycznych zadań) z umiejetnosci.json.
     Zwraca (błędy, id zadań z opisanych działów bez żadnej umiejętności)."""
@@ -395,6 +434,10 @@ def main():
     merged, merr, mdiffs = merge_formulas(clean, fixes)
     if merr:
         print("BŁĘDY w scalaniu formuł:", *merr, sep="\n  ", file=sys.stderr)
+        sys.exit(1)
+    rerr = add_repeats(clean)
+    if rerr:
+        print("BŁĘDY w powtórkach arkuszy:", *rerr, sep="\n  ", file=sys.stderr)
         sys.exit(1)
     serr, untagged = add_skills(clean)
     serr += add_core(clean)

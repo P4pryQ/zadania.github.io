@@ -7,9 +7,11 @@ const WEB3FORMS_ACCESS_KEY   = "f53dbade-cec1-44c1-8424-9a062cfa5afc"; // <- klu
 const PAGE_SIZE = 24;
 const DONE_KEY = "cke_done_tasks_v1";          // localStorage: tablica id zrobionych zadań
 const LEGACY_DONE_KEYS = ["matura_done_v1"];   // stare klucze – przenoszone jednorazowo do DONE_KEY
-const PREFS_KEY = "cke_done_prefs_v1";         // localStorage: filtr „Status” i „tylko niezrobione”
+const PREFS_KEY = "cke_done_prefs_v1";         // dawny klucz w localStorage (filtr „Status”) – tylko do usunięcia
+const FILT_KEY = "cke_filters_v1";             // sessionStorage: filtry listy – zostają po odświeżeniu, znikają po zamknięciu strony
 const RES_KEY = "cke_results_v1";              // localStorage: {id: {ok:1|0, n:liczba prób, t:czas}} – ostatni wynik w nauce/arkuszu
 const EXAM_KEY = "cke_exam_v1";                // localStorage: rozpoczęty arkusz na czas (odpowiedzi, start, czas)
+const START_KEY = "cke_start_v1";              // sessionStorage: wybory w oknach „Ucz się” i „Rozwiąż arkusz”
 const HIST_KEY = "cke_exam_hist_v1";           // localStorage: historia ukończonych arkuszy (kopie stanu arkusza z wynikiem)
 const PASS_PCT = 30;
 const AI_URL = "https://matura-ai.matura-ai.workers.dev";   // pośrednik oceny AI (folder ai-worker/, Cloudflare -> Gemini)
@@ -34,8 +36,7 @@ TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type];
   if(!Array.isArray(t.formulas))t.formulas=[String(t.formula||"2023")];delete t.formula;t.also=t.also||[];
 
   const m=t.sheet.match(/^(\S+) (\d{4})/); t.sheetKey=m?(+m[2])*100+(MONTHS[m[1]]||0):202300;
-  const p=t.number.split("."); t.numKey=(+p[0])*100+(+p[1]||0);
-  t.search=taskSearch(t); });
+  const p=t.number.split("."); t.numKey=(+p[0])*100+(+p[1]||0); });
 const SECTIONS = [...new Set(TASKS.map(t=>t.section))].sort((a,b)=>a.localeCompare(b,"pl"));
 /* arkusze: klucz „poziom|nazwa” -> zadania z numerem i stroną w TYM arkuszu (zadanie scalone należy do dwóch arkuszy) */
 const sheetKeyOf = name => {const m=String(name).match(/^(\S+) (\d{4})/);return m?(+m[2])*100+(MONTHS[m[1]]||0):0};
@@ -52,6 +53,8 @@ const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t
    3. NARZĘDZIA: tekst, wzory, porównywanie odpowiedzi
    ===================================================================== */
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+/* tekst do wyszukiwania powstaje dopiero przy pierwszym szukaniu (szybszy start na telefonie) */
+const searchOf=t=>t.search||(t.search=taskSearch(t));
 function taskSearch(t){return plain([t.question,Object.values(t.options||{}).join(" "),t.section,t.topic,t.sheet,t.number,...(t.also||[]).map(a=>a.sheet+" "+a.number)].join(" "))}
 /* „formuła 2015 · 2023” – zadanie scalone należy do obu formuł */
 const formulaLabel=t=>"formuła "+[...t.formulas].sort().join(" · ");
@@ -207,7 +210,28 @@ function answerHTML(t){
   if(t.type==="pf"&&/^[PF](\s*,\s*[PF])*$/.test(String(t.answer||"").trim()))return pfAnswerHTML(t);
   if(t.type==="abcd"){const k=t.answer.trim();return "<b>"+esc(k)+".</b> "+(t.options&&t.options[k]?esc(t.options[k]):"")}
   return rich(answerLines(t.answer))||'<span class="muted">Brak odpowiedzi w bazie.</span>'}
-function solutionHTML(t){return t.solution?rich(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
+/* ROZWIĄZANIA są w osobnym pliku (rozwiazania-<skrót>.js, adres w window.ROZW_SRC), wczytywanym przy pierwszym otwarciu
+   rozwiązania albo na początku nauki / arkusza. Do tego czasu w ich miejscu stoi [data-sol], podmieniane w fillSolutions.
+   Skrypt zamiast fetch: działa też, gdy index.html jest otwarty z dysku (file://). */
+let solState="",solWait=null;                  // "" | "ok" | "err"
+function loadSolutions(){
+  if(solState==="ok")return Promise.resolve(true);if(solWait)return solWait;
+  solState="";document.querySelectorAll("[data-sol]").forEach(el=>{el.innerHTML=solWaitHTML()});
+  return solWait=new Promise(done=>{const s=document.createElement("script");
+    const end=ok=>{solWait=null;s.remove();solState=ok?"ok":"err";fillSolutions();done(ok)};
+    s.onload=()=>{const d=window.ROZW;if(!d){end(false);return}
+      TASKS.forEach(t=>{t.solution=d[t.id]||""});delete window.ROZW;end(true)};
+    s.onerror=()=>end(false);s.src=window.ROZW_SRC;document.head.appendChild(s)})}
+const solWaitHTML=()=>solState==="err"?'Nie udało się wczytać rozwiązań. Sprawdź internet albo odśwież stronę. <button type="button" data-solre>Spróbuj ponownie</button>':"Wczytuję rozwiązanie…";
+function fillSolutions(){const ty=[];document.querySelectorAll("[data-sol]").forEach(el=>{
+    if(solState!=="ok"){el.innerHTML=solWaitHTML();return}
+    const p=el.parentNode,d=p.closest("details");el.outerHTML=solutionHTML(byId[el.dataset.sol]);
+    if(!d||d.open||!p.closest("#list,.xr"))ty.push(p);else delete d.dataset.t});   // zamknięte na liście i w wyniku arkusza składa dopiero otwarcie
+  if(ty.length)typeset(ty)}
+document.addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&solState!=="err"&&d.querySelector("[data-sol]"))loadSolutions()},true);
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-solre]"))loadSolutions()});
+function solutionHTML(t){if(t.solution===undefined)return'<div class="muted" data-sol="'+esc(t.id)+'">'+solWaitHTML()+"</div>";
+  return t.solution?rich(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
 /* normalizacja zapisu wyniku (LaTeX z bazy i tekst wpisany przez użytkownika) */
 function normAns(s){
   s=String(s).toLowerCase().replace(/\$/g,"").replace(/\\left|\\right|\\,|\\!|\\;|\\ |\\quad|\\text|\\mathrm/g,"").replace(/\\langle|⟨|〈/g,"[").replace(/\\rangle|⟩|〉/g,"]").replace(/\\dfrac|\\tfrac/g,"\\frac");
@@ -321,6 +345,10 @@ const store={
   get(k){try{return window.localStorage.getItem(k)}catch(e){return null}},
   set(k,v){try{window.localStorage.setItem(k,v);return true}catch(e){return false}},
   del(k){try{window.localStorage.removeItem(k)}catch(e){}}};
+/* sessionStorage: przeżywa odświeżenie strony, znika po zamknięciu karty lub aplikacji */
+const sess={
+  get(k){try{return JSON.parse(window.sessionStorage.getItem(k)||"{}")||{}}catch(e){return{}}},
+  set(k,v){try{window.sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let done=new Set(),storageOk=true,dbRef=null,dbReady=false,dbTimer=null;
 function parseIds(raw){try{const a=JSON.parse(raw);return Array.isArray(a)?[...new Set(a.filter(x=>typeof x==="string"&&x))]:[]}catch(e){return[]}}
 function loadDone(){
@@ -335,7 +363,7 @@ function isDone(id){return done.has(id)}
 /* licznik liczy tylko id istniejących zadań (stare id z usuniętych zadań zostają w zapisie, ale nie zawyżają postępu) */
 function doneCount(){let n=0;TASKS.forEach(t=>{if(done.has(t.id))n++});return n}
 function updateProgress(){const n=doneCount(),rv=reviewTasks().length;
-  $("rvGo").textContent="Powtórz błędne ("+rv+")";$("rvGo").disabled=!rv;renderSections();
+  $("goRev").textContent="Powtórz błędne zadania ("+rv+")";$("goRev").hidden=!rv;renderSections();
   $("prog").textContent="Zrobione: "+n+" / "+TASKS.length+(storageOk?"":" · uwaga: przeglądarka blokuje zapis, postęp zniknie po zamknięciu strony");
   $("pb").style.width=(100*n/TASKS.length)+"%";$("rstDone").disabled=!n}
 /* odświeża karty, liczniki i filtr „Status” po zmianie zbioru zrobionych z zewnątrz (reset, inna karta, konto) */
@@ -343,15 +371,21 @@ function refreshDoneUI(){
   if(F.status!==ALL){applyFilters();return}
   document.querySelectorAll("#list .card").forEach(c=>{const d=isDone(c.dataset.id);c.classList.toggle("dn",d);const i=c.querySelector(".chk input");if(i)i.checked=d});
   updateProgress()}
-function loadPrefs(){try{const p=JSON.parse(store.get(PREFS_KEY)||"{}");
-  if([ALL,"do zrobienia","zrobione","do powtórki"].includes(p.status))F.status=p.status;$("sU").checked=!!p.onlyUndone}catch(e){}}
-function savePrefs(){store.set(PREFS_KEY,JSON.stringify({status:F.status,onlyUndone:$("sU").checked}))}
+function loadFilters(){store.del(PREFS_KEY);store.del(START_KEY);const p=sess.get(FILT_KEY);
+  const pick=(k,l)=>{if(l.includes(p[k]))F[k]=p[k]};
+  pick("formula",FORMULAS);pick("core",CORE_F);pick("level",["podstawowy","rozszerzony"]);pick("kind",["zamknięte","otwarte","dowód"]);
+  pick("diff",Object.keys(DIFF_RANK));pick("status",["do zrobienia","zrobione","do powtórki"]);pick("sheet",Object.keys(SHEETS));
+  pick("section",SECTIONS);pick("topic",topicsOf(F.section));pick("sort",SORTS.map(s=>s[0]));
+  if(typeof p.queryRaw==="string"){F.queryRaw=p.queryRaw;F.query=plain(p.queryRaw)}}
+/* widok jednego zadania z linku (F.only) nie zastępuje zapisanych filtrów */
+function saveFilters(){if(F.only)return;const{query,only,...f}=F;sess.set(FILT_KEY,f)}
 /* wyniki: ostatnia próba każdego zadania; ok=0 -> lista „do powtórki” (dopóki nie zrobisz dobrze albo nie usuniesz) */
 let results={};
 function loadResults(){try{const r=JSON.parse(store.get(RES_KEY)||"{}");results=r&&typeof r==="object"&&!Array.isArray(r)?r:{}}catch(e){results={}}}
 function saveResults(){store.set(RES_KEY,JSON.stringify(results));saveRemote()}
 /* again=true: poprawka oceny tej samej próby (np. „inny zapis – zaliczam”), bez zwiększania liczby prób */
-function recordResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;delete r.u;results[id]=r;saveResults();syncMark("r:"+id)}
+function putResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;delete r.u;results[id]=r}
+function recordResult(id,ok,again){putResult(id,ok,again);saveResults();syncMark("r:"+id)}
 const inReview=id=>!!results[id]&&results[id].ok===0&&!results[id].skip;
 const reviewTasks=()=>TASKS.filter(t=>inReview(t.id));
 let resetArmed=null;
@@ -361,7 +395,6 @@ function bindDone(){
   b.onclick=()=>{
     if(!resetArmed){b.textContent="Na pewno? Kliknij ponownie ("+doneCount()+")";b.classList.add("dng");resetArmed=setTimeout(disarm,4000);return}
     disarm();const ids=[...done];done.clear();saveDone();syncMark(...ids.map(id=>"d:"+id));saveRemote();refreshDoneUI()};
-  $("sU").addEventListener("change",savePrefs);
   /* zmiana w innej karcie przeglądarki */
   window.addEventListener("storage",e=>{if(e.key===DONE_KEY){done=new Set(parseIds(e.newValue||"[]"));refreshDoneUI()}
     if(e.key===RES_KEY){loadResults();updateProgress()}})}
@@ -397,7 +430,7 @@ const FORMULAS=["2023","2015"];
 const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"poza podstawą 2023",granica:"na granicy podstawy 2023"};
 const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza":F.core===CORE_F[2]?s==="poza":F.core===CORE_F[3]?s==="granica":true};
 const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
-const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",figure:"",query:"",queryRaw:"",sort:"new",only:""};
+const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",query:"",queryRaw:"",sort:"new",only:""};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
 function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
 function fillSelect(el,vals,first,cur){el.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=first;el.appendChild(o);vals.forEach(v=>{const p=document.createElement("option");p.value=v;p.textContent=v;el.appendChild(p)});el.value=cur||""}
@@ -407,25 +440,25 @@ function renderControls(){
   seg("fL",[ALL,"podstawowy","rozszerzony"],F.level,v=>{F.level=v;applyFilters()});
   seg("fP",[ALL,"zamknięte","otwarte","dowód"],F.kind,v=>{F.kind=v;applyFilters()});
   seg("fT",[ALL,"łatwe","średnie","trudne"],F.diff,v=>{F.diff=v;applyFilters()});
-  seg("fS",[ALL,"do zrobienia","zrobione","do powtórki"],F.status,v=>{F.status=v;savePrefs();applyFilters()});
+  seg("fS",[ALL,"do zrobienia","zrobione","do powtórki"],F.status,v=>{F.status=v;applyFilters()});
   const fa=$("fA");if(!fa.options.length){const o=document.createElement("option");o.value="";o.textContent="wszystkie arkusze";fa.appendChild(o);
     ["podstawowy","rozszerzony"].forEach(lv=>{const g=document.createElement("optgroup");g.label="Poziom "+lv;
       SHEET_LIST.filter(sh=>sh.level===lv).forEach(sh=>{const p=document.createElement("option");p.value=sh.k;p.textContent=sheetLabel(sh);g.appendChild(p)});fa.appendChild(g)})}
   fa.value=F.sheet;updExamBtn();
   fillSelect($("fD"),SECTIONS,"wszystkie działy",F.section);fillSelect($("fM"),topicsOf(F.section),"wszystkie tematy",F.topic);
-  $("fG").value=F.figure;$("q").value=F.queryRaw;$("sortS").value=F.sort}
+  $("q").value=F.queryRaw;$("sortS").value=F.sort}
 function statusOk(t){return F.status===ALL||(F.status==="do powtórki"?inReview(t.id):(F.status==="zrobione")===isDone(t.id))}
 function matches(t){if(F.only)return t.id===F.only;return (F.formula===ALL||t.formulas.includes(F.formula))&&coreOk(t)&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
-  &&(!F.figure||(F.figure==="1")===t.has_figure)&&statusOk(t)&&(!F.sheet||SHEETS[F.sheet].items.has(t.id))&&(!F.query||F.query.split(" ").every(w=>t.search.includes(w)))}
+  &&statusOk(t)&&(!F.sheet||SHEETS[F.sheet].items.has(t.id))&&(!F.query||F.query.split(" ").every(w=>searchOf(t).includes(w)))}
 function compare(a,b){let r=0;const s=F.sort;
   if(F.sheet&&s!=="rnd"){const it=SHEETS[F.sheet].items;r=it.get(a.id).numKey-it.get(b.id).numKey;if(r)return r}
   if(s==="new")r=b.sheetKey-a.sheetKey;else if(s==="old")r=a.sheetKey-b.sheetKey;else if(s==="easy")r=DIFF_RANK[a.difficulty]-DIFF_RANK[b.difficulty]||a.points-b.points;
   else if(s==="hard")r=DIFF_RANK[b.difficulty]-DIFF_RANK[a.difficulty]||b.points-a.points;else if(s==="ptsd")r=b.points-a.points;else if(s==="ptsa")r=a.points-b.points;
   else if(s==="dz")r=a.section.localeCompare(b.section,"pl")||a.topic.localeCompare(b.topic,"pl");else if(s==="rnd")r=rndKeys[a.i]-rndKeys[b.i];
   return r||a.level.localeCompare(b.level)||a.sheetKey-b.sheetKey||a.numKey-b.numKey||a.i-b.i}
-function applyFilters(){if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
+function applyFilters(){saveFilters();if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
   filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only;
-  $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);$("sN").max=filtered.length||1;updateProgress()}
+  $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);updateProgress()}
 /* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
    Potem liczą się podobieństwo treści (wspólne słowa, dzięki temu w dużej grupie nie wracają ciągle te same zadania), poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
    tylko uzupełniają listę do SIM_FILL, więc bywa krótsza niż SIM_MAX. Pomijane: zadania rozszerzone przy podstawowych, niemal identyczne zadania (t.same) i części tego samego zadania.
@@ -483,9 +516,9 @@ function bindList(){
     const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
   let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
-  $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fA").onchange=e=>{F.sheet=e.target.value;applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};$("fG").onchange=e=>{F.figure=e.target.value;applyFilters()};
+  $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fA").onchange=e=>{F.sheet=e.target.value;applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};
   const so=$("sortS");SORTS.forEach(s=>{const o=document.createElement("option");o.value=s[0];o.textContent=s[1];so.appendChild(o)});so.onchange=e=>{F.sort=e.target.value;rndKeys=null;applyFilters()};
-  $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;savePrefs();clearHash();applyFilters()};
+  $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;clearHash();applyFilters()};
   $("oneAll").onclick=()=>{F={...DEFAULT_FILTERS};clearHash();applyFilters()};
   $("secT").addEventListener("click",e=>{const b=e.target.closest("[data-sec]");if(!b)return;F.section=F.section===b.dataset.sec?"":b.dataset.sec;F.topic="";F.only="";applyFilters();
     $("cnt").scrollIntoView({behavior:"smooth",block:"start"})});
@@ -533,15 +566,12 @@ function bindReport(){
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("rpBg").hidden)closeReport()})}
 
 /* =====================================================================
-   7. TRYB NAUKI (losowanie z filtrów: zamknięte, otwarte, dowody)
+   7. TRYB NAUKI (losowanie w oknie „Ucz się”: zamknięte, otwarte, dowody)
    ===================================================================== */
 let S=null;
 function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startStudy(list){stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
+function startStudy(list){loadSolutions();stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
 function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
-function studyStart(){let pool=filtered.slice();if($("sU").checked)pool=pool.filter(t=>!isDone(t.id));
-  if(!pool.length){alert("Brak zadań do nauki dla tych filtrów.");return}
-  const n=Math.max(1,Math.min(pool.length,parseInt($("sN").value)||10));startStudy(shuffled(pool).slice(0,n))}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
 function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
@@ -551,8 +581,8 @@ function renderStudy(){
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
   else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><textarea class="sinp swk" id="sWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – AI oceni je, wskaże błąd albo poprowadzi dalej" autocapitalize="off" spellcheck="false"></textarea><div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="proof"){h+='<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
+  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div><textarea class="sinp swk" id="sWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – AI oceni je, wskaże błąd albo poprowadzi dalej" autocapitalize="off" spellcheck="false"></textarea>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
+  else if(t.type==="proof"){h+='<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML){
@@ -592,18 +622,15 @@ function renderSummary(){
      +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details></div>"})}
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.addEventListener("visibilitychange",aiRetryNet);addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
-  addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>SHEETS[x.k].level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
-  $("sGo").onclick=studyStart;
-  $("rvGo").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
-  $("xGo").onclick=()=>{if(!F.sheet)return;const old=loadExam();
-    if(old&&!old.done&&!confirm("Masz rozpoczęty arkusz „"+SHEETS[old.k].sheet+"”. Zacząć nowy? Poprzednie odpowiedzi przepadną."))return;startExam(F.sheet)};
-  $("xRes").onclick=()=>{X=loadExam();if(X)openExam();else updExamBtn()};
+  addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>sheetOf(x).level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
+  $("goRev").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
+  $("goRes").onclick=()=>{X=loadExam();if(X)openExam();else updExamBtn()};
   $("studyBody").addEventListener("input",e=>{if(!X||X.done)return;
     if(e.target.id==="xIn"){X.ans[X.ids[X.i]]=e.target.value;saveExamSoon();markNav()}
     else if(e.target.id==="xWork"){(X.work||(X.work={}))[X.ids[X.i]]=e.target.value;saveExamSoon()}
     else if(e.target.classList.contains("blk")){X.ans[X.ids[X.i]]=blankVals();saveExamSoon();markNav()}});
+  $("studyBody").addEventListener("toggle",e=>{const d=e.target;if(d.open&&!d.dataset.t&&d.parentNode.classList.contains("xr")){d.dataset.t=1;typeset(d)}},true);
   $("studyBody").addEventListener("change",e=>{if(X&&X.done&&e.target.dataset.xp)setExamPts(e.target.dataset.xp,+e.target.value)});
-  $("hGo").onclick=renderHistory;
   $("studyBody").addEventListener("click",e=>{if(X){examClick(e);return}if(HV){histClick(e);return}if(!S)return;const b=e.target.closest("button");if(!b)return;
     if(b.id==="sExit"){closeStudy();return}
     if(b.dataset.opt&&!S.answered){checkAbcd(b.dataset.opt);return}
@@ -645,10 +672,43 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
         (z przyciskiem „inny zapis – zaliczam” i ręcznym wyborem punktów), dowody: samoocena.
    ===================================================================== */
 let X=null,xTimer=null;
+/* LOSOWY ARKUSZ PRÓBNY – układ bierze z losowego prawdziwego arkusza formuły 2023 za 50 pkt: każde miejsce dostaje zadanie
+   tego samego typu, za tyle samo punktów i z tego samego działu, w miarę możliwości też z tego samego tematu i o tej samej trudności,
+   ale z innych matur. Zadania z podpunktami (np. 12.1 i 12.2) wchodzą w całości, jeśli jest pasująca para z innej matury.
+   Pomijane: zadania spoza podstawy 2023, niemal identyczne (t.same) i drugi podpunkt już użytego zadania; rzadziej – zadania już robione.
+   W zapisie arkusza k = „poziom|losowy”, a resztę (numery) odtwarza sheetOf z samej listy ids – także z historii i synchronizacji. */
+const RAND_NAME="Losowy arkusz próbny",randKey=lv=>lv+"|losowy",isRand=x=>/^(podstawowy|rozszerzony)\|losowy$/.test(x.k),randMem=new WeakMap();
+const isF23=sh=>!/formuła 2015|stara matura/.test(sh.sheet),sheetPts=sh=>[...sh.items.keys()].reduce((a,id)=>a+byId[id].points,0);
+function sheetOf(x){if(!isRand(x))return SHEETS[x.k];
+  const key=x.ids.join(),m=randMem.get(x);if(m&&m.key===key)return m.sh;
+  const ids=x.ids.filter(id=>byId[id]),items=new Map(),level=x.k.split("|")[0];let n=0;
+  for(let i=0;i<ids.length;){let j=i+1;while(j<ids.length&&sib(byId[ids[j]])===sib(byId[ids[i]]))j++;n++;
+    for(let q=i;q<j;q++)items.set(ids[q],{sheet:RAND_NAME,number:j-i>1?n+"."+(q-i+1):String(n),page:0,numKey:n*100+(j-i>1?q-i+1:0)});i=j}
+  const sh={k:x.k,level,sheet:RAND_NAME,key:0,items};randMem.set(x,{key,sh});return sh}
+function randomSheet(level){
+  const tpls=SHEET_LIST.filter(s=>s.level===level&&isF23(s)&&sheetPts(s)===50),tpl=tpls[Math.floor(Math.random()*tpls.length)];
+  const groups=l=>{const g=new Map();l.forEach(t=>{const k=sib(t);g.has(k)?g.get(k).push(t):g.set(k,[t])});return[...g.values()]};
+  const pool=TASKS.filter(t=>t.level===level&&!(t.core&&t.core.s==="poza")),multi=groups(TASKS.filter(t=>t.level===level)).filter(g=>g.length>1&&g.every(t=>pool.includes(t))).map(g=>g.slice().sort((a,b)=>a.numKey-b.numKey));
+  // miejsca w arkuszu: podpunkty jednego zadania razem
+  const base=new Map();[...tpl.items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).forEach(([id,it])=>{const k=it.number.split(".")[0];base.has(k)?base.get(k).push(byId[id]):base.set(k,[byId[id]])});
+  const out=[...base.values()].map(slot=>({slot,got:null})),used=new Set(),sheets={},sk={};
+  const free=t=>!used.has(t.id)&&!used.has(sib(t))&&!(t.same||[]).some(id=>used.has(id));
+  const score=(t,s)=>(t.topic===s.topic?3:0)+(t.difficulty===s.difficulty?1.5:0)+(t.formulas.includes("2023")?.5:0)-(results[t.id]||isDone(t.id)?1.5:0)
+    -(t.sheet===tpl.sheet?2:0)-1.2*(sheets[t.sheet]||0)-.7*Math.max(0,...(t.skills||[]).map(x=>sk[x]||0))+2*Math.random();
+  const best=(l,f)=>{let b=null,v=-Infinity;l.forEach(x=>{const s=f(x);if(s>v){v=s;b=x}});return b};
+  const take=g=>{g.forEach(t=>{used.add(t.id);used.add(sib(t));(t.skills||[]).forEach(x=>{sk[x]=(sk[x]||0)+1})});sheets[g[0].sheet]=(sheets[g[0].sheet]||0)+1;return g};
+  const fits=(t,s)=>t.type===s.type&&t.points===s.points,same=(t,s)=>fits(t,s)&&t.section===s.section;
+  out.filter(o=>o.slot.length>1).forEach(o=>{const c=multi.filter(g=>g.length===o.slot.length&&g.every((t,i)=>same(t,o.slot[i])&&free(t)));
+    if(c.length)o.got=take(best(c,g=>g.reduce((a,t,i)=>a+score(t,o.slot[i]),0)/g.length))});
+  // najpierw miejsca, do których pasuje najmniej zadań
+  const rest=[];out.forEach(o=>{if(!o.got){o.got=[];o.slot.forEach((s,i)=>rest.push({o,s,i,n:pool.filter(t=>same(t,s)).length}))}});
+  rest.sort((a,b)=>a.n-b.n).forEach(r=>{let c=pool.filter(t=>same(t,r.s)&&free(t));if(!c.length)c=pool.filter(t=>fits(t,r.s)&&free(t));
+    r.o.got[r.i]=c.length?take([best(c,t=>score(t,r.s))])[0]:r.s});
+  return out.flatMap(o=>o.got.map(t=>t.id))}
 let saveT=0;
 function saveExamSoon(){clearTimeout(saveT);saveT=setTimeout(saveExam,600)}   // pisanie w polu: zapis po chwili przerwy
 function saveExam(){clearTimeout(saveT);saveT=0;if(!X){store.del(EXAM_KEY);return}if(!X.hist)store.set(EXAM_KEY,JSON.stringify(X));if(X.done&&X.hid)histPut(X)}   // ukończony arkusz trafia też do historii
-function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&SHEETS[x.k]&&Array.isArray(x.ids)){x.ids=x.ids.filter(id=>byId[id]&&SHEETS[x.k].items.has(id));x.i=Math.min(x.i||0,x.ids.length-1);return x.ids.length?x:null}}catch(e){}return null}
+function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&Array.isArray(x.ids)){x.ids=x.ids.filter(id=>byId[id]);if(!sheetOf(x))return null;x.ids=x.ids.filter(id=>sheetOf(x).items.has(id));x.i=Math.min(x.i||0,x.ids.length-1);return x.ids.length?x:null}}catch(e){}return null}
 function stopExam(){if(saveT&&X)saveExam();clearInterval(xTimer);xTimer=null;X=null}
 const AWAY_MIN = 3000;                         // ms: krótsze wyjście z karty nie wywołuje pytania
 const examLeft=(x=X)=>x.start+x.dur-(x.paused||x.away||Date.now());   // przy pauzie i do odpowiedzi po powrocie na kartę czas stoi
@@ -657,15 +717,17 @@ function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveEx
 function awayAnswer(restore){const d=Math.max(0,Date.now()-X.away);delete X.away;if(restore){X.start+=d;X.pz=(X.pz||0)+d}saveExam();
   if(examLeft()<=0){finishExam(true);return}renderExam();runTimer()}
 function fmtTime(ms){const s=Math.max(0,Math.floor(ms/1000));return Math.floor(s/3600)+":"+String(Math.floor(s/60)%60).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
-const xItem=id=>SHEETS[X.k].items.get(id);
-function updExamBtn(){const b=$("xGo"),sh=F.sheet&&SHEETS[F.sheet];b.disabled=!sh;
-  $("xInfo").textContent=sh?sh.sheet+" · poziom "+sh.level+" · "+sh.items.size+" zad. · "+[...sh.items.keys()].reduce((a,id)=>a+byId[id].points,0)+" pkt":"wybierz arkusz w filtrze „Arkusz” powyżej";
-  const nh=loadHist().length;$("hGo").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");
-  const x=loadExam(),r=$("xRes");r.hidden=!x;
-  if(x)r.textContent=x.done?"Wynik arkusza: "+SHEETS[x.k].sheet:"Wznów: "+SHEETS[x.k].sheet+" (zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":"")+")"}
-function startExam(k){const ids=[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
+const xItem=id=>sheetOf(X).items.get(id);
+/* przycisk wznowienia arkusza (albo jego wyniku) pod „Ucz się” i „Rozwiąż arkusz” */
+function updExamBtn(){const x=loadExam(),r=$("goRes");r.hidden=!x;
+  if(x)r.textContent=x.done?"Wynik arkusza: "+sheetOf(x).sheet:"Wznów: "+sheetOf(x).sheet+" (zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":"")+")"}
+/* nowy arkusz; gdy inny jest rozpoczęty, najpierw pytanie. Zwraca false po rezygnacji */
+function askExam(k,rand){const old=loadExam();
+  if(old&&!old.done&&!confirm("Masz rozpoczęty arkusz „"+sheetOf(old).sheet+"”. Zacząć nowy? Poprzednie odpowiedzi przepadną."))return false;
+  if(rand)startExam(randKey(k),randomSheet(k));else startExam(k);return true}
+function startExam(k,list){const ids=list||[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
   X={k,ids,ans:{},start:Date.now(),dur:EXAM_MIN*60000,i:0,done:false,pts:{},auto:{}};saveExam();openExam()}
-function openExam(){S=null;HV=false;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
+function openExam(){loadSolutions();S=null;HV=false;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
   if(!X.done&&examLeft()<=0){finishExam(true);return}
   if(X.done){renderExamResult();return}
   renderExam();runTimer()}
@@ -675,7 +737,7 @@ function tickExam(){if(!X||X.done){clearInterval(xTimer);xTimer=null;return}cons
   if(el){const v=fmtTime(l);if(el.textContent!==v)el.textContent=v;el.classList.toggle("low",l<15*60000&&!X.paused&&!X.away)}if(l<=0)finishExam(true)}
 const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.every(Boolean):!!(a&&String(a).trim())};
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
-function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:a?[a]:[];
+function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:a?[a]:[];
   let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span>'+(X.away?"":'<button id="xPause" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":"⏸ Pauza")+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ i sprawdź</button>')+"</div>";
   if(X.away){const d=Date.now()-X.away,run=X.start+X.dur-Date.now();
     h+='<div class="card xpz"><p><b>Karta z arkuszem była nieaktywna przez '+fmtTime(d)+'.</b></p><p class="xmeta">Czy w tym czasie zegar miał odliczać czas? Do wyboru licznik stoi, a zadania są ukryte.</p>'
@@ -690,8 +752,8 @@ function renderExam(){const sh=SHEETS[X.k],t=byId[X.ids[X.i]],a=X.ans[t.id],it=x
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
   else if(t.type==="open"&&bl)h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
   else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"
-    +'<textarea class="sinp swk" id="xWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – po zakończeniu arkusza oceni je AI" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>";
-  else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>";
+    +'<textarea class="sinp swk" id="xWork" rows="4" placeholder="Twoje rozwiązanie (nieobowiązkowe): wpisz obliczenia, do których udało się dojść – po zakończeniu arkusza oceni je AI" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>"+aiPrivHTML(true);
+  else if(t.type==="proof")h+='<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"+aiPrivHTML(true);
   h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":"Zakończ i sprawdź")+"</button></div></div>";
   setHTML($("studyBody"),h);
   if(t.type==="pf"&&Array.isArray(a))document.querySelectorAll("[data-xpf]").forEach((r,k)=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===a[k])));
@@ -718,18 +780,19 @@ function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.id==="xNext"){if(X.i+1<X.ids.length){X.i++;saveExam();renderExam()}else confirmEnd(b);return}
   if(b.id==="xEnd"){confirmEnd(b);return}
   if(b.id==="xExit"){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn()}}
-function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if(!X.hid)X.hid=Date.now();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};
+function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if(!X.hid)X.hid=Date.now();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};const rec=[];   // wyniki zapisywane raz na koniec, a nie po każdym zadaniu
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],bl=blankParts(t);let ok=null,part=0;
     if(t.type==="open"&&bl&&Array.isArray(a)){const g=blankScore(t,a);part=g.filter(Boolean).length/g.length;ok=part===1}   // luki: punkty za każdą dobrą
     else if(t.type==="abcd")ok=a===t.answer.trim();
     else if(t.type==="pf"){const w=t.answer.split(",").map(v=>v.trim());ok=Array.isArray(a)&&w.every((v,k)=>a[k]===v)}
     else if(t.type==="open")ok=!!(a&&checkAnswer(a,t.answer));
     X.auto[id]=ok;X.pts[id]=ok?t.points:Math.floor(t.points*part+1e-9);
-    if(ok!==null&&(ok||xAnswered(id)||t.type!=="proof"))recordResult(id,ok)});
+    if(ok!==null&&(ok||xAnswered(id)||t.type!=="proof")){putResult(id,ok);rec.push("r:"+id)}});
+  saveResults();syncMark(...rec);
   saveExam();$("study").hidden=false;document.body.style.overflow="hidden";renderExamResult();aiExam()}
 function examTotals(){let p=0,m=0;X.ids.forEach(id=>{p+=X.pts[id]||0;m+=byId[id].points});return[p,m]}
 function setExamPts(id,v){const t=byId[id];X.pts[id]=v;saveExam();recordResult(id,v>=t.points,X.auto[id]!==null);
-  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(SHEETS[X.k].level,Math.round(100*p/m));
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));
   const c=document.querySelector('.xr[data-xr="'+CSS.escape(id)+'"]');if(c){c.classList.toggle("ok",v>=t.points);c.classList.toggle("bad",v<t.points)}}
 function yourAnswerHTML(t,a){
   if(t.type==="proof")return a&&String(a).trim()?esc(a):'<span class="muted">dowód – oceń sam, porównując z rozwiązaniem</span>';
@@ -738,21 +801,28 @@ function yourAnswerHTML(t,a){
   if(t.type==="pf")return partLines(a.map(v=>PF_NAME[v]||"—"));
   if(Array.isArray(a))return partLines(a.map(v=>String(v||"").trim()?esc(v):'<span class="muted">—</span>'));
   return esc(a)}
-function renderExamResult(){const sh=SHEETS[X.k],[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
+function renderExamResult(){const sh=sheetOf(X),[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
    +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span> <span id=\"xPass\">"+passHTML(sh.level,Math.round(100*p/m))+"</span></div>"
    +'<p class="xmeta">Data: '+esc(fmtDate(X.end||X.hid||Date.now()))+'. Czas: '+fmtTime(used)+(X.pz?" (bez pauz; zatrzymany łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
    +'<div class="btns" style="margin:0 0 14px"><button class="pri" id="xRev">Powtórz błędne w trybie nauki</button></div><div id="xAiSt" aria-live="polite">'+aiExamStatus()+"</div>";
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],pt=X.pts[id]||0,au=X.auto[id];
     const sel='<select data-xp="'+esc(id)+'" aria-label="Punkty za zadanie">'+Array.from({length:t.points+1},(_,k)=>'<option value="'+k+'"'+(k===pt?" selected":"")+">"+k+"</option>").join("")+"</select> / "+t.points+" pkt";
-    h+='<div class="card xr '+(pt>=t.points?"ok":"bad")+'" data-xr="'+esc(id)+'"><div class="ch"><div><span class="nr">Zadanie '+esc(xItem(id).number)+'</span><span class="src">'+(au===null?"do samooceny":au?"dobrze":pt>0?"częściowo":"źle")+'</span></div><label class="xpts">'+sel+"</label></div>"
+    h+='<div class="card xr '+(pt>=t.points?"ok":"bad")+'" data-xr="'+esc(id)+'"><div class="ch"><div><span class="nr">Zadanie '+esc(xItem(id).number)+'</span><span class="src">'+(au===null?"do samooceny":au?"dobrze":pt>0?"częściowo":"źle")+"</span>"+(isRand(X)?'<div class="src als">z arkusza: '+esc(byId[id].sheet)+", zad. "+esc(byId[id].number)+"</div>":"")+'</div><label class="xpts">'+sel+"</label></div>"
      +'<div class="xa"><b>Twoja odpowiedź:</b> '+yourAnswerHTML(t,a)+"</div>"
      +(X.work&&X.work[id]&&String(X.work[id]).trim()?'<div class="xa"><b>Twoje rozwiązanie:</b><div class="awk">'+esc(X.work[id])+"</div></div>":"")
      +'<div class="aiw" data-ai="'+esc(id)+'">'+(X.ai&&X.ai[id]?aiHTML(X.ai[id],t.points):"")+"</div>"
      +(t.type==="proof"?"":'<div class="xa"><b>Poprawna:</b> '+answerHTML(t)+"</div>")
      +(t.type==="open"&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
      +'<details><summary>Treść i rozwiązanie</summary><div class="d">'+questionHTML(t,"data-none")+'</div><div class="ans">'+solutionHTML(t)+"</div></details></div>"});
-  setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
+  setHTML($("studyBody"),h);$("study").scrollTop=0;typesetResult()}
+/* wynik arkusza (ok. 35 kart): wzory składane w kartach blisko ekranu, a treść i rozwiązanie dopiero po otwarciu */
+let resIO=null;
+function typesetResult(){const cards=[...document.querySelectorAll("#studyBody .xr")],parts=c=>[...c.children].filter(x=>x.tagName!=="DETAILS");
+  if(resIO)resIO.disconnect();
+  if(!("IntersectionObserver" in window)){typeset(cards.flatMap(parts));return}
+  resIO=new IntersectionObserver(es=>{const b=es.filter(e=>e.isIntersecting).map(e=>e.target);b.forEach(c=>resIO.unobserve(c));if(b.length)typeset(b.flatMap(parts))},{root:$("study"),rootMargin:"600px 0px"});
+  cards.forEach(c=>resIO.observe(c))}
 function resultClick(b){
   if(b.id==="xAiGo"){aiExam(true);return}
   if(b.dataset.xsame){const id=b.dataset.xsame;setExamPts(id,byId[id].points);const s=document.querySelector('[data-xp="'+CSS.escape(id)+'"]');if(s)s.value=byId[id].points;b.closest(".ovr").textContent="Zaliczone – inny zapis tego samego wyniku.";return}
@@ -771,7 +841,7 @@ let HV=false;                                  // ekran historii otwarty
 let histMem=null;                              // historia w pamięci – localStorage czytany raz (przycisk odświeża się przy każdym filtrze)
 function rawHist(){if(histMem)return histMem;try{const a=JSON.parse(store.get(HIST_KEY)||"[]");histMem=Array.isArray(a)?a.filter(e=>e&&e.hid):[]}catch(e){histMem=[]}return histMem}
 function histWrite(a){histMem=a;store.set(HIST_KEY,JSON.stringify(a))}
-function loadHist(){return rawHist().filter(e=>SHEETS[e.k]&&Array.isArray(e.ids)&&e.ids.some(id=>byId[id]))}
+function loadHist(){return rawHist().filter(e=>Array.isArray(e.ids)&&e.ids.some(id=>byId[id])&&sheetOf(e))}
 function histPut(x){const a=rawHist().slice(),c=JSON.parse(JSON.stringify(x));["hist","i","paused","away"].forEach(k=>delete c[k]);const i=a.findIndex(e=>e.hid===c.hid),bare=o=>JSON.stringify({...o,mt:undefined});
   if(i>=0&&bare(a[i])===bare(c))return;   // bez zmian (mt = chwila ostatniej zmiany, dla synchronizacji)
   c.mt=Date.now();if(i>=0)a[i]=c;else a.push(c);histWrite(a);syncMark("h:"+c.hid)}
@@ -785,14 +855,14 @@ function renderHistory(){stopExam();S=null;HV=true;$("study").hidden=false;docum
   const a=loadHist().sort((x,y)=>y.hid-x.hid);
   let h='<div class="shd"><b>Historia arkuszy</b><button id="hClose">Zamknij</button></div>';
   if(!a.length)h+='<p class="xmeta">Nie ma jeszcze ukończonych arkuszy. Po zakończeniu arkusza na czas jego wynik zapisze się tutaj.</p>';
-  else{["podstawowy","rozszerzony"].forEach(lv=>{const n=a.filter(x=>SHEETS[x.k].level===lv).length;if(!n)return;
+  else{["podstawowy","rozszerzony"].forEach(lv=>{const n=a.filter(x=>sheetOf(x).level===lv).length;if(!n)return;
       h+='<div class="card htr"><div class="hth"><b>Trend · poziom '+lv+'</b><span class="xmeta">'+n+" "+(n===1?"arkusz":pl3(n,"arkusze","arkuszy"))+" · "+(lv==="podstawowy"?"próg zdania "+PASS_PCT+"%":"bez progu zdania")+'</span></div><div class="hch" data-lv="'+lv+'"></div></div>'});
-    h+=a.map(x=>{const sh=SHEETS[x.k],r=examPct(x),end=x.end||x.hid;
+    h+=a.map(x=>{const sh=sheetOf(x),r=examPct(x),end=x.end||x.hid;
       return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(fmtDate(end))+" · czas "+fmtTime(end-x.start)+(x.timeUp?" (czas minął)":"")+'</span></div>'
         +'<div class="hrr"><span class="hpct">'+r.pct+'%</span><span class="xmeta">'+r.p+" / "+r.m+" pkt</span>"+passHTML(sh.level,r.pct)+"</div>"
         +'<div class="btns"><button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button><button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
   setHTML($("studyBody"),h);$("study").scrollTop=0;
-  document.querySelectorAll("#studyBody .hch").forEach(el=>drawTrend(el,a.filter(x=>SHEETS[x.k].level===el.dataset.lv).reverse(),el.dataset.lv))}
+  document.querySelectorAll("#studyBody .hch").forEach(el=>drawTrend(el,a.filter(x=>sheetOf(x).level===el.dataset.lv).reverse(),el.dataset.lv))}
 /* wykres trendu: oś Y 0–100 %, punkty w kolejności rozwiązania, linia progu dla podstawy, wartość przy ostatnim punkcie */
 function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientWidth||600),H=180,L=38,R=18,T=18,B=26,iw=W-L-R,ih=H-T-B,Y=v=>T+ih*(1-v/100);
   const P=e.map((x,i)=>{const r=examPct(x);return{x:L+(e.length===1?iw/2:iw*i/(e.length-1)),y:Y(r.pct),r,e:x}});
@@ -806,7 +876,7 @@ function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientW
   if(P.length>1)s+='<text class="tl" x="'+lp.x.toFixed(1)+'" y="'+(H-6)+'" text-anchor="end">'+dShort(lp.e.end||lp.e.hid)+"</text>";
   P.forEach((p,i)=>{s+='<circle class="thit" data-i="'+i+'" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="14"/>'});   // pole trafienia większe niż punkt
   el.innerHTML=s+'</svg><div class="ttip" hidden></div>';
-  const tip=el.querySelector(".ttip"),show=i=>{const p=P[i],sh=SHEETS[p.e.k];
+  const tip=el.querySelector(".ttip"),show=i=>{const p=P[i],sh=sheetOf(p.e);
     tip.innerHTML="<b>"+p.r.pct+"%</b> · "+p.r.p+" / "+p.r.m+" pkt<br>"+esc(sh.sheet)+"<br>"+esc(fmtDate(p.e.end||p.e.hid));tip.hidden=false;
     el.querySelectorAll(".tdt").forEach((c,k)=>c.classList.toggle("on",k===i));
     const w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(p.x-w/2,W-w))+"px";tip.style.top=Math.max(0,p.y-tip.offsetHeight-12)+"px"},
@@ -841,9 +911,11 @@ function aiItem(t,result,work){const h=t.type==="open"?partialHits(result,t.answ
 /* skrót treści zapytania (FNV-1a): ponowienie tego samego zapytania w ciągu 15 min pośrednik zwraca z pamięci,
    bez zużywania limitu – np. gdy telefon zgubił zasięg albo system uśpił aplikację w trakcie oceny */
 function aiReqId(mode,items){const s=mode+JSON.stringify(items);let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)+"-"+s.length.toString(36)}
-async function aiFetch(mode,items){
+async function aiFetch(mode,make){
   const net=m=>{const e=new Error(m);e.net=true;return e};   // błąd sieci – po odzyskaniu zasięgu można ponowić automatycznie
   if(navigator.onLine===false)throw net("Brak internetu – ocena AI wymaga połączenia.");
+  if(!await loadSolutions())throw net("Nie udało się wczytać rozwiązań potrzebnych do oceny – sprawdź internet.");
+  const items=make();
   const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),90000);
   try{const r=await fetch(AI_URL+"/ocen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({device:aiDevice(),mode,req:aiReqId(mode,items),items}),signal:ac.signal});
     let d={};try{d=await r.json()}catch(e){}
@@ -858,12 +930,14 @@ function aiHTML(o,max){const lines=s=>String(s||"").split("\n").map(l=>l.trim())
     +(o.wyjasnienie?'<div class="aie">'+lines(o.wyjasnienie)+"</div>":"")
     +(o.dalej?"<details open><summary>"+(o.status==="bledne"?"Poprawne rozwiązanie od tego miejsca":o.status==="niedokonczone"?"Jak dokończyć":"Rozwiązanie krok po kroku")+'</summary><div class="aid">'+lines(o.dalej)+"</div></details>":"")
     +'<div class="aim">Ocena AI może się mylić – w razie wątpliwości porównaj z rozwiązaniem.</div></div>'}
+/* przy polach, których treść może trafić do AI */
+function aiPrivHTML(exam){return'<p class="aipr">'+(exam?"Po zakończeniu arkusza wpisana treść może zostać wysłana do oceny AI (Google Gemini).":"„Oceń z AI” wysyła wpisaną treść do Google (Gemini).")+' Nie wpisuj danych osobowych. <button type="button" class="lnk" data-priv>Prywatność</button></p>'}
 function aiBarHTML(any){return'<div class="aibar" id="sAiBox"><button id="sAi">Oceń z AI</button><span class="xmeta">'+(any?"AI oceni wpisane rozwiązanie, wskaże błąd albo poprowadzi dalej.":"Wpisz swoje obliczenia w polu „Twoje rozwiązanie” powyżej, a AI je oceni.")+"</span></div>"}
 async function aiStudy(b){if(aiBusy||!S)return;const t=S.list[S.i],w=$("sWork"),work=w?w.value.trim():"",res=$("sIn")?$("sIn").value.trim():"";
   const msg=m=>{let el=$("sAiMsg");if(!el){el=document.createElement("div");el.id="sAiMsg";el.className="aimsg";el.setAttribute("role","status");b.insertAdjacentElement("afterend",el)}el.textContent=m};
   if(!work&&!res){msg("Wpisz najpierw swoje rozwiązanie (albo chociaż wynik).");if(w){w.disabled=false;w.focus()}return}
   aiBusy=true;b.disabled=true;const old=b.textContent;b.textContent="Oceniam…";msg("");
-  try{const d=await aiFetch("study",[aiItem(t,res,work)]),o=d.oceny[0];if(!S||S.list[S.i]!==t)return;
+  try{const d=await aiFetch("study",()=>[aiItem(t,res,work)]),o=d.oceny[0];if(!S||S.list[S.i]!==t)return;
     if(w)w.disabled=true;const full=o.punkty>=t.points,left=d.zostalo&&d.zostalo.study!=null?'<div class="aim">Pozostało dziś ocen AI na tym urządzeniu: '+d.zostalo.study+"</div>":"";
     if(t.type==="proof"&&!S.answered){finishItem(full,aiHTML(o,t.points)+left);return}
     const box=$("sAiBox");let node=null;
@@ -883,7 +957,7 @@ function aiExamStatus(){if(!X||!X.done)return"";
 async function aiExam(manual){if(aiBusy||!X||!X.done)return;const ids=aiExamItems();if(!ids.length)return;
   if(!manual&&X.aiTried)return;X.aiTried=true;const x=X,st=$("xAiSt");
   aiBusy=true;if(st)st.innerHTML='<div class="aibar"><span class="xmeta">Ocena AI: '+ids.length+" "+(ids.length===1?"zadanie":plural(ids.length))+"… (zwykle kilkanaście sekund)</span></div>";
-  try{const d=await aiFetch("exam",ids.map(id=>byId[id].type==="proof"?aiItem(byId[id],"",x.ans[id]):aiItem(byId[id],x.ans[id],x.work&&x.work[id])));
+  try{const d=await aiFetch("exam",()=>ids.map(id=>byId[id].type==="proof"?aiItem(byId[id],"",x.ans[id]):aiItem(byId[id],x.ans[id],x.work&&x.work[id])));
     x.ai=x.ai||{};d.oceny.forEach(o=>{if(!byId[o.id]||ids.indexOf(o.id)<0)return;x.ai[o.id]=o;x.pts[o.id]=o.punkty;recordResult(o.id,o.punkty>=byId[o.id].points,true)});
     delete x.aiErr;delete x.aiNet}
   catch(e){x.aiErr=e.message;x.aiNet=!!e.net}
@@ -898,7 +972,7 @@ function aiApplyExam(ids){const st=$("xAiSt");if(!st){renderExamResult();return}
     const pt=X.pts[id]||0;c.classList.toggle("ok",pt>=t.points);c.classList.toggle("bad",pt<t.points);
     const src=c.querySelector(".src");if(src)src.textContent=pt>=t.points?"dobrze":pt>0?"częściowo":"źle";
     if(pt>=t.points){const ov=c.querySelector(".ovr");if(ov)ov.remove()}});
-  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(SHEETS[X.k].level,Math.round(100*p/m));
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));
   if(nodes.length)typeset(nodes)}
 /* telefon odzyskał zasięg / wrócono do aplikacji – ponów ocenę arkusza, która nie doszła z powodu sieci */
 function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&&navigator.onLine!==false&&$("xAiSt"))aiExam(true)}
@@ -1088,7 +1162,7 @@ function syncUI(){syncButton();if($("syBg").hidden)return;const s=syncState(),vi
       :'<p class="appn">Ten sam postęp na telefonie i komputerze, bez zakładania konta: zrobione zadania, wyniki, „do powtórki” i historia arkuszy. Rozpoczęty arkusz zostaje na urządzeniu, na którym go rozwiązujesz.</p>'
         +'<div class="btns sybt"><button class="pri" data-sy="new">Włącz i pokaż kod</button></div>'
         +'<label for="syIn">Mam już kod z innego urządzenia</label><div class="syr"><input type="text" id="syIn" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go"><button data-sy="join">Połącz</button></div>'
-        +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane.</p>'}
+        +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane. <button type="button" class="lnk" data-priv>Prywatność</button></p>'}
   syncDrawQr();
   const[m,c]=syncStatus(),st=$("sySt");st.textContent=m;st.className="st "+c;
   box.querySelectorAll('[data-sy="new"],[data-sy="join"],[data-sy="now"],[data-sy="del"]').forEach(b=>{b.disabled=syncBusy})}
@@ -1151,7 +1225,7 @@ const EDIT_META=(()=>{try{return JSON.parse($("editor-meta").textContent)||{}}ca
 const EDIT={on:false,open:false,cur:null,q:"",flt:"",lvl:"",sort:"",drafts:{},touched:new Set(),timer:null};
 const deep=v=>v==null?v:JSON.parse(JSON.stringify(v));
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const ORIG={};TASKS.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});
+const ORIG={};   // wersja z bazy – kopia powstaje dopiero przy włączeniu edytora (po wczytaniu rozwiązań)
 const hasDiff=fx=>!!fx&&Object.keys(fx).some(k=>k!=="_note");
 /* poprawka = tylko pola różne od wersji zbudowanej (+ opcjonalna notatka) */
 function pruneFix(id,fx){const out={};
@@ -1159,7 +1233,7 @@ function pruneFix(id,fx){const out={};
   const note=String(fx._note||"").trim();if(note)out._note=note;
   return Object.keys(out).length?out:null}
 function applyToTask(t){const fx=EDIT.drafts[t.id]||{};
-  EDIT_FIELDS.forEach(k=>t[k]=deep(k in fx?fx[k]:ORIG[t.id][k]));t.kind=TYPE_LABEL[t.type]||t.type;t.search=taskSearch(t)}
+  EDIT_FIELDS.forEach(k=>t[k]=deep(k in fx?fx[k]:ORIG[t.id][k]));t.kind=TYPE_LABEL[t.type]||t.type;t.search=""}
 function saveDrafts(){store.set(EDIT_KEY,JSON.stringify(EDIT.drafts))}
 function loadDrafts(){let d={};try{d=JSON.parse(store.get(EDIT_KEY)||"{}")||{}}catch(e){}
   EDIT.drafts={};for(const id in d){if(!byId[id]||!d[id]||typeof d[id]!=="object")continue;const fx=pruneFix(id,d[id]);if(fx)EDIT.drafts[id]=fx}
@@ -1237,7 +1311,7 @@ function editMatch(t){
   if(EDIT.flt==="changed"&&!hasDiff(EDIT.drafts[t.id]))return false;
   if((EDIT.flt==="rep"||EDIT.flt==="repall")&&!(t._rep&&(EDIT.flt==="repall"?t._rep.all:t._rep.open)))return false;
   const q=EDIT.q.trim().toLowerCase();if(!q)return true;
-  const hay=(t.id+" "+t.sheet+" "+formulaLabel(t)+" "+t.level+" zad. "+t.number+" "+t.search).toLowerCase();
+  const hay=(t.id+" "+t.sheet+" "+formulaLabel(t)+" "+t.level+" zad. "+t.number+" "+searchOf(t)).toLowerCase();
   return q.split(/\s+/).every(w=>hay.includes(w)||hay.includes(plain(w)))}
 function editorShell(){
   const opt=(a,cur)=>a.map(x=>'<option value="'+esc(x[0])+'"'+(x[0]===cur?" selected":"")+">"+esc(x[1])+"</option>").join("");
@@ -1362,9 +1436,10 @@ function bindEditorShell(){
 const SEEDED_KEY="cke_reports_seeded_v1";
 function seedReports(){try{const seen=new Set(JSON.parse(store.get(SEEDED_KEY)||"[]")),add=(EDIT_META.reports||[]).filter(r=>!seen.has(r.id)&&byId[r.task]);
   if(!add.length)return;addReports(add);add.forEach(r=>seen.add(r.id));store.set(SEEDED_KEY,JSON.stringify([...seen]))}catch(e){}}
-function enableEdit(render){if(EDIT.on)return;EDIT.on=true;loadDrafts();seedReports();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
+function enableEdit(render){if(EDIT.on)return;EDIT.on=true;TASKS.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});loadDrafts();seedReports();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
   document.documentElement.classList.add("editing");updEditCount();if(render)applyFilters()}
-function openEditor(id){enableEdit(true);const ed=$("edt");
+function openEditor(id){if(solState!=="ok"){loadSolutions().then(ok=>ok?openEditor(id):alert("Nie udało się wczytać rozwiązań – edytor ich potrzebuje."));return}
+  enableEdit(true);const ed=$("edt");
   if(!ed.dataset.ready){ed.innerHTML=editorShell();ed.dataset.ready=1;bindEditorShell()}
   ed.hidden=false;EDIT.open=true;document.body.style.overflow="hidden";
   if(id){EDIT.q=id;$("eSearch").value=id;EDIT.flt="";$("eFlt").value=""}
@@ -1378,7 +1453,7 @@ function initEditor(){
   document.addEventListener("keydown",e=>{
     if(e.ctrlKey&&e.shiftKey&&!e.altKey&&(e.code==="KeyE"||String(e.key).toLowerCase()==="e")){e.preventDefault();EDIT.open?closeEditor():openEditor();return}
     if(e.key==="Escape"&&EDIT.open&&$("rpBg").hidden)closeEditor()});
-  try{if(new URLSearchParams(location.search).get("edit")==="1")enableEdit(false)}catch(e){}}
+  try{if(new URLSearchParams(location.search).get("edit")==="1")loadSolutions().then(ok=>{if(ok)enableEdit(true)})}catch(e){}}
 
 /* =====================================================================
    9b. KONTAKT W STOPCE – adres nie występuje w HTML-u (ochrona przed botami zbierającymi e-maile):
@@ -1387,6 +1462,64 @@ function initEditor(){
 const MAIL_CODES=[112,114,102,49,111,108,100,112,106,67,53,58,51,110,124,117,115,100,115];
 function bindMail(){const b=$("mailBtn");if(!b)return;b.onclick=()=>{const m=MAIL_CODES.slice().reverse().map(c=>String.fromCharCode(c-3)).join(""),a=document.createElement("a");
   a.href="mailto:"+m;a.textContent=m;b.replaceWith(a);a.focus()}}
+
+/* okno „Prywatność”: otwiera je każdy przycisk z data-priv (stopka, opis, pola oceny AI, zgłoszenie, synchronizacja).
+   Po dodaniu nowej usługi, do której coś jest wysyłane, uzupełnij tekst w src/template.html (#prBg). */
+let privFrom=null;
+function closePrivacy(){$("prBg").hidden=true;if(privFrom&&privFrom.isConnected)privFrom.focus({preventScroll:true});privFrom=null}
+function bindPrivacy(){const bg=$("prBg");
+  document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-priv]");if(!b)return;privFrom=b;bg.hidden=false;bg.firstElementChild.scrollTop=0;$("prClose").focus({preventScroll:true})});
+  $("prClose").onclick=closePrivacy;bg.addEventListener("mousedown",e=>{if(e.target===bg)closePrivacy()});
+  // faza przechwytywania: Esc zamyka tylko to okno, a nie także okno pod spodem
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden){e.stopImmediatePropagation();closePrivacy()}},true)}
+
+/* =====================================================================
+   9b2. SZYBKI START: przyciski „Ucz się” i „Rozwiąż arkusz” u góry strony, wspólne okno #goBg.
+        Wybory w oknie nie zmieniają filtrów listy i są pamiętane w START_KEY do zamknięcia strony.
+   ===================================================================== */
+const GO_N=[5,10,20,30];
+let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:ALL,kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{}};
+function loadGo(){const p=sess.get(START_KEY);
+  if(p.level==="rozszerzony")go.level=p.level;if(SECTIONS.includes(p.section))go.section=p.section;if(go.section&&topicsOf(go.section).includes(p.topic))go.topic=p.topic;if(Object.keys(DIFF_RANK).includes(p.diff))go.diff=p.diff;if(["zamknięte","otwarte","dowód"].includes(p.kind))go.kind=p.kind;if(GO_N.includes(p.n))go.n=p.n;
+  if(p.core===false)go.core=false;go.rand=p.rand===true;
+  if(p.sheet&&typeof p.sheet==="object")for(const lv of ["podstawowy","rozszerzony"]){const sh=SHEETS[p.sheet[lv]];if(sh&&sh.level===lv)go.sheet[lv]=sh.k}}
+const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(go.diff===ALL||t.difficulty===go.diff)&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
+function goRender(){const study=goMode==="study",set=k=>v=>{go[k]=v;goRender()};
+  $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study;
+  seg("goL",["podstawowy","rozszerzony"],go.level,set("level"));
+  if(study){
+    const secs=SECTIONS.filter(s=>TASKS.some(t=>t.level===go.level&&t.section===s));if(!secs.includes(go.section))go.section="";
+    const tops=go.section?topicsOf(go.section).filter(x=>TASKS.some(t=>t.level===go.level&&t.section===go.section&&t.topic===x)):[];if(!tops.includes(go.topic))go.topic="";
+    $("goTW").hidden=!go.section;fillSelect($("goTop"),tops,"wszystkie tematy",go.topic);   // temat dopiero po wyborze działu
+    seg("goD",[ALL,"łatwe","średnie","trudne"],go.diff,set("diff"));seg("goK",[ALL,"zamknięte","otwarte","dowód"],go.kind,set("kind"));
+    fillSelect($("goSec"),secs,"wszystkie działy",go.section);seg("goN",GO_N,go.n,set("n"));$("goU").checked=go.undone;$("goC").checked=go.core;
+    const n=goPool().length;
+    $("goI").textContent=n?"Do wyboru: "+n+" "+plural(n)+(n<go.n?" – wszystkie trafią do nauki.":"."):"Brak zadań dla tych ustawień."+" Zmień trudność, typ albo temat"+(go.undone?" lub odznacz „tylko niezrobione”.":".");
+    $("goGo").textContent="Rozpocznij naukę";$("goGo").disabled=!n;$("goAlt").hidden=true;
+  }else{
+    const sel=$("goSh"),l=SHEET_LIST.filter(s=>s.level===go.level),f23=isF23;
+    seg("goR",[false,true],go.rand,set("rand"),v=>v?"losowy próbny":"prawdziwy CKE");$("goSW").hidden=go.rand;
+    if(!SHEETS[go.sheet[go.level]])go.sheet[go.level]=(l.find(f23)||l[0]).k;
+    sel.innerHTML="";[["Formuła 2023",l.filter(f23)],["Formuła 2015 i starsza",l.filter(s=>!f23(s))]].forEach(([name,a])=>{if(!a.length)return;
+      const g=document.createElement("optgroup");g.label=name;a.forEach(s=>{const o=document.createElement("option");o.value=s.k;o.textContent=s.sheet;g.appendChild(o)});sel.appendChild(g)});
+    sel.value=go.sheet[go.level];
+    const sh=SHEETS[sel.value],pts=sheetPts(sh),nh=loadHist().length;
+    $("goI").textContent=go.rand?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 35":"Ok. 13")+" zadań · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.";
+    $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=false}}
+function openGo(mode,b){goMode=mode;goFrom=b;go.undone=false;
+  if(mode==="exam"&&F.sheet){go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
+  goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
+function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
+function initStart(){loadGo();const bg=$("goBg");
+  $("goStudy").onclick=e=>openGo("study",e.currentTarget);$("goExam").onclick=e=>openGo("exam",e.currentTarget);
+  // przyciski w .seg są rysowane od nowa po wyborze – zwróć na nie fokus (klawiatura, czytnik ekranu)
+  ["goL","goD","goK","goN","goR"].forEach(id=>$(id).addEventListener("click",()=>{const p=$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
+  $("goSec").onchange=e=>{go.section=e.target.value;go.topic="";goRender()};$("goTop").onchange=e=>{go.topic=e.target.value;goRender()};$("goSh").onchange=e=>{go.sheet[go.level]=e.target.value;goRender()};
+  $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};
+  $("goGo").onclick=()=>{if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
+  $("goAlt").onclick=()=>{renderHistory();closeGo()};
+  $("goCancel").onclick=closeGo;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeGo()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden)closeGo()})}
 
 /* =====================================================================
    9c. APLIKACJA NA TELEFON (PWA): manifest.webmanifest + sw.js (generowany przez build_site.py)
@@ -1415,6 +1548,7 @@ function initApp(){
   const box=$("appBox"),bg=$("appBg"),inst=$("appInst");
   if("serviceWorker" in navigator&&(location.protocol==="https:"||/[?&]sw=1/.test(location.search)))initSW();
   if(isStandalone()){box.hidden=true;keepStorage();return}
+  if(isAndroid)$("appIos").classList.add("oth");else if(isIOS)$("appAnd").classList.add("oth");   // telefon: tylko przycisk dla tego systemu
   window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
   window.addEventListener("appinstalled",()=>{installEvt=null;keepStorage();box.hidden=true;close()});
   const url=location.origin+location.pathname;
@@ -1445,14 +1579,16 @@ function initApp(){
    ===================================================================== */
 function activeFilters(){let n=0;document.querySelectorAll("#fMore .seg").forEach(g=>{const b=g.querySelector('[aria-pressed="true"]');if(b&&b!==g.firstElementChild)n++});
   document.querySelectorAll("#fMore select").forEach(e=>{if(e.selectedIndex>0)n++});return n}
-function updFilterToggle(){const b=$("fTog");if(b){const n=activeFilters();b.querySelector("span").textContent=n?" · włączone: "+n:""}}
+function updFilterToggle(){const b=$("fTog");if(b){const n=activeFilters();b.querySelector("span").textContent=n?" ("+n+")":""}}
 function bindFilterToggle(){const b=$("fTog"),bar=document.querySelector(".bar");if(!b)return;
   b.onclick=()=>{const o=bar.classList.toggle("open");b.setAttribute("aria-expanded",o)};
   new MutationObserver(updFilterToggle).observe($("fMore"),{subtree:true,attributes:true,attributeFilter:["aria-pressed"],childList:true});
   $("fMore").addEventListener("change",updFilterToggle);updFilterToggle()}
-const OVERLAYS=["study","rpBg","appBg","syBg"];
+const OVERLAYS=["study","goBg","rpBg","appBg","syBg","prBg"];
 const anyOpen=()=>OVERLAYS.some(id=>!$(id).hidden);
 function closeTop(){
+  if(!$("prBg").hidden){closePrivacy();return true}
+  if(!$("goBg").hidden){closeGo();return true}
   if(!$("rpBg").hidden){closeReport();return true}
   if(!$("appBg").hidden){$("appClose").click();return true}
   if(!$("syBg").hidden){closeSync();return true}
@@ -1546,5 +1682,5 @@ function bindFracZoom(){let pt="mouse";
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();loadDone();loadResults();loadPrefs();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
+bindMail();bindPrivacy();initStart();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
 

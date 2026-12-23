@@ -1,0 +1,55 @@
+{
+ "_note": "Zadania arkusza, które są już w bazie z innego arkusza: na liście występują raz, a arkusz jest kompletny. number i page dotyczą tego arkusza, points = suma punktów całego arkusza (kontrola). Opis: fixes/README.md.",
+ "sheets": [
+  {"level": "podstawowy", "sheet": "Sierpień 2021 (poprawkowy, formuła 2015)", "points": 45, "tasks": [
+   {"task": "p-2025majmaturastarapodstawowa-1", "number": "3", "page": 2}
+  ]},
+  {"level": "podstawowy", "sheet": "Wrzesień 2020 (poprawkowy, formuła 2015)", "points": 50, "tasks": [
+   {"task": "p-2020lipiecmaturapodstawowa-30", "number": "27", "page": 13}
+  ]},
+  {"level": "podstawowy", "sheet": "Czerwiec 2020 (główny, stara matura)", "points": 50, "tasks": [
+   {"task": "p-2020czerwiecmaturapodstawowa-1", "number": "1", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-2", "number": "2", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-3", "number": "3", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-4", "number": "4", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-5", "number": "5", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-6", "number": "6", "page": 2},
+   {"task": "p-2020czerwiecmaturapodstawowa-7", "number": "7", "page": 4},
+   {"task": "p-2020czerwiecmaturapodstawowa-8", "number": "8", "page": 4},
+   {"task": "p-2020czerwiecmaturapodstawowa-9", "number": "9", "page": 4},
+   {"task": "p-2020czerwiecmaturapodstawowa-10", "number": "10", "page": 6},
+   {"task": "p-2020czerwiecmaturapodstawowa-11", "number": "11", "page": 6},
+   {"task": "p-2020czerwiecmaturapodstawowa-12", "number": "12", "page": 6},
+   {"task": "p-2020czerwiecmaturapodstawowa-13", "number": "13", "page": 6},
+   {"task": "p-2020czerwiecmaturapodstawowa-14", "number": "14", "page": 8},
+   {"task": "p-2020czerwiecmaturapodstawowa-15", "number": "15", "page": 8},
+   {"task": "p-2020czerwiecmaturapodstawowa-16", "number": "16", "page": 8},
+   {"task": "p-2020czerwiecmaturapodstawowa-17", "number": "17", "page": 8},
+   {"task": "p-2020czerwiecmaturapodstawowa-18", "number": "18", "page": 8},
+   {"task": "p-2020czerwiecmaturapodstawowa-19", "number": "19", "page": 10},
+   {"task": "p-2020czerwiecmaturapodstawowa-20", "number": "20", "page": 10},
+   {"task": "p-2020czerwiecmaturapodstawowa-21", "number": "21", "page": 10},
+   {"task": "p-2020czerwiecmaturapodstawowa-22", "number": "22", "page": 10},
+   {"task": "p-2020czerwiecmaturapodstawowa-23", "number": "23", "page": 12},
+   {"task": "p-2020czerwiecmaturapodstawowa-26", "number": "26", "page": 14},
+   {"task": "p-2020czerwiecmaturapodstawowa-28", "number": "28", "page": 16},
+   {"task": "p-2020czerwiecmaturapodstawowa-29", "number": "29", "page": 17},
+   {"task": "p-2020czerwiecmaturapodstawowa-30", "number": "30", "page": 18},
+   {"task": "p-2020czerwiecmaturapodstawowa-31", "number": "31", "page": 19},
+   {"task": "p-2020czerwiecmaturapodstawowa-32", "number": "32", "page": 20},
+   {"task": "p-2020czerwiecmaturapodstawowa-33", "number": "33", "page": 22},
+   {"task": "p-2020czerwiecmaturapodstawowa-34", "number": "34", "page": 24}
+  ]},
+  {"level": "rozszerzony", "sheet": "Czerwiec 2020 (główny, stara matura)", "points": 50, "tasks": [
+   {"task": "r-2020czerwiecmaturarozszerzona-6", "number": "2", "page": 3},
+   {"task": "r-2020czerwiecmaturarozszerzona-8", "number": "3", "page": 4},
+   {"task": "r-2020czerwiecmaturarozszerzona-7", "number": "4", "page": 5},
+   {"task": "r-2020czerwiecmaturarozszerzona-10", "number": "5", "page": 6},
+   {"task": "r-2020czerwiecmaturarozszerzona-9", "number": "6", "page": 8},
+   {"task": "r-2020czerwiecmaturarozszerzona-11", "number": "7", "page": 10},
+   {"task": "r-2020czerwiecmaturarozszerzona-12", "number": "9", "page": 14},
+   {"task": "r-2020czerwiecmaturarozszerzona-13", "number": "11", "page": 18},
+   {"task": "r-2020czerwiecmaturarozszerzona-14", "number": "12", "page": 20}
+  ]}
+ ]
+}

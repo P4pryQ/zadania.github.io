@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """build_site.py – składa index.html z src/ i danych.
 
-Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{EDITOR_META}}, {{APP_JS}})
+Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{SOLUTIONS_SRC}}, {{EDITOR_META}}, {{APP_JS}})
           src/styles.css, src/app.js
           build/tasks.clean.json  (wynik clean_tasks.py)
           images.json + fixes/img/*  (rysunki)
 Wyjście:  index.html  (strona dla GitHub Pages – nie edytuj go ręcznie)
+          rozwiazania-<skrót>.js  (rozwiązania zadań, wczytywane na żądanie)
           img/*      (rysunki jako osobne pliki, nazwa = skrót treści; ładowane leniwie, cache przeglądarki;
                       folder jest generowany – nieużywane pliki są z niego usuwane)
 
@@ -81,12 +82,24 @@ def write_images(images):
     return out
 
 
+def write_solutions(tasks):
+    """Rozwiązania w osobnym pliku (strona wczytuje je dopiero, gdy są potrzebne); nazwa = skrót treści, stare pliki są usuwane."""
+    body = "window.ROZW=" + embed({t["id"]: t["solution"] for t in tasks if t.get("solution")}) + ";\n"
+    name = "rozwiazania-" + hashlib.sha1(body.encode("utf-8")).hexdigest()[:12] + ".js"
+    for p in ROOT.glob("rozwiazania-*.js"):
+        if p.name != name:
+            p.unlink()
+    with open(ROOT / name, "w", encoding="utf-8", newline="") as f:
+        f.write(body)
+    return name
+
+
 MATHJAX = "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"
 
 
-def write_sw(html):
+def write_sw(html, solutions):
     """sw.js (aplikacja na telefon / offline) z src/sw.js: wersja = skrót strony i rysunków, lista plików do zapisania w telefonie."""
-    files = ["./", "manifest.webmanifest", "wybrane_wzory_matematyczne.pdf", MATHJAX]
+    files = ["./", "manifest.webmanifest", "wybrane_wzory_matematyczne.pdf", MATHJAX, solutions]
     files += sorted("icons/" + p.name for p in (ROOT / "icons").glob("*.png"))
     files += sorted("img/" + p.name for p in IMG_OUT.iterdir() if p.is_file())
     h = hashlib.sha1(html.encode("utf-8"))
@@ -140,15 +153,17 @@ def main():
     if seed.exists():
         meta["reports"] = [r for r in json.loads(read(seed)).get("reports", []) if r.get("task") in task_ids and r.get("id")]
 
-    parts = {"STYLES": css, "TASKS_JSON": embed(tasks), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
+    solutions = write_solutions(tasks)
+    light = [{k: v for k, v in t.items() if k != "solution"} for t in tasks]
+    parts = {"STYLES": css, "SOLUTIONS_SRC": solutions, "TASKS_JSON": embed(light), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
     missing = [k for k in parts if "{{%s}}" % k not in template]
     if missing:
         sys.exit(f"BŁĄD: w src/template.html brakuje miejsc: {missing}")
-    html = re.sub(r"\{\{(STYLES|TASKS_JSON|IMAGES_JSON|EDITOR_META|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
+    html = re.sub(r"\{\{(STYLES|SOLUTIONS_SRC|TASKS_JSON|IMAGES_JSON|EDITOR_META|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
 
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         f.write(html)
-    write_sw(html)
+    write_sw(html, solutions)
     img_mb = sum(p.stat().st_size for p in IMG_OUT.iterdir()) / 1e6
     print(f"Zapisano {args.out.name}: {len(tasks)} zadań, {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
 

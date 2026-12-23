@@ -62,17 +62,17 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_51.json` – 35 nowych zadań: czerwiec 2021 (dodatkowy, formuła 2015).
 
-`fixes_52.json` – 34 nowe zadania: sierpień 2021 (poprawkowy, formuła 2015); zad. 3 pominięte (powtórka p-2025majmaturastarapodstawowa-1).
+`fixes_52.json` – 34 nowe zadania: sierpień 2021 (poprawkowy, formuła 2015); zad. 3 to powtórka p-2025majmaturastarapodstawowa-1 (te same liczby, inne błędne odpowiedzi B–D), dopisana w `arkusze_powtorki.json`.
 
 `fixes_53.json` – 34 nowe zadania: kwiecień 2020 (próbny CKE, formuła 2015).
 
 `fixes_54.json` – 34 nowe zadania: czerwiec 2020 (termin główny, formuła 2015).
 
-`fixes_55.json` – 3 nowe zadania (24, 25, 27): czerwiec 2020, stara matura; pozostałe zadania tego arkusza pominięte. Mają etykietę formuły 2015.
+`fixes_55.json` – 3 nowe zadania (24, 25, 27): czerwiec 2020, stara matura; pozostałe zadania tego arkusza są w `arkusze_powtorki.json`. Mają etykietę formuły 2015.
 
 `fixes_56.json` – 34 nowe zadania: lipiec 2020 (termin dodatkowy, formuła 2015).
 
-`fixes_57.json` – 33 nowe zadania: wrzesień 2020 (termin poprawkowy, formuła 2015); zad. 27 pominięte, bo to samo co p-2020lipiecmaturapodstawowa-30.
+`fixes_57.json` – 33 nowe zadania: wrzesień 2020 (termin poprawkowy, formuła 2015); zad. 27 to samo co p-2020lipiecmaturapodstawowa-30, dopisane w `arkusze_powtorki.json`.
 
 `fixes_58.json` – poprawki istniejących zadań: arkusz przykładowy CKE 2023 (poziom podstawowy) porównany z oryginałem (rysunki `p-2023przykladowyarkuszckepodstawowa-f*.png` w zad. 8, 10, 11, 21, 27, 30, wzory i podziały linii), klamry funkcji określonych kilkoma wzorami w 6 zadaniach, 8 zmienionych działów i tematów (także w innych arkuszach).
 
@@ -92,7 +92,7 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_66.json` – 15 nowych zadań: czerwiec 2020, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-202`).
 
-`fixes_67.json` – 3 nowe zadania (1, 8, 10) ze „starej” matury z czerwca 2020, poziom rozszerzony; pozostałe powtarzają się z arkuszem formuły 2015.
+`fixes_67.json` – 3 nowe zadania (1, 8, 10) ze „starej” matury z czerwca 2020, poziom rozszerzony; pozostałe powtarzają się z arkuszem formuły 2015 (`arkusze_powtorki.json`).
 
 `fixes_68.json` – 15 nowych zadań: lipiec 2020, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-203`).
 
@@ -114,6 +114,13 @@ oraz pole `also` z arkuszem, numerem, stroną i id wersji 2015. Takie zadanie wi
 Usunięcie pary z pliku cofa scalenie. Różnice w metadanych (dział, temat, punkty) trafiają do `do-przegladu.json`
 (`merge_metadata_diffs`); obowiązują wartości z wersji 2023. Wyjątek: trudność – przy rozbieżnych ocenach obowiązuje
 niższa z dwóch (patrz „Trudność”). Lista par i powody pominięć: `raport-scalania-formul.md`.
+
+## Zadania powtórzone w arkuszach tej samej formuły
+
+`fixes/arkusze_powtorki.json` uzupełnia arkusze o zadania, które są już w bazie z innego arkusza. Istniejące zadanie dostaje
+kolejny wpis w `also`: na zwykłej liście i w trybie nauki jest raz, a w filtrze „Arkusz” i w arkuszu na czas należy do obu.
+`points` to suma punktów całego arkusza z PDF-a – gdy się nie zgadza, `clean_tasks.py` przerywa z błędem.
+Pomijasz powtórkę przy dodawaniu arkusza? Dopisz ją tutaj, inaczej arkusz będzie niepełny.
 
 ## Trudność (`difficulty`) – jedna skala dla formuły 2015 i 2023
 

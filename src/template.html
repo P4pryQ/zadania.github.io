@@ -3,7 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zadania maturalne z matematyki – formuła 2023</title>
+<title>Matura z matematyki – zadania i arkusze CKE z rozwiązaniami</title>
+<meta name="description" content="Ponad 1500 zadań z matury z matematyki z rozwiązaniami krok po kroku: arkusze CKE 2020–2026, poziom podstawowy i rozszerzony. Nauka według działów i arkusze na czas.">
+<link rel="canonical" href="https://p4pryq.github.io/zadania.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zadania maturalne z matematyki">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Matura z matematyki – zadania i arkusze CKE z rozwiązaniami">
+<meta property="og:description" content="Ponad 1500 zadań z matury z matematyki z rozwiązaniami krok po kroku: arkusze CKE 2020–2026, poziom podstawowy i rozszerzony. Nauka według działów i arkusze na czas.">
+<meta property="og:url" content="https://p4pryq.github.io/zadania.github.io/">
+<meta property="og:image" content="https://p4pryq.github.io/zadania.github.io/podglad.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zadania maturalne z matematyki: arkusze CKE 2020–2026 z rozwiązaniami">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Baza zadań z matury z matematyki (formuła 2015 i 2023): poziom podstawowy i rozszerzony, arkusze 2020–2026. Filtry, sortowanie, zaznaczanie zrobionych zadań, tryb nauki (zamknięte, otwarte, dowody), zgłaszanie błędów.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="manifest" href="manifest.webmanifest">
@@ -21,17 +35,23 @@
 <body>
 <main>
 <h1>Zadania maturalne z matematyki</h1>
-<p class="sub">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne 2020–2026 · <span id="tot"></span></p>
+<p class="sub"><span class="big">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne</span><span class="sml">Arkusze CKE</span> 2020–2026 · <span id="tot"></span></p>
 <div class="cd" id="cd" hidden role="timer" aria-live="off"><b id="cdN"></b><span><span id="cdT"></span><small id="cdD"></small></span></div>
-<p class="avail"><b>Arkusze CKE z lat 2020–2026 w jednym miejscu.</b> Na stronie są zadania z arkuszy maturalnych CKE z matematyki: głównych, dodatkowych, poprawkowych, próbnych i przykładowych, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodane: arkusze rozszerzone z lat 2020–2022. Wybierz arkusz w filtrze „Arkusz”, aby rozwiązać go w całości.</p>
-<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie. Chcesz mieć ten sam postęp na telefonie i komputerze? Użyj przycisku „Synchronizacja”.</p>
+<section class="start" aria-label="Zacznij">
+<button type="button" class="stb pri" id="goStudy" aria-haspopup="dialog"><b>Ucz się</b><span>losowe zadania z wybranego działu</span></button>
+<button type="button" class="stb" id="goExam" aria-haspopup="dialog"><b>Rozwiąż arkusz</b><span>prawdziwy CKE albo losowy, na czas</span></button>
+<button type="button" class="str" id="goRes" hidden></button>
+<button type="button" class="str rev" id="goRev" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle" hidden></button>
+</section>
+<details class="about" id="about"><summary>O stronie</summary>
+<p class="avail"><b>Arkusze CKE z lat 2020–2026 w jednym miejscu.</b> Na stronie są zadania z arkuszy maturalnych CKE z matematyki: głównych, dodatkowych, poprawkowych, próbnych i przykładowych, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodane: arkusze rozszerzone z lat 2020–2022. Naciśnij „Rozwiąż arkusz”, aby zrobić na czas cały arkusz CKE albo losowy arkusz próbny z zadań z różnych matur.</p>
+<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie. Chcesz mieć ten sam postęp na telefonie i komputerze? Użyj przycisku „Synchronizacja”. <button type="button" class="lnk" data-priv>Prywatność – co i dokąd jest wysyłane</button></p>
+</details>
 
-
-<section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Te same zadania w wygodnej aplikacji: otwiera się z ikony na ekranie głównym, działa bez internetu, a zrobione zadania, wyniki i arkusze zapisują się w telefonie.</span></div></div>
+<section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Działa bez internetu i zapisuje postęp w telefonie.</span></div></div>
 <div class="appbtn"><button class="pri" id="appAnd" type="button">Pobierz na Androida</button><button class="pri" id="appIos" type="button">Pobierz na iPhone'a / iPada</button></div></section>
 <section class="bar" aria-label="Filtry">
-<div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button id="rst">Resetuj filtry</button></div>
-<button type="button" class="ftog" id="fTog" aria-expanded="false" aria-controls="fMore">Filtry<span></span></button>
+<div class="r1"><input type="search" id="q" placeholder="Szukaj w treści zadań…" aria-label="Szukaj"><select id="sortS" aria-label="Sortowanie"></select><button type="button" class="ftog" id="fTog" aria-expanded="false" aria-controls="fMore">Filtry<span></span></button><button id="rst">Resetuj filtry</button></div>
 <div class="fmore" id="fMore">
 <div class="grp">
 <div class="g"><b>Formuła</b><div class="seg" id="fF"></div></div>
@@ -41,30 +61,44 @@
 <div class="g"><b>Trudność</b><div class="seg" id="fT"></div></div>
 <div class="g"><b>Status</b><div class="seg" id="fS"></div></div>
 </div>
-<div class="sel"><label>Arkusz<select id="fA"></select></label><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label><label>Rysunek<select id="fG"><option value="">dowolnie</option><option value="1">z rysunkiem</option><option value="0">bez rysunku</option></select></label></div>
+<div class="sel"><label>Arkusz<select id="fA"></select></label><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label></div>
 </div>
 <div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span><button type="button" class="rd" id="rstDone" title="Usuwa oznaczenie „Zrobione” ze wszystkich zadań (zapis w tej przeglądarce)">Resetuj zrobione</button></span></div>
 <div class="pbar"><i id="pb"></i></div>
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>
-<div class="learn"><b>Tryb nauki:</b> wylosuj <input type="number" id="sN" min="1" value="10" aria-label="Liczba zadań"> zadań z filtrów <label><input type="checkbox" id="sU"> tylko niezrobione</label> <button class="pri" id="sGo">Rozpocznij naukę</button> <button id="rvGo" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle">Powtórz błędne (0)</button></div>
-<div class="learn"><b>Arkusz na czas:</b> <span id="xInfo" class="xinfo">wybierz arkusz w filtrze „Arkusz” powyżej</span> <button class="pri" id="xGo" disabled>Rozwiąż cały arkusz (3 h)</button> <button id="xRes" hidden></button> <button id="hGo" title="Ukończone arkusze: wynik, data, zdany / niezdany i trend">Historia arkuszy</button></div>
 </section>
 
 <div class="one" id="oneBar" hidden>Pokazano zadanie z linku. <button id="oneAll">Pokaż wszystkie zadania</button></div>
 <div id="list"></div>
 <div class="more"><button id="more" hidden>Pokaż więcej</button></div>
 </main>
-<footer class="ftr">Kontakt: <button type="button" class="lnk" id="mailBtn">pokaż adres e-mail</button><noscript>(adres widoczny po włączeniu JavaScriptu)</noscript></footer>
+<footer class="ftr">Kontakt: <button type="button" class="lnk" id="mailBtn">pokaż adres e-mail</button><noscript>(adres widoczny po włączeniu JavaScriptu)</noscript> · <button type="button" class="lnk" data-priv>Prywatność</button></footer>
 <button type="button" class="syb" id="syGo">Synchronizacja</button>
 <a class="wzory" href="wybrane_wzory_matematyczne.pdf" target="_blank" rel="noopener" title="Wybrane wzory matematyczne (CKE) – otwiera PDF w nowej karcie">📐 Karta wzorów</a>
 <button class="totop" id="toTop" hidden aria-label="Wróć na górę do filtrów">↑ Filtry</button>
 
 <div class="mbg" id="rpBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="rpT">
 <h3 id="rpT">Zgłoś błąd w zadaniu</h3><div class="prev" id="rpPrev"></div>
+<p class="appn">Zgłoszenie trafia e-mailem do autora strony przez usługę Web3Forms. Nie wpisuj danych osobowych. <button type="button" class="lnk" data-priv>Prywatność</button></p>
 <label for="rpCat">Kategoria błędu</label><select id="rpCat"></select>
 <label for="rpDesc">Krótki opis problemu</label><textarea id="rpDesc" maxlength="2000" placeholder="Co jest nie tak? Jak powinno wyglądać?"></textarea>
 <div class="btns"><button class="pri" id="rpSend">Wyślij zgłoszenie</button><button id="rpCopy">Kopiuj tekst zgłoszenia</button><button id="rpCancel">Anuluj</button></div>
 <div class="st" id="rpSt" role="status"></div></div></div>
+
+<div class="mbg" id="goBg" hidden><div class="modal go" role="dialog" aria-modal="true" aria-labelledby="goT">
+<h3 id="goT"></h3>
+<div class="gof"><b id="goLT">Poziom</b><div class="seg" id="goL" role="group" aria-labelledby="goLT"></div></div>
+<div id="goS"><label for="goSec">Dział</label><select id="goSec"></select>
+<div id="goTW"><label for="goTop">Temat</label><select id="goTop"></select></div>
+<div class="gof"><b id="goDT">Trudność</b><div class="seg" id="goD" role="group" aria-labelledby="goDT"></div></div>
+<div class="gof"><b id="goKT">Typ zadania</b><div class="seg" id="goK" role="group" aria-labelledby="goKT"></div></div>
+<div class="gof"><b id="goNT">Liczba zadań</b><div class="seg" id="goN" role="group" aria-labelledby="goNT"></div></div>
+<label class="goc"><input type="checkbox" id="goU"> tylko niezrobione</label>
+<label class="goc"><input type="checkbox" id="goC"> bez zadań spoza podstawy programowej 2023</label></div>
+<div id="goX"><div class="gof"><b id="goRT">Rodzaj arkusza</b><div class="seg" id="goR" role="group" aria-labelledby="goRT"></div></div>
+<div id="goSW"><label for="goSh">Arkusz</label><select id="goSh"></select></div></div>
+<p class="appn" id="goI" aria-live="polite"></p>
+<div class="btns mend"><button class="pri" id="goGo"></button><button id="goAlt"></button><button id="goCancel">Anuluj</button></div></div></div>
 
 <div class="mbg" id="appBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="appT">
 <h3 id="appT">Zainstaluj aplikację</h3><div id="appSteps"></div>
@@ -73,6 +107,26 @@
 <div class="mbg" id="syBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="syT">
 <h3 id="syT">Synchronizacja między urządzeniami</h3><div class="st" id="sySt" role="status"></div><div id="syBody"></div>
 <div class="btns syend"><button id="syClose">Zamknij</button></div></div></div>
+
+<div class="mbg" id="prBg" hidden><div class="modal priv" role="dialog" aria-modal="true" aria-labelledby="prT">
+<h3 id="prT">Prywatność</h3>
+<p><b>W skrócie:</b> strona nie ma kont ani reklam i nie śledzi odwiedzin. Postęp jest zapisany w Twojej przeglądarce. Dane, które wpisujesz, są wysyłane tylko przy ocenie AI, synchronizacji i zgłoszeniu błędu.</p>
+<h4>Na Twoim urządzeniu</h4>
+<p>Zrobione zadania, wyniki, arkusze z odpowiedziami, filtry i losowy identyfikator urządzenia (do limitów ocen AI) są w pamięci przeglądarki. Usuniesz je, czyszcząc dane tej strony w przeglądarce.</p>
+<h4>Ocena AI</h4>
+<p>Do oceny wysyłane są: treść zadania z rozwiązaniem, Twój wynik i wpisane przez Ciebie obliczenia lub dowód oraz losowy identyfikator urządzenia. Trafiają do serwera pośredniczącego (Cloudflare), a ten przekazuje je do <b>Google (Gemini)</b> bez identyfikatora i adresu IP.</p>
+<ul><li>W trybie nauki dzieje się to dopiero po naciśnięciu „Oceń z AI”.</li>
+<li>W arkuszu na czas <b>automatycznie po jego zakończeniu</b>, jeśli przy niezaliczonym zadaniu otwartym jest wpisany wynik lub obliczenia albo przy dowodzie jest wpisana treść.</li>
+<li>Serwer pośredniczący trzyma gotową ocenę w pamięci ok. 15 minut, a identyfikator i adres IP w dziennych licznikach limitów. Google przetwarza treść według <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">warunków Gemini API</a>.</li></ul>
+<p><b>Nie wpisuj w rozwiązaniach imienia, nazwiska, szkoły ani innych danych osobowych.</b></p>
+<h4>Synchronizacja (tylko gdy ją włączysz)</h4>
+<p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami, pod losowym kodem. Usuniesz je w oknie „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
+<h4>Zgłoszenie błędu</h4>
+<p>Opis, kategoria, data i dane zadania trafiają przez usługę Web3Forms na e-mail autora strony.</p>
+<h4>Samo otwarcie strony</h4>
+<p>Stronę udostępnia GitHub Pages, a program do wzorów (MathJax) sieć jsDelivr. Jak przy każdej stronie, te firmy widzą adres IP i podstawowe dane przeglądarki.</p>
+<p>Pytania lub prośba o usunięcie danych: adres e-mail jest w stopce strony.</p>
+<div class="btns mend"><button class="pri" id="prClose">Zamknij</button></div></div></div>
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
 
@@ -86,6 +140,7 @@ window.MathJax={tex:{inlineMath:[["$","$"]],packages:{"[-]":["require"]},autoloa
 <!-- PLIK GENEROWANY: nie edytuj index.html ani tasks.json ręcznie. Poprawki zadań -> fixes/<id>.json, potem: python clean_tasks.py && python build_site.py -->
 <script id="tasks-data" type="application/json">{{TASKS_JSON}}</script>
 <script id="images-data" type="application/json">{{IMAGES_JSON}}</script>
+<script>window.ROZW_SRC="{{SOLUTIONS_SRC}}";</script>
 <script id="editor-meta" type="application/json">{{EDITOR_META}}</script>
 <script>
 {{APP_JS}}</script>
