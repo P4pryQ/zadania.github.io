@@ -270,11 +270,11 @@ def rownosci(t):
             if any(not rowne(v[0], x) for x in v[1:]): zle.append(wz)
     return ile_, zle
 
-def main():
-    zad = json.loads(PLIK.read_text(encoding="utf-8"))["zadania"]
+def sprawdz(zad):
+    """(lista (id, błąd), liczba sprawdzonych równości)"""
     bledy, wzorow = [], 0
     for t in zad:
-        b = lambda s: bledy.append(f"{t['id']}: {s}")
+        b = lambda s, i=t["id"]: bledy.append((i, s))
         if t["id"] not in SPRAWDZENIA: b("brak niezależnego sprawdzenia w SPRAWDZENIA"); continue
         frag, licz = SPRAWDZENIA[t["id"]]
         for f in frag:
@@ -295,8 +295,13 @@ def main():
             if len(o) != len(w) or not all(rowne(x, float(y)) for x, y in zip(o, w)): b(f"obliczone {[float(x) for x in w]}, podane {o}")
         n, zle = rownosci(t); wzorow += n
         for z in zle: b(f"nieprawdziwa równość w rozwiązaniu: {z}")
-    for i in set(SPRAWDZENIA) - {t["id"] for t in zad}: bledy.append(f"{i}: jest sprawdzenie, nie ma zadania")
-    for x in bledy: print("BŁĄD", x)
+    for i in set(SPRAWDZENIA) - {t["id"] for t in zad}: bledy.append((i, "jest sprawdzenie, nie ma zadania"))
+    return bledy, wzorow
+
+def main():
+    zad = json.loads(PLIK.read_text(encoding="utf-8"))["zadania"]
+    bledy, wzorow = sprawdz(zad)
+    for i, x in bledy: print(f"BŁĄD {i}: {x}")
     print(f"Zadań AI: {len(zad)}, sprawdzonych równości w rozwiązaniach: {wzorow}, błędów: {len(bledy)}")
     return 1 if bledy else 0
 

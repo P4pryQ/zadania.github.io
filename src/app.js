@@ -40,10 +40,12 @@ TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type];
   const m=t.sheet.match(/^(\S+) (\d{4})/); t.sheetKey=m?(+m[2])*100+(MONTHS[m[1]]||0):202300;
   const p=t.number.split("."); t.numKey=(+p[0])*100+(+p[1]||0); });
 /* ZADANIA UŁOŻONE PRZEZ AI (zadania_ai.json): świadomie poza TASKS, więc nie ma ich na liście, w filtrach, licznikach, losowaniu „Ucz się”,
-   arkuszach, powtórce ani w edytorze. Widać je tylko w „Podobnych zadaniach” (similarTo) i zawsze z ostrzeżeniem aiNote. */
-const AI_TASKS = JSON.parse(document.getElementById("ai-tasks-data").textContent);
-AI_TASKS.forEach((t,i)=>{Object.assign(t,{ai:true,i:TASKS.length+i,kind:TYPE_LABEL[t.type],formulas:["2023"],also:[],review:[],sheet:"Zadanie ułożone przez AI",number:t.id,page:"–",sheetKey:0,numKey:0});byId[t.id]=t});
-const aiNote=(t,study)=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE i może zawierać błędy.'+(study?"":" Jeśli coś się nie zgadza, zgłoś błąd.")+'</p>':"";
+   arkuszach ani powtórce. Widać je tylko w „Podobnych zadaniach” (similarTo) i w edytorze, zawsze z informacją aiNote.
+   Wyjątek: zadania zatwierdzone przez właściciela (t.stan==="glowna") trafiają do TASKS jak zwykłe, ale nie do arkuszy, także losowych. */
+const AI_ALL = JSON.parse(document.getElementById("ai-tasks-data").textContent), AI_TASKS = AI_ALL.filter(t=>t.stan!=="glowna"), aiExtra = t=>!!t.ai&&t.stan0!=="glowna";
+TASKS.push(...AI_ALL.filter(t=>t.stan==="glowna"));
+AI_ALL.forEach((t,i)=>{Object.assign(t,{ai:true,stan0:t.stan,options:t.options||null,i:TASKS.length+i,kind:TYPE_LABEL[t.type],formulas:t.formulas||["2023"],also:[],review:[],sheet:"Zadanie ułożone przez AI",number:t.id,page:"–",sheetKey:0,numKey:0});byId[t.id]=t});
+const aiNote=(t,study)=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE'+(aiExtra(t)?" i może zawierać błędy.":". Sprawdził je autor strony, ale nadal może zawierać błędy.")+(study?"":" Jeśli coś się nie zgadza, zgłoś błąd.")+'</p>':"";
 const SECTIONS = [...new Set(TASKS.map(t=>t.section))].sort((a,b)=>a.localeCompare(b,"pl"));
 /* arkusze: klucz „poziom|nazwa” -> zadania z numerem i stroną w TYM arkuszu (zadanie scalone należy do dwóch arkuszy) */
 const sheetKeyOf = name => {const m=String(name).match(/^(\S+) (\d{4})/);return m?(+m[2])*100+(MONTHS[m[1]]||0):0};
@@ -51,7 +53,7 @@ const SHEETS={};
 function addSheet(t,sheet,number,page){const k=t.level+"|"+sheet;
   const sh=SHEETS[k]||(SHEETS[k]={k,level:t.level,sheet,key:sheetKeyOf(sheet),items:new Map()});
   const p=String(number).split(".");sh.items.set(t.id,{sheet,number:String(number),page,numKey:(+p[0])*100+(+p[1]||0)})}
-TASKS.forEach(t=>{addSheet(t,t.sheet,t.number,t.page);t.also.forEach(a=>addSheet(t,a.sheet,a.number,a.page))});
+TASKS.forEach(t=>{if(t.ai)return;addSheet(t,t.sheet,t.number,t.page);t.also.forEach(a=>addSheet(t,a.sheet,a.number,a.page))});
 const SHEET_LIST=Object.values(SHEETS).sort((a,b)=>a.level.localeCompare(b.level)||b.key-a.key||a.sheet.localeCompare(b.sheet,"pl"));
 const sheetLabel=sh=>sh.sheet+" · "+(sh.level==="podstawowy"?"podst.":"rozsz.")+" ("+sh.items.size+")";
 const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"pl"));
@@ -405,7 +407,7 @@ function loadResults(){try{const r=JSON.parse(store.get(RES_KEY)||"{}");results=
 function saveResults(){store.set(RES_KEY,JSON.stringify(results));saveRemote()}
 /* again=true: poprawka oceny tej samej próby (np. „inny zapis – zaliczam”), bez zwiększania liczby prób */
 function putResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;delete r.u;results[id]=r}
-function recordResult(id,ok,again){if(byId[id]&&byId[id].ai)return;   // zadania AI nie wchodzą do wyników ani powtórki
+function recordResult(id,ok,again){if(byId[id]&&aiExtra(byId[id]))return;   // zadania AI (niezatwierdzone) nie wchodzą do wyników ani powtórki
   putResult(id,ok,again);saveResults();syncMark("r:"+id)}
 const inReview=id=>!!results[id]&&results[id].ok===0&&!results[id].skip;
 const reviewTasks=()=>TASKS.filter(t=>inReview(t.id));
@@ -525,7 +527,7 @@ function cardHTML(t,inSim){
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">'+(t.ai?"Zadanie dodatkowe</span>":'Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet))+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +aiNote(t)+'<div class="bds">'+(t.ai?"":'<span class="bd">'+esc(formulaLabel(t))+"</span>")+'<span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"+coreNote(t)
-   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(t.ai?"":'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on&&!t.ai?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
@@ -552,7 +554,7 @@ function bindList(){
 const taskLink=id=>location.href.split("#")[0]+"#z="+encodeURIComponent(id);
 function clearHash(){if(location.hash){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){location.hash=""}}}
 function applyHash(){const m=location.hash.match(/^#z=(.+)$/);if(!m)return false;let id="";try{id=decodeURIComponent(m[1])}catch(e){}
-  if(!byId[id]||byId[id].ai)return false;F={...DEFAULT_FILTERS,only:id};applyFilters();
+  if(!byId[id]||aiExtra(byId[id]))return false;F={...DEFAULT_FILTERS,only:id};applyFilters();
   setTimeout(()=>{const c=document.querySelector('#list [data-id="'+CSS.escape(id)+'"]');if(c)c.scrollIntoView({block:"start"})},50);return true}
 function redrawCard(c){const w=document.createElement("div"),b=c.querySelector('[data-sim][aria-expanded="true"]');w.innerHTML=cardHTML(byId[c.dataset.id],!!c.closest(".sim"));const n=w.firstChild;
   if(b){const nb=n.querySelector("[data-sim]");if(nb)nb.setAttribute("aria-expanded","true")}clearMath(c);c.replaceWith(n);typeset(n)}
@@ -713,7 +715,7 @@ function sheetOf(x){if(!isRand(x))return SHEETS[x.k];
 function randomSheet(level){
   const tpls=SHEET_LIST.filter(s=>s.level===level&&isF23(s)&&sheetPts(s)===50),tpl=tpls[Math.floor(Math.random()*tpls.length)];
   const groups=l=>{const g=new Map();l.forEach(t=>{const k=sib(t);g.has(k)?g.get(k).push(t):g.set(k,[t])});return[...g.values()]};
-  const pool=TASKS.filter(t=>t.level===level&&!(t.core&&t.core.s==="poza")),multi=groups(TASKS.filter(t=>t.level===level)).filter(g=>g.length>1&&g.every(t=>pool.includes(t))).map(g=>g.slice().sort((a,b)=>a.numKey-b.numKey));
+  const pool=TASKS.filter(t=>t.level===level&&!t.ai&&!(t.core&&t.core.s==="poza")),multi=groups(TASKS.filter(t=>t.level===level)).filter(g=>g.length>1&&g.every(t=>pool.includes(t))).map(g=>g.slice().sort((a,b)=>a.numKey-b.numKey));
   // miejsca w arkuszu: podpunkty jednego zadania razem
   const base=new Map();[...tpl.items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).forEach(([id,it])=>{const k=it.number.split(".")[0];base.has(k)?base.get(k).push(byId[id]):base.set(k,[byId[id]])});
   const out=[...base.values()].map(slot=>({slot,got:null})),used=new Set(),sheets={},sk={};
@@ -1274,10 +1276,11 @@ function bindToTop(){
         potem: python clean_tasks.py && python build_site.py i wypchnij na GitHuba.
    ===================================================================== */
 const EDIT_KEY="cke_editor_draft_v1";
-const EDIT_FIELDS=["formulas","section","topic","difficulty","type","points","question","options","answer","solution","has_figure"];
+const EDIT_FIELDS=["formulas","section","topic","difficulty","type","points","question","options","answer","solution","has_figure","stan"];
+const AI_STAN={podobne:"tylko w „Podobnych zadaniach” (jak teraz)",glowna:"sprawdzone – dodaj do zwykłych zadań",usun:"błędne – usuń ze strony"};
 const EDIT_TYPES={abcd:"zamknięte A–D",pf:"prawda / fałsz",open:"otwarte",proof:"dowód"};
 const EDIT_ANS_HINT={abcd:"jedna litera A–D",pf:"np. P, F, P",open:"sam goły wynik, np. $\\frac{3}{4}$ (bez komentarzy)",proof:"zostaw puste (dowód)"};
-const EDIT_FILTERS=[["","wszystkie zadania"],["review","do sprawdzenia"],["nosol","brak rozwiązania"],["noans","brak odpowiedzi"],["changed","zmienione (niewyeksportowane)"],["rep","zgłoszone – otwarte"],["repall","zgłoszone – wszystkie"]];
+const EDIT_FILTERS=[["","wszystkie zadania"],["review","do sprawdzenia"],["nosol","brak rozwiązania"],["noans","brak odpowiedzi"],["changed","zmienione (niewyeksportowane)"],["rep","zgłoszone – otwarte"],["repall","zgłoszone – wszystkie"],["ai","ułożone przez AI"]];
 const EDIT_SORTS=[["","sortuj: arkusze"],["repold","najstarsze zgłoszenia"],["repnew","najnowsze zgłoszenia"]];
 const EDIT_META=(()=>{try{return JSON.parse($("editor-meta").textContent)||{}}catch(e){return{}}})();
 const EDIT={on:false,open:false,cur:null,q:"",flt:"",lvl:"",sort:"",drafts:{},touched:new Set(),timer:null};
@@ -1291,7 +1294,8 @@ function pruneFix(id,fx){const out={};
   const note=String(fx._note||"").trim();if(note)out._note=note;
   return Object.keys(out).length?out:null}
 function applyToTask(t){const fx=EDIT.drafts[t.id]||{};
-  EDIT_FIELDS.forEach(k=>t[k]=deep(k in fx?fx[k]:ORIG[t.id][k]));t.kind=TYPE_LABEL[t.type]||t.type;t.search=""}
+  EDIT_FIELDS.forEach(k=>{if(k!=="stan")t[k]=deep(k in fx?fx[k]:ORIG[t.id][k])});   // stan działa dopiero po przebudowie strony
+  t.kind=TYPE_LABEL[t.type]||t.type;t.search=""}
 function saveDrafts(){store.set(EDIT_KEY,JSON.stringify(EDIT.drafts))}
 function loadDrafts(){let d={};try{d=JSON.parse(store.get(EDIT_KEY)||"{}")||{}}catch(e){}
   EDIT.drafts={};for(const id in d){if(!byId[id]||!d[id]||typeof d[id]!=="object")continue;const fx=pruneFix(id,d[id]);if(fx)EDIT.drafts[id]=fx}
@@ -1327,8 +1331,7 @@ function addReports(list){const a=readReports(),keys=new Set(a.map(repKey));let 
   list.forEach(r=>{const x={rid:r.rid||("r"+Date.now().toString(36)+Math.random().toString(36).slice(2,7)),task:String(r.task),date:r.date||new Date().toISOString(),approx:!!r.approx,cat:String(r.cat||""),desc:String(r.desc||""),status:r.status==="done"?"done":"open"};
     if(keys.has(repKey(x)))return;keys.add(repKey(x));a.push(x);n++});
   writeReports(a);return n}
-function rememberReport(rec){if(byId[rec.task]&&byId[rec.task].ai)return;   // edytor nie obsługuje zadań AI (poprawki: zadania_ai.json)
-  try{addReports([rec]);updEditCount()}catch(e){}}
+function rememberReport(rec){try{addReports([rec]);updEditCount()}catch(e){}}
 const reportsOf=(id,all)=>readReports().filter(r=>r.task===id&&(all||r.status!=="done")).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
 function fmtDate(d){const x=new Date(d);return isNaN(x)?String(d||"?"):x.toLocaleString("pl-PL",{dateStyle:"short",timeStyle:"short"})}
 function normDate(s){s=String(s||"").trim();let m=s.match(/^(\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)/);
@@ -1342,7 +1345,7 @@ function parseReports(text){text=String(text||"").trim();if(!text)return{list:[]
   const list=[];let bad=0;
   text.split(/ZGŁOSZENIE BŁĘDU W ZADANIU/i).slice(1).forEach(b=>{
     const g=re=>{const m=b.match(re);return m?m[1].trim():""};
-    const id=g(/ID zadania:\s*(\S+)/i);if(!byId[id]||byId[id].ai){bad++;return}
+    const id=g(/ID zadania:\s*(\S+)/i);if(!byId[id]){bad++;return}
     const d=normDate(g(/Data zgłoszenia:\s*([^\n]+)/i));
     list.push({task:id,date:d||new Date().toISOString(),approx:!d,cat:g(/Kategoria:\s*([^\n]*?)(?=\s+Opis:|\n|$)/i),desc:g(/Opis:\s*([\s\S]*?)(?=\n\s*\n|\s*Aktualna treść|$)/i).replace(/^\(brak opisu\)$/,"")})});
   return{list,bad}}
@@ -1357,7 +1360,7 @@ function reportsPanel(){const a=readReports(),open=a.filter(r=>r.status!=="done"
   return '<div class="ef epanel"><h3>Zgłoszenia błędów</h3><p class="einfo">W tej przeglądarce: '+a.length+" zgłoszeń, w tym otwartych: "+open+'. Zgłoszenia wysłane z tej przeglądarki pojawiają się tu same. Zgłoszenia innych osób przychodzą tylko e-mailem (Web3Forms), bo strona nie ma serwera. Wklej treść jednego lub wielu takich e-maili poniżej: każde zgłoszenie zaczyna się od „ZGŁOSZENIE BŁĘDU W ZADANIU”. Starsze zgłoszenia bez linii „Data zgłoszenia” dostaną datę importu (≈).</p>'
    +'<label for="eRepTxt">Tekst e-maili ze zgłoszeniami albo JSON z eksportu</label><textarea id="eRepTxt" rows="10" spellcheck="false"></textarea>'
    +'<div class="btns"><button class="pri" id="eRepImp">Importuj</button><label class="filebtn">Wczytaj plik JSON<input type="file" id="eRepFile" accept=".json,application/json" hidden></label><button id="eRepExp">Eksportuj zgłoszenia (JSON)</button><button id="eRepShow">Pokaż zgłoszone (od najstarszych)</button></div>'
-   +'<p class="einfo">Plik z eksportu służy do kopii zapasowej lub przeniesienia na inny komputer. Nie wrzucaj go do repozytorium, bo opisy zgłoszeń stałyby się publiczne.</p></div>'}
+   +'<p class="einfo">Plik z eksportu służy do kopii zapasowej lub przeniesienia na inny komputer. Nie wrzucaj go do repozytorium, bo opisy zgłoszeń stałyby się publiczne.</p>'+aiHowTo()+"</div>"}
 function showReportsView(){EDIT.flt="rep";EDIT.sort="repold";$("eFlt").value="rep";$("eSort").value="repold";EDIT.q="";$("eSearch").value="";renderEList()}
 function importReports(text){const {list,bad}=parseReports(text);const n=addReports(list);
   eStatus("Zaimportowano "+n+" nowych zgłoszeń"+(list.length-n?", pominięto duplikaty: "+(list.length-n):"")+(bad?", nierozpoznane id zadania: "+bad:"")+".",n?"ok":"er");
@@ -1369,6 +1372,7 @@ function editMatch(t){
   if(EDIT.flt==="noans"&&(t.type==="proof"||String(t.answer||"").trim()))return false;
   if(EDIT.flt==="changed"&&!hasDiff(EDIT.drafts[t.id]))return false;
   if((EDIT.flt==="rep"||EDIT.flt==="repall")&&!(t._rep&&(EDIT.flt==="repall"?t._rep.all:t._rep.open)))return false;
+  if(EDIT.flt==="ai"&&!t.ai)return false;
   const q=EDIT.q.trim().toLowerCase();if(!q)return true;
   const hay=(t.id+" "+t.sheet+" "+formulaLabel(t)+" "+t.level+" zad. "+t.number+" "+searchOf(t)).toLowerCase();
   return q.split(/\s+/).every(w=>hay.includes(w)||hay.includes(plain(w)))}
@@ -1385,15 +1389,16 @@ function editorShell(){
    +'<div class="ecn" id="eNum"></div><div class="elist" id="eList"></div></aside>'
    +'<section class="emain" id="eMain"><div class="empty">Wybierz zadanie z listy.</div></section></div>'
    +'<datalist id="efSecL">'+SECTIONS.map(s=>'<option value="'+esc(s)+'">').join("")+'</datalist><datalist id="efTopL">'+topicsOf("").map(s=>'<option value="'+esc(s)+'">').join("")+"</datalist>"}
+const EDIT_ALL=[...TASKS,...AI_TASKS];
 function renderEList(){
   /* zgłoszenia per zadanie: liczba otwartych/wszystkich, najstarsza i najnowsza data (otwartych, a gdy brak – wszystkich) */
   const rep={};readReports().forEach(r=>{const x=rep[r.task]||(rep[r.task]={open:0,all:0,od:[],ad:[]});x.all++;x.ad.push(r.date);if(r.status!=="done"){x.open++;x.od.push(r.date)}});
-  TASKS.forEach(t=>{const x=rep[t.id];if(!x){t._rep=null;return}const d=(x.od.length?x.od:x.ad).slice().sort();t._rep={open:x.open,all:x.all,first:d[0],last:d[d.length-1]}});
+  EDIT_ALL.forEach(t=>{const x=rep[t.id];if(!x){t._rep=null;return}const d=(x.od.length?x.od:x.ad).slice().sort();t._rep={open:x.open,all:x.all,first:d[0],last:d[d.length-1]}});
   const base=(a,b)=>a.level.localeCompare(b.level)||b.sheetKey-a.sheetKey||a.numKey-b.numKey;
   const rk=(t,k)=>t._rep&&(EDIT.flt==="repall"||t._rep.open)?t._rep[k]:null;
   const cmp=EDIT.sort==="repold"?(a,b)=>{const x=rk(a,"first"),y=rk(b,"first");return x&&y?String(x).localeCompare(String(y))||base(a,b):x?-1:y?1:base(a,b)}
     :EDIT.sort==="repnew"?(a,b)=>{const x=rk(a,"last"),y=rk(b,"last");return x&&y?String(y).localeCompare(String(x))||base(a,b):x?-1:y?1:base(a,b)}:base;
-  const res=TASKS.filter(editMatch).sort(cmp),max=200;
+  const res=EDIT_ALL.filter(editMatch).sort(cmp),max=200;
   EDIT.list=res;
   $("eNum").textContent="Wyniki: "+res.length+(res.length>max?" (pokazano "+max+" – zawęź wyszukiwanie)":"");
   $("eList").innerHTML=res.slice(0,max).map(t=>{const tags=[];
@@ -1401,7 +1406,7 @@ function renderEList(){
     if(t._rep&&t._rep.open)tags.push('<span class="etg rp" title="Najstarsze otwarte zgłoszenie">zgłoszenia: '+t._rep.open+" · od "+esc(fmtDate(t._rep.first))+"</span>");
     else if(t._rep)tags.push('<span class="etg ok">zgłoszenia załatwione</span>');
     if((t.review&&t.review.length)||liveIssues(t).length)tags.push('<span class="etg">do sprawdzenia</span>');
-    return '<button class="eit" data-eid="'+esc(t.id)+'"'+(t.id===EDIT.cur?' aria-current="true"':"")+'><span class="eid">'+esc(t.id)+"</span><b>"+esc(t.sheet)+" · zad. "+esc(t.number)+"</b>"+tags.join("")
+    return '<button class="eit" data-eid="'+esc(t.id)+'"'+(t.id===EDIT.cur?' aria-current="true"':"")+'><span class="eid">'+esc(t.id)+"</span><b>"+esc(t.sheet)+(t.ai?"":" · zad. "+esc(t.number))+"</b>"+tags.join("")
      +'<span class="etx">'+esc(plain(t.question).slice(0,110))+"</span></button>"}).join("")||'<div class="empty">Brak wyników.</div>';
   updEditCount()}
 function updEditCount(){const n=changedCount(),r=EDIT.on?readReports().filter(x=>x.status!=="done").length:0;
@@ -1415,7 +1420,8 @@ function formHTML(t){
   const multi=EDIT.list&&EDIT.list.length>1;
   const fx=EDIT.drafts[t.id]||{};
   const single=(EDIT_META.single_ids||[]).includes(t.id);
-  return '<div class="ef"><div class="einfo"><b>'+esc(t.id)+"</b><br>"+esc(t.sheet)+" · "+esc(t.level)+" · zad. "+esc(t.number)+" · strona PDF "+t.page+"</div>"
+  return '<div class="ef"><div class="einfo"><b>'+esc(t.id)+"</b><br>"+esc(t.sheet)+" · "+esc(t.level)+(t.ai?"":" · zad. "+esc(t.number)+" · strona PDF "+t.page)+"</div>"
+   +(t.ai?'<div class="eai"><label for="efStan">Co zrobić z tym zadaniem?</label>'+sel("efStan",Object.keys(AI_STAN),fx.stan||ORIG[t.id].stan||"podobne",AI_STAN)+aiHowTo()+"</div>":"")
    +(single?'<div class="ewarn"><div>Uwaga: to zadanie ma też plik fixes/'+esc(t.id)+'.json, który jest czytany po fixes_NN.json i nadpisze te same pola – popraw je raczej tam.</div></div>':"")
    +'<div id="efR">'+reportsBlock(t.id)+"</div>"
    +'<div class="ewarn" id="efW"></div>'
@@ -1429,6 +1435,15 @@ function formHTML(t){
    +lab("Notatka do poprawki (_note, nie trafia na stronę)",'<input type="text" id="efN" value="'+esc(fx._note||"")+'">')
    +'<div class="btns"><button id="efRev">Cofnij zmiany tego zadania</button>'+(multi?'<button id="efPrevT">← Poprzednie</button><button id="efNextT">Następne →</button>':"")+'<span class="ecn" id="efDiff"></span></div></div>'
    +'<div class="eprev"><div class="eph">Podgląd na żywo</div><div class="card" id="efPrev"></div></div>'}
+/* instrukcja dla właściciela; nie daje nikomu uprawnień – zmiana wchodzi dopiero po wgraniu plików do repozytorium */
+function aiHowTo(){return'<details class="ehow"><summary>Jak dodać zadania AI do zwykłych zadań na stronie?</summary><ol>'
+  +"<li>Przeczytaj treść, wynik i rozwiązanie. Jeśli trzeba, popraw je w formularzu.</li>"
+  +"<li>W polu „Co zrobić z tym zadaniem?” wybierz „sprawdzone – dodaj do zwykłych zadań” albo „błędne – usuń ze strony”. Możesz tak ustawić wiele zadań naraz.</li>"
+  +"<li>Kliknij <b>Eksportuj plik</b> i zapisz pobrany plik w folderze <code>fixes</code> projektu.</li>"
+  +"<li>W folderze projektu uruchom po kolei:<pre>python clean_tasks.py\npython build_site.py\ngit add -u\ngit add fixes rozwiazania-*.js\ngit commit -m \"Zatwierdzone zadania AI\"\ngit push</pre></li>"
+  +"<li>Po ok. minucie zadania są na stronie. W edytorze oznacz ich zgłoszenia jako załatwione.</li></ol>"
+  +"<p>Zatwierdzone zadanie pojawia się na liście, w filtrach i w „Ucz się”, z informacją, że ułożyła je AI. Nie wchodzi do arkuszy.</p>"
+  +"<p><b>Kto może to zrobić?</b> Tylko osoba z dostępem do repozytorium strony na GitHubie. Edytor może otworzyć każdy, ale jego zmiany zostają wyłącznie w jego przeglądarce.</p></details>"}
 function formVals(id){
   const o=ORIG[id],g=k=>$(k).value,keep=(v,ov)=>typeof ov==="string"&&v.trim()===ov.trim()?ov:v;
   const opts={A:g("efOA"),B:g("efOB"),C:g("efOC"),D:g("efOD")};
@@ -1439,6 +1454,7 @@ function formVals(id){
     answer:keep(g("efA").trim(),o.answer||""),solution:keep(g("efS"),o.solution||"")};
   if(v.question===(o.question||""))v.question=o.question;if(v.answer===(o.answer||""))v.answer=o.answer;if(v.solution===(o.solution||""))v.solution=o.solution;
   v.has_figure=same(v.question,o.question)?o.has_figure:/\[\[FIG:[^\]]+\]\]/.test(v.question);
+  v.stan=o.stan;if($("efStan")){const s=g("efStan");if(s!==(o.stan||"podobne"))v.stan=s}
   v._note=g("efN");return v}
 function renderPreview(t){
   const el=$("efPrev");if(!el)return;if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el]);
@@ -1458,7 +1474,7 @@ function onFormInput(){clearTimeout(EDIT.timer);EDIT.timer=setTimeout(()=>{const
   const b=document.querySelector('#eList .eit[data-eid="'+CSS.escape(id)+'"]');
   if(b){const has=!!b.querySelector(".etg.ch"),now=hasDiff(EDIT.drafts[id]);if(has!==now){const tg=document.createElement("span");tg.className="etg ch";tg.textContent="zmienione";if(now)b.querySelector("b").after(tg);else b.querySelector(".etg.ch").remove()}}
   updEditCount()},250)}
-function exportData(){const out={};TASKS.forEach(t=>{const fx=EDIT.drafts[t.id];if(hasDiff(fx))out[t.id]=fx});return out}
+function exportData(){const out={};EDIT_ALL.forEach(t=>{const fx=EDIT.drafts[t.id];if(hasDiff(fx))out[t.id]=fx});return out}
 function exportName(){const v=$("eNN").value.trim();if(!/^\d{1,3}$/.test(v))return null;return "fixes_"+v.padStart(2,"0")+".json"}
 function exportFile(){const data=exportData(),n=Object.keys(data).length;if(!n){eStatus("Brak zmian do eksportu.","er");return}
   const name=exportName();if(!name){eStatus("Podaj numer pliku, np. "+String(EDIT_META.next_fix||11).padStart(2,"0")+".","er");$("eNN").focus();return}
@@ -1543,7 +1559,7 @@ function bindEditorShell(){
 const SEEDED_KEY="cke_reports_seeded_v1";
 function seedReports(){try{const seen=new Set(JSON.parse(store.get(SEEDED_KEY)||"[]")),add=(EDIT_META.reports||[]).filter(r=>!seen.has(r.id)&&byId[r.task]);
   if(!add.length)return;addReports(add);add.forEach(r=>seen.add(r.id));store.set(SEEDED_KEY,JSON.stringify([...seen]))}catch(e){}}
-function enableEdit(render){if(EDIT.on)return;EDIT.on=true;TASKS.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});loadDrafts();seedReports();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
+function enableEdit(render){if(EDIT.on)return;EDIT.on=true;EDIT_ALL.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});loadDrafts();seedReports();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
   document.documentElement.classList.add("editing");updEditCount();if(render)applyFilters()}
 function openEditor(id){if(solState!=="ok"){loadSolutions().then(ok=>ok?openEditor(id):alert("Nie udało się wczytać rozwiązań – edytor ich potrzebuje."));return}
   enableEdit(true);const ed=$("edt");

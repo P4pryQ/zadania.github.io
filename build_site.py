@@ -104,6 +104,27 @@ def load_ai_tasks(tasks):
     if sprawdz_zadania_ai.main():
         sys.exit("BŁĄD: zadania_ai.json – popraw albo usuń zadania wypisane wyżej")
     ai, errors = json.loads(read(path))["zadania"], []
+    # poprawki i decyzje właściciela z edytora: wpisy „ai-…” w fixes/*.json ("stan": podobne | glowna | usun)
+    by, changed = {t["id"]: t for t in ai}, set()
+    for p in sorted((ROOT / "fixes").glob("*.json")):
+        data = json.loads(read(p))
+        for tid, fx in (data.items() if isinstance(data, dict) else ()):
+            if not tid.startswith("ai-"):
+                continue
+            if tid not in by or not isinstance(fx, dict):
+                errors.append(f"{p.name}: nie ma zadania AI '{tid}'")
+                continue
+            by[tid].update({k: v for k, v in fx.items() if not k.startswith("_")})
+            if set(fx) - {"stan", "_note"}:
+                changed.add(tid)
+    for t in ai:
+        if t.get("stan", "podobne") not in ("podobne", "glowna", "usun"):
+            errors.append(f"{t['id']}: nieznany stan „{t['stan']}”")
+    # po ręcznej poprawce właściciela niezgodność ze sprawdzeniem to ostrzeżenie (sprawdzenie zna starą treść)
+    for tid, msg in sprawdz_zadania_ai.sprawdz(ai)[0]:
+        if tid in changed and by[tid].get("stan") != "usun":
+            print(f"UWAGA {tid} (poprawione w edytorze): {msg}")
+    ai = [t for t in ai if t.get("stan") != "usun"]
     skills = {(s, lv) for t in tasks for s in t.get("skills", []) for lv in (t["level"], "podstawowy", "rozszerzony")}
     topics = {(t["level"], t["section"], t["topic"]) for t in tasks}
     seen = {t["id"] for t in tasks}
@@ -186,6 +207,11 @@ def main():
         meta["reports"] = [r for r in json.loads(read(seed)).get("reports", []) if r.get("task") in task_ids and r.get("id")]
 
     ai_tasks = load_ai_tasks(tasks)
+    # każde niezatwierdzone zadanie AI trafia do „zgłoszonych” w edytorze, żeby właściciel mógł je przejrzeć
+    meta["reports"] = meta.get("reports", []) + [
+        {"id": "spr-" + t["id"], "task": t["id"], "date": "2026-12-25T00:00:00Z", "cat": "Zadanie AI do sprawdzenia",
+         "desc": "Zadanie ułożone przez AI (umiejętność: " + ", ".join(t["skills"]) + "). Sprawdź treść, wynik i rozwiązanie, a potem wybierz, co z nim zrobić."}
+        for t in ai_tasks if t.get("stan") != "glowna"]
     solutions = write_solutions(tasks + ai_tasks)
     ai_light = [{k: v for k, v in t.items() if k != "solution" and v is not None} for t in ai_tasks]
     light = [{k: v for k, v in t.items() if k != "solution"} for t in tasks]
@@ -199,7 +225,8 @@ def main():
         f.write(html)
     write_sw(html, solutions)
     img_mb = sum(p.stat().st_size for p in IMG_OUT.iterdir()) / 1e6
-    print(f"Zapisano {args.out.name}: {len(tasks)} zadań + {len(ai_tasks)} od AI (tylko w podobnych), {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
+    n_main = sum(t.get("stan") == "glowna" for t in ai_tasks)
+    print(f"Zapisano {args.out.name}: {len(tasks)} zadań + {n_main} zatwierdzonych od AI + {len(ai_tasks) - n_main} od AI tylko w podobnych, {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
 
 
 if __name__ == "__main__":

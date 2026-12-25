@@ -48,7 +48,9 @@ python build_site.py
 
 ## Zadania ułożone przez AI
 
-Dla rzadkich umiejętności (mało zadań w arkuszach CKE) są zadania ułożone przez AI: `zadania_ai.json`. Strona trzyma je osobno od bazy (`AI_TASKS`, nie `TASKS`), więc **nie ma ich** na liście, w filtrach, licznikach, „Ucz się”, arkuszach, powtórce i edytorze. Pojawiają się tylko w „Podobnych zadaniach” i „Poćwicz podobne”, gdy dobrze pasujących zadań CKE jest mniej niż 3, zawsze z komunikatem, że zadanie ułożyła AI i może zawierać błędy.
+Dla rzadkich umiejętności (mało zadań w arkuszach CKE) są zadania ułożone przez AI: `zadania_ai.json`. Strona trzyma je osobno od bazy (`AI_TASKS`, nie `TASKS`), więc **nie ma ich** na liście, w filtrach, licznikach, „Ucz się”, arkuszach ani powtórce. Pojawiają się tylko w „Podobnych zadaniach” i „Poćwicz podobne”, gdy dobrze pasujących zadań CKE jest mniej niż 3, zawsze z komunikatem, że zadanie ułożyła AI i może zawierać błędy.
+
+**Przegląd i zatwierdzanie.** W edytorze (`?edit=1`) zadania AI są w „zgłoszone – otwarte” i w filtrze „ułożone przez AI”. Pole „Co zrobić z tym zadaniem?” ma trzy opcje: zostaw tylko w podobnych, dodaj do zwykłych zadań (`"stan": "glowna"`), usuń ze strony (`"stan": "usun"`). Decyzje i poprawki eksportuje się jak inne zmiany, do `fixes/fixes_NN.json`; nakłada je `build_site.py`. Zatwierdzone zadanie jest na liście, w filtrach i w „Ucz się”, z informacją o AI, ale nie wchodzi do arkuszy. Po ręcznej poprawce niezgodność ze sprawdzeniem jest tylko ostrzeżeniem. Edytor może otworzyć każdy, ale stronę zmienia dopiero push do repozytorium.
 
 Poprawka albo nowe zadanie: zmień `zadania_ai.json`, a w `sprawdz_zadania_ai.py` dopisz obliczenie wyniku inną drogą niż w rozwiązaniu, potem `python build_site.py`. Budowa sama uruchamia sprawdzenie i przerywa się, gdy wynik, opcje albo równości w rozwiązaniu się nie zgadzają. Aby usunąć zadanie, usuń je z obu plików. Sprawdzenie nie ocenia, czy treść jest dobrze sformułowana ani czy dowód jest napisany poprawnie – to trzeba przeczytać.
 

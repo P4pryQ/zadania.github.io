@@ -182,6 +182,8 @@ def load_fixes(ids):
         items = {p.stem: data} if p.stem in ids else data   # pojedyncze zadanie albo partia
         files += 1
         for tid, fx in items.items():
+            if tid.startswith("ai-"):      # zadania ułożone przez AI – te poprawki nakłada build_site.py (load_ai_tasks)
+                continue
             err = _validate(p.name, tid, fx, ids)
             if err:
                 errors.append(err)
