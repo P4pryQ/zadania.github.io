@@ -1,0 +1,5 @@
+{
+ "r-2023majmaturarozszerzona-2": {
+  "solution": "Sposób I (schemat Bernoullego)\nMamy schemat Bernoullego: $n=5$ partii, sukces – wygrana Tomka, $p=\\frac{1}{4}$, $q=1-p=\\frac{3}{4}$.\nNiech $S_{5}^{k}$ oznacza zdarzenie polegające na wygraniu przez Tomka dokładnie $k$ partii spośród pięciu.\n$P=P(S_{5}^{4})+P(S_{5}^{5})=\\binom{5}{4}\\left(\\frac{1}{4}\\right)^{4}\\cdot \\frac{3}{4}+\\binom{5}{5}\\left(\\frac{1}{4}\\right)^{5}=\\frac{5\\cdot 3+1}{4^{5}}=\\frac{16}{1024}=\\frac{1}{64}$\nSposób II (zdarzenie przeciwne)\n$A'$ – Tomek wygra co najwyżej trzy partie.\n$P(A')=\\frac{3^{5}+5\\cdot 3^{4}+10\\cdot 3^{3}+10\\cdot 3^{2}}{4^{5}}=\\frac{243+405+270+90}{1024}=\\frac{1008}{1024}=\\frac{63}{64}$, więc $P(A)=1-\\frac{63}{64}=\\frac{1}{64}$.\nSposób III (drzewo stochastyczne)\n$T$ – wygrana Tomka, $R$ – wygrana Romka; rysujemy tylko gałęzie z co najmniej czterema wygranymi Tomka.\n[[FIG:zonaodpowiedzik-p64-0]]\n$P=\\left(\\frac{1}{4}\\right)^{5}+5\\cdot \\left(\\frac{1}{4}\\right)^{4}\\cdot \\frac{3}{4}=\\frac{1+15}{1024}=\\frac{1}{64}$"
+ }
+}

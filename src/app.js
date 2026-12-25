@@ -73,7 +73,7 @@ function plain(s){return String(s).replace(/\[\[FIG:[^\]]+\]\]/g," ").replace(/\
 function cleanLines(s){return String(s||"").split("\n").map(l=>l.trim()).filter(l=>l&&!JUNK_LINES.some(r=>r.test(l)))}
 /* rysunek: [ścieżka, szerokość, wysokość] (img/…, ładowany przy przewinięciu) albo dawny data URI */
 function imgHTML(im){if(!im)return"";const a=Array.isArray(im)?im:[im,0,0];
-  return'<img class="fi" src="'+esc(a[0])+'" alt="rysunek do zadania" loading="lazy" decoding="async"'+(a[1]?' width="'+a[1]+'" height="'+a[2]+'"':"")+">"}
+  return'<img class="fi" src="'+esc(a[0])+'" alt="rysunek do zadania" title="Powiększ rysunek" tabindex="0" role="button" aria-label="Rysunek do zadania – powiększ" loading="lazy" decoding="async"'+(a[1]?' width="'+a[1]+'" height="'+a[2]+'"':"")+">"}
 /* podpunkty z kropką: w danych „$\bullet$ tekst” albo „$\bullet K_{1}$ tekst”, często kilka w jednej linii –
    każdy podpunkt dostaje własną linię zaczynającą się od „• ” (kropka jest wtedy poza wzorem) */
 function splitBullets(l){if(!/\\bullet|•/.test(l))return[l];
@@ -252,8 +252,49 @@ function fillSolutions(){const ty=[];document.querySelectorAll("[data-sol]").for
   if(ty.length)typeset(ty)}
 document.addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&solState!=="err"&&d.querySelector("[data-sol]"))loadSolutions()},true);
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-solre]"))loadSolutions()});
+/* rozwiązanie z kilkoma sposobami (linie „Sposób I”, „Sposób II (…)”, „Sposób 1.”) – każdy sposób na osobnej zakładce:
+   - przełączanie: zakładki, przycisk „Następny” na dole, przesunięcie palcem w bok, strzałki na klawiaturze,
+   - tekst przed pierwszym nagłówkiem (oznaczenia, rysunek) jest nad zakładkami; gdy pierwszy nagłówek to „Sposób II”, ten tekst jest sposobem I,
+   - wzory w ukrytych zakładkach składane są dopiero po otwarciu (klasa tex2jax_ignore – MathJax je pomija). */
+const WAY_RE=/^(Sposób (?:[IVX]+[a-z]?|\d+))\.?(?:\s*\((.*)\))?[.:]?$/;
+function splitWays(s){const pre=[],ways=[];String(s).split("\n").forEach(l=>{const m=l.trim().match(WAY_RE);
+    if(m)ways.push({name:m[1],note:m[2]||"",body:[]});else(ways.length?ways[ways.length-1].body:pre).push(l)});
+  if(ways.length&&ways[0].name==="Sposób II"&&pre.some(l=>l.trim()))ways.unshift({name:"Sposób I",note:"",body:pre.splice(0)});
+  return ways.length>1?{pre:pre.join("\n"),ways}:null}
+function waysHTML(s){const w=splitWays(s);if(!w)return rich(s);const n=w.ways.length;
+  return rich(w.pre)+'<div class="sps"><div class="spq">'+(TOUCH?"":"To zadanie ma ")+n+" "+pl3(n,"sposoby","sposobów")+' rozwiązania'+(TOUCH?" · przesuń palcem w bok":":")+'</div><div class="spn'+(n>3?" spm":"")+'" role="tablist" aria-label="Sposoby rozwiązania">'
+    +w.ways.map((x,i)=>'<button type="button" role="tab" data-way="'+i+'" aria-selected="'+(!i)+'" tabindex="'+(i?-1:0)+'" aria-label="'+esc(x.name)+'">'+esc(x.name).replace(/^Sposób /,"<span>Sposób </span>")+"</button>").join("")+"</div>"
+    +w.ways.map((x,i)=>'<div class="spp'+(i?" tex2jax_ignore":"")+'" role="tabpanel" aria-label="'+esc(x.name)+'"'+(i?" hidden":"")+'><div class="sph"><b>'+esc(x.name)+"</b>"+(x.note?" – "+esc(x.note):"")+"</div>"+rich(x.body.join("\n"))
+      +'<div class="spb">'+(i?'<button type="button" data-way="'+(i-1)+'">← '+esc(w.ways[i-1].name)+"</button>":"")+(i<n-1?'<button type="button" class="spx" data-way="'+(i+1)+'">'+esc(w.ways[i+1].name)+" →</button>":"")+"</div></div>").join("")+"</div>"}
+function showWay(box,i,focus){const tabs=[...box.querySelectorAll('[role="tab"]')],ps=[...box.querySelectorAll(".spp")],old=ps.findIndex(p=>!p.hidden);if(i===old||!ps[i])return;
+  tabs.forEach((b,k)=>{b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1});
+  ps.forEach((p,k)=>{p.hidden=k!==i});const p=ps[i],go=()=>{clearTimeout(tm);p.classList.remove("spw");p.classList.add(i>old?"spr":"spl")};let tm=0;ps.forEach(x=>{x.classList.remove("spl","spr","spw");x.style.transform=""});
+  if(p.classList.contains("tex2jax_ignore")){p.classList.remove("tex2jax_ignore");typeset(p);     // wolniejszy telefon: nie pokazuj surowego $…$, zanim wzory będą złożone
+    if(window.MathJax&&MathJax.typesetPromise){p.classList.add("spw");tm=setTimeout(go,1500);mjQueue.then(()=>{if(p.classList.contains("spw"))go()})}else go()}
+  else{void p.offsetWidth;go();if(window.MathJax&&MathJax.typesetPromise)mjQueue=mjQueue.then(()=>fitMath([p])).catch(()=>{})}   // po obrocie telefonu szerokość mogła się zmienić
+  if(focus||tabs.includes(document.activeElement))tabs[i].focus({preventScroll:true});
+  if(box.getBoundingClientRect().top<70)box.scrollIntoView({block:"start"})}   // długi sposób: pokaż początek następnego
+function bindWays(){
+  document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-way]");if(b)showWay(b.closest(".sps"),+b.dataset.way,true)});
+  document.addEventListener("keydown",e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d||!e.target.matches||!e.target.matches('.spn [role="tab"]'))return;
+    e.preventDefault();showWay(e.target.closest(".sps"),+e.target.dataset.way+d,true)});
+  let st=null;
+  document.addEventListener("touchstart",e=>{st=null;const t=e.touches[0],p=e.target.closest&&e.target.closest(".spp");
+    if(!p||e.touches.length>1||t.clientX<24||t.clientX>innerWidth-24)return;      // przy krawędzi – gest „Wstecz” telefonu
+    for(let n=e.target;n&&n!==p;n=n.parentElement)if(n.scrollWidth>n.clientWidth+1&&/auto|scroll/.test(getComputedStyle(n).overflowX))return;   // przewijany wzór
+    st={p,x:t.clientX,y:t.clientY}},{passive:true});
+  /* sposób przesuwa się za palcem (na pierwszym i ostatnim stawia opór) */
+  const back=p=>{if(!p.style.transform)return;p.style.transition="transform .15s";p.style.transform="";setTimeout(()=>{p.style.transition=""},160)};
+  document.addEventListener("touchmove",e=>{if(!st)return;const t=e.touches[0],dx=t.clientX-st.x,dy=t.clientY-st.y;
+    if(e.touches.length>1||!st.on&&Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){back(st.p);st=null;return}
+    if(!st.on&&Math.abs(dx)<12)return;st.on=true;const n=dx<0?st.p.nextElementSibling:st.p.previousElementSibling;
+    st.p.style.transform="translateX("+dx*(n&&n.classList.contains("spp")?.6:.15)+"px)"},{passive:true});
+  document.addEventListener("touchend",e=>{if(!st)return;const s=st,t=e.changedTouches[0],dx=t.clientX-s.x,dy=t.clientY-s.y;st=null;back(s.p);
+    if(e.touches.length||!s.on||Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)||String(getSelection()))return;
+    const box=s.p.closest(".sps");showWay(box,[...box.querySelectorAll(".spp")].indexOf(s.p)+(dx<0?1:-1))},{passive:true});
+  document.addEventListener("touchcancel",()=>{if(st)back(st.p);st=null},{passive:true})}
 function solutionHTML(t){if(t.solution===undefined)return'<div class="muted" data-sol="'+esc(t.id)+'">'+solWaitHTML()+"</div>";
-  return t.solution?rich(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
+  return t.solution?waysHTML(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
 /* normalizacja zapisu wyniku (LaTeX z bazy i tekst wpisany przez użytkownika) */
 function normAns(s){
   s=String(s).toLowerCase().replace(/\$/g,"").replace(/\\left|\\right|\\,|\\!|\\;|\\ |\\quad|\\text|\\mathrm/g,"").replace(/\\langle|⟨|〈/g,"[").replace(/\\rangle|⟩|〉/g,"]").replace(/\\dfrac|\\tfrac/g,"\\frac");
@@ -1707,9 +1748,10 @@ function bindFilterToggle(){const b=$("fTog"),bar=document.querySelector(".bar")
   b.onclick=()=>{const o=bar.classList.toggle("open");b.setAttribute("aria-expanded",o)};
   new MutationObserver(updFilterToggle).observe($("fMore"),{subtree:true,attributes:true,attributeFilter:["aria-pressed"],childList:true});
   $("fMore").addEventListener("change",updFilterToggle);updFilterToggle()}
-const OVERLAYS=["study","goBg","rpBg","appBg","syBg","prBg","aiBg"];
+const OVERLAYS=["study","goBg","rpBg","appBg","syBg","prBg","aiBg","izBg"];
 const anyOpen=()=>OVERLAYS.some(id=>!$(id).hidden);
 function closeTop(){
+  if(!$("izBg").hidden){closeImg();return true}
   if(!$("prBg").hidden){closePrivacy();return true}if(aiAsk){aiAsk(false);return true}
   if(!$("goBg").hidden){closeGo();return true}
   if(!$("rpBg").hidden){closeReport();return true}
@@ -1802,8 +1844,47 @@ function bindFracZoom(){let pt="mouse";
   addEventListener("resize",()=>{if(fracCur)hideFrac()})}
 
 /* =====================================================================
+   9f. POWIĘKSZONY RYSUNEK (#izBg)
+      - kliknięcie rysunku w zadaniu (lista, nauka, arkusz, wyniki) otwiera go na całym ekranie,
+      - kolejne kliknięcie rysunku przybliża go bardziej w tym miejscu (przewijanie palcem / myszą) i z powrotem,
+      - zamyka: ✕, kliknięcie tła, Escape, „Wstecz” na telefonie.
+   ===================================================================== */
+const IMG_FIT_MAX=3,IMG_ZOOM=2.2,IMG_PINCH=6;  // najwyżej ile razy większy od oryginału po otwarciu; przybliżenie po kliknięciu (telefon); granica dla dwóch palców
+let izFrom=null,izK=1,izAt=0,izOvf="";
+function imgFit(){const im=$("izImg"),w=im.naturalWidth||+izFrom.getAttribute("width")||300,h=im.naturalHeight||+izFrom.getAttribute("height")||300;
+  return[w,h,Math.min((innerWidth-24)/w,(innerHeight-(innerHeight<500?24:120))/h,IMG_FIT_MAX)]}   // telefon poziomo: cała wysokość na rysunek
+function sizeImg(){const im=$("izImg"),[w,h,f]=imgFit(),big=izK>1.02;im.style.width=w*f*izK+"px";im.style.height=h*f*izK+"px";im.classList.toggle("izb",big);
+  $("izHint").textContent=(TOUCH?"Dotknij rysunku":"Kliknij rysunek")+(big?": cały":": przybliż")+(TOUCH?" · dwa palce: wielkość":"")}
+/* przybliżenie k; punkt rysunku o ułamkowych współrzędnych (fx, fy) trafia w miejsce ekranu (cx, cy) */
+function zoomImg(k,fx,fy,cx,cy){const im=$("izImg"),bg=$("izBg");izK=k;sizeImg();const n=im.getBoundingClientRect();
+  bg.scrollLeft+=n.left+fx*n.width-cx;bg.scrollTop+=n.top+fy*n.height-cy}
+const fracIn=(el,x,y)=>{const r=el.getBoundingClientRect();return[(x-r.left)/r.width,(y-r.top)/r.height]};
+function openImg(el,x,y){izFrom=el;izK=1;izAt=Date.now();const im=$("izImg"),tw=el.clientWidth||1,p=x===undefined?[.5,.5]:fracIn(el,x,y);im.onload=sizeImg;im.src=el.currentSrc||el.src;
+  izOvf=document.body.style.overflow;document.body.style.overflow="hidden";$("izBg").hidden=false;sizeImg();
+  const [w,,f]=imgFit(),gain=w*f/tw;                                     // telefon: szeroki rysunek i tak wypełnia ekran – od razu przybliż dotknięte miejsce
+  if(innerWidth<=640&&gain<1.25)zoomImg(1.9/gain,p[0],p[1],innerWidth/2,innerHeight/2);
+  $("izClose").focus({preventScroll:true})}
+function closeImg(){$("izBg").hidden=true;$("izImg").onload=null;$("izImg").removeAttribute("src");document.body.style.overflow=izOvf;
+  if(izFrom&&izFrom.isConnected)izFrom.focus({preventScroll:true});izFrom=null}
+function toggleImg(x,y){const p=fracIn($("izImg"),x,y);zoomImg(izK>1.02?1:innerWidth>700&&!TOUCH?1.6:IMG_ZOOM,p[0],p[1],innerWidth/2,innerHeight/2)}
+function bindImgZoom(){const bg=$("izBg"),fig=e=>e.target.closest&&e.target.closest("img.fi");
+  document.addEventListener("click",e=>{const im=fig(e);if(im)openImg(im,e.clientX,e.clientY)});
+  let pz=null;const two=e=>{const[a,b]=e.touches;return{d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1,x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2}};
+  bg.addEventListener("touchstart",e=>{pz=e.touches.length===2?two(e):null},{passive:true});
+  bg.addEventListener("touchmove",e=>{if(!pz||e.touches.length!==2)return;e.preventDefault();const t=two(e),p=fracIn($("izImg"),pz.x,pz.y);
+    zoomImg(Math.max(1,Math.min(IMG_PINCH,izK*t.d/pz.d)),p[0],p[1],t.x,t.y);pz=t},{passive:false});
+  bg.addEventListener("touchend",()=>{pz=null},{passive:true});
+  bg.addEventListener("click",e=>{if(Date.now()-izAt<350)return;            // drugi klik dwukliku, którym otwarto rysunek
+    if(e.target===$("izImg"))toggleImg(e.clientX,e.clientY);else closeImg()});
+  document.addEventListener("keydown",e=>{
+    if(!bg.hidden){if(e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();closeImg()}
+      else if(e.key==="Tab")e.preventDefault();return}                      // jedyny przycisk w oknie to ✕
+    if((e.key==="Enter"||e.key===" ")&&fig(e)){e.preventDefault();e.stopImmediatePropagation();openImg(fig(e))}},true);
+  addEventListener("resize",()=>{if(!bg.hidden)sizeImg()})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();bindPrivacy();bindAi();initStart();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
+bindMail();bindPrivacy();bindAi();initStart();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
 

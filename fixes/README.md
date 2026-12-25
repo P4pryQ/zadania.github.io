@@ -100,6 +100,8 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_70.json` – podpunkty w osobnych liniach w 5 rozwiązaniach (wyniki „1. …; 2. …” dzieli na linie sama strona, w danych zostaje średnik).
 
+`fixes_72.json` – nagłówki „Sposób I/II/III” w rozwiązaniu zadania 2 z matury rozszerzonej, maj 2023 (strona dzieli po nich rozwiązanie na zakładki).
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.
