@@ -441,7 +441,7 @@ function loadFilters(){store.del(PREFS_KEY);store.del(START_KEY);const p=sess.ge
   pick("section",SECTIONS);pick("topic",topicsOf(F.section));pick("sort",SORTS.map(s=>s[0]));
   if(typeof p.queryRaw==="string"){F.queryRaw=p.queryRaw;F.query=plain(p.queryRaw)}}
 /* widok jednego zadania z linku (F.only) nie zastępuje zapisanych filtrów */
-function saveFilters(){if(F.only)return;const{query,only,...f}=F;sess.set(FILT_KEY,f)}
+function saveFilters(){if(F.only||F.pr)return;const{query,only,pr,...f}=F;sess.set(FILT_KEY,f)}
 /* wyniki: ostatnia próba każdego zadania; ok=0 -> lista „do powtórki” (dopóki nie zrobisz dobrze albo nie usuniesz) */
 let results={};
 function loadResults(){try{const r=JSON.parse(store.get(RES_KEY)||"{}");results=r&&typeof r==="object"&&!Array.isArray(r)?r:{}}catch(e){results={}}}
@@ -494,7 +494,7 @@ const FORMULAS=["2023","2015"];
 const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"poza podstawą 2023",granica:"na granicy podstawy 2023"};
 const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza":F.core===CORE_F[2]?s==="poza":F.core===CORE_F[3]?s==="granica":true};
 const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
-const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",query:"",queryRaw:"",sort:"new",only:""};
+const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",query:"",queryRaw:"",sort:"new",only:"",pr:null};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
 function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
 function fillSelect(el,vals,first,cur){el.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=first;el.appendChild(o);vals.forEach(v=>{const p=document.createElement("option");p.value=v;p.textContent=v;el.appendChild(p)});el.value=cur||""}
@@ -512,16 +512,16 @@ function renderControls(){
   fillSelect($("fD"),SECTIONS,"wszystkie działy",F.section);fillSelect($("fM"),topicsOf(F.section),"wszystkie tematy",F.topic);
   $("q").value=F.queryRaw;$("sortS").value=F.sort}
 function statusOk(t){return F.status===ALL||(F.status==="do powtórki"?inReview(t.id):(F.status==="zrobione")===isDone(t.id))}
-function matches(t){if(F.only)return t.id===F.only;return (F.formula===ALL||t.formulas.includes(F.formula))&&coreOk(t)&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
+function matches(t){if(F.only)return t.id===F.only;if(F.pr)return F.pr.ord.has(t.id);return (F.formula===ALL||t.formulas.includes(F.formula))&&coreOk(t)&&(F.level===ALL||t.level===F.level)&&(F.kind===ALL||t.kind===F.kind)&&(F.diff===ALL||t.difficulty===F.diff)&&(!F.section||t.section===F.section)&&(!F.topic||t.topic===F.topic)
   &&statusOk(t)&&(!F.sheet||SHEETS[F.sheet].items.has(t.id))&&(!F.query||F.query.split(" ").every(w=>searchOf(t).includes(w)))}
-function compare(a,b){let r=0;const s=F.sort;
+function compare(a,b){if(F.pr)return F.pr.ord.get(a.id)-F.pr.ord.get(b.id);let r=0;const s=F.sort;
   if(F.sheet&&s!=="rnd"){const it=SHEETS[F.sheet].items;r=it.get(a.id).numKey-it.get(b.id).numKey;if(r)return r}
   if(s==="new")r=b.sheetKey-a.sheetKey;else if(s==="old")r=a.sheetKey-b.sheetKey;else if(s==="easy")r=DIFF_RANK[a.difficulty]-DIFF_RANK[b.difficulty]||a.points-b.points;
   else if(s==="hard")r=DIFF_RANK[b.difficulty]-DIFF_RANK[a.difficulty]||b.points-a.points;else if(s==="ptsd")r=b.points-a.points;else if(s==="ptsa")r=a.points-b.points;
   else if(s==="dz")r=a.section.localeCompare(b.section,"pl")||a.topic.localeCompare(b.topic,"pl");else if(s==="rnd")r=rndKeys[a.i]-rndKeys[b.i];
   return r||a.level.localeCompare(b.level)||a.sheetKey-b.sheetKey||a.numKey-b.numKey||a.i-b.i}
 function applyFilters(){saveFilters();if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
-  filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only;
+  filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only&&!F.pr;$("oneTxt").textContent=F.pr?"Wydruk nr "+F.pr.nr+" ("+F.pr.name+") – rozwiązania są pod zadaniami.":"Pokazano zadanie z linku.";
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);updateProgress()}
 /* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
    Potem liczą się podobieństwo treści (wspólne słowa, dzięki temu w dużej grupie nie wracają ciągle te same zadania), poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
@@ -565,10 +565,10 @@ function cardHTML(t,inSim){
   const dn=isDone(t.id),tabs=[],src=(F.sheet&&SHEETS[F.sheet].items.get(t.id))||{sheet:t.sheet,number:t.number,page:t.page},rv=inReview(t.id);
   if(t.type!=="proof")tabs.push('<details><summary>Wynik</summary><div class="ans">'+answerHTML(t)+"</div></details>");
   tabs.push('<details><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>");
-  return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div><span class="nr">'+(t.ai?"Zadanie dodatkowe</span>":'Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet))+"</div>"
+  return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div>'+(F.pr&&!inSim&&F.pr.num.has(t.id)?'<span class="nr prn">Na wydruku: '+esc(F.pr.num.get(t.id))+'</span>':"")+'<span class="nr">'+(t.ai?"Zadanie dodatkowe</span>":'Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet))+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +aiNote(t)+'<div class="bds">'+(t.ai?"":'<span class="bd">'+esc(formulaLabel(t))+"</span>")+'<span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"+coreNote(t)
-   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":pickHTML(t)+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
@@ -588,7 +588,7 @@ function bindList(){
   const so=$("sortS");SORTS.forEach(s=>{const o=document.createElement("option");o.value=s[0];o.textContent=s[1];so.appendChild(o)});so.onchange=e=>{F.sort=e.target.value;rndKeys=null;applyFilters()};
   $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;clearHash();applyFilters()};
   $("oneAll").onclick=()=>{F={...DEFAULT_FILTERS};clearHash();applyFilters()};
-  $("secT").addEventListener("click",e=>{const b=e.target.closest("[data-sec]");if(!b)return;F.section=F.section===b.dataset.sec?"":b.dataset.sec;F.topic="";F.only="";applyFilters();
+  $("secT").addEventListener("click",e=>{const b=e.target.closest("[data-sec]");if(!b)return;F.section=F.section===b.dataset.sec?"":b.dataset.sec;F.topic="";F.only="";F.pr=null;applyFilters();
     $("cnt").scrollIntoView({behavior:"smooth",block:"start"})});
   window.addEventListener("hashchange",applyHash)}
 /* link do zadania: …/index.html#z=<id> */
@@ -1642,14 +1642,17 @@ function bindPrivacy(){const bg=$("prBg");
         Wybory w oknie nie zmieniają filtrów listy i są pamiętane w START_KEY do zamknięcia strony.
    ===================================================================== */
 const GO_N=[5,10,20,30];
-let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:ALL,kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{}};
+let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:ALL,kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{},what:"cke",grid:true,card:false};
 function loadGo(){const p=sess.get(START_KEY);
   if(p.level==="rozszerzony")go.level=p.level;if(SECTIONS.includes(p.section))go.section=p.section;if(go.section&&topicsOf(go.section).includes(p.topic))go.topic=p.topic;if(Object.keys(DIFF_RANK).includes(p.diff))go.diff=p.diff;if(["zamknięte","otwarte","dowód"].includes(p.kind))go.kind=p.kind;if(GO_N.includes(p.n))go.n=p.n;
-  if(p.core===false)go.core=false;go.rand=p.rand===true;
+  if(p.core===false)go.core=false;go.rand=p.rand===true;if(PRN_WHAT.includes(p.what))go.what=p.what;if(p.grid===false)go.grid=false;go.card=p.card===true;
   if(p.sheet&&typeof p.sheet==="object")for(const lv of ["podstawowy","rozszerzony"]){const sh=SHEETS[p.sheet[lv]];if(sh&&sh.level===lv)go.sheet[lv]=sh.k}}
 const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(go.diff===ALL||t.difficulty===go.diff)&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
-function goRender(){const study=goMode==="study",set=k=>v=>{go[k]=v;goRender()};
-  $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study;
+function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.what==="set",pick=pr&&go.what==="pick",rnd=pr?go.what==="rand":go.rand,set=k=>v=>{go[k]=v;goRender()};
+  $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study||pick;
+  $("goPW").hidden=$("goGW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
+  if(pr){seg("goP",PRN_WHAT,go.what,set("what"),v=>PRN_NAME[v]+(v==="pick"&&pickList().length?" ("+pickList().length+")":""));$("goG").checked=go.grid;$("goK2").checked=go.card;$("goAlt").onclick=()=>{picks.clear();store.del(PICK_KEY);markPicks();updPrintBtn();goRender()}}
+  else $("goAlt").onclick=()=>{renderHistory();closeGo()};
   seg("goL",["podstawowy","rozszerzony"],go.level,set("level"));
   if(study){
     const secs=SECTIONS.filter(s=>TASKS.some(t=>t.level===go.level&&t.section===s));if(!secs.includes(go.section))go.section="";
@@ -1658,32 +1661,126 @@ function goRender(){const study=goMode==="study",set=k=>v=>{go[k]=v;goRender()};
     seg("goD",[ALL,"łatwe","średnie","trudne"],go.diff,set("diff"));seg("goK",[ALL,"zamknięte","otwarte","dowód"],go.kind,set("kind"));
     fillSelect($("goSec"),secs,"wszystkie działy",go.section);seg("goN",GO_N,go.n,set("n"));$("goU").checked=go.undone;$("goC").checked=go.core;
     const n=goPool().length;
-    $("goI").textContent=n?"Do wyboru: "+n+" "+plural(n)+(n<go.n?" – wszystkie trafią do nauki.":"."):"Brak zadań dla tych ustawień."+" Zmień trudność, typ albo temat"+(go.undone?" lub odznacz „tylko niezrobione”.":".");
+    $("goI").textContent=n?"Do wyboru: "+n+" "+plural(n)+(n<go.n?(pr?" – wydrukują się wszystkie.":" – wszystkie trafią do nauki."):"."):"Brak zadań dla tych ustawień."+" Zmień trudność, typ albo temat"+(go.undone?" lub odznacz „tylko niezrobione”.":".");
     $("goGo").textContent="Rozpocznij naukę";$("goGo").disabled=!n;$("goAlt").hidden=true;
+  }else if(pick){const n=pickList().length;
+    $("goI").textContent=n?"Zaznaczone na liście: "+n+" "+plural(n)+". Wydrukują się w kolejności zaznaczania.":"Nie masz jeszcze wybranych zadań. Zamknij to okno i pod zadaniami na liście naciskaj „Do wydruku”.";
+    $("goGo").disabled=!n;$("goAlt").textContent="Wyczyść wybór";$("goAlt").hidden=!n;
   }else{
     const sel=$("goSh"),l=SHEET_LIST.filter(s=>s.level===go.level),f23=isF23;
-    seg("goR",[false,true],go.rand,set("rand"),v=>v?"losowy":"prawdziwy CKE");$("goSW").hidden=go.rand;
+    seg("goR",[false,true],go.rand,set("rand"),v=>v?"losowy":"prawdziwy CKE");$("goSW").hidden=rnd;
     if(!SHEETS[go.sheet[go.level]])go.sheet[go.level]=(l.find(f23)||l[0]).k;
     sel.innerHTML="";[["Formuła 2023",l.filter(f23)],["Formuła 2015 i starsza",l.filter(s=>!f23(s))]].forEach(([name,a])=>{if(!a.length)return;
       const g=document.createElement("optgroup");g.label=name;a.forEach(s=>{const o=document.createElement("option");o.value=s.k;o.textContent=s.sheet;g.appendChild(o)});sel.appendChild(g)});
     sel.value=go.sheet[go.level];
     const sh=SHEETS[sel.value],pts=sheetPts(sh),nh=loadHist().length;
-    $("goI").textContent=go.rand?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 35":"Ok. 13")+" zadań · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.";
-    $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=false}}
+    $("goI").textContent=rnd?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 35":"Ok. 13")+" zadań · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt"+(pr?".":" · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.");
+    $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=pr}
+  /* karta tylko do arkusza, w którym są zadania zamknięte (losowy rozszerzony ich nie ma) */
+  $("goKW").hidden=!pr||study||pick||(rnd?go.level!=="podstawowy":![...SHEETS[go.sheet[go.level]].items.keys()].some(id=>isClosed(byId[id])));
+  if(pr){$("goT").textContent="Drukuj zadania";$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
 function openGo(mode,b){goMode=mode;goFrom=b;go.undone=false;
-  if(mode==="exam"&&F.sheet){go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
+  if(mode!=="study"&&F.sheet){if(mode==="print")go.what="cke";go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
   goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
-function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
+function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet,what:go.what,grid:go.grid,card:go.card});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
 function initStart(){loadGo();const bg=$("goBg");
   $("goStudy").onclick=e=>openGo("study",e.currentTarget);$("goExam").onclick=e=>openGo("exam",e.currentTarget);
   // przyciski w .seg są rysowane od nowa po wyborze – zwróć na nie fokus (klawiatura, czytnik ekranu)
-  ["goL","goD","goK","goN","goR"].forEach(id=>$(id).addEventListener("click",()=>{const p=$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
+  ["goL","goD","goK","goN","goR","goP"].forEach(id=>$(id).addEventListener("click",()=>{const p=$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
   $("goSec").onchange=e=>{go.section=e.target.value;go.topic="";goRender()};$("goTop").onchange=e=>{go.topic=e.target.value;goRender()};$("goSh").onchange=e=>{go.sheet[go.level]=e.target.value;goRender()};
   $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};
-  $("goGo").onclick=()=>{if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
-  $("goAlt").onclick=()=>{renderHistory();closeGo()};
+  $("goGo").onclick=()=>{if(goMode==="print"){const p=newPrint();if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
   $("goCancel").onclick=closeGo;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeGo()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden)closeGo()})}
+
+/* =====================================================================
+   9b3. DRUKOWANIE (tryb „print” okna #goBg)
+      - co: arkusz CKE, losowy arkusz, zestaw zadań (filtry jak w „Ucz się”) albo zadania zaznaczone na liście przyciskiem „Do wydruku”,
+      - miejsce na obliczenia: kratka 5 mm pod każdym zadaniem; strony układa printPages (zadanie od 3 pkt ma całą stronę,
+        a wolne miejsce na stronie powiększa kratki). Bez kratki zadania są jedno pod drugim,
+      - każdy wydruk ma numer (jest też na kartce) i trafia do „Twoje wydruki”; „Rozwiązania” pokazuje na liście tylko jego zadania (F.pr).
+   ===================================================================== */
+const PRN_KEY="cke_prints_v1",PICK_KEY="cke_print_pick_v1",PRN_MAX=30,PG_W=180,PG_H=256;   // PG_*: miejsce na stronie A4 w mm (marginesy w @page)
+const PRN_WHAT=["cke","rand","set","pick"],PRN_NAME={cke:"arkusz CKE",rand:"losowy arkusz",set:"zestaw zadań",pick:"wybrane"};
+let picks=new Set(),prnBusy=false;
+function loadPrints(){try{const a=JSON.parse(store.get(PRN_KEY)||"[]");return Array.isArray(a)?a.filter(p=>p&&p.nr&&Array.isArray(p.ids)&&p.ids.some(id=>byId[id])):[]}catch(e){return[]}}
+const pickList=()=>[...picks].filter(id=>byId[id]);
+function updPrintBtn(){const n=pickList().length;$("goPrn").textContent="Drukuj zadania"+(n?" (wybrane: "+n+")":"")}
+function togglePick(b){const id=b.dataset.pick,on=!picks.has(id);if(on)picks.add(id);else picks.delete(id);store.set(PICK_KEY,JSON.stringify([...picks]));markPicks();updPrintBtn()}
+const pickHTML=t=>'<button class="lnk" data-pick="'+esc(t.id)+'" aria-pressed="'+picks.has(t.id)+'">'+(picks.has(t.id)?"✓ Do wydruku":"Do wydruku")+"</button>";
+function markPicks(){document.querySelectorAll("[data-pick]").forEach(b=>{const on=picks.has(b.dataset.pick);b.setAttribute("aria-pressed",on);b.textContent=on?"✓ Do wydruku":"Do wydruku"})}
+/* numery zadań na wydruku: w arkuszu jak w arkuszu, w zestawie 1, 2, 3… */
+function printNums(p){const sh=p.k&&sheetOf({k:p.k,ids:p.ids}),m=new Map();p.ids.forEach((id,i)=>{const it=sh&&sh.items.get(id);m.set(id,it?it.number:String(i+1))});return m}
+function newPrint(){const lv=go.level,w=go.what;let ids,name,k="";
+  if(w==="cke"){const sh=SHEETS[go.sheet[lv]];k=sh.k;name=sh.sheet;ids=[...sh.items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(x=>x[0])}
+  else if(w==="rand"){k=randKey(lv);name=RAND_NAME;ids=randomSheet(lv)}
+  else if(w==="set"){name=go.topic||go.section||"Zestaw zadań";ids=shuffled(goPool()).slice(0,go.n).map(t=>t.id)}
+  else{name="Wybrane zadania";ids=pickList()}
+  return{ids,name,k,level:w==="pick"?"":lv,grid:go.grid,card:go.card}}
+/* te same zadania drukowane jeszcze raz zachowują numer */
+function savePrint(p){const a=loadPrints(),key=p.ids.join(),old=a.find(x=>x.ids.join()===key);
+  const r={...p,nr:old?old.nr:Math.max(0,...a.map(x=>x.nr))+1,t:Date.now()};store.set(PRN_KEY,JSON.stringify([r,...a.filter(x=>x!==old)].slice(0,PRN_MAX)));return r}
+const prnDate=t=>new Date(t).toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"});
+function renderPrints(){const a=loadPrints();$("goPL").hidden=goMode!=="print"||!a.length;$("goPLs").textContent="Twoje wydruki ("+a.length+")";
+  $("goPLl").innerHTML=a.map(p=>'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(p.name)+"</b><span>"+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span></div><div class="btns"><button type="button" class="pri" data-prs="'+p.nr+'">Rozwiązania</button><button type="button" data-prp="'+p.nr+'">Drukuj</button><button type="button" data-prx="'+p.nr+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
+/* rozwiązania wydruku: zwykła lista, tylko zadania z wydruku, w tej samej kolejności i z numerami z kartki */
+function showPrint(p){F={...DEFAULT_FILTERS,pr:{nr:p.nr,name:p.name,ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
+function printsClick(e){const b=e.target.closest("button");if(!b)return;const d=b.dataset,nr=+(d.prs||d.prp||d.prx),p=loadPrints().find(x=>x.nr===nr);if(!p)return;
+  if(d.prs){goFrom=null;closeGo();showPrint(p)}
+  else if(d.prp)doPrint({...p,grid:go.grid,card:go.card});
+  else if(confirm("Usunąć wydruk nr "+nr+" („"+p.name+"”) z listy?")){store.set(PRN_KEY,JSON.stringify(loadPrints().filter(x=>x.nr!==nr)));renderPrints()}}
+
+/* kratka jako rysunek wektorowy: tło CSS przeglądarki domyślnie pomijają na wydruku */
+function gridSVG(h){let d="";for(let x=0;x<=PG_W;x+=5)d+="M"+x+" 0V"+h;for(let y=0;y<=h;y+=5)d+="M0 "+y+"H"+PG_W;
+  return'<svg class="pgr" viewBox="-.2 -.2 '+(PG_W+.4)+" "+(h+.4)+'" style="width:'+PG_W+"mm;height:"+h+'mm" aria-hidden="true"><path d="'+d+'" fill="none" stroke="#a9a9a9" stroke-width=".18"/></svg>'}
+/* karta odpowiedzi na końcu arkusza: kratki A–D i P/F w zadaniach zamkniętych, w otwartych punkty do zaznaczenia przy sprawdzaniu */
+const isClosed=t=>t.type==="abcd"||t.type==="pf";
+function answerCard(ts,num,title){const box=l=>l.map(x=>"<i>"+x+"</i>").join(""),row=(n,b)=>'<div class="akr"><b>'+esc(n)+"</b>"+b+"</div>",cl=ts.filter(isClosed),op=ts.filter(t=>!isClosed(t));
+  return'<div class="prk"><div class="akt"><b>Karta odpowiedzi</b><span>'+esc(title)+"</span></div><p>Zamaluj kratkę z wybraną odpowiedzią. Jeśli się pomylisz, otocz błędne zaznaczenie kółkiem i zamaluj właściwą kratkę.</p>"
+    +'<h4>Zadania zamknięte</h4><div class="akc">'+cl.map(t=>t.type==="abcd"?row(num.get(t.id),box(["A","B","C","D"])):'<div class="akg">'+String(t.answer||"").split(",").map((x,i)=>row(num.get(t.id)+" ("+(i+1)+")",box(["P","F"]))).join("")+"</div>").join("")+"</div>"
+    +(op.length?'<h4>Zadania otwarte – punkty (zaznacz przy sprawdzaniu)</h4><div class="akc ako">'+op.map(t=>row(num.get(t.id),box(Array.from({length:t.points+1},(x,i)=>i)))).join("")+"</div>":"")+"</div>"}
+const mmOf=el=>el.getBoundingClientRect().height*25.4/96;
+/* podział na strony: minimalna kratka według punktów, potem wolne miejsce strony dzielone między jej kratki */
+function printPages(root,ts){const head=root.querySelector(".prh"),gap=5,pages=[];let cur=null;
+  const add=()=>{cur={els:[],used:0};pages.push(cur)};add();cur.used=mmOf(head)+gap;
+  [...root.querySelectorAll(".pt")].forEach((el,i)=>{const t=ts[i],q=mmOf(el),big=t.points>=3,min=big?150:t.points===2?70:30,left=PG_H-cur.used-q-gap;
+    if(cur.els.length&&left<min){add()}
+    const room=PG_H-cur.used-q-gap;
+    if(room<Math.min(min,40)){cur.els.push({el,g:0});cur.used=PG_H;add();cur.els.push({el:null,g:big?PG_H-gap:min});cur.used+=(big?PG_H-gap:min)+gap;return}   // bardzo długa treść: kratka na następnej stronie
+    const g=Math.min(min,room);cur.els.push({el,g});cur.used+=q+g+gap});
+  pages.forEach((p,n)=>{const gs=p.els.filter(x=>x.g),last=n===pages.length-1;let free=Math.max(0,PG_H-p.used)/(gs.length||1);
+    if(last&&!gs.some(x=>x.g>=100))free=Math.min(free,40);
+    const d=document.createElement("div");d.className="pg";if(!n)d.appendChild(head);
+    p.els.forEach(x=>{const w=x.el||document.createElement("div");if(x.g)w.insertAdjacentHTML("beforeend",gridSVG(Math.floor((x.g+free)/5)*5));d.appendChild(w)});root.appendChild(d)})}
+function prnClean(){const r=$("prn");if(!r)return;clearMath(r);r.remove();document.documentElement.classList.remove("prn-on");if(prnTitle){document.title=prnTitle;prnTitle=""}}
+let prnTitle="";
+async function doPrint(p){if(prnBusy)return;prnBusy=true;const st=$("goI"),btn=$("goGo"),old=st.textContent;btn.disabled=true;st.textContent="Przygotowuję wydruk…";
+  try{
+    for(let i=0;i<40&&!(window.MathJax&&MathJax.typesetPromise);i++)await new Promise(r=>setTimeout(r,250));
+    if(!(window.MathJax&&MathJax.typesetPromise))throw new Error("Nie udało się wczytać wzorów. Sprawdź internet i spróbuj ponownie.");
+    prnClean();const ts=p.ids.map(id=>byId[id]).filter(Boolean),num=printNums(p),nr=loadPrints().find(x=>x.ids.join()===p.ids.join()),
+      no=nr?nr.nr:Math.max(0,...loadPrints().map(x=>x.nr))+1,pts=ts.reduce((a,t)=>a+t.points,0),real=!!p.k&&!isRand(p);
+    const r=document.createElement("div");r.id="prn";r.setAttribute("aria-hidden","true");
+    r.innerHTML='<div class="prh"><div><b>'+esc(p.name)+"</b><span>Matematyka"+(p.level?" · poziom "+esc(p.level):"")+" · "+ts.length+" "+plural(ts.length)+" · "+pts+' pkt</span></div><div><b>Wydruk nr '+no+"</b><span>Rozwiązania: "+esc(location.host||"strona")+" → Drukuj zadania → Twoje wydruki</span></div></div>"
+      +ts.map(t=>'<div class="pt"><div class="ptn"><b>Zadanie '+esc(num.get(t.id))+".</b> (0–"+t.points+")"+(real||t.ai?"":'<span>'+esc(t.sheet)+", zad. "+esc(t.number)+(p.level?"":", "+(t.level==="podstawowy"?"podst.":"rozsz."))+"</span>")+"</div>"+questionHTML(t,"data-none")+"</div>").join("");
+    r.querySelectorAll("img").forEach(i=>{i.loading="eager";i.removeAttribute("tabindex");i.removeAttribute("title")});
+    document.body.appendChild(r);typeset(r);await mjQueue;
+    await Promise.all([...r.querySelectorAll("img")].map(async i=>{for(let k=0;k<2&&!i.naturalWidth;k++){if(k)i.src=i.src;await Promise.race([i.decode().catch(()=>{}),new Promise(ok=>setTimeout(ok,10000))])}}));
+    if([...r.querySelectorAll("img")].some(i=>!i.naturalWidth)&&!confirm("Nie wszystkie rysunki się wczytały (brak internetu?). Drukować mimo to?")){prnClean();return}
+    r.querySelectorAll(".opts").forEach(o=>{const w=Math.max(...[...o.children].map(x=>Math.max(x.getBoundingClientRect().width,x.scrollWidth)));o.classList.add(w<=150?"o4":w<=320?"o2":"o1")});   // krótkie odpowiedzi obok siebie
+    r.querySelectorAll(".pt").forEach(x=>{const n=x.querySelectorAll("img").length;if(n>1&&mmOf(x)>170)x.classList.add(n>3?"fg4":"fg2")});   // kilka rysunków (np. wykresy A–D): mniejsze, żeby zadanie zmieściło się na stronie
+    if(p.grid)printPages(r,ts);
+    if(p.card&&p.k&&ts.some(isClosed))r.insertAdjacentHTML("beforeend",answerCard(ts,num,p.name+(p.level?" · poziom "+p.level:"")+" · wydruk nr "+no));
+    savePrint(p);renderPrints();
+    prnTitle=document.title;document.title=p.name+" – wydruk nr "+no;document.documentElement.classList.add("prn-on");
+    /* sprzątanie dopiero, gdy użytkownik wróci na stronę: na telefonie print() wraca od razu, a podgląd czyta stronę jeszcze później */
+    window.print();
+    setTimeout(()=>{const c=()=>{["pointerdown","keydown"].forEach(x=>removeEventListener(x,c,true));if(!prnBusy)prnClean()};["pointerdown","keydown"].forEach(x=>addEventListener(x,c,true))},800);
+  }catch(e){prnClean();alert(e.message||"Nie udało się przygotować wydruku.")}
+  finally{prnBusy=false;btn.disabled=false;st.textContent=old}}
+function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);
+  $("goG").onchange=e=>{go.grid=e.target.checked};$("goK2").onchange=e=>{go.card=e.target.checked};document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pick]");if(b)togglePick(b)});
+  addEventListener("storage",e=>{if(e.key===PICK_KEY||e.key===null){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();markPicks()}})}
 
 /* =====================================================================
    9c. APLIKACJA NA TELEFON (PWA): manifest.webmanifest + sw.js (generowany przez build_site.py)
@@ -1886,5 +1983,5 @@ function bindImgZoom(){const bg=$("izBg"),fig=e=>e.target.closest&&e.target.clos
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();bindPrivacy();bindAi();initStart();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
+bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
 

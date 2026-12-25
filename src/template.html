@@ -40,6 +40,7 @@
 <section class="start" aria-label="Zacznij">
 <button type="button" class="stb pri" id="goStudy" aria-haspopup="dialog"><b>Ucz się</b><span>losowe zadania z wybranego działu</span></button>
 <button type="button" class="stb" id="goExam" aria-haspopup="dialog"><b>Rozwiąż arkusz</b><span>prawdziwy CKE albo losowy, na czas</span></button>
+<button type="button" class="str" id="goPrn" aria-haspopup="dialog">Drukuj zadania</button>
 <button type="button" class="str" id="goRes" hidden></button>
 <button type="button" class="str rev" id="goRev" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle" hidden></button>
 </section>
@@ -68,7 +69,7 @@
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>
 </section>
 
-<div class="one" id="oneBar" hidden>Pokazano zadanie z linku. <button id="oneAll">Pokaż wszystkie zadania</button></div>
+<div class="one" id="oneBar" hidden><span id="oneTxt"></span> <button id="oneAll">Pokaż wszystkie zadania</button></div>
 <div id="list"></div>
 <div class="more"><button id="more" hidden>Pokaż więcej</button></div>
 </main>
@@ -88,6 +89,7 @@
 
 <div class="mbg" id="goBg" hidden><div class="modal go" role="dialog" aria-modal="true" aria-labelledby="goT">
 <h3 id="goT"></h3>
+<div class="gof" id="goPW"><b id="goPT">Co wydrukować</b><div class="seg" id="goP" role="group" aria-labelledby="goPT"></div></div>
 <div class="gof"><b id="goLT">Poziom</b><div class="seg" id="goL" role="group" aria-labelledby="goLT"></div></div>
 <div id="goS"><label for="goSec">Dział</label><select id="goSec"></select>
 <div id="goTW"><label for="goTop">Temat</label><select id="goTop"></select></div>
@@ -98,8 +100,11 @@
 <label class="goc"><input type="checkbox" id="goC"> bez zadań spoza podstawy programowej 2023</label></div>
 <div id="goX"><div class="gof"><b id="goRT">Rodzaj arkusza</b><div class="seg" id="goR" role="group" aria-labelledby="goRT"></div></div>
 <div id="goSW"><label for="goSh">Arkusz</label><select id="goSh"></select></div></div>
+<label class="goc" id="goGW"><input type="checkbox" id="goG"> miejsce na obliczenia (kratka pod zadaniami)</label>
+<label class="goc" id="goKW"><input type="checkbox" id="goK2"> karta odpowiedzi na końcu arkusza</label>
 <p class="appn" id="goI" aria-live="polite"></p>
-<div class="btns mend"><button class="pri" id="goGo"></button><button id="goAlt"></button><button id="goCancel">Anuluj</button></div></div></div>
+<div class="btns mend"><button class="pri" id="goGo"></button><button id="goAlt"></button><button id="goCancel">Anuluj</button></div>
+<details id="goPL"><summary id="goPLs"></summary><div id="goPLl"></div></details></div></div>
 
 <div class="mbg" id="appBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="appT">
 <h3 id="appT">Zainstaluj aplikację</h3><div id="appSteps"></div>
