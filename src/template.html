@@ -44,7 +44,7 @@
 <button type="button" class="str rev" id="goRev" title="Zadania, które w trybie nauki albo w arkuszu na czas zrobiłeś(aś) źle" hidden></button>
 </section>
 <details class="about" id="about"><summary>O stronie</summary>
-<p class="avail"><b>Arkusze CKE z lat 2020–2026 w jednym miejscu.</b> Na stronie są zadania z arkuszy maturalnych CKE z matematyki: głównych, dodatkowych, poprawkowych, próbnych i przykładowych, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodane: arkusze rozszerzone z lat 2020–2022. Naciśnij „Rozwiąż arkusz”, aby zrobić na czas cały arkusz CKE albo losowy arkusz próbny z zadań z różnych matur.</p>
+<p class="avail"><b>Arkusze CKE z lat 2020–2026 w jednym miejscu.</b> Na stronie są zadania z arkuszy maturalnych CKE z matematyki: głównych, dodatkowych, poprawkowych, próbnych i przykładowych, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodane: arkusze rozszerzone z lat 2020–2022. Naciśnij „Rozwiąż arkusz”, aby zrobić na czas cały arkusz CKE albo losowy arkusz z zadań z różnych matur.</p>
 <p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie. Chcesz mieć ten sam postęp na telefonie i komputerze? Użyj przycisku „Synchronizacja”. <button type="button" class="lnk" data-priv>Prywatność – co i dokąd jest wysyłane</button></p>
 </details>
 
@@ -108,16 +108,39 @@
 <h3 id="syT">Synchronizacja między urządzeniami</h3><div class="st" id="sySt" role="status"></div><div id="syBody"></div>
 <div class="btns syend"><button id="syClose">Zamknij</button></div></div></div>
 
+<div class="mbg" id="aiBg" hidden><div class="modal priv" role="dialog" aria-modal="true" aria-labelledby="aiT">
+<h3 id="aiT">Zanim oceni Cię AI</h3>
+<p>Wpisane rozwiązanie zostanie wysłane do Cloudflare i ocenione przez sztuczną inteligencję.</p>
+<ul>
+<li>Zadanie ocenia <b>sztuczna inteligencja</b> (model <a href="https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/" target="_blank" rel="noopener">gpt-oss-120b</a>), a nie egzaminator. Może się mylić – sprawdź ocenę z rozwiązaniem.</li>
+<li>Ocena służy tylko do samodzielnej nauki. Nie jest wynikiem CKE i nie wolno na jej podstawie wystawiać stopni ani podejmować decyzji o uczniach.</li>
+<li>Wpisuj tylko rozwiązania zadań. Zabronione są: dane osobowe (swoje i cudze), treści niezgodne z prawem, obraźliwe lub naruszające cudze prawa, zapytania wysyłane automatycznie oraz próby obejścia limitów i zabezpieczeń.</li>
+<li>Liczba ocen jest ograniczona wspólną dzienną pulą. Gdy się skończy, ocena AI jest niedostępna do odnowienia puli.</li>
+</ul>
+<p>Akceptacja obowiązuje na tym urządzeniu także dla następnych ocen, w tym automatycznej oceny po zakończeniu arkusza. Możesz ją wycofać w oknie <button type="button" class="lnk" data-priv>Prywatność</button>.</p>
+<div class="btns mend"><label class="aage"><input type="checkbox" id="aiAge"> <span>Mam ukończone 16 lat albo zgodę rodzica lub opiekuna na korzystanie z oceny AI.</span></label><button id="aiNo">Anuluj</button><button class="pri" id="aiYes" disabled>Akceptuję i oceniam</button></div></div></div>
+
 <div class="mbg" id="prBg" hidden><div class="modal priv" role="dialog" aria-modal="true" aria-labelledby="prT">
 <h3 id="prT">Prywatność</h3>
 <p><b>W skrócie:</b> strona nie ma kont ani reklam i nie śledzi odwiedzin. Postęp jest zapisany w Twojej przeglądarce. Dane, które wpisujesz, są wysyłane tylko przy ocenie AI, synchronizacji i zgłoszeniu błędu.</p>
 <h4>Na Twoim urządzeniu</h4>
-<p>Zrobione zadania, wyniki, arkusze z odpowiedziami, filtry i losowy identyfikator urządzenia (do limitów ocen AI) są w pamięci przeglądarki. Usuniesz je, czyszcząc dane tej strony w przeglądarce.</p>
+<p>Zrobione zadania, wyniki, arkusze z odpowiedziami, filtry i informacja o akceptacji zasad oceny AI są w pamięci przeglądarki. Usuniesz je, czyszcząc dane tej strony w przeglądarce.</p>
 <h4>Ocena AI</h4>
-<p>Do oceny wysyłane są: treść zadania z rozwiązaniem, Twój wynik i wpisane przez Ciebie obliczenia lub dowód oraz losowy identyfikator urządzenia. Trafiają do serwera pośredniczącego (Cloudflare), a ten przekazuje je do <b>Google (Gemini)</b> bez identyfikatora i adresu IP.</p>
-<ul><li>W trybie nauki dzieje się to dopiero po naciśnięciu „Oceń z AI”.</li>
-<li>W arkuszu na czas <b>automatycznie po jego zakończeniu</b>, jeśli przy niezaliczonym zadaniu otwartym jest wpisany wynik lub obliczenia albo przy dowodzie jest wpisana treść.</li>
-<li>Serwer pośredniczący trzyma gotową ocenę w pamięci ok. 15 minut, a identyfikator i adres IP w dziennych licznikach limitów. Google przetwarza treść według <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">warunków Gemini API</a>.</li></ul>
+<p>Do oceny wysyłane są: treść zadania z rozwiązaniem, Twój wynik i wpisane przez Ciebie obliczenia lub dowód. Trafiają na serwer strony w <b>Cloudflare</b>, gdzie ocenia je model AI (usługa Workers AI). Nie wysyłamy identyfikatora ani danych o Tobie.</p>
+<ul><li>Nic nie jest wysyłane, dopóki nie zaakceptujesz zasad oceny AI. To Twoja zgoda (art. 6 ust. 1 lit. a RODO); możesz ją wycofać w każdej chwili przyciskiem poniżej.</li>
+<li>W trybie nauki treść jest wysyłana po naciśnięciu „Oceń z AI”.</li>
+<li>W arkuszu na czas, jeśli zasady są już zaakceptowane, <b>automatycznie po jego zakończeniu</b> – gdy przy niezaliczonym zadaniu otwartym jest wpisany wynik lub obliczenia albo przy dowodzie jest wpisana treść.</li>
+<li>Gotowa ocena jest w pamięci serwera ok. 15 minut. Wpisanej treści nie zapisujemy. Według <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" target="_blank" rel="noopener">zasad Cloudflare</a> usługa nie przechowuje jej po udzieleniu odpowiedzi i nie uczy na niej modeli.</li>
+<li>Cloudflare przetwarza dane w imieniu autora strony, także poza Europejskim Obszarem Gospodarczym, na podstawie <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" target="_blank" rel="noopener">umowy powierzenia</a>. Jak przy każdym połączeniu, widzi adres IP.</li></ul>
+<p class="aioff"><span id="aiOffT"></span> <button type="button" id="aiOff" hidden>Wycofaj zgodę</button></p>
+<h4>Zasady oceny AI</h4>
+<ul>
+<li>Zadanie ocenia <b>sztuczna inteligencja</b> (model <a href="https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/" target="_blank" rel="noopener">gpt-oss-120b</a>), a nie egzaminator. Może się mylić – sprawdź ocenę z rozwiązaniem.</li>
+<li>Ocena służy tylko do samodzielnej nauki. Nie jest wynikiem CKE i nie wolno na jej podstawie wystawiać stopni ani podejmować decyzji o uczniach.</li>
+<li>Wpisuj tylko rozwiązania zadań. Zabronione są: dane osobowe (swoje i cudze), treści niezgodne z prawem, obraźliwe lub naruszające cudze prawa, zapytania wysyłane automatycznie oraz próby obejścia limitów i zabezpieczeń.</li>
+<li>Liczba ocen jest ograniczona wspólną dzienną pulą. Gdy się skończy, ocena AI jest niedostępna do odnowienia puli.</li>
+<li>Jeśli nie masz 16 lat, korzystaj z oceny AI za zgodą rodzica lub opiekuna.</li>
+</ul>
 <p><b>Nie wpisuj w rozwiązaniach imienia, nazwiska, szkoły ani innych danych osobowych.</b></p>
 <h4>Synchronizacja (tylko gdy ją włączysz)</h4>
 <p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami, pod losowym kodem. Usuniesz je w oknie „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
@@ -125,7 +148,7 @@
 <p>Opis, kategoria, data i dane zadania trafiają przez usługę Web3Forms na e-mail autora strony.</p>
 <h4>Samo otwarcie strony</h4>
 <p>Stronę udostępnia GitHub Pages, a program do wzorów (MathJax) sieć jsDelivr. Jak przy każdej stronie, te firmy widzą adres IP i podstawowe dane przeglądarki.</p>
-<p>Pytania lub prośba o usunięcie danych: adres e-mail jest w stopce strony.</p>
+<p>Pytania, prośba o dostęp do danych lub ich usunięcie: adres e-mail autora strony jest w stopce. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
 <div class="btns mend"><button class="pri" id="prClose">Zamknij</button></div></div></div>
 
 <div class="study" id="study" hidden><div class="sin" id="studyBody"></div></div>
@@ -139,6 +162,7 @@ window.MathJax={tex:{inlineMath:[["$","$"]],packages:{"[-]":["require"]},autoloa
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
 <!-- PLIK GENEROWANY: nie edytuj index.html ani tasks.json ręcznie. Poprawki zadań -> fixes/<id>.json, potem: python clean_tasks.py && python build_site.py -->
 <script id="tasks-data" type="application/json">{{TASKS_JSON}}</script>
+<script id="ai-tasks-data" type="application/json">{{AI_TASKS_JSON}}</script>
 <script id="images-data" type="application/json">{{IMAGES_JSON}}</script>
 <script>window.ROZW_SRC="{{SOLUTIONS_SRC}}";</script>
 <script id="editor-meta" type="application/json">{{EDITOR_META}}</script>

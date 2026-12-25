@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """build_site.py – składa index.html z src/ i danych.
 
-Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{IMAGES_JSON}}, {{SOLUTIONS_SRC}}, {{EDITOR_META}}, {{APP_JS}})
+Wejście:  src/template.html  (szkielet HTML z miejscami {{STYLES}}, {{TASKS_JSON}}, {{AI_TASKS_JSON}}, {{IMAGES_JSON}}, {{SOLUTIONS_SRC}}, {{EDITOR_META}}, {{APP_JS}})
           src/styles.css, src/app.js
           build/tasks.clean.json  (wynik clean_tasks.py)
           images.json + fixes/img/*  (rysunki)
+          zadania_ai.json  (zadania ułożone przez AI – tylko do „Podobnych zadań”)
 Wyjście:  index.html  (strona dla GitHub Pages – nie edytuj go ręcznie)
           rozwiazania-<skrót>.js  (rozwiązania zadań, wczytywane na żądanie)
           img/*      (rysunki jako osobne pliki, nazwa = skrót treści; ładowane leniwie, cache przeglądarki;
@@ -94,6 +95,37 @@ def write_solutions(tasks):
     return name
 
 
+def load_ai_tasks(tasks):
+    """Zadania ułożone przez AI (zadania_ai.json). Błąd w którymkolwiek (także w sprawdzeniu wyniku) przerywa budowę."""
+    path = ROOT / "zadania_ai.json"
+    if not path.exists():
+        return []
+    import sprawdz_zadania_ai
+    if sprawdz_zadania_ai.main():
+        sys.exit("BŁĄD: zadania_ai.json – popraw albo usuń zadania wypisane wyżej")
+    ai, errors = json.loads(read(path))["zadania"], []
+    skills = {(s, lv) for t in tasks for s in t.get("skills", []) for lv in (t["level"], "podstawowy", "rozszerzony")}
+    topics = {(t["level"], t["section"], t["topic"]) for t in tasks}
+    seen = {t["id"] for t in tasks}
+    for t in ai:
+        if not re.fullmatch(r"ai-[pr]-\d+", t["id"]) or t["id"] in seen:
+            errors.append(f"{t['id']}: złe albo powtórzone id")
+        seen.add(t["id"])
+        if (t["level"], t["section"], t["topic"]) not in topics:
+            errors.append(f"{t['id']}: nie ma takiego działu/tematu na tym poziomie")
+        errors += [f"{t['id']}: nieznana umiejętność „{s}”" for s in t["skills"] if (s, t["level"]) not in skills]
+        texts = [t["question"], t["answer"], t.get("solution") or "", *(t.get("options") or {}).values()]
+        if not t["question"] or not t.get("solution") or (t["type"] != "proof" and not t["answer"]):
+            errors.append(f"{t['id']}: pusta treść, odpowiedź albo rozwiązanie")
+        if any(x.count("$") % 2 or x.count("{") != x.count("}") or "[[FIG:" in x for x in texts):
+            errors.append(f"{t['id']}: niezamknięty wzór albo rysunek")
+        if (t["type"] == "abcd") != (sorted(t.get("options") or {}) == list("ABCD")):
+            errors.append(f"{t['id']}: opcje nie pasują do typu")
+    if errors:
+        sys.exit("BŁĄD: zadania_ai.json\n  " + "\n  ".join(errors))
+    return ai
+
+
 MATHJAX = "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"
 
 
@@ -153,19 +185,21 @@ def main():
     if seed.exists():
         meta["reports"] = [r for r in json.loads(read(seed)).get("reports", []) if r.get("task") in task_ids and r.get("id")]
 
-    solutions = write_solutions(tasks)
+    ai_tasks = load_ai_tasks(tasks)
+    solutions = write_solutions(tasks + ai_tasks)
+    ai_light = [{k: v for k, v in t.items() if k != "solution" and v is not None} for t in ai_tasks]
     light = [{k: v for k, v in t.items() if k != "solution"} for t in tasks]
-    parts = {"STYLES": css, "SOLUTIONS_SRC": solutions, "TASKS_JSON": embed(light), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
+    parts = {"STYLES": css, "SOLUTIONS_SRC": solutions, "TASKS_JSON": embed(light), "AI_TASKS_JSON": embed(ai_light), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
     missing = [k for k in parts if "{{%s}}" % k not in template]
     if missing:
         sys.exit(f"BŁĄD: w src/template.html brakuje miejsc: {missing}")
-    html = re.sub(r"\{\{(STYLES|SOLUTIONS_SRC|TASKS_JSON|IMAGES_JSON|EDITOR_META|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
+    html = re.sub(r"\{\{(STYLES|SOLUTIONS_SRC|TASKS_JSON|AI_TASKS_JSON|IMAGES_JSON|EDITOR_META|APP_JS)\}\}", lambda m: parts[m.group(1)], template)
 
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         f.write(html)
     write_sw(html, solutions)
     img_mb = sum(p.stat().st_size for p in IMG_OUT.iterdir()) / 1e6
-    print(f"Zapisano {args.out.name}: {len(tasks)} zadań, {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
+    print(f"Zapisano {args.out.name}: {len(tasks)} zadań + {len(ai_tasks)} od AI (tylko w podobnych), {len(html.encode('utf-8')) / 1e6:.2f} MB; rysunki: {len(images)} w img/ ({img_mb:.2f} MB, ładowane przy przewijaniu)")
 
 
 if __name__ == "__main__":

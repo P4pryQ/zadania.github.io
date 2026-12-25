@@ -7,6 +7,7 @@
 | `fixes/` | ręczne poprawki, jeden plik na zadanie (opis w `fixes/README.md`) |
 | `podstawa2023.json` | zadania (z obu formuł) wykraczające poza podstawę programową 2023 („poza”) lub na jej granicy („granica”), z powodem; strona pokazuje plakietkę i filtr |
 | `umiejetnosci.json` | umiejętności zadań do przycisku „Podobne zadania” (nowemu zadaniu dopisz tu id przy 1–3 umiejętnościach; `clean_tasks.py` wypisze brakujące); `te_same` = niemal identyczne zadania, niepodpowiadane nawzajem |
+| `zadania_ai.json` | zadania ułożone przez AI, pokazywane tylko w „Podobnych zadaniach” (patrz niżej) |
 | `src/template.html` | szkielet strony z miejscami `{{STYLES}}`, `{{TASKS_JSON}}`, `{{IMAGES_JSON}}`, `{{APP_JS}}` |
 | `src/styles.css` | style |
 | `src/app.js` | logika (filtry, tryb nauki, generator arkusza, zgłoszenia) |
@@ -31,9 +32,9 @@ python build_site.py
 - **Arkusz na czas** – przycisk „Rozwiąż arkusz” u góry strony: zadania po kolei, spis numerów, licznik 180 min (stała `EXAM_MIN` w `src/app.js`). Odpowiedzi i czas są w localStorage (`cke_exam_v1`), więc można przerwać i wznowić; czas płynie od startu, chyba że zatrzymasz go przyciskiem „Pauza” (zadania są wtedy ukryte). Po powrocie na kartę z arkuszem (zmiana karty, aplikacji, wygaszony ekran – dłużej niż 3 s, stała `AWAY_MIN`) strona pyta, czy czas miał lecieć, czy przywrócić czas sprzed wyjścia; do odpowiedzi licznik stoi. W wyniku widać łączny czas zatrzymania. Na końcu wynik w punktach: zamknięte i P/F liczone automatycznie, a przy otwartych i dowodach punkty można zmienić ręcznie.
 - **Kilka luk w zadaniu** – w trybie nauki i w arkuszu na czas zadanie otwarte z kilkoma wykropkowanymi miejscami (odpowiedź `1. …; 2. …`, `1) …` albo litery `C, F`, tyle części, ile luk w treści) ma osobne pole w miejscu każdej luki (`blankParts` w `src/app.js`). Litery wybiera się z listy (zakres z treści, np. A–F albo A–D i E–H); przy „A albo B oraz 1., 2. albo 3.” (wynik `A, 2`) listy są pod treścią. Pola oceniane przez AI mają w rogu znaczek „AI” (`aiField`). Każda luka jest sprawdzana osobno; w arkuszu punkty są za każdą dobrą lukę. Litery wybierane w jednym zdaniu („… oraz …”) można wpisać w dowolnej kolejności. Enter przechodzi do następnej luki.
 - **Powiększanie ułamków, potęg, indeksów i pierwiastków** – najechanie myszą na ułamek, potęgę, indeks dolny (np. $a_n$, podstawa logarytmu) lub pierwiastek stopnia n we wzorze (na telefonie: dotknięcie) pokazuje dymek z tym wyrażeniem ok. 2,6× większym (stała `FRAC_ZOOM`, lista węzłów MathJax `ZOOM_SEL` w `src/app.js`). Przy zagnieżdżeniu powiększane jest całe zewnętrzne wyrażenie. Dymek to przycięta kopia SVG z MathJax, chowa się po zjechaniu z wyrażenia lub przewinięciu.
-- **Losowy arkusz próbny** – w oknie „Rozwiąż arkusz” → „losowy próbny” (`randomSheet` w `src/app.js`). Układ (kolejność, typy, punkty, działy) pochodzi z losowego arkusza formuły 2023 za 50 pkt, a zadania z różnych matur; bez zadań spoza podstawy 2023 i bez powtórek, rzadziej zadania już robione. Źródło zadania widać dopiero w wyniku. W zapisie arkusza `k` to „poziom|losowy”.
+- **Losowy arkusz** – w oknie „Rozwiąż arkusz” → „losowy” (`randomSheet` w `src/app.js`). Układ (kolejność, typy, punkty, działy) pochodzi z losowego arkusza formuły 2023 za 50 pkt, a zadania z różnych matur; bez zadań spoza podstawy 2023 i bez powtórek, rzadziej zadania już robione. Źródło zadania widać dopiero w wyniku. W zapisie arkusza `k` to „poziom|losowy”.
 - **Historia arkuszy** – przycisk „Historia arkuszy” w oknie „Rozwiąż arkusz”. Każdy ukończony arkusz zapisuje się w localStorage (`cke_exam_hist_v1`): data, % i punkty, zdany / niezdany (podstawa: próg 30 %, stała `PASS_PCT`; rozszerzenie bez progu). „Zobacz zadania” otwiera wynik z odpowiedziami (dobre / złe, można poprawić punkty). Na górze trend % kolejnych arkuszy, osobno dla poziomu podstawowego i rozszerzonego (dymek z wynikiem po najechaniu lub dotknięciu punktu).
-- **Ocena AI zadań otwartych** – w trybie nauki i w arkuszu przy zadaniu otwartym jest pole „Twoje rozwiązanie” (obliczenia, do których udało się dojść), a przy dowodzie pole na dowód. W trybie nauki przycisk „Oceń z AI” pojawia się po niezaliczonym wyniku (przy dowodzie od razu). W arkuszu po „Zakończ i sprawdź” wszystkie niezaliczone zadania otwarte (bez luk) i dowody z treścią idą do AI w jednym zapytaniu. AI proponuje punkty (lista punktów działa dalej), wskazuje prawdopodobny błąd i pokazuje poprawne rozwiązanie od tego miejsca albo prowadzi do końca. Przyciski matematyczne (√, a/b, π…) wpisują do pola, w którym ostatnio był kursor – wyniku, rozwiązania, dowodu albo luki – i nie zabierają kursora z pola (na telefonie klawiatura się nie chowa). Komplet punktów AI może dać tylko za rozwiązanie pełne: gdy polecenie pyta o kilka wartości (np. b oraz c), a podano część, ocena to „niedokończone” i mniej niż maksimum (pilnuje tego też pośrednik). Brak obliczeń nie zeruje poprawnych wartości: strona sama sprawdza, ile wymaganych wartości z klucza podano w wyniku (`partialHits`, np. poprawne b z „b oraz c”), a pośrednik przyznaje co najmniej proporcjonalną część punktów (1 z 2 wartości przy 2 pkt = 1 pkt) i AI pokazuje, jak dojść do brakujących. Ocena zapisuje się w wyniku i w historii. Szczegóły pośrednika: sekcja „Ocena AI (Cloudflare + Gemini)”.
+- **Ocena AI zadań otwartych** – w trybie nauki i w arkuszu przy zadaniu otwartym jest pole „Twoje rozwiązanie” (obliczenia, do których udało się dojść), a przy dowodzie pole na dowód. W trybie nauki przycisk „Oceń z AI” pojawia się po niezaliczonym wyniku (przy dowodzie od razu). W arkuszu po „Zakończ i sprawdź” wszystkie niezaliczone zadania otwarte (bez luk) i dowody z treścią idą do AI (jeśli zasady są zaakceptowane; inaczej po naciśnięciu „Oceń z AI”). AI proponuje punkty (lista punktów działa dalej), wskazuje prawdopodobny błąd i pokazuje poprawne rozwiązanie od tego miejsca albo prowadzi do końca. Przyciski matematyczne (√, a/b, π…) wpisują do pola, w którym ostatnio był kursor – wyniku, rozwiązania, dowodu albo luki – i nie zabierają kursora z pola (na telefonie klawiatura się nie chowa). Komplet punktów AI może dać tylko za rozwiązanie pełne: gdy polecenie pyta o kilka wartości (np. b oraz c), a podano część, ocena to „niedokończone” i mniej niż maksimum (pilnuje tego też pośrednik). Brak obliczeń nie zeruje poprawnych wartości: strona sama sprawdza, ile wymaganych wartości z klucza podano w wyniku (`partialHits`, np. poprawne b z „b oraz c”), a pośrednik przyznaje co najmniej proporcjonalną część punktów (1 z 2 wartości przy 2 pkt = 1 pkt) i AI pokazuje, jak dojść do brakujących. Ocena zapisuje się w wyniku i w historii. Przed pierwszą oceną uczeń akceptuje zasady; bez tego nic nie jest wysyłane, także po arkuszu. Szczegóły: sekcja „Ocena AI (Cloudflare Workers AI)”.
 - **Synchronizacja między urządzeniami** – przycisk „Synchronizacja” u góry strony, obok „Karty wzorów”: jedno urządzenie dostaje kod, na drugim się go wpisuje (albo skanuje kod QR lub otwiera link `…/#sync=<kod>`). Postępy się sumują, potem zmiany przechodzą same. Szczegóły niżej.
 - **Lista do powtórki** – każde zadanie sprawdzone w trybie nauki lub w arkuszu zapisuje ostatni wynik (`cke_results_v1`). Błędne trafiają do statusu „do powtórki” i pod przycisk „Powtórz błędne zadania (N)”; znikają po poprawnym rozwiązaniu albo po „Usuń z powtórki”.
 - **Postęp w działach** – panel pod paskiem postępu pokazuje dla każdego działu zrobione/wszystkie i skuteczność (ostatnia próba). Dział z co najmniej 3 sprawdzonymi zadaniami i skutecznością poniżej 60% jest oznaczony jako słaby.
@@ -45,9 +46,15 @@ python build_site.py
 
   Kolejność ma znaczenie tylko tam, gdzie zmienia sens: części „1. …; 2. …” i różne niewiadome bez etykiet. Gdy wynik nie zostanie rozpoznany, przycisk „To samo, tylko inny zapis – zaliczam” zalicza zadanie i usuwa je z powtórki; działa to też w arkuszu na czas.
 
+## Zadania ułożone przez AI
+
+Dla rzadkich umiejętności (mało zadań w arkuszach CKE) są zadania ułożone przez AI: `zadania_ai.json`. Strona trzyma je osobno od bazy (`AI_TASKS`, nie `TASKS`), więc **nie ma ich** na liście, w filtrach, licznikach, „Ucz się”, arkuszach, powtórce i edytorze. Pojawiają się tylko w „Podobnych zadaniach” i „Poćwicz podobne”, gdy dobrze pasujących zadań CKE jest mniej niż 3, zawsze z komunikatem, że zadanie ułożyła AI i może zawierać błędy.
+
+Poprawka albo nowe zadanie: zmień `zadania_ai.json`, a w `sprawdz_zadania_ai.py` dopisz obliczenie wyniku inną drogą niż w rozwiązaniu, potem `python build_site.py`. Budowa sama uruchamia sprawdzenie i przerywa się, gdy wynik, opcje albo równości w rozwiązaniu się nie zgadzają. Aby usunąć zadanie, usuń je z obu plików. Sprawdzenie nie ocenia, czy treść jest dobrze sformułowana ani czy dowód jest napisany poprawnie – to trzeba przeczytać.
+
 ## Prywatność
 
-Okno „Prywatność” (`#prBg` w `src/template.html`) opisuje, co i dokąd jest wysyłane: ocena AI (Cloudflare → Google Gemini), synchronizacja (Cloudflare), zgłoszenia (Web3Forms), GitHub Pages i jsDelivr. Otwiera je każdy przycisk z atrybutem `data-priv`. **Po zmianie wysyłanych danych lub dodaniu usługi popraw ten tekst.**
+Okno „Prywatność” (`#prBg` w `src/template.html`) opisuje, co i dokąd jest wysyłane: ocena AI (Cloudflare Workers AI) i jej zasady, synchronizacja (Cloudflare), zgłoszenia (Web3Forms), GitHub Pages i jsDelivr. Otwiera je każdy przycisk z atrybutem `data-priv`. **Po zmianie wysyłanych danych lub dodaniu usługi popraw ten tekst.**
 
 ## Licznik do matury
 
@@ -101,25 +108,50 @@ Zgłoszenia są zapisane w localStorage tej przeglądarki. „Eksportuj zgłosze
 
 Bez kont: 16-znakowy losowy kod łączy urządzenia. Klient to sekcja 7e w `src/app.js`, serwer `ai-worker/src/sync.js` (ten sam Worker co ocena AI, osobny Durable Object `Sync` dla każdego kodu).
 
-- Przesyłane: zrobione zadania, wyniki i „do powtórki”, historia arkuszy z odpowiedziami i rozwiązaniami. Nie: rozpoczęty arkusz, filtry, limity ocen AI, dane edytora.
+- Przesyłane: zrobione zadania, wyniki i „do powtórki”, historia arkuszy z odpowiedziami i rozwiązaniami. Nie: rozpoczęty arkusz, filtry, akceptacja zasad oceny AI, dane edytora.
 - Konflikt: dla każdego zadania i arkusza osobno wygrywa późniejsza zmiana. Przy łączeniu nic nie ginie – zadanie zrobione na jednym z urządzeń jest zrobione na obu.
 - Zmiany czekają w kolejce (`cke_sync_q_v1`), więc działa też bez internetu. Wysyłka: start, 4 s po zmianie, wyjście i powrót do karty, odzyskanie sieci.
 - Limity: `LIMIT_SYNC_IP` i `LIMIT_SYNC_NEW` w `wrangler.toml`, 20 MB na kod. Dane nieużywane przez rok kasują się same.
 - Wdrożenie: **najpierw** `npx wrangler deploy` w `ai-worker/`, potem strona.
 - Kod QR w oknie synchronizacji zawiera ten sam link; rysuje go `qrMatrix` w `src/app.js`, bez zewnętrznej usługi. Na iPhonie link otwiera Safari, a nie zainstalowaną aplikację – tam kod trzeba przepisać.
 
-## Ocena AI (Cloudflare + Gemini)
+## Ocena AI (Cloudflare Workers AI)
 
-Strona wysyła zadania do pośrednika `ai-worker/` (Cloudflare Worker, adres w stałej `AI_URL` w `src/app.js`), a ten do Gemini API. Klucz Gemini jest tylko w sekretach Cloudflare – nigdy w repozytorium.
+Strona wysyła zadania do `ai-worker/` (Cloudflare Worker, adres w stałej `AI_URL` w `src/app.js`), a ten ocenia je modelem `@cf/openai/gpt-oss-120b` w Workers AI. Nie ma żadnych kluczy: model jest podpięty przez `[ai]` w `wrangler.toml`.
 
 | Plik | Co robi |
 |------|---------|
-| `ai-worker/src/index.js` | `POST /ocen` (ocena), `GET /limity`, polecenie dla AI, limity (Durable Object) |
-| `ai-worker/wrangler.toml` | modele (`MODEL_STRONG`, `MODEL_LIGHT`), limity dzienne, dozwolone adresy strony |
+| `ai-worker/src/index.js` | `POST /ocen` (ocena), `GET /limity` (czy pula nie jest pusta), wspólny limit (Durable Object) |
+| `ai-worker/src/ocena.js` | polecenie dla modelu, schemat odpowiedzi, porządkowanie wyniku, ceny w neuronach |
+| `ai-worker/wrangler.toml` | model (`MODEL`), limity, dozwolone adresy strony |
+| `ai-worker/test/` | rozwiązania „uczniów” ze znaną oceną i skrypt, który je sprawdza |
 
-- Podział modeli: zadania z rozszerzenia i dowody (oba poziomy) – `gemini-flash-latest` (lepszy, 20 / dzień); gdy zwróci limit, przeciążenie albo nie odpowie w 25 s – `gemini-flash-lite-latest`. Zadania z podstawy – `gemini-flash-lite-latest`; Flash tylko przy przeciążeniu Flash-Lite (nie po jego limicie dziennym). Arkusz idzie jednym zapytaniem: z rozszerzenia albo z dowodem – Flash, inaczej Flash-Lite. Przy przeciążeniu (503) jedna ponowna próba po 2 s.
-- Telefon: zapytanie ma skrót treści (`req`); powtórzenie w ciągu 15 min (np. po utracie zasięgu) pośrednik zwraca z pamięci bez zużycia limitu. Ocena arkusza przerwana przez brak sieci ponawia się sama po odzyskaniu połączenia lub powrocie do aplikacji; po ocenie odświeżane są tylko ocenione karty.
-- Limity (doba UTC): 10 ocen w trybie nauki i 2 arkusze na urządzenie, 40 na adres IP, 450 łącznie, 12 na minutę dla wszystkich, odstęp 5 s. Limity Gemini projektu: Flash 5 / min i 20 / dzień, Flash-Lite 15 / min i 500 / dzień – po limicie Flash pośrednik omija go przez 10 min.
-- Wdrożenie zmian: w `ai-worker/` – `npm install` (raz), `npx wrangler deploy`.
-- Klucz: lokalnie plik `ai-worker/.dev.vars` (`GEMINI_API_KEY=…`, w `.gitignore`); w Cloudflare `npx wrangler secret bulk .dev.vars` (albo `npx wrangler secret put GEMINI_API_KEY`).
-- Test lokalny: `npx wrangler dev` (adres `http://localhost:8787`, lista modeli: `/modele`); logi produkcji: `npx wrangler tail`.
+- **Limit jest wspólny dla wszystkich**, bez limitów na osobę. Darmowy plan daje 10 000 neuronów na dobę (reset 00:00 UTC, czyli 1:00 zimą i 2:00 latem); Worker przestaje oceniać przy `LIMIT_NEURONS` = 9500. Jedna ocena to ok. 90 neuronów, więc starcza na ok. 100 zadań dziennie; arkusz zużywa tyle, ile ma ocenianych zadań. Licznik bierze rzeczywiste zużycie z odpowiedzi modelu. Po wyczerpaniu strona wyłącza przyciski i podaje godzinę odnowienia.
+- Bez limitu na osobę jeden użytkownik może zużyć całą dzienną pulę.
+- Licznik Workera jest przybliżony: 25.12.2026 w testach Cloudflare odmówił już przy ok. 7100 neuronach według naszego licznika (były wtedy przekroczenia czasu i dwa osobne liczniki). Po odmowie Cloudflare ocena jest wyłączona na 30 minut, potem Worker próbuje znowu.
+- Każde zadanie to osobne zapytanie do modelu. Gdy część się nie uda, przy reszcie zostaje przycisk „Oceń z AI”. Ta sama treść wysłana ponownie w ciągu 15 min (np. po utracie zasięgu) dostaje zapamiętaną ocenę bez zużycia limitu.
+- Zmiana modelu: `MODEL` w `wrangler.toml` i cena w `CENY` (`src/ocena.js`), nazwa modelu w `src/app.js` i `src/template.html`, licencja modelu, a potem test jakości. Modele bywają wycofywane – [lista zmian](https://developers.cloudflare.com/workers-ai/changelog/).
+- Test lokalny: w `ai-worker/` `npx wrangler dev`, strona pod `http://localhost:8000/?ai=local`. Test jakości: `node test/ocena.mjs` (opis w pliku). **Oba zużywają prawdziwy dzienny limit.**
+- Wdrożenie: w `ai-worker/` `npm install` (raz), `npx wrangler deploy`, zaraz potem strona (stara strona działa z nowym Workerem, ale jej tekst prywatności mówi jeszcze o Gemini). Logi: `npx wrangler tail`.
+
+### Statystyki AI (panel administratora)
+
+W edytorze (`?edit=1`) przycisk „Statystyki AI”: tabela dzisiejszego zużycia puli i wykres liczby ocen według dnia (7 / 30 / 90 dni) z tabelą dni.
+
+- **Zabezpieczenie:** dane wydaje tylko Worker (`GET /admin/statystyki`) po podaniu hasła z sekretu `ADMIN_KEY`. Kod strony jest publiczny, więc sam edytor i przycisk zobaczy każdy, kto zna adres, ale bez hasła nie dostanie danych. Edytor zmienia tylko dane we własnej przeglądarce.
+- **Ustawienie hasła** (co najmniej 16 znaków, najlepiej losowe z menedżera haseł): w `ai-worker/` `npx wrangler secret put ADMIN_KEY`. To samo polecenie zmienia hasło. Bez niego statystyki są wyłączone. Lokalnie: wiersz `ADMIN_KEY=…` w `.dev.vars`. Nigdy nie wpisuj hasła do repozytorium.
+- 10 błędnych prób z jednego adresu IP blokuje go na 15 minut. Hasło jest pamiętane do zamknięcia karty albo „Wyloguj”.
+- Statystyki zbierają się od wdrożenia: same liczby na dzień (UTC), bez danych o użytkownikach. `wrangler dev` ma osobny licznik, więc jego zużycia tu nie widać, choć schodzi z tej samej puli konta.
+
+### Wymagania regulaminów
+
+Sprawdzone 25.12.2026: [umowa Cloudflare](https://www.cloudflare.com/terms/), [warunki Developer Platform](https://www.cloudflare.com/service-specific-terms-developer-platform/), [AI Services Acceptable Use Policy](https://www.cloudflare.com/service-specific-terms-other-terms/#cloudflare-ai-services-acceptable-use-policy), [DPA](https://www.cloudflare.com/cloudflare-customer-dpa/), [dane w Workers AI](https://developers.cloudflare.com/workers-ai/platform/data-usage/), licencja gpt-oss-120b (Apache 2.0). To nie jest porada prawna.
+
+| Wymaganie | Jak jest spełnione |
+|---|---|
+| Aplikacja ma własne zasady z ograniczeniami i informacją o AI (AI Policy 6.4) | okno `#aiBg` przed pierwszą oceną (z obowiązkowym potwierdzeniem: ukończone 16 lat albo zgoda rodzica) i „Zasady oceny AI” w oknie „Prywatność” – po istotnej zmianie zwiększ `AI_OK_VER` |
+| Informacja, że ocenia AI (5.1, art. 50 AI Act) | przy polu, w zasadach i pod każdą oceną |
+| Podstawa prawna i informacja o danych (6.3) | zgoda, którą można wycofać; bez identyfikatora urządzenia; treść nie trafia do logów |
+| AI nie podejmuje istotnych decyzji o ludziach, także w edukacji (4.1) | tylko samodzielna nauka, zakaz wystawiania stopni, punkty można zmienić ręcznie |
+| Bez obchodzenia limitów (umowa 2.2.1 c, AI Policy 6.5.2) | jedno konto; nie zakładaj kolejnych, żeby zwiększyć darmową pulę |
+| Bez „jailbreaków” i testów ataków na model bez zgody Cloudflare (6.5.2) | w `test/` są tylko zwykłe rozwiązania |

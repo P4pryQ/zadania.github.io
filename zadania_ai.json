@@ -1,0 +1,1190 @@
+{
+ "_opis": "Zadania ułożone przez AI (Claude), a nie z arkuszy CKE. Strona pokazuje je TYLKO w „Podobnych zadaniach”, z ostrzeżeniem, gdy zadań CKE o tej samej umiejętności jest mało. Umiejętności (skills) muszą istnieć w umiejetnosci.json. Po każdej zmianie: python sprawdz_zadania_ai.py, potem python build_site.py.",
+ "zadania": [
+  {
+   "id": "ai-p-01",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "cięciwy w okręgu"
+   ],
+   "question": "Cięciwy $AB$ i $CD$ pewnego okręgu przecinają się w punkcie $P$. Ponadto $|AP|=6$, $|PB|=4$ oraz $|CP|=3$.\nOblicz długość cięciwy $CD$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$11$",
+   "solution": "Kąty wpisane $CAB$ i $CDB$ są oparte na tym samym łuku $BC$, więc są równe. Kąty $APC$ i $DPB$ są wierzchołkowe, więc też są równe.\nTrójkąty $APC$ i $DPB$ są podobne (cecha kąt–kąt), stąd\n$\\frac{|AP|}{|DP|}=\\frac{|CP|}{|BP|}$, czyli $|AP|\\cdot |BP|=|CP|\\cdot |DP|$.\n$6\\cdot 4=3\\cdot |DP|$, więc $|DP|=8$.\n$|CD|=|CP|+|DP|=3+8=11$."
+  },
+  {
+   "id": "ai-p-02",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "cięciwy w okręgu"
+   ],
+   "question": "Średnica $AB$ okręgu jest prostopadła do cięciwy $CD$ i przecina ją w punkcie $P$. Ponadto $|AP|=2$ oraz $|PB|=8$.\nDługość cięciwy $CD$ jest równa",
+   "options": {
+    "A": "$4$",
+    "B": "$6$",
+    "C": "$8$",
+    "D": "$10$"
+   },
+   "answer": "C",
+   "solution": "Średnica ma długość $2+8=10$, więc promień okręgu jest równy $5$. Środek $S$ leży na $AB$ i $|SP|=5-2=3$.\nTrójkąt $SPC$ jest prostokątny, więc $|CP|^{2}=5^{2}-3^{2}=16$, czyli $|CP|=4$.\nŚrednica prostopadła do cięciwy dzieli ją na połowy, więc $|CD|=2\\cdot 4=8$."
+  },
+  {
+   "id": "ai-p-03",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "cięciwy w okręgu"
+   ],
+   "question": "W okręgu o promieniu $13$ poprowadzono dwie równoległe cięciwy o długościach $10$ i $24$. Środek okręgu leży między tymi cięciwami.\nOblicz odległość między prostymi zawierającymi te cięciwy.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$17$",
+   "solution": "Odcinek łączący środek okręgu ze środkiem cięciwy jest do niej prostopadły. Z twierdzenia Pitagorasa odległości cięciw od środka okręgu są równe:\n$d_{1}=\\sqrt{13^{2}-5^{2}}=\\sqrt{144}=12$\n$d_{2}=\\sqrt{13^{2}-12^{2}}=\\sqrt{25}=5$\nŚrodek okręgu leży między cięciwami, więc odległości dodajemy: $12+5=17$."
+  },
+  {
+   "id": "ai-p-04",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wysokość w trójkącie rozwartokątnym"
+   ],
+   "question": "W trójkącie $ABC$ bok $BC$ ma długość $8$, a kąt $ACB$ ma miarę $120^{\\circ}$.\nWysokość tego trójkąta opuszczona z wierzchołka $B$ jest równa",
+   "options": {
+    "A": "$4$",
+    "B": "$4\\sqrt{2}$",
+    "C": "$4\\sqrt{3}$",
+    "D": "$8\\sqrt{3}$"
+   },
+   "answer": "C",
+   "solution": "Kąt $ACB$ jest rozwarty, więc spodek $D$ wysokości leży na przedłużeniu boku $AC$ poza punkt $C$.\nKąt $BCD$ jest przyległy do kąta $ACB$, więc ma miarę $180^{\\circ}-120^{\\circ}=60^{\\circ}$.\nW trójkącie prostokątnym $BCD$: $|BD|=8\\cdot \\sin 60^{\\circ}=8\\cdot \\frac{\\sqrt{3}}{2}=4\\sqrt{3}$."
+  },
+  {
+   "id": "ai-p-05",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "wysokość w trójkącie rozwartokątnym"
+   ],
+   "question": "W trójkącie $ABC$ dane są długości boków: $|AB|=11$, $|BC|=13$ oraz $|AC|=20$.\nOblicz wysokość tego trójkąta opuszczoną z wierzchołka $C$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$12$",
+   "solution": "$11^{2}+13^{2}=290<400=20^{2}$, więc kąt $ABC$ jest rozwarty i spodek $D$ wysokości leży na przedłużeniu boku $AB$ poza punkt $B$.\nOznaczmy $|BD|=x$ i $|CD|=h$. Z twierdzenia Pitagorasa w trójkątach $BDC$ i $ADC$:\n$h^{2}=13^{2}-x^{2}$ oraz $h^{2}=20^{2}-(11+x)^{2}$.\nPorównujemy: $169-x^{2}=400-121-22x-x^{2}$, czyli $22x=110$ i $x=5$.\n$h^{2}=169-25=144$, więc $h=12$."
+  },
+  {
+   "id": "ai-p-06",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wysokość w trójkącie rozwartokątnym"
+   ],
+   "question": "Ramiona trójkąta równoramiennego rozwartokątnego mają długość $10$. Wysokość tego trójkąta opuszczona na prostą zawierającą ramię jest równa $6$.\nOblicz długość podstawy tego trójkąta.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$6\\sqrt{10}$",
+   "solution": "Niech $|AC|=|BC|=10$, a $D$ będzie spodkiem wysokości opuszczonej z $A$ na prostą $BC$. Kąt przy wierzchołku $C$ jest rozwarty, więc $D$ leży na przedłużeniu $BC$ poza punkt $C$.\nW trójkącie prostokątnym $ADC$: $|CD|=\\sqrt{10^{2}-6^{2}}=8$.\n$|BD|=10+8=18$, więc w trójkącie prostokątnym $ADB$: $|AB|=\\sqrt{18^{2}+6^{2}}=\\sqrt{360}=6\\sqrt{10}$."
+  },
+  {
+   "id": "ai-p-07",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "mediana ciągu rosnącego"
+   ],
+   "question": "Sześciowyrazowy ciąg $(1,\\ 3,\\ x,\\ x+4,\\ 15,\\ 20)$ jest rosnący. Mediana wyrazów tego ciągu jest równa $9$.\nOblicz liczbę $x$ oraz średnią arytmetyczną wszystkich wyrazów tego ciągu.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$x=7$; $9{,}5$",
+   "solution": "Ciąg jest rosnący, więc wyrazy są już uporządkowane. Mediana sześciu liczb to średnia trzeciej i czwartej:\n$\\frac{x+(x+4)}{2}=9$, czyli $x+2=9$ i $x=7$.\nCiąg to $(1,\\ 3,\\ 7,\\ 11,\\ 15,\\ 20)$ – rzeczywiście jest rosnący.\nŚrednia: $\\frac{1+3+7+11+15+20}{6}=\\frac{57}{6}=9{,}5$."
+  },
+  {
+   "id": "ai-p-08",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "mediana ciągu rosnącego"
+   ],
+   "question": "Pięciowyrazowy ciąg $(2,\\ 5,\\ 2x-1,\\ 14,\\ 20)$ jest rosnący, a mediana jego wyrazów jest równa $9$.\nLiczba $x$ jest równa",
+   "options": {
+    "A": "$4$",
+    "B": "$5$",
+    "C": "$9$",
+    "D": "$10$"
+   },
+   "answer": "B",
+   "solution": "Ciąg jest rosnący, więc medianą pięciu wyrazów jest wyraz środkowy, czyli trzeci.\n$2x-1=9$, więc $x=5$."
+  },
+  {
+   "id": "ai-p-09",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "mediana ciągu rosnącego"
+   ],
+   "question": "Ośmiowyrazowy rosnący ciąg arytmetyczny ma pierwszy wyraz równy $3$. Mediana wszystkich wyrazów tego ciągu jest równa $17$.\nOblicz różnicę oraz ostatni wyraz tego ciągu.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$r=4$; $a_{8}=31$",
+   "solution": "Ciąg jest rosnący, więc mediana ośmiu wyrazów to średnia czwartego i piątego:\n$\\frac{a_{4}+a_{5}}{2}=\\frac{(3+3r)+(3+4r)}{2}=3+\\frac{7}{2}r$.\n$3+\\frac{7}{2}r=17$, więc $r=4$.\n$a_{8}=3+7\\cdot 4=31$."
+  },
+  {
+   "id": "ai-p-10",
+   "level": "podstawowy",
+   "section": "Ciągi",
+   "topic": "Ciągi (ogólne, rekurencyjne)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wyraz ciągu z sumy Sₙ"
+   ],
+   "question": "Suma $n$ początkowych wyrazów ciągu $(a_{n})$ wyraża się wzorem $S_{n}=2n^{2}-3n$ dla każdej liczby naturalnej $n\\ge 1$.\nPiąty wyraz ciągu $(a_{n})$ jest równy",
+   "options": {
+    "A": "$15$",
+    "B": "$20$",
+    "C": "$35$",
+    "D": "$55$"
+   },
+   "answer": "A",
+   "solution": "Piąty wyraz to różnica sum: $a_{5}=S_{5}-S_{4}$.\n$S_{5}=2\\cdot 25-3\\cdot 5=35$, $S_{4}=2\\cdot 16-3\\cdot 4=20$.\n$a_{5}=35-20=15$."
+  },
+  {
+   "id": "ai-p-11",
+   "level": "podstawowy",
+   "section": "Ciągi",
+   "topic": "Ciągi (ogólne, rekurencyjne)",
+   "difficulty": "średnie",
+   "type": "pf",
+   "points": 1,
+   "skills": [
+    "wyraz ciągu z sumy Sₙ"
+   ],
+   "question": "Suma $n$ początkowych wyrazów ciągu $(a_{n})$ wyraża się wzorem $S_{n}=3^{n}-1$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Pierwszy wyraz ciągu $(a_{n})$ jest równy $2$.\n2. Trzeci wyraz ciągu $(a_{n})$ jest równy $26$.",
+   "options": null,
+   "answer": "P, F",
+   "solution": "1. $a_{1}=S_{1}=3^{1}-1=2$ – prawda.\n2. $a_{3}=S_{3}-S_{2}=(27-1)-(9-1)=26-8=18$, a nie $26$ (to suma trzech wyrazów) – fałsz."
+  },
+  {
+   "id": "ai-p-12",
+   "level": "podstawowy",
+   "section": "Ciągi",
+   "topic": "Ciągi (ogólne, rekurencyjne)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wyraz ciągu z sumy Sₙ"
+   ],
+   "question": "Suma $n$ początkowych wyrazów ciągu $(a_{n})$ wyraża się wzorem $S_{n}=n^{2}+5n$ dla każdej liczby naturalnej $n\\ge 1$.\nWyznacz wzór ogólny ciągu $(a_{n})$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$a_{n}=2n+4$",
+   "solution": "Dla $n\\ge 2$: $a_{n}=S_{n}-S_{n-1}=n^{2}+5n-\\left((n-1)^{2}+5(n-1)\\right)$\n$a_{n}=n^{2}+5n-(n^{2}+3n-4)=2n+4$.\nDla $n=1$: $a_{1}=S_{1}=1+5=6$, a ze wzoru $2\\cdot 1+4=6$ – zgadza się.\nZatem $a_{n}=2n+4$ dla każdej liczby naturalnej $n\\ge 1$."
+  },
+  {
+   "id": "ai-r-01",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "badanie funkcji za pomocą pochodnej"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=x^{3}-3x^{2}-9x+5$ dla każdej liczby rzeczywistej $x$.\nOblicz maksimum lokalne oraz minimum lokalne funkcji $f$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$10$; $-22$",
+   "solution": "$f'(x)=3x^{2}-6x-9=3(x+1)(x-3)$ dla każdej liczby rzeczywistej $x$.\n$f'(x)>0$ dla $x\\in (-\\infty ,-1)\\cup (3,+\\infty )$, a $f'(x)<0$ dla $x\\in (-1,3)$.\nW punkcie $x=-1$ pochodna zmienia znak z dodatniego na ujemny, więc jest tam maksimum lokalne: $f(-1)=-1-3+9+5=10$.\nW punkcie $x=3$ pochodna zmienia znak z ujemnego na dodatni, więc jest tam minimum lokalne: $f(3)=27-27-27+5=-22$."
+  },
+  {
+   "id": "ai-r-02",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "badanie funkcji za pomocą pochodnej"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=x^{4}-8x^{2}+3$ dla każdej liczby rzeczywistej $x$.\nFunkcja $f$ jest malejąca w przedziale",
+   "options": {
+    "A": "$[-2,0]$",
+    "B": "$[0,2]$",
+    "C": "$[2,+\\infty )$",
+    "D": "$[-2,2]$"
+   },
+   "answer": "B",
+   "solution": "$f'(x)=4x^{3}-16x=4x(x-2)(x+2)$.\n$f'(x)<0$ dla $x\\in (-\\infty ,-2)\\cup (0,2)$, więc funkcja jest malejąca w przedziale $(-\\infty ,-2]$ oraz w przedziale $[0,2]$.\nSpośród podanych przedziałów warunek spełnia tylko $[0,2]$."
+  },
+  {
+   "id": "ai-r-03",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "badanie funkcji za pomocą pochodnej"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x}{x^{2}+4}$ dla $x\\in [0,4]$.\nOblicz największą oraz najmniejszą wartość funkcji $f$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{1}{4}$; $0$",
+   "solution": "$f'(x)=\\frac{(x^{2}+4)-x\\cdot 2x}{(x^{2}+4)^{2}}=\\frac{4-x^{2}}{(x^{2}+4)^{2}}$.\nW przedziale $(0,4)$ pochodna zeruje się tylko dla $x=2$. Dla $x\\in (0,2)$ jest dodatnia, a dla $x\\in (2,4)$ ujemna.\n$f(2)=\\frac{2}{8}=\\frac{1}{4}$ – to największa wartość funkcji.\nNa końcach przedziału: $f(0)=0$ oraz $f(4)=\\frac{4}{20}=\\frac{1}{5}$, więc najmniejsza wartość to $0$."
+  },
+  {
+   "id": "ai-r-04",
+   "level": "rozszerzony",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 3,
+   "skills": [
+    "trapez opisany na okręgu"
+   ],
+   "question": "Podstawy trapezu równoramiennego mają długości $a$ oraz $b$, przy czym $a>b$. W ten trapez można wpisać okrąg.\nWykaż, że średnica tego okręgu jest równa $\\sqrt{ab}$.",
+   "options": null,
+   "answer": "",
+   "solution": "Oznaczmy przez $c$ długość ramienia, a przez $h$ wysokość trapezu. Okrąg wpisany jest styczny do obu podstaw, więc jego średnica jest równa $h$.\nW czworokącie opisanym na okręgu sumy długości przeciwległych boków są równe: $2c=a+b$, więc $c=\\frac{a+b}{2}$.\nWysokości poprowadzone z końców krótszej podstawy odcinają na dłuższej podstawie odcinki o długości $\\frac{a-b}{2}$. Z twierdzenia Pitagorasa:\n$h^{2}=\\left(\\frac{a+b}{2}\\right)^{2}-\\left(\\frac{a-b}{2}\\right)^{2}=\\frac{4ab}{4}=ab$.\n$h>0$, więc $h=\\sqrt{ab}$. To należało wykazać."
+  },
+  {
+   "id": "ai-r-05",
+   "level": "rozszerzony",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "trapez opisany na okręgu"
+   ],
+   "question": "W trapez prostokątny wpisano okrąg o promieniu $4$. Krótsza podstawa tego trapezu ma długość $6$.\nOblicz pole tego trapezu.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$72$",
+   "solution": "Wysokość trapezu jest równa średnicy okręgu: $h=8$. Krótsze ramię też ma długość $8$.\nOznaczmy przez $a$ dłuższą podstawę, a przez $c$ dłuższe ramię. W czworokącie opisanym na okręgu $a+6=8+c$, więc $c=a-2$.\nZ twierdzenia Pitagorasa: $c^{2}=8^{2}+(a-6)^{2}$, czyli $(a-2)^{2}=64+(a-6)^{2}$.\n$a^{2}-4a+4=a^{2}-12a+100$, więc $8a=96$ i $a=12$.\nPole: $P=\\frac{12+6}{2}\\cdot 8=72$."
+  },
+  {
+   "id": "ai-r-06",
+   "level": "rozszerzony",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "trapez opisany na okręgu"
+   ],
+   "question": "Trapez równoramienny o polu równym $80$ jest opisany na okręgu. Ramię tego trapezu ma długość $10$.\nOblicz długości podstaw tego trapezu.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$16$; $4$",
+   "solution": "Oznaczmy długości podstaw przez $a>b$. Trapez jest opisany na okręgu, więc $a+b=2\\cdot 10=20$.\nPole: $\\frac{a+b}{2}\\cdot h=10h=80$, więc $h=8$.\nZ twierdzenia Pitagorasa: $\\left(\\frac{a-b}{2}\\right)^{2}=10^{2}-8^{2}=36$, więc $a-b=12$.\nZ układu $a+b=20$, $a-b=12$ otrzymujemy $a=16$, $b=4$."
+  },
+  {
+   "id": "ai-r-07",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "granica jednostronna funkcji"
+   ],
+   "question": "Oblicz granicę\n$\\lim_{x\\to 2^{-}}\\frac{x^{2}-4}{|x-2|}$\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$-4$",
+   "solution": "Dla $x<2$ mamy $x-2<0$, więc $|x-2|=-(x-2)$.\n$\\frac{x^{2}-4}{|x-2|}=\\frac{(x-2)(x+2)}{-(x-2)}=-(x+2)$\n$\\lim_{x\\to 2^{-}}\\left(-(x+2)\\right)=-4$"
+  },
+  {
+   "id": "ai-r-08",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "granica jednostronna funkcji"
+   ],
+   "question": "Oblicz granicę\n$\\lim_{x\\to 1^{+}}\\frac{x^{2}-3}{x^{2}-1}$\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$-\\infty$",
+   "solution": "$\\lim_{x\\to 1^{+}}(x^{2}-3)=-2$ – licznik dąży do liczby ujemnej.\n$\\lim_{x\\to 1^{+}}(x^{2}-1)=0$, a dla $x>1$ mianownik jest dodatni.\nZatem $\\lim_{x\\to 1^{+}}\\frac{x^{2}-3}{x^{2}-1}=-\\infty$."
+  },
+  {
+   "id": "ai-r-09",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "granica jednostronna funkcji"
+   ],
+   "question": "Oblicz granicę\n$\\lim_{x\\to -1^{+}}\\frac{x^{2}+3x+2}{(x+1)^{2}}$\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$+\\infty$",
+   "solution": "Rozkładamy licznik: $x^{2}+3x+2=(x+1)(x+2)$. Dla $x\\ne -1$:\n$\\frac{x^{2}+3x+2}{(x+1)^{2}}=\\frac{x+2}{x+1}$\nGdy $x\\to -1^{+}$, licznik dąży do $1$, a mianownik dąży do $0$ i jest dodatni.\nZatem granica jest równa $+\\infty$."
+  },
+  {
+   "id": "ai-p-13",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "liczby z dokładnie jednym zerem"
+   ],
+   "question": "Wszystkich liczb naturalnych trzycyfrowych, w których zapisie dziesiętnym cyfra $0$ występuje dokładnie jeden raz, jest",
+   "options": {
+    "A": "$81$",
+    "B": "$162$",
+    "C": "$171$",
+    "D": "$180$"
+   },
+   "answer": "B",
+   "solution": "Cyfra setek nie może być zerem, więc zero stoi na miejscu dziesiątek albo jedności – $2$ możliwości.\nPozostałe dwie cyfry są różne od zera – każdą wybieramy na $9$ sposobów.\nRazem: $2\\cdot 9\\cdot 9=162$."
+  },
+  {
+   "id": "ai-p-14",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "liczby z dokładnie jednym zerem"
+   ],
+   "question": "Oblicz, ile jest wszystkich liczb naturalnych czterocyfrowych parzystych, w których zapisie dziesiętnym cyfra $0$ występuje dokładnie jeden raz.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$1377$",
+   "solution": "Rozpatrujemy miejsce zera. Cyfra tysięcy nie może być zerem.\nZero na miejscu jedności: liczba jest parzysta, a trzy pozostałe cyfry są różne od zera – $9\\cdot 9\\cdot 9=729$ liczb.\nZero na miejscu setek albo dziesiątek ($2$ możliwości): cyfra jedności to $2$, $4$, $6$ lub $8$, a dwie pozostałe cyfry są różne od zera – $2\\cdot 4\\cdot 9\\cdot 9=648$ liczb.\nRazem: $729+648=1377$."
+  },
+  {
+   "id": "ai-p-15",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "liczby z dokładnie jednym zerem"
+   ],
+   "question": "Oblicz, ile jest wszystkich liczb naturalnych czterocyfrowych podzielnych przez $5$, w których zapisie dziesiętnym cyfra $0$ występuje dokładnie jeden raz.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$891$",
+   "solution": "Liczba jest podzielna przez $5$, gdy jej cyfrą jedności jest $0$ albo $5$.\nCyfra jedności $0$: trzy pozostałe cyfry są różne od zera – $9\\cdot 9\\cdot 9=729$ liczb.\nCyfra jedności $5$: zero stoi na miejscu setek albo dziesiątek ($2$ możliwości), a dwie pozostałe cyfry są różne od zera – $2\\cdot 9\\cdot 9=162$ liczby.\nRazem: $729+162=891$."
+  },
+  {
+   "id": "ai-p-16",
+   "level": "podstawowy",
+   "section": "Procenty i zadania tekstowe",
+   "topic": "Procenty i zadania z kontekstem",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wielkości odwrotnie proporcjonalne"
+   ],
+   "question": "Wielkości $x$ i $y$ są odwrotnie proporcjonalne. Gdy $x=6$, to $y=20$.\nGdy $x=15$, to $y$ jest równe",
+   "options": {
+    "A": "$8$",
+    "B": "$11$",
+    "C": "$29$",
+    "D": "$50$"
+   },
+   "answer": "A",
+   "solution": "Iloczyn wielkości odwrotnie proporcjonalnych jest stały: $x\\cdot y=6\\cdot 20=120$.\nDla $x=15$: $y=\\frac{120}{15}=8$."
+  },
+  {
+   "id": "ai-p-17",
+   "level": "podstawowy",
+   "section": "Procenty i zadania tekstowe",
+   "topic": "Procenty i zadania z kontekstem",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wielkości odwrotnie proporcjonalne"
+   ],
+   "question": "Sześć osób, pracując w jednakowym tempie, wykonuje pewną pracę w ciągu $12$ dni.\nOblicz, o ile dni krócej wykonywałoby tę pracę osiem osób pracujących w tym samym tempie.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$3$",
+   "solution": "Liczba osób i liczba dni są odwrotnie proporcjonalne, więc ich iloczyn jest stały: $6\\cdot 12=72$.\nOsiem osób potrzebuje $\\frac{72}{8}=9$ dni.\n$12-9=3$, więc praca trwałaby o $3$ dni krócej."
+  },
+  {
+   "id": "ai-p-18",
+   "level": "podstawowy",
+   "section": "Procenty i zadania tekstowe",
+   "topic": "Procenty i zadania z kontekstem",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wielkości odwrotnie proporcjonalne"
+   ],
+   "question": "Samochód, jadąc ze średnią prędkością $80$ km/h, pokonuje pewną trasę w ciągu $3$ godzin.\nOblicz, o ile km/h większa musiałaby być średnia prędkość tego samochodu, aby przejazd tą trasą trwał o $36$ minut krócej.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$20$",
+   "solution": "Długość trasy: $80\\cdot 3=240$ km.\n$36$ minut to $\\frac{36}{60}=0{,}6$ godziny, więc nowy czas przejazdu to $3-0{,}6=2{,}4$ godziny.\nNowa prędkość: $\\frac{240}{2{,}4}=100$ km/h.\n$100-80=20$, więc prędkość musiałaby być większa o $20$ km/h."
+  },
+  {
+   "id": "ai-p-19",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "trójkąt prostokątny równoramienny i twierdzenie Pitagorasa"
+   ],
+   "question": "Pole trójkąta prostokątnego równoramiennego jest równe $18$.\nPrzeciwprostokątna tego trójkąta ma długość",
+   "options": {
+    "A": "$3\\sqrt{2}$",
+    "B": "$6$",
+    "C": "$6\\sqrt{2}$",
+    "D": "$12$"
+   },
+   "answer": "C",
+   "solution": "Oznaczmy przez $a$ długość przyprostokątnej. $\\frac{a^{2}}{2}=18$, więc $a^{2}=36$ i $a=6$.\nPrzeciwprostokątna: $\\sqrt{6^{2}+6^{2}}=6\\sqrt{2}$."
+  },
+  {
+   "id": "ai-p-20",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "trójkąt prostokątny równoramienny i twierdzenie Pitagorasa"
+   ],
+   "question": "Obwód trójkąta prostokątnego równoramiennego jest równy $20+10\\sqrt{2}$.\nOblicz pole tego trójkąta.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$50$",
+   "solution": "Oznaczmy przez $a$ długość przyprostokątnej. Przeciwprostokątna ma długość $\\sqrt{a^{2}+a^{2}}=a\\sqrt{2}$.\nObwód: $2a+a\\sqrt{2}=a(2+\\sqrt{2})$, a $20+10\\sqrt{2}=10(2+\\sqrt{2})$, więc $a=10$.\nPole: $\\frac{10\\cdot 10}{2}=50$."
+  },
+  {
+   "id": "ai-p-21",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "trójkąt prostokątny równoramienny i twierdzenie Pitagorasa"
+   ],
+   "question": "W trójkącie prostokątnym równoramiennym $ABC$ kąt przy wierzchołku $A$ jest prosty. Punkt $D$ leży na przyprostokątnej $AB$ tak, że $|AD|=\\frac{1}{3}|AB|$. Odcinek $CD$ ma długość $2\\sqrt{10}$.\nOblicz długość przeciwprostokątnej $BC$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$6\\sqrt{2}$",
+   "solution": "Oznaczmy $|AB|=|AC|=3x$. Wtedy $|AD|=x$.\nZ twierdzenia Pitagorasa w trójkącie $ADC$: $x^{2}+(3x)^{2}=(2\\sqrt{10})^{2}$, czyli $10x^{2}=40$ i $x=2$.\n$|AB|=|AC|=6$, więc $|BC|=\\sqrt{6^{2}+6^{2}}=6\\sqrt{2}$."
+  },
+  {
+   "id": "ai-p-22",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wariancja i odchylenie standardowe"
+   ],
+   "question": "Wariancja zestawu liczb: $2$, $4$, $6$, $8$ jest równa",
+   "options": {
+    "A": "$\\sqrt{5}$",
+    "B": "$5$",
+    "C": "$10$",
+    "D": "$20$"
+   },
+   "answer": "B",
+   "solution": "Średnia: $\\frac{2+4+6+8}{4}=5$.\nWariancja to średnia kwadratów odchyleń od średniej: $\\frac{(2-5)^{2}+(4-5)^{2}+(6-5)^{2}+(8-5)^{2}}{4}=\\frac{9+1+1+9}{4}=5$.",
+   "core": {
+    "s": "poza",
+    "w": "Wariancji nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2)."
+   }
+  },
+  {
+   "id": "ai-p-23",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wariancja i odchylenie standardowe"
+   ],
+   "question": "Oblicz odchylenie standardowe zestawu czterech liczb: $1$, $5$, $5$, $9$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$2\\sqrt{2}$",
+   "solution": "Średnia: $\\frac{1+5+5+9}{4}=5$.\nWariancja: $\\frac{(1-5)^{2}+(5-5)^{2}+(5-5)^{2}+(9-5)^{2}}{4}=\\frac{16+0+0+16}{4}=8$.\nOdchylenie standardowe: $\\sqrt{8}=2\\sqrt{2}$.",
+   "core": {
+    "s": "poza",
+    "w": "Odchylenia standardowego nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2)."
+   }
+  },
+  {
+   "id": "ai-p-24",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Statystyka (średnia, mediana, dominanta)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "wariancja i odchylenie standardowe"
+   ],
+   "question": "Średnia arytmetyczna ośmiu liczb: $2$, $4$, $4$, $4$, $5$, $5$, $7$, $x$ jest równa $5$.\nOblicz $x$ oraz odchylenie standardowe tego zestawu liczb.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$x=9$; $2$",
+   "solution": "Suma ośmiu liczb jest równa $8\\cdot 5=40$. Suma siedmiu podanych: $2+4+4+4+5+5+7=31$, więc $x=40-31=9$.\nKwadraty odchyleń od średniej $5$: $9$, $1$, $1$, $1$, $0$, $0$, $4$, $16$. Ich suma to $32$.\nWariancja: $\\frac{32}{8}=4$, więc odchylenie standardowe jest równe $\\sqrt{4}=2$.",
+   "core": {
+    "s": "poza",
+    "w": "Odchylenia standardowego nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2)."
+   }
+  },
+  {
+   "id": "ai-r-10",
+   "level": "rozszerzony",
+   "section": "Trygonometria",
+   "topic": "Wartości funkcji i tożsamości",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wykres funkcji trygonometrycznej"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=3\\sin (2x)-1$ dla każdej liczby rzeczywistej $x$.\nZbiorem wartości funkcji $f$ jest przedział",
+   "options": {
+    "A": "$[-4,2]$",
+    "B": "$[-3,3]$",
+    "C": "$[-2,4]$",
+    "D": "$[-7,5]$"
+   },
+   "answer": "A",
+   "solution": "Dla każdej liczby rzeczywistej $x$ mamy $-1\\le \\sin (2x)\\le 1$ i sinus przyjmuje wszystkie wartości z tego przedziału.\nPo pomnożeniu przez $3$: od $-3$ do $3$, a po odjęciu $1$: od $-4$ do $2$. Zbiór wartości to $[-4,2]$."
+  },
+  {
+   "id": "ai-r-11",
+   "level": "rozszerzony",
+   "section": "Trygonometria",
+   "topic": "Wartości funkcji i tożsamości",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wykres funkcji trygonometrycznej"
+   ],
+   "question": "Okresem podstawowym funkcji $f$ określonej wzorem $f(x)=2\\cos \\left(\\frac{x}{3}\\right)$ dla każdej liczby rzeczywistej $x$ jest liczba",
+   "options": {
+    "A": "$\\frac{2\\pi}{3}$",
+    "B": "$2\\pi$",
+    "C": "$3\\pi$",
+    "D": "$6\\pi$"
+   },
+   "answer": "D",
+   "solution": "Okresem podstawowym funkcji cosinus jest $2\\pi$. Wartości funkcji $f$ powtarzają się, gdy $\\frac{x}{3}$ zwiększy się o $2\\pi$, czyli gdy $x$ zwiększy się o $3\\cdot 2\\pi =6\\pi$.\nWspółczynnik $2$ zmienia tylko zbiór wartości, a nie okres."
+  },
+  {
+   "id": "ai-r-12",
+   "level": "rozszerzony",
+   "section": "Trygonometria",
+   "topic": "Wartości funkcji i tożsamości",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wykres funkcji trygonometrycznej"
+   ],
+   "question": "Wykres funkcji $f(x)=\\sin x$, określonej dla każdej liczby rzeczywistej $x$, przesunięto o $\\frac{\\pi}{6}$ jednostek w prawo wzdłuż osi $Ox$ i otrzymano wykres funkcji $g$.\nWyznacz wszystkie miejsca zerowe funkcji $g$ należące do przedziału $[0,2\\pi]$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{\\pi}{6}$; $\\frac{7\\pi}{6}$",
+   "solution": "Po przesunięciu o $\\frac{\\pi}{6}$ w prawo: $g(x)=\\sin \\left(x-\\frac{\\pi}{6}\\right)$.\n$g(x)=0$, gdy $x-\\frac{\\pi}{6}=k\\pi$, czyli $x=\\frac{\\pi}{6}+k\\pi$, gdzie $k$ jest liczbą całkowitą.\nW przedziale $[0,2\\pi]$ leżą: $\\frac{\\pi}{6}$ (dla $k=0$) i $\\frac{7\\pi}{6}$ (dla $k=1$)."
+  },
+  {
+   "id": "ai-p-25",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "permutacje (ustawienia)"
+   ],
+   "question": "Pięć różnych książek, wśród których są atlas i słownik, ustawiamy w rzędzie na półce.\nWszystkich ustawień, w których atlas i słownik stoją obok siebie, jest",
+   "options": {
+    "A": "$24$",
+    "B": "$48$",
+    "C": "$60$",
+    "D": "$120$"
+   },
+   "answer": "B",
+   "solution": "Atlas i słownik traktujemy jak jeden blok. Blok i trzy pozostałe książki można ustawić na $4!=24$ sposoby.\nW bloku książki można ustawić na $2$ sposoby.\nRazem: $2\\cdot 24=48$."
+  },
+  {
+   "id": "ai-p-26",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "permutacje (ustawienia)"
+   ],
+   "question": "Sześć osób, wśród których jest Ewa, ustawia się w kolejce jedna za drugą.\nWszystkich ustawień, w których Ewa stoi na początku albo na końcu kolejki, jest",
+   "options": {
+    "A": "$120$",
+    "B": "$240$",
+    "C": "$360$",
+    "D": "$720$"
+   },
+   "answer": "B",
+   "solution": "Miejsce Ewy wybieramy na $2$ sposoby (początek albo koniec).\nPozostałe pięć osób ustawiamy na wolnych miejscach na $5!=120$ sposobów.\nRazem: $2\\cdot 120=240$."
+  },
+  {
+   "id": "ai-r-13",
+   "level": "rozszerzony",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "permutacje (ustawienia)"
+   ],
+   "question": "Na półce ustawiamy w rzędzie $n$ różnych książek ($n\\ge 3$). Wśród nich są trzy tomy tej samej powieści. Liczba wszystkich ustawień tych $n$ książek jest $30$ razy większa od liczby ustawień, w których tomy powieści stoją bezpośrednio obok siebie w kolejności od pierwszego do trzeciego, licząc od lewej strony.\nOblicz $n$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$n=6$",
+   "solution": "Wszystkich ustawień jest $n!$.\nTrzy tomy w ustalonej kolejności traktujemy jak jeden blok. Blok i $n-3$ pozostałe książki to $n-2$ elementy, więc takich ustawień jest $(n-2)!$.\n$\\frac{n!}{(n-2)!}=n(n-1)=30$\n$n^{2}-n-30=0$, czyli $(n-6)(n+5)=0$. Liczba $n$ jest dodatnia, więc $n=6$."
+  },
+  {
+   "id": "ai-p-27",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "kolejne wybory zależne od poprzednich"
+   ],
+   "question": "Wszystkich liczb naturalnych trzycyfrowych, w których każde dwie sąsiednie cyfry są różne, jest",
+   "options": {
+    "A": "$648$",
+    "B": "$729$",
+    "C": "$810$",
+    "D": "$900$"
+   },
+   "answer": "B",
+   "solution": "Cyfrę setek wybieramy na $9$ sposobów (bez zera).\nCyfra dziesiątek musi być inna niż cyfra setek – $9$ sposobów (zero jest dozwolone).\nCyfra jedności musi być inna niż cyfra dziesiątek – $9$ sposobów.\nRazem: $9\\cdot 9\\cdot 9=729$."
+  },
+  {
+   "id": "ai-p-28",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "kolejne wybory zależne od poprzednich"
+   ],
+   "question": "Pięć pól ułożonych w jednym rzędzie malujemy, używając czterech kolorów: czerwonego, zielonego, niebieskiego i żółtego. Każde pole malujemy jednym kolorem, a pola sąsiednie muszą mieć różne kolory. Pierwsze pole jest czerwone.\nOblicz, na ile sposobów można pomalować te pola.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$81$",
+   "solution": "Pierwsze pole ma ustalony kolor – $1$ sposób.\nKażde następne pole musi mieć kolor inny niż pole poprzednie, więc za każdym razem są $3$ możliwości.\nRazem: $1\\cdot 3\\cdot 3\\cdot 3\\cdot 3=81$."
+  },
+  {
+   "id": "ai-r-14",
+   "level": "rozszerzony",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "łatwe",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód równości liczb"
+   ],
+   "question": "Liczby rzeczywiste $a$ i $b$ spełniają równość $a^{2}+b^{2}+5=2a+4b$.\nWykaż, że $a=1$ oraz $b=2$.",
+   "options": null,
+   "answer": "",
+   "solution": "Przenosimy wszystko na lewą stronę i rozdzielamy $5=1+4$:\n$a^{2}-2a+1+b^{2}-4b+4=0$\n$(a-1)^{2}+(b-2)^{2}=0$\nKwadraty liczb rzeczywistych są nieujemne, więc ich suma jest równa zero tylko wtedy, gdy oba są równe zero.\nZatem $a-1=0$ i $b-2=0$, czyli $a=1$ oraz $b=2$. To należało wykazać."
+  },
+  {
+   "id": "ai-r-15",
+   "level": "rozszerzony",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 3,
+   "skills": [
+    "dowód równości liczb"
+   ],
+   "question": "Liczby dodatnie $a$ i $b$ spełniają równość $a^{3}+a^{2}b=b^{3}+ab^{2}$.\nWykaż, że $a=b$.",
+   "options": null,
+   "answer": "",
+   "solution": "Wyłączamy wspólne czynniki po obu stronach:\n$a^{2}(a+b)=b^{2}(a+b)$\n$(a+b)(a^{2}-b^{2})=0$\n$(a+b)^{2}(a-b)=0$\nLiczby $a$ i $b$ są dodatnie, więc $(a+b)^{2}>0$. Iloczyn jest równy zero, zatem $a-b=0$, czyli $a=b$. To należało wykazać."
+  },
+  {
+   "id": "ai-p-29",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Bryły obrotowe",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "rozwinięcie powierzchni bocznej"
+   ],
+   "question": "Powierzchnia boczna walca po rozcięciu wzdłuż tworzącej i rozłożeniu na płaszczyźnie jest kwadratem o boku $6\\pi$.\nObjętość tego walca jest równa",
+   "options": {
+    "A": "$18\\pi^{2}$",
+    "B": "$54\\pi$",
+    "C": "$54\\pi^{2}$",
+    "D": "$108\\pi^{2}$"
+   },
+   "answer": "C",
+   "solution": "Jeden bok kwadratu to obwód podstawy walca: $2\\pi r=6\\pi$, więc $r=3$.\nDrugi bok to wysokość walca: $h=6\\pi$.\nObjętość: $V=\\pi r^{2}h=\\pi \\cdot 9\\cdot 6\\pi =54\\pi^{2}$."
+  },
+  {
+   "id": "ai-p-30",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Bryły obrotowe",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "rozwinięcie powierzchni bocznej"
+   ],
+   "question": "Powierzchnia boczna stożka po rozłożeniu na płaszczyźnie jest półkolem o promieniu $10$.\nOblicz objętość tego stożka.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{125\\sqrt{3}}{3}\\pi$",
+   "solution": "Promień półkola to tworząca stożka: $l=10$.\nDługość łuku półkola to obwód podstawy stożka: $\\pi \\cdot 10=2\\pi r$, więc $r=5$.\nWysokość stożka: $h=\\sqrt{10^{2}-5^{2}}=\\sqrt{75}=5\\sqrt{3}$.\nObjętość: $V=\\frac{1}{3}\\pi \\cdot 25\\cdot 5\\sqrt{3}=\\frac{125\\sqrt{3}}{3}\\pi$."
+  },
+  {
+   "id": "ai-p-31",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Graniastosłupy",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "prostopadłościan – długości krawędzi"
+   ],
+   "question": "Długości trzech krawędzi prostopadłościanu wychodzących z jednego wierzchołka są w stosunku $1:2:3$. Pole powierzchni całkowitej tego prostopadłościanu jest równe $198$.\nOblicz objętość tego prostopadłościanu.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$162$",
+   "solution": "Oznaczmy długości krawędzi przez $x$, $2x$, $3x$.\nPole powierzchni całkowitej: $2(x\\cdot 2x+x\\cdot 3x+2x\\cdot 3x)=2\\cdot 11x^{2}=22x^{2}$.\n$22x^{2}=198$, więc $x^{2}=9$ i $x=3$.\nKrawędzie mają długości $3$, $6$, $9$, a objętość jest równa $3\\cdot 6\\cdot 9=162$."
+  },
+  {
+   "id": "ai-p-32",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Graniastosłupy",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "prostopadłościan – długości krawędzi"
+   ],
+   "question": "Pola trzech ścian prostopadłościanu o wspólnym wierzchołku są równe $6$, $10$ i $15$.\nObjętość tego prostopadłościanu jest równa",
+   "options": {
+    "A": "$30$",
+    "B": "$31$",
+    "C": "$62$",
+    "D": "$900$"
+   },
+   "answer": "A",
+   "solution": "Oznaczmy długości krawędzi przez $a$, $b$, $c$. Wtedy $ab=6$, $ac=10$, $bc=15$.\nPo pomnożeniu stronami: $(abc)^{2}=6\\cdot 10\\cdot 15=900$, więc $V=abc=30$.\nKrawędzie mają długości $2$, $3$ i $5$."
+  },
+  {
+   "id": "ai-p-33",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Graniastosłupy",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "optymalizacja brył i figur – wzór i dziedzina funkcji"
+   ],
+   "question": "Rozważamy wszystkie graniastosłupy prawidłowe czworokątne, w których suma długości wszystkich krawędzi jest równa $40$. Niech $P(x)$ oznacza pole powierzchni całkowitej takiego graniastosłupa w zależności od długości $x$ krawędzi podstawy.\nWyznacz wzór i dziedzinę funkcji $P$. Oblicz długość $x$ krawędzi podstawy tego z rozważanych graniastosłupów, którego pole powierzchni całkowitej jest największe.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$P(x)=-6x^{2}+40x$, $x\\in (0,5)$; $x=\\frac{10}{3}$",
+   "solution": "Oznaczmy przez $h$ wysokość graniastosłupa. Ma on $8$ krawędzi podstaw i $4$ krawędzie boczne: $8x+4h=40$, więc $h=10-2x$.\nDługości są dodatnie: $x>0$ i $10-2x>0$, więc $x\\in (0,5)$.\n$P(x)=2x^{2}+4xh=2x^{2}+4x(10-2x)=-6x^{2}+40x$.\nWykres funkcji $P$ to część paraboli o ramionach skierowanych w dół. Pierwsza współrzędna wierzchołka: $p=\\frac{-40}{2\\cdot (-6)}=\\frac{10}{3}$ i należy do przedziału $(0,5)$.\nPole jest największe dla $x=\\frac{10}{3}$."
+  },
+  {
+   "id": "ai-p-34",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Bryły obrotowe",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "optymalizacja brył i figur – wzór i dziedzina funkcji"
+   ],
+   "question": "Rozważamy wszystkie walce, których przekrój osiowy ma obwód równy $24$. Niech $P(r)$ oznacza pole powierzchni bocznej takiego walca w zależności od promienia $r$ podstawy.\nWyznacz wzór i dziedzinę funkcji $P$. Oblicz promień $r$ podstawy tego z rozważanych walców, którego pole powierzchni bocznej jest największe.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$P(r)=-4\\pi r^{2}+24\\pi r$, $r\\in (0,6)$; $r=3$",
+   "solution": "Przekrój osiowy walca to prostokąt o bokach $2r$ i $h$. Jego obwód: $2(2r+h)=24$, więc $h=12-2r$.\nDługości są dodatnie: $r>0$ i $12-2r>0$, więc $r\\in (0,6)$.\n$P(r)=2\\pi rh=2\\pi r(12-2r)=-4\\pi r^{2}+24\\pi r$.\nWykres funkcji $P$ to część paraboli o ramionach skierowanych w dół. Pierwsza współrzędna wierzchołka: $p=\\frac{-24\\pi}{2\\cdot (-4\\pi )}=3$ i należy do przedziału $(0,6)$.\nPole powierzchni bocznej jest największe dla $r=3$."
+  },
+  {
+   "id": "ai-r-16",
+   "level": "rozszerzony",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo warunkowe",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "wzór Bayesa"
+   ],
+   "question": "W pewnym zakładzie maszyna $A$ wytwarza $60\\%$ wszystkich detali, a maszyna $B$ – pozostałe $40\\%$. Wśród detali wytworzonych przez maszynę $A$ jest $2\\%$ wadliwych, a wśród wytworzonych przez maszynę $B$ – $5\\%$ wadliwych. Z całej produkcji losowo wybrano jeden detal i okazał się wadliwy.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że ten detal wytworzyła maszyna $B$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{5}{8}$",
+   "solution": "Niech $W$ oznacza zdarzenie, że wybrany detal jest wadliwy. Ze wzoru na prawdopodobieństwo całkowite:\n$P(W)=0{,}6\\cdot 0{,}02+0{,}4\\cdot 0{,}05=0{,}012+0{,}02=0{,}032$.\nZe wzoru Bayesa:\n$P(B|W)=\\frac{0{,}4\\cdot 0{,}05}{0{,}032}=\\frac{0{,}02}{0{,}032}=\\frac{5}{8}$."
+  },
+  {
+   "id": "ai-r-17",
+   "level": "rozszerzony",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo warunkowe",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "wzór Bayesa"
+   ],
+   "question": "W pierwszej urnie są $3$ kule białe i $2$ czarne, a w drugiej – $1$ biała i $4$ czarne. Rzucamy jeden raz symetryczną sześcienną kostką do gry. Jeżeli wypadnie jedno oczko lub dwa oczka, to losujemy jedną kulę z pierwszej urny, a w przeciwnym przypadku – jedną kulę z drugiej urny. Wylosowana kula okazała się biała.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że tę kulę wylosowano z pierwszej urny.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{3}{5}$",
+   "solution": "Pierwszą urnę wybieramy z prawdopodobieństwem $\\frac{2}{6}=\\frac{1}{3}$, a drugą – z prawdopodobieństwem $\\frac{2}{3}$. Niech $W$ oznacza wylosowanie kuli białej.\n$P(W)=\\frac{1}{3}\\cdot \\frac{3}{5}+\\frac{2}{3}\\cdot \\frac{1}{5}=\\frac{3}{15}+\\frac{2}{15}=\\frac{1}{3}$.\nZe wzoru Bayesa szukane prawdopodobieństwo jest równe $\\frac{\\frac{1}{3}\\cdot \\frac{3}{5}}{\\frac{1}{3}}=\\frac{3}{5}$."
+  },
+  {
+   "id": "ai-r-18",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Graniastosłupy",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "przekrój bryły płaszczyzną"
+   ],
+   "question": "Dany jest sześcian $ABCDEFGH$ o krawędzi długości $6$, w którym odcinki $AE$, $BF$, $CG$ i $DH$ są krawędziami bocznymi. Punkt $M$ jest środkiem krawędzi $BF$.\nOblicz pole przekroju tego sześcianu płaszczyzną przechodzącą przez punkty $A$, $C$ i $M$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$9\\sqrt{6}$",
+   "solution": "Płaszczyzna przecina ściany sześcianu wzdłuż odcinków $AC$, $CM$ i $AM$, więc przekrojem jest trójkąt $ACM$.\n$|AC|=6\\sqrt{2}$ jako przekątna kwadratu. Niech $O$ będzie środkiem odcinka $AC$, wtedy $|BO|=3\\sqrt{2}$.\nTrójkąt $ACM$ jest równoramienny ($|AM|=|CM|$), więc $MO$ jest jego wysokością. Z twierdzenia Pitagorasa w trójkącie $MBO$:\n$|MO|=\\sqrt{3^{2}+(3\\sqrt{2})^{2}}=\\sqrt{27}=3\\sqrt{3}$.\nPole przekroju: $\\frac{1}{2}\\cdot 6\\sqrt{2}\\cdot 3\\sqrt{3}=9\\sqrt{6}$."
+  },
+  {
+   "id": "ai-r-19",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 5,
+   "skills": [
+    "przekrój bryły płaszczyzną"
+   ],
+   "question": "Dany jest ostrosłup prawidłowy czworokątny $ABCDS$ o podstawie $ABCD$. Krawędź podstawy ma długość $6$, a wysokość ostrosłupa jest równa $12$. Ostrosłup przecięto płaszczyzną zawierającą krawędź $AB$ i przechodzącą przez środek krawędzi bocznej $SC$.\nOblicz pole otrzymanego przekroju.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{135}{4}$",
+   "solution": "Niech $M$ będzie środkiem krawędzi $SC$. Prosta $AB$ jest równoległa do $CD$, więc płaszczyzna przecina ścianę $CDS$ wzdłuż odcinka $MN$ równoległego do $CD$, gdzie $N$ jest środkiem krawędzi $SD$. Zatem $|MN|=\\frac{1}{2}\\cdot 6=3$.\nPrzekrój $ABMN$ jest trapezem równoramiennym o podstawach $6$ i $3$. Jego wysokością jest odcinek $KL$ łączący środek $K$ krawędzi $AB$ ze środkiem $L$ odcinka $MN$.\nPunkt $L$ leży w połowie wysokości ostrosłupa, czyli $6$ nad podstawą. Jego rzut na podstawę leży w odległości $\\frac{1}{2}\\cdot 3=\\frac{3}{2}$ od środka podstawy, po przeciwnej stronie niż $K$, więc w odległości $3+\\frac{3}{2}=\\frac{9}{2}$ od punktu $K$.\n$|KL|=\\sqrt{\\left(\\frac{9}{2}\\right)^{2}+6^{2}}=\\sqrt{\\frac{225}{4}}=\\frac{15}{2}$.\nPole przekroju: $\\frac{6+3}{2}\\cdot \\frac{15}{2}=\\frac{135}{4}$."
+  },
+  {
+   "id": "ai-p-35",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wartość bezwzględna liczby"
+   ],
+   "question": "Liczba $|\\sqrt{7}-3|-|2-\\sqrt{7}|$ jest równa",
+   "options": {
+    "A": "$-1$",
+    "B": "$1$",
+    "C": "$5-2\\sqrt{7}$",
+    "D": "$2\\sqrt{7}-5$"
+   },
+   "answer": "C",
+   "solution": "$2<\\sqrt{7}<3$, więc $\\sqrt{7}-3<0$ i $2-\\sqrt{7}<0$.\n$|\\sqrt{7}-3|=3-\\sqrt{7}$ oraz $|2-\\sqrt{7}|=\\sqrt{7}-2$.\n$3-\\sqrt{7}-(\\sqrt{7}-2)=5-2\\sqrt{7}$."
+  },
+  {
+   "id": "ai-p-36",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wartość bezwzględna liczby"
+   ],
+   "question": "Liczba $\\left|3-|2-9|\\right|$ jest równa",
+   "options": {
+    "A": "$-4$",
+    "B": "$4$",
+    "C": "$10$",
+    "D": "$14$"
+   },
+   "answer": "B",
+   "solution": "Zaczynamy od wewnętrznej wartości bezwzględnej: $|2-9|=|-7|=7$.\n$|3-7|=|-4|=4$."
+  },
+  {
+   "id": "ai-p-37",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "błąd przybliżenia"
+   ],
+   "question": "Liczbę $0{,}25$ przybliżono liczbą $0{,}3$. Błąd względny tego przybliżenia jest równy",
+   "options": {
+    "A": "$0{,}05\\%$",
+    "B": "$5\\%$",
+    "C": "$20\\%$",
+    "D": "$25\\%$"
+   },
+   "answer": "C",
+   "solution": "Błąd bezwzględny: $|0{,}25-0{,}3|=0{,}05$.\nBłąd względny to iloraz błędu bezwzględnego i liczby przybliżanej: $\\frac{0{,}05}{0{,}25}=0{,}2=20\\%$.",
+   "core": {
+    "s": "poza",
+    "w": "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum."
+   }
+  },
+  {
+   "id": "ai-p-38",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "błąd przybliżenia"
+   ],
+   "question": "Ułamek $\\frac{5}{6}$ przybliżono liczbą $0{,}83$. Błąd bezwzględny tego przybliżenia jest równy",
+   "options": {
+    "A": "$\\frac{1}{300}$",
+    "B": "$\\frac{1}{100}$",
+    "C": "$\\frac{1}{30}$",
+    "D": "$\\frac{1}{600}$"
+   },
+   "answer": "A",
+   "solution": "$\\left|\\frac{5}{6}-0{,}83\\right|=\\left|\\frac{250}{300}-\\frac{249}{300}\\right|=\\frac{1}{300}$.",
+   "core": {
+    "s": "poza",
+    "w": "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum."
+   }
+  },
+  {
+   "id": "ai-p-39",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "obliczenia na ułamkach"
+   ],
+   "question": "Suma $0{,}(6)+\\frac{1}{12}$ jest równa",
+   "options": {
+    "A": "$\\frac{3}{4}$",
+    "B": "$\\frac{41}{60}$",
+    "C": "$\\frac{1}{5}$",
+    "D": "$\\frac{7}{10}$"
+   },
+   "answer": "A",
+   "solution": "$0{,}(6)=\\frac{2}{3}$, więc $\\frac{2}{3}+\\frac{1}{12}=\\frac{8}{12}+\\frac{1}{12}=\\frac{9}{12}=\\frac{3}{4}$."
+  },
+  {
+   "id": "ai-p-40",
+   "level": "podstawowy",
+   "section": "Liczby i potęgi",
+   "topic": "Działania na liczbach",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "obliczenia na ułamkach"
+   ],
+   "question": "Wartość wyrażenia $\\left(\\frac{1}{2}+\\frac{1}{3}\\right)^{-2}$ jest równa",
+   "options": {
+    "A": "$13$",
+    "B": "$25$",
+    "C": "$\\frac{25}{36}$",
+    "D": "$\\frac{36}{25}$"
+   },
+   "answer": "D",
+   "solution": "$\\frac{1}{2}+\\frac{1}{3}=\\frac{3}{6}+\\frac{2}{6}=\\frac{5}{6}$.\n$\\left(\\frac{5}{6}\\right)^{-2}=\\left(\\frac{6}{5}\\right)^{2}=\\frac{36}{25}$."
+  },
+  {
+   "id": "ai-p-41",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "pole i obwód koła"
+   ],
+   "question": "W kwadrat o polu równym $64$ wpisano koło. Pole tego koła jest równe",
+   "options": {
+    "A": "$8\\pi$",
+    "B": "$16\\pi$",
+    "C": "$32\\pi$",
+    "D": "$64\\pi$"
+   },
+   "answer": "B",
+   "solution": "Bok kwadratu ma długość $\\sqrt{64}=8$. Średnica koła wpisanego jest równa bokowi kwadratu, więc $r=4$.\nPole koła: $\\pi \\cdot 4^{2}=16\\pi$."
+  },
+  {
+   "id": "ai-p-42",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "pole i obwód koła"
+   ],
+   "question": "Dwa okręgi mają wspólny środek. Cięciwa większego okręgu jest styczna do mniejszego okręgu i ma długość $10$.\nOblicz pole pierścienia ograniczonego tymi okręgami.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$25\\pi$",
+   "solution": "Oznaczmy promienie okręgów przez $R>r$. Promień mniejszego okręgu poprowadzony do punktu styczności jest prostopadły do cięciwy i dzieli ją na połowy.\nZ twierdzenia Pitagorasa: $R^{2}=r^{2}+5^{2}$, więc $R^{2}-r^{2}=25$.\nPole pierścienia: $\\pi R^{2}-\\pi r^{2}=\\pi (R^{2}-r^{2})=25\\pi$."
+  },
+  {
+   "id": "ai-p-43",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "działania na wielomianach"
+   ],
+   "question": "Dane są wielomiany $W(x)=x^{3}-2$ oraz $V(x)=x^{2}+x$.\nWielomian $W(x)-x\\cdot V(x)$ jest równy",
+   "options": {
+    "A": "$-x^{2}-2$",
+    "B": "$x^{2}-2$",
+    "C": "$-x^{2}+2$",
+    "D": "$2x^{3}+x^{2}-2$"
+   },
+   "answer": "A",
+   "solution": "$x\\cdot V(x)=x^{3}+x^{2}$.\n$W(x)-x\\cdot V(x)=x^{3}-2-(x^{3}+x^{2})=x^{3}-2-x^{3}-x^{2}=-x^{2}-2$."
+  },
+  {
+   "id": "ai-p-44",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 1,
+   "skills": [
+    "działania na wielomianach"
+   ],
+   "question": "Wielomian $W(x)=ax^{3}+bx^{2}+cx+d$ jest iloczynem wielomianów $F(x)=(x-2)^{2}$ oraz $G(x)=2x+1$.\nOblicz współczynnik $b$ wielomianu $W$.",
+   "options": null,
+   "answer": "$-7$",
+   "solution": "$F(x)=x^{2}-4x+4$.\n$W(x)=(x^{2}-4x+4)(2x+1)=2x^{3}+x^{2}-8x^{2}-4x+8x+4=2x^{3}-7x^{2}+4x+4$.\nWspółczynnik przy $x^{2}$ jest równy $b=-7$."
+  },
+  {
+   "id": "ai-p-45",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "pierwiastek wielomianu i twierdzenie Bézouta"
+   ],
+   "question": "Liczba $2$ jest pierwiastkiem wielomianu $W(x)=2x^{3}+kx^{2}-5x+6$, gdzie $k$ jest pewną liczbą rzeczywistą.\nLiczba $k$ jest równa",
+   "options": {
+    "A": "$-12$",
+    "B": "$-3$",
+    "C": "$3$",
+    "D": "$4$"
+   },
+   "answer": "B",
+   "solution": "Liczba $2$ jest pierwiastkiem, więc $W(2)=0$.\n$2\\cdot 8+4k-10+6=0$, czyli $4k+12=0$ i $k=-3$."
+  },
+  {
+   "id": "ai-p-46",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "pierwiastek wielomianu i twierdzenie Bézouta"
+   ],
+   "question": "Liczba $3$ jest pierwiastkiem wielomianu $W(x)=x^{3}-2x^{2}+mx+6$, gdzie $m$ jest pewną liczbą rzeczywistą.\nOblicz $m$ oraz pozostałe pierwiastki wielomianu $W$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$m=-5$, $x_{1}=-2$, $x_{2}=1$",
+   "solution": "$W(3)=27-18+3m+6=15+3m=0$, więc $m=-5$.\n$W(x)=x^{3}-2x^{2}-5x+6$ jest podzielny przez $x-3$: $W(x)=(x-3)(x^{2}+x-2)$.\n$x^{2}+x-2=(x+2)(x-1)$, więc pozostałe pierwiastki to $-2$ oraz $1$."
+  }
+ ]
+}
