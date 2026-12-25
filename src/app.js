@@ -56,6 +56,10 @@ function addSheet(t,sheet,number,page){const k=t.level+"|"+sheet;
 TASKS.forEach(t=>{if(t.ai)return;addSheet(t,t.sheet,t.number,t.page);t.also.forEach(a=>addSheet(t,a.sheet,a.number,a.page))});
 const SHEET_LIST=Object.values(SHEETS).sort((a,b)=>a.level.localeCompare(b.level)||b.key-a.key||a.sheet.localeCompare(b.sheet,"pl"));
 const sheetLabel=sh=>sh.sheet+" · "+(sh.level==="podstawowy"?"podst.":"rozsz.")+" ("+sh.items.size+")";
+/* części jednego zadania (18.1, 18.2…) w danym arkuszu: [[id, numer], …]; pusta lista, gdy zadanie nie ma części */
+function sibsOf(t,sheet){const sh=!t.ai&&SHEETS[t.level+"|"+sheet],me=sh&&sh.items.get(t.id);if(!me||!me.number.includes("."))return[];
+  const l=[...sh.items].filter(x=>x[1].number.includes(".")&&x[1].number.split(".")[0]===me.number.split(".")[0]).sort((a,b)=>a[1].numKey-b[1].numKey);return l.length>1?l.map(x=>[x[0],x[1].number]):[]}
+function sibsHTML(t,sheet){const l=sibsOf(t,sheet);return l.length?'<div class="zcz" role="group" aria-label="Części zadania '+esc(l[0][1].split(".")[0])+'"><span>Części zadania '+esc(l[0][1].split(".")[0])+':</span>'+l.map(([id,n])=>'<button type="button" data-part="'+esc(id)+'" aria-pressed="'+(id===t.id)+'" aria-label="Zadanie '+esc(n)+'">'+esc(n)+"</button>").join("")+"</div>":""}
 const topicsOf = sec => [...new Set(TASKS.filter(t=>!sec||t.section===sec).map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"pl"));
 
 /* =====================================================================
@@ -569,7 +573,7 @@ function cardHTML(t,inSim){
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div>'+(F.pr&&!inSim&&F.pr.num.has(t.id)?'<span class="nr prn">Na wydruku: '+esc(F.pr.num.get(t.id))+'</span>':"")+'<span class="nr">'+(t.ai?"Zadanie dodatkowe</span>":'Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet))+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +aiNote(t)+'<div class="bds">'+(t.ai?"":'<span class="bd">'+esc(formulaLabel(t))+"</span>")+'<span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"+coreNote(t)
-   +'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":pickHTML(t)+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +sibsHTML(t,src.sheet)+'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":pickHTML(t)+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
@@ -581,6 +585,7 @@ function bindList(){
   $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);const on=e.target.checked;
     document.querySelectorAll('#list .card[data-id="'+CSS.escape(c.dataset.id)+'"]').forEach(x=>{x.classList.toggle("dn",on);x.querySelector(".chk input").checked=on});updateProgress()});
   $("list").addEventListener("click",e=>{const sb=e.target.closest("[data-sim]");if(sb){toggleSimilar(sb);return}const sn=e.target.closest("[data-simn]");if(sn){stepSimilar(sn);return}const sm=e.target.closest("[data-simm]");if(sm){moreSimilar(sm);return}const sx=e.target.closest("[data-simx]");if(sx){closeSimilar(sx.closest(".sim"));return}
+    const pt=e.target.closest("[data-part]");if(pt){showPart(pt);return}
     const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
     const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
@@ -599,7 +604,12 @@ function applyHash(){const m=location.hash.match(/^#z=(.+)$/);if(!m)return false
   if(!byId[id]||aiExtra(byId[id]))return false;F={...DEFAULT_FILTERS,only:id};applyFilters();
   setTimeout(()=>{const c=document.querySelector('#list [data-id="'+CSS.escape(id)+'"]');if(c)c.scrollIntoView({block:"start"})},50);return true}
 function redrawCard(c){const w=document.createElement("div"),b=c.querySelector('[data-sim][aria-expanded="true"]');w.innerHTML=cardHTML(byId[c.dataset.id],!!c.closest(".sim"));const n=w.firstChild;
-  if(b){const nb=n.querySelector("[data-sim]");if(nb)nb.setAttribute("aria-expanded","true")}clearMath(c);c.replaceWith(n);typeset(n)}
+  if(b){const nb=n.querySelector("[data-sim]");if(nb)nb.setAttribute("aria-expanded","true")}clearMath(c);c.replaceWith(n);typeset(n);return n}
+/* przycisk 18.1 / 18.2 na karcie: druga część wchodzi w miejsce tej karty, przyciski zostają pod palcem */
+function showPart(b){const c=b.closest(".card"),id=b.dataset.part,y=b.getBoundingClientRect().top,w=c.nextElementSibling;if(!byId[id]||id===c.dataset.id)return;
+  if(w&&w.classList.contains("sim")){clearMath(w);w.remove();c.querySelector("[data-sim]").setAttribute("aria-expanded","false")}   // podobne dotyczyły poprzedniej części
+  c.dataset.id=id;const n=redrawCard(c),nb=n.querySelector('[data-part="'+CSS.escape(id)+'"]');n.classList.add("mjw");mjQueue.then(()=>n.classList.remove("mjw"));   // bez mignięcia surowych wzorów
+  if(nb){scrollBy({top:nb.getBoundingClientRect().top-y,behavior:"instant"});nb.focus({preventScroll:true})}}
 async function copyText(txt){try{await navigator.clipboard.writeText(txt);return true}catch(e){
   const a=document.createElement("textarea");a.value=txt;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}a.remove();return ok}}
 
@@ -1679,7 +1689,7 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
     $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=pr}
   /* karta tylko do arkusza, w którym są zadania zamknięte (losowy rozszerzony ich nie ma) */
   $("goKW").hidden=!pr||study||pick||(rnd?go.level!=="podstawowy":![...SHEETS[go.sheet[go.level]].items.keys()].some(id=>isClosed(byId[id])));
-  if(pr){$("goT").textContent="Drukuj zadania";$("goM").placeholder=go.what==="rand"?RAND_NAME:prnName(keepOwn(newPrint()));$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
+  if(pr){$("goT").textContent="Drukuj zadania";$("goM").placeholder=go.what==="rand"?RAND_NAME:go.what==="set"?setName():prnName(keepOwn(newPrint()));$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
 function openGo(mode,b){prnEd=0;goMode=mode;goFrom=b;go.undone=false;
   if(mode!=="study"&&F.sheet){if(mode==="print")go.what="cke";go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
   goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
@@ -1704,7 +1714,10 @@ function initStart(){loadGo();const bg=$("goBg");
 const PRN_KEY="cke_prints_v1",PICK_KEY="cke_print_pick_v1",PRN_MAX=30,PG_W=180,PG_H=256;   // PG_*: miejsce na stronie A4 w mm (marginesy w @page)
 const PRN_WHAT=["cke","rand","set","pick"],PRN_NAME={cke:"arkusz CKE",rand:"losowy arkusz",set:"zestaw zadań",pick:"wybrane"};
 let picks=new Set(),prnBusy=false;
-function loadPrints(){try{const a=JSON.parse(store.get(PRN_KEY)||"[]");return Array.isArray(a)?a.filter(p=>p&&p.nr&&Array.isArray(p.ids)&&p.ids.some(id=>byId[id])):[]}catch(e){return[]}}
+/* odczyt zapamiętany, dopóki zapis się nie zmieni (okno drukowania pyta o listę kilka razy przy każdym kliknięciu); wpisów nie zmieniaj w miejscu */
+let prnRaw=null,prnMem=[];
+function loadPrints(){const raw=store.get(PRN_KEY)||"[]";if(raw===prnRaw)return prnMem;prnRaw=raw;
+  try{const a=JSON.parse(raw);prnMem=Array.isArray(a)?a.filter(p=>p&&p.nr&&Array.isArray(p.ids)&&p.ids.some(id=>byId[id])):[]}catch(e){prnMem=[]}return prnMem}
 const pickList=()=>[...picks].filter(id=>byId[id]);
 function updPrintBtn(){const n=pickList().length;$("goPrn").textContent="Drukuj zadania"+(n?" (wybrane: "+n+")":"")}
 function togglePick(b){const id=b.dataset.pick,on=!picks.has(id);if(on)picks.add(id);else picks.delete(id);store.set(PICK_KEY,JSON.stringify([...picks]));markPicks();updPrintBtn()}
@@ -1712,10 +1725,11 @@ const pickHTML=t=>'<button class="lnk" data-pick="'+esc(t.id)+'" aria-pressed="'
 function markPicks(){document.querySelectorAll("[data-pick]").forEach(b=>{const on=picks.has(b.dataset.pick);b.setAttribute("aria-pressed",on);b.textContent=on?"✓ Do wydruku":"Do wydruku"})}
 /* numery zadań na wydruku: w arkuszu jak w arkuszu, w zestawie 1, 2, 3… */
 function printNums(p){const sh=p.k&&sheetOf({k:p.k,ids:p.ids}),m=new Map();p.ids.forEach((id,i)=>{const it=sh&&sh.items.get(id);m.set(id,it?it.number:String(i+1))});return m}
+const setName=()=>go.topic||go.section||"Zestaw zadań";
 function newPrint(){const lv=go.level,w=go.what;let ids,name,k="";
   if(w==="cke"){const sh=SHEETS[go.sheet[lv]];k=sh.k;name=sh.sheet;ids=[...sh.items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(x=>x[0])}
   else if(w==="rand"){k=randKey(lv);name=RAND_NAME;ids=randomSheet(lv)}
-  else if(w==="set"){name=go.topic||go.section||"Zestaw zadań";ids=shuffled(goPool()).slice(0,go.n).map(t=>t.id)}
+  else if(w==="set"){name=setName();ids=shuffled(goPool()).slice(0,go.n).map(t=>t.id)}
   else{name="Wybrane zadania";ids=pickList()}
   return{ids,name,k,level:w==="pick"?"":lv,grid:go.grid,card:go.card}}
 /* nazwa: p.name jest automatyczna, p.own wpisuje użytkownik (w oknie przed wydrukiem albo „Zmień nazwę” na liście); puste = automatyczna */
@@ -1731,8 +1745,9 @@ function endEdit(save){const nr=prnEd,i=$("prnIn"),p=loadPrints().find(x=>x.nr==
 /* te same zadania drukowane jeszcze raz zachowują numer i własną nazwę */
 function savePrint(p){const a=loadPrints(),key=p.ids.join(),old=a.find(x=>x.ids.join()===key);
   const r={...p,nr:old?old.nr:Math.max(0,...a.map(x=>x.nr))+1,t:Date.now()};store.set(PRN_KEY,JSON.stringify([r,...a.filter(x=>x!==old)].slice(0,PRN_MAX)));return r}
-const prnDate=t=>new Date(t).toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"});
+let prnFmt=null;const prnDate=t=>(prnFmt||(prnFmt=new Intl.DateTimeFormat("pl-PL",{day:"numeric",month:"long",year:"numeric"}))).format(t);
 function renderPrints(){const a=loadPrints(),typed=$("prnIn")&&$("prnIn").value;$("goPL").hidden=goMode!=="print"||!a.length;$("goPLs").textContent="Twoje wydruki ("+a.length+")";
+  if($("goPL").hidden||!$("goPL").open){$("goPLl").textContent="";return}   // zwinięta lista nie istnieje w DOM; powstaje po rozwinięciu
   $("goPLl").innerHTML=a.map(p=>p.nr===prnEd?'<div class="prw1 pre"><label for="prnIn">Nazwa wydruku nr '+p.nr+'</label><input type="text" id="prnIn" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="'+esc(p.name)+'" value="'+esc(typed==null?prnName(p):typed)+'"><div class="btns"><button type="button" class="pri" data-pre="1">Zapisz</button><button type="button" data-pre="0">Anuluj</button></div></div>':'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(prnName(p))+"</b><span>"+(p.own?esc(p.name)+" · ":"")+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span> <button type="button" class="lnk" data-prn="'+p.nr+'" aria-label="Zmień nazwę wydruku nr '+p.nr+'"><span>Zmień nazwę</span><i aria-hidden="true">✎</i></button></div><div class="btns"><button type="button" class="pri" data-prs="'+p.nr+'">Rozwiązania</button><button type="button" data-prp="'+p.nr+'">Drukuj</button><button type="button" data-prx="'+p.nr+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
 /* rozwiązania wydruku: zwykła lista, tylko zadania z wydruku, w tej samej kolejności i z numerami z kartki */
 function showPrint(p){F={...DEFAULT_FILTERS,pr:{nr:p.nr,name:prnName(p),ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
@@ -1790,7 +1805,7 @@ async function doPrint(p){if(prnBusy)return;prnBusy=true;const st=$("goI"),btn=$
     setTimeout(()=>{const c=()=>{["pointerdown","keydown"].forEach(x=>removeEventListener(x,c,true));if(!prnBusy)prnClean()};["pointerdown","keydown"].forEach(x=>addEventListener(x,c,true))},800);
   }catch(e){prnClean();alert(e.message||"Nie udało się przygotować wydruku.")}
   finally{prnBusy=false;btn.disabled=false;st.textContent=old}}
-function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);
+function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);$("goPL").addEventListener("toggle",()=>{if(!$("goPL").open)prnEd=0;renderPrints()});
   $("goPLl").addEventListener("keydown",e=>{if(e.target.id!=="prnIn")return;if(e.key==="Enter"){e.preventDefault();endEdit(true)}else if(e.key==="Escape"){e.stopPropagation();endEdit(false)}});
   $("goM").onkeydown=e=>{if(e.key==="Enter")e.target.blur()};$("goG").onchange=e=>{go.grid=e.target.checked};$("goK2").onchange=e=>{go.card=e.target.checked};document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pick]");if(b)togglePick(b)});
   addEventListener("storage",e=>{if(e.key===PICK_KEY||e.key===null){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();markPicks()}})}
@@ -1928,7 +1943,8 @@ function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)re
 /* palec: znaki pod „lim” i w wykładnikach mają kilka milimetrów – gdy stuknięcie nie trafi dokładnie, szukamy najbliższego wyrażenia do TAP_R px */
 const TAP_R=14;
 function fracNear(t,x,y){const g=fracAt(t,x,y);if(g)return g;
-  const act=t.closest&&t.closest("button,a,input,select,textarea,label,summary");
+  const act=t.closest&&t.closest("button,a,input,select,textarea,label,summary"),near=act||t.parentElement||t;
+  if(!t.closest("mjx-container")&&!near.querySelector("mjx-container"))return null;                 // zwykły przycisk lub tekst bez wzorów: bez szukania i mierzenia
   const seen=new Set();let best=null,bd=TAP_R+.01;
   for(const [dx,dy] of [[0,0],[0,-1],[0,1],[-1,0],[1,0]]){const e=document.elementFromPoint(x+dx*TAP_R,y+dy*TAP_R),c=e&&e.closest&&e.closest("mjx-container");if(!c||seen.has(c)||act&&!act.contains(c))continue;seen.add(c);
     for(const n of c.querySelectorAll(ZOOM_SEL)){if(n.parentNode.closest(ZOOM_SEL))continue;const r=n.getBoundingClientRect(),d=Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom));if(d<bd){bd=d;best=n}}}

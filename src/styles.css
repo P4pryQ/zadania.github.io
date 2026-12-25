@@ -325,6 +325,9 @@ body:has(.mbg:not([hidden])){overflow:hidden}}   /* strona pod oknem nie przewij
 @media (max-width:640px){.spp{padding:12px 0 0;border:0;border-top:3px solid var(--ac);border-radius:0}.spm{flex-wrap:nowrap;gap:5px}.spm button{flex:1 1 0;min-width:0;padding:7px 2px}.spm button span{display:none}.spb button{flex:1 1 0}}
 @media (prefers-reduced-motion:no-preference){.spr{animation:spr .2s ease-out}.spl{animation:spl .2s ease-out}}
 @keyframes spr{from{opacity:.2;transform:translateX(28px)}}@keyframes spl{from{opacity:.2;transform:translateX(-28px)}}
+/* części zadania: 18.1 | 18.2 */
+.zcz{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 8px;font-size:.84rem;color:var(--mut)}.zcz button{border-radius:999px;padding:5px 14px;min-height:34px;font-weight:600;font-size:.88rem}.zcz button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:var(--card)}.mjw .d{visibility:hidden}
+@media (pointer:coarse){.zcz button{min-height:44px;min-width:56px}}
 /* drukowanie: okno i lista wydruków */
 .go [hidden]{display:none!important}#goPL{margin-top:12px}#goM{width:100%}#goMW{margin-bottom:10px}#oneTxt,.prw1 b,.prh b,.akt span{overflow-wrap:anywhere}.prw1>div:first-child,.prh>div:first-child,.akt span{min-width:0}.prh>div+div{flex:none}.akt{gap:6mm}.akt b{flex:none}.prw1{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px;padding:10px 0;border-top:1px solid var(--bd)}.prw1:first-child{border-top:0}
 .prw1 b{display:block;font-size:.92rem}.prw1 span{font-size:.8rem;color:var(--mut)}.prw1 .btns{margin:0;gap:6px}.lnk[data-pick][aria-pressed="true"]{color:var(--ac);font-weight:600}.nr.prn{color:var(--ac);display:block}.go .prw1 .btns{position:static;display:flex;flex-wrap:nowrap;border:0;padding:0;background:none}.go .prw1 .btns button{flex:0 0 auto;width:auto;padding:8px 14px;font-size:.88rem}
