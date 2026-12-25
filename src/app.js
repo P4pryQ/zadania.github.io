@@ -441,6 +441,7 @@ function loadFilters(){store.del(PREFS_KEY);store.del(START_KEY);const p=sess.ge
   pick("section",SECTIONS);pick("topic",topicsOf(F.section));pick("sort",SORTS.map(s=>s[0]));
   if(typeof p.queryRaw==="string"){F.queryRaw=p.queryRaw;F.query=plain(p.queryRaw)}}
 /* widok jednego zadania z linku (F.only) nie zastępuje zapisanych filtrów */
+function oneText(){$("oneTxt").textContent=F.pr?"Wydruk nr "+F.pr.nr+" ("+F.pr.name+") – rozwiązania są pod zadaniami.":"Pokazano zadanie z linku."}
 function saveFilters(){if(F.only||F.pr)return;const{query,only,pr,...f}=F;sess.set(FILT_KEY,f)}
 /* wyniki: ostatnia próba każdego zadania; ok=0 -> lista „do powtórki” (dopóki nie zrobisz dobrze albo nie usuniesz) */
 let results={};
@@ -521,7 +522,7 @@ function compare(a,b){if(F.pr)return F.pr.ord.get(a.id)-F.pr.ord.get(b.id);let r
   else if(s==="dz")r=a.section.localeCompare(b.section,"pl")||a.topic.localeCompare(b.topic,"pl");else if(s==="rnd")r=rndKeys[a.i]-rndKeys[b.i];
   return r||a.level.localeCompare(b.level)||a.sheetKey-b.sheetKey||a.numKey-b.numKey||a.i-b.i}
 function applyFilters(){saveFilters();if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.map(Math.random);if(F.sort!=="rnd")rndKeys=null;
-  filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only&&!F.pr;$("oneTxt").textContent=F.pr?"Wydruk nr "+F.pr.nr+" ("+F.pr.name+") – rozwiązania są pod zadaniami.":"Pokazano zadanie z linku.";
+  filtered=TASKS.filter(matches).sort(compare);shown=0;if(mjIO)mjIO.disconnect();mjBatch=[];setHTML($("list"),"");renderControls();showMore();$("oneBar").hidden=!F.only&&!F.pr;oneText();
   $("cnt").textContent="Znaleziono: "+filtered.length+" "+plural(filtered.length);updateProgress()}
 /* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
    Potem liczą się podobieństwo treści (wspólne słowa, dzięki temu w dużej grupie nie wracają ciągle te same zadania), poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
@@ -1650,7 +1651,7 @@ function loadGo(){const p=sess.get(START_KEY);
 const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(go.diff===ALL||t.difficulty===go.diff)&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
 function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.what==="set",pick=pr&&go.what==="pick",rnd=pr?go.what==="rand":go.rand,set=k=>v=>{go[k]=v;goRender()};
   $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study||pick;
-  $("goPW").hidden=$("goGW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
+  $("goPW").hidden=$("goGW").hidden=$("goMW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
   if(pr){seg("goP",PRN_WHAT,go.what,set("what"),v=>PRN_NAME[v]+(v==="pick"&&pickList().length?" ("+pickList().length+")":""));$("goG").checked=go.grid;$("goK2").checked=go.card;$("goAlt").onclick=()=>{picks.clear();store.del(PICK_KEY);markPicks();updPrintBtn();goRender()}}
   else $("goAlt").onclick=()=>{renderHistory();closeGo()};
   seg("goL",["podstawowy","rozszerzony"],go.level,set("level"));
@@ -1678,8 +1679,8 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
     $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=pr}
   /* karta tylko do arkusza, w którym są zadania zamknięte (losowy rozszerzony ich nie ma) */
   $("goKW").hidden=!pr||study||pick||(rnd?go.level!=="podstawowy":![...SHEETS[go.sheet[go.level]].items.keys()].some(id=>isClosed(byId[id])));
-  if(pr){$("goT").textContent="Drukuj zadania";$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
-function openGo(mode,b){goMode=mode;goFrom=b;go.undone=false;
+  if(pr){$("goT").textContent="Drukuj zadania";$("goM").placeholder=go.what==="rand"?RAND_NAME:prnName(keepOwn(newPrint()));$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
+function openGo(mode,b){prnEd=0;goMode=mode;goFrom=b;go.undone=false;
   if(mode!=="study"&&F.sheet){if(mode==="print")go.what="cke";go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
   goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
 function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet,what:go.what,grid:go.grid,card:go.card});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
@@ -1689,7 +1690,7 @@ function initStart(){loadGo();const bg=$("goBg");
   ["goL","goD","goK","goN","goR","goP"].forEach(id=>$(id).addEventListener("click",()=>{const p=$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
   $("goSec").onchange=e=>{go.section=e.target.value;go.topic="";goRender()};$("goTop").onchange=e=>{go.topic=e.target.value;goRender()};$("goSh").onchange=e=>{go.sheet[go.level]=e.target.value;goRender()};
   $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};
-  $("goGo").onclick=()=>{if(goMode==="print"){const p=newPrint();if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
+  $("goGo").onclick=()=>{if(goMode==="print"){const p=keepOwn({...newPrint(),own:cleanName($("goM").value)});if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
   $("goCancel").onclick=closeGo;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeGo()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden)closeGo()})}
 
@@ -1717,18 +1718,29 @@ function newPrint(){const lv=go.level,w=go.what;let ids,name,k="";
   else if(w==="set"){name=go.topic||go.section||"Zestaw zadań";ids=shuffled(goPool()).slice(0,go.n).map(t=>t.id)}
   else{name="Wybrane zadania";ids=pickList()}
   return{ids,name,k,level:w==="pick"?"":lv,grid:go.grid,card:go.card}}
-/* te same zadania drukowane jeszcze raz zachowują numer */
+/* nazwa: p.name jest automatyczna, p.own wpisuje użytkownik (w oknie przed wydrukiem albo „Zmień nazwę” na liście); puste = automatyczna */
+const cleanName=s=>String(s||"").replace(/\s+/g," ").trim().slice(0,60),prnName=p=>cleanName(p.own)||p.name;
+function keepOwn(p){if(!p.own){const o=loadPrints().find(x=>x.ids.join()===p.ids.join());if(o&&o.own)p.own=o.own}return p}
+/* zmiana nazwy w wierszu listy (nie prompt(): przeglądarki wbudowane w aplikacje, np. Messengera, potrafią go blokować) */
+let prnEd=0;
+function editPrint(nr){prnEd=nr;const i=$("prnIn");if(i)i.remove();renderPrints();const n=$("prnIn");if(n){n.focus();n.select()}}
+function endEdit(save){const nr=prnEd,i=$("prnIn"),p=loadPrints().find(x=>x.nr===nr);if(!nr)return;
+  if(save&&i&&p){const n=cleanName(i.value),own=n===p.name?"":n;store.set(PRN_KEY,JSON.stringify(loadPrints().map(x=>x.nr===nr?{...x,own}:x)));
+    if(F.pr&&F.pr.nr===nr){F.pr.name=own||p.name;oneText()}}
+  prnEd=0;goRender();const b=$("goPLl").querySelector('[data-prn="'+nr+'"]');if(b)b.focus({preventScroll:true})}
+/* te same zadania drukowane jeszcze raz zachowują numer i własną nazwę */
 function savePrint(p){const a=loadPrints(),key=p.ids.join(),old=a.find(x=>x.ids.join()===key);
   const r={...p,nr:old?old.nr:Math.max(0,...a.map(x=>x.nr))+1,t:Date.now()};store.set(PRN_KEY,JSON.stringify([r,...a.filter(x=>x!==old)].slice(0,PRN_MAX)));return r}
 const prnDate=t=>new Date(t).toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"});
-function renderPrints(){const a=loadPrints();$("goPL").hidden=goMode!=="print"||!a.length;$("goPLs").textContent="Twoje wydruki ("+a.length+")";
-  $("goPLl").innerHTML=a.map(p=>'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(p.name)+"</b><span>"+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span></div><div class="btns"><button type="button" class="pri" data-prs="'+p.nr+'">Rozwiązania</button><button type="button" data-prp="'+p.nr+'">Drukuj</button><button type="button" data-prx="'+p.nr+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
+function renderPrints(){const a=loadPrints(),typed=$("prnIn")&&$("prnIn").value;$("goPL").hidden=goMode!=="print"||!a.length;$("goPLs").textContent="Twoje wydruki ("+a.length+")";
+  $("goPLl").innerHTML=a.map(p=>p.nr===prnEd?'<div class="prw1 pre"><label for="prnIn">Nazwa wydruku nr '+p.nr+'</label><input type="text" id="prnIn" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="'+esc(p.name)+'" value="'+esc(typed==null?prnName(p):typed)+'"><div class="btns"><button type="button" class="pri" data-pre="1">Zapisz</button><button type="button" data-pre="0">Anuluj</button></div></div>':'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(prnName(p))+"</b><span>"+(p.own?esc(p.name)+" · ":"")+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span> <button type="button" class="lnk" data-prn="'+p.nr+'" aria-label="Zmień nazwę wydruku nr '+p.nr+'"><span>Zmień nazwę</span><i aria-hidden="true">✎</i></button></div><div class="btns"><button type="button" class="pri" data-prs="'+p.nr+'">Rozwiązania</button><button type="button" data-prp="'+p.nr+'">Drukuj</button><button type="button" data-prx="'+p.nr+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
 /* rozwiązania wydruku: zwykła lista, tylko zadania z wydruku, w tej samej kolejności i z numerami z kartki */
-function showPrint(p){F={...DEFAULT_FILTERS,pr:{nr:p.nr,name:p.name,ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
-function printsClick(e){const b=e.target.closest("button");if(!b)return;const d=b.dataset,nr=+(d.prs||d.prp||d.prx),p=loadPrints().find(x=>x.nr===nr);if(!p)return;
+function showPrint(p){F={...DEFAULT_FILTERS,pr:{nr:p.nr,name:prnName(p),ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
+function printsClick(e){const b=e.target.closest("button");if(!b)return;const d=b.dataset;if(d.pre){endEdit(d.pre==="1");return}const nr=+(d.prs||d.prp||d.prx||d.prn),p=loadPrints().find(x=>x.nr===nr);if(!p)return;
   if(d.prs){goFrom=null;closeGo();showPrint(p)}
+  else if(d.prn)editPrint(nr);
   else if(d.prp)doPrint({...p,grid:go.grid,card:go.card});
-  else if(confirm("Usunąć wydruk nr "+nr+" („"+p.name+"”) z listy?")){store.set(PRN_KEY,JSON.stringify(loadPrints().filter(x=>x.nr!==nr)));renderPrints()}}
+  else if(confirm("Usunąć wydruk nr "+nr+" („"+prnName(p)+"”) z listy?")){store.set(PRN_KEY,JSON.stringify(loadPrints().filter(x=>x.nr!==nr)));renderPrints()}}
 
 /* kratka jako rysunek wektorowy: tło CSS przeglądarki domyślnie pomijają na wydruku */
 function gridSVG(h){let d="";for(let x=0;x<=PG_W;x+=5)d+="M"+x+" 0V"+h;for(let y=0;y<=h;y+=5)d+="M0 "+y+"H"+PG_W;
@@ -1761,7 +1773,7 @@ async function doPrint(p){if(prnBusy)return;prnBusy=true;const st=$("goI"),btn=$
     prnClean();const ts=p.ids.map(id=>byId[id]).filter(Boolean),num=printNums(p),nr=loadPrints().find(x=>x.ids.join()===p.ids.join()),
       no=nr?nr.nr:Math.max(0,...loadPrints().map(x=>x.nr))+1,pts=ts.reduce((a,t)=>a+t.points,0),real=!!p.k&&!isRand(p);
     const r=document.createElement("div");r.id="prn";r.setAttribute("aria-hidden","true");
-    r.innerHTML='<div class="prh"><div><b>'+esc(p.name)+"</b><span>Matematyka"+(p.level?" · poziom "+esc(p.level):"")+" · "+ts.length+" "+plural(ts.length)+" · "+pts+' pkt</span></div><div><b>Wydruk nr '+no+"</b><span>Rozwiązania: "+esc(location.host||"strona")+" → Drukuj zadania → Twoje wydruki</span></div></div>"
+    r.innerHTML='<div class="prh"><div><b>'+esc(prnName(p))+"</b><span>Matematyka"+(p.own?" · "+esc(p.name):"")+(p.level?" · poziom "+esc(p.level):"")+" · "+ts.length+" "+plural(ts.length)+" · "+pts+' pkt</span></div><div><b>Wydruk nr '+no+"</b><span>Rozwiązania: "+esc(location.host||"strona")+" → Drukuj zadania → Twoje wydruki</span></div></div>"
       +ts.map(t=>'<div class="pt"><div class="ptn"><b>Zadanie '+esc(num.get(t.id))+".</b> (0–"+t.points+")"+(real||t.ai?"":'<span>'+esc(t.sheet)+", zad. "+esc(t.number)+(p.level?"":", "+(t.level==="podstawowy"?"podst.":"rozsz."))+"</span>")+"</div>"+questionHTML(t,"data-none")+"</div>").join("");
     r.querySelectorAll("img").forEach(i=>{i.loading="eager";i.removeAttribute("tabindex");i.removeAttribute("title")});
     document.body.appendChild(r);typeset(r);await mjQueue;
@@ -1770,16 +1782,17 @@ async function doPrint(p){if(prnBusy)return;prnBusy=true;const st=$("goI"),btn=$
     r.querySelectorAll(".opts").forEach(o=>{const w=Math.max(...[...o.children].map(x=>Math.max(x.getBoundingClientRect().width,x.scrollWidth)));o.classList.add(w<=150?"o4":w<=320?"o2":"o1")});   // krótkie odpowiedzi obok siebie
     r.querySelectorAll(".pt").forEach(x=>{const n=x.querySelectorAll("img").length;if(n>1&&mmOf(x)>170)x.classList.add(n>3?"fg4":"fg2")});   // kilka rysunków (np. wykresy A–D): mniejsze, żeby zadanie zmieściło się na stronie
     if(p.grid)printPages(r,ts);
-    if(p.card&&p.k&&ts.some(isClosed))r.insertAdjacentHTML("beforeend",answerCard(ts,num,p.name+(p.level?" · poziom "+p.level:"")+" · wydruk nr "+no));
-    savePrint(p);renderPrints();
-    prnTitle=document.title;document.title=p.name+" – wydruk nr "+no;document.documentElement.classList.add("prn-on");
+    if(p.card&&p.k&&ts.some(isClosed))r.insertAdjacentHTML("beforeend",answerCard(ts,num,prnName(p)+(p.level?" · poziom "+p.level:"")+" · wydruk nr "+no));
+    savePrint(p);$("goM").value="";goRender();
+    prnTitle=document.title;document.title=prnName(p)+" – wydruk nr "+no;document.documentElement.classList.add("prn-on");
     /* sprzątanie dopiero, gdy użytkownik wróci na stronę: na telefonie print() wraca od razu, a podgląd czyta stronę jeszcze później */
     window.print();
     setTimeout(()=>{const c=()=>{["pointerdown","keydown"].forEach(x=>removeEventListener(x,c,true));if(!prnBusy)prnClean()};["pointerdown","keydown"].forEach(x=>addEventListener(x,c,true))},800);
   }catch(e){prnClean();alert(e.message||"Nie udało się przygotować wydruku.")}
   finally{prnBusy=false;btn.disabled=false;st.textContent=old}}
 function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);
-  $("goG").onchange=e=>{go.grid=e.target.checked};$("goK2").onchange=e=>{go.card=e.target.checked};document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pick]");if(b)togglePick(b)});
+  $("goPLl").addEventListener("keydown",e=>{if(e.target.id!=="prnIn")return;if(e.key==="Enter"){e.preventDefault();endEdit(true)}else if(e.key==="Escape"){e.stopPropagation();endEdit(false)}});
+  $("goM").onkeydown=e=>{if(e.key==="Enter")e.target.blur()};$("goG").onchange=e=>{go.grid=e.target.checked};$("goK2").onchange=e=>{go.card=e.target.checked};document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pick]");if(b)togglePick(b)});
   addEventListener("storage",e=>{if(e.key===PICK_KEY||e.key===null){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();markPicks()}})}
 
 /* =====================================================================
@@ -1894,8 +1907,8 @@ function initCountdown(){updCountdown();document.addEventListener("visibilitycha
 
 /* =====================================================================
    9b. POWIĘKSZONY UŁAMEK / POTĘGA / INDEKS / PIERWIASTEK (dymek)
-      - najechanie myszą na ułamek, potęgę, indeks dolny (aₙ, log₂) lub pierwiastek stopnia n
-        (MathJax SVG: <g data-mml-node="mfrac|msup|msubsup|msub|mroot">) pokazuje
+      - najechanie myszą na ułamek, potęgę, indeks dolny (aₙ, log₂), pierwiastek stopnia n lub granicę (x→2 pod lim)
+        (MathJax SVG: <g data-mml-node="mfrac|msup|msubsup|msub|mroot|munder">) pokazuje
         nad nim dymek z tym wyrażeniem ok. 2,6× większym; na telefonie – dotknięcie,
       - przy zagnieżdżeniu (ułamek w potędze, potęga w ułamku) powiększane jest całe zewnętrzne wyrażenie,
       - dymek to kopia SAMEGO powiększanego fragmentu SVG (viewBox przycięty do jego prostokąta) – bez ponownego składu MathJax,
@@ -1903,7 +1916,7 @@ function initCountdown(){updCountdown();document.addEventListener("visibilitycha
       - chowa się po zjechaniu z ułamka, dotknięciu gdzie indziej, przewinięciu lub zmianie rozmiaru okna.
    ===================================================================== */
 const FRAC_ZOOM = 2.6;                         // ile razy większy jest ułamek w dymku
-const ZOOM_SEL=["mfrac","msup","msubsup","msub","mroot"].map(n=>'g[data-mml-node="'+n+'"]').join();   // ułamki, potęgi, indeksy dolne (też podstawa logarytmu), pierwiastki stopnia n
+const ZOOM_SEL=["mfrac","msup","msubsup","msub","mroot","munder"].map(n=>'g[data-mml-node="'+n+'"]').join();   // ułamki, potęgi, indeksy dolne (też podstawa logarytmu), pierwiastki stopnia n, granice (x→2 pod lim)
 let fracTip=null,fracCur=null,fracRaf=0;
 function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)return null;
   // zwykle palec/kursor trafia w znak wzoru – wystarczy przejść w górę drzewa (bez mierzenia prostokątów);
@@ -1912,6 +1925,14 @@ function fracAt(t,x,y){const c=t&&t.closest&&t.closest("mjx-container");if(!c)re
   if(t.tagName!=="svg"&&t!==c)return null;      // trafienie w znak spoza ułamka/potęgi – nic do powiększenia
   for(const g of c.querySelectorAll(ZOOM_SEL)){const r=g.getBoundingClientRect();   // kolejność dokumentu: najpierw zewnętrzne
     if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)return g}return null}
+/* palec: znaki pod „lim” i w wykładnikach mają kilka milimetrów – gdy stuknięcie nie trafi dokładnie, szukamy najbliższego wyrażenia do TAP_R px */
+const TAP_R=14;
+function fracNear(t,x,y){const g=fracAt(t,x,y);if(g)return g;
+  const act=t.closest&&t.closest("button,a,input,select,textarea,label,summary");
+  const seen=new Set();let best=null,bd=TAP_R+.01;
+  for(const [dx,dy] of [[0,0],[0,-1],[0,1],[-1,0],[1,0]]){const e=document.elementFromPoint(x+dx*TAP_R,y+dy*TAP_R),c=e&&e.closest&&e.closest("mjx-container");if(!c||seen.has(c)||act&&!act.contains(c))continue;seen.add(c);
+    for(const n of c.querySelectorAll(ZOOM_SEL)){if(n.parentNode.closest(ZOOM_SEL))continue;const r=n.getBoundingClientRect(),d=Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom));if(d<bd){bd=d;best=n}}}
+  return best}
 function showFrac(g){if(g===fracCur)return;const c=g.closest("mjx-container"),svg=c&&c.querySelector("svg"),vb=svg&&svg.viewBox.baseVal;
   const r=g.getBoundingClientRect(),s=svg?svg.getBoundingClientRect():null,pad=1;if(!vb||!vb.width||!s.width||!r.width){hideFrac();return}
   const w=r.width+2*pad,h=r.height+2*pad,k=Math.min(FRAC_ZOOM,(innerWidth-40)/w);if(k<1.2){hideFrac();return}
@@ -1937,7 +1958,7 @@ function bindFracZoom(){let pt="mouse";
       fracRaf=requestAnimationFrame(()=>{fracRaf=0;const g=fracAt(t,x,y);if(g)showFrac(g);else if(fracCur)hideFrac()})},{passive:true});
     document.addEventListener("mouseleave",hideFrac)}
   document.addEventListener("pointerdown",e=>{pt=e.pointerType},{passive:true});
-  document.addEventListener("click",e=>{if(pt==="mouse")return;const g=fracAt(e.target,e.clientX,e.clientY);if(g)showFrac(g);else if(fracCur)hideFrac()});
+  document.addEventListener("click",e=>{if(pt==="mouse")return;const g=fracNear(e.target,e.clientX,e.clientY);if(g)showFrac(g);else if(fracCur)hideFrac()});
   addEventListener("resize",()=>{if(fracCur)hideFrac()})}
 
 /* =====================================================================
