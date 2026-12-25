@@ -764,8 +764,13 @@ function sheetOf(x){if(!isRand(x))return SHEETS[x.k];
   for(let i=0;i<ids.length;){let j=i+1;while(j<ids.length&&sib(byId[ids[j]])===sib(byId[ids[i]]))j++;n++;
     for(let q=i;q<j;q++)items.set(ids[q],{sheet:RAND_NAME,number:j-i>1?n+"."+(q-i+1):String(n),page:0,numKey:n*100+(j-i>1?q-i+1:0)});i=j}
   const sh={k:x.k,level,sheet:RAND_NAME,key:0,items};randMem.set(x,{key,sh});return sh}
+/* Na maturze CKE (podstawowa, 50 pkt) jest ok. 25 zadań zamkniętych za 25 pkt i ok. 10 otwartych za 25 pkt, przemieszanych: pierwsze otwarte
+   jest zwykle 3.–7. w arkuszu, a zamkniętych z rzędu bywa 4–11. Wzorem nie są więc arkusze z dłuższą serią (próbny z grudnia 2026: wszystkie
+   25 zamkniętych na początku; sierpień 2025: 15 z rzędu) – losowy arkusz wyglądałby wtedy, jakby miał same zamknięte. */
+const RAND_RUN=12;
+function closedRun(sh){let m=0,n=0;[...sh.items].sort((a,b)=>a[1].numKey-b[1].numKey).forEach(([id])=>{n=isClosed(byId[id])?n+1:0;m=Math.max(m,n)});return m}
 function randomSheet(level){
-  const tpls=SHEET_LIST.filter(s=>s.level===level&&isF23(s)&&sheetPts(s)===50),tpl=tpls[Math.floor(Math.random()*tpls.length)];
+  const all=SHEET_LIST.filter(s=>s.level===level&&isF23(s)&&sheetPts(s)===50),mix=all.filter(s=>closedRun(s)<=RAND_RUN),tpls=mix.length?mix:all,tpl=tpls[Math.floor(Math.random()*tpls.length)];
   const groups=l=>{const g=new Map();l.forEach(t=>{const k=sib(t);g.has(k)?g.get(k).push(t):g.set(k,[t])});return[...g.values()]};
   const pool=TASKS.filter(t=>t.level===level&&!t.ai&&!(t.core&&t.core.s==="poza")),multi=groups(TASKS.filter(t=>t.level===level)).filter(g=>g.length>1&&g.every(t=>pool.includes(t))).map(g=>g.slice().sort((a,b)=>a.numKey-b.numKey));
   // miejsca w arkuszu: podpunkty jednego zadania razem
@@ -1091,15 +1096,15 @@ function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&
 
 /* =====================================================================
    7e. SYNCHRONIZACJA MIĘDZY URZĄDZENIAMI (bez kont – kod łączący; serwer: ai-worker/src/sync.js)
-      - przesyłane: zrobione zadania, wyniki (z „do powtórki”), historia arkuszy z odpowiedziami;
+      - przesyłane: zrobione zadania, wyniki (z „do powtórki”), historia arkuszy z odpowiedziami, lista wydruków;
         NIE: rozpoczęty arkusz, filtry, identyfikator urządzenia dla ocen AI, dane edytora,
-      - każda zmiana trafia do kolejki SYNC_Q_KEY {klucz: chwila zmiany}; klucze: d:<id>, r:<id>, h:<hid>,
+      - każda zmiana trafia do kolejki SYNC_Q_KEY {klucz: chwila zmiany}; klucze: d:<id>, r:<id>, h:<hid>, p:<id wydruku>,
       - wysyłane są tylko zmiany z kolejki, odbierane tylko nowsze niż SYNC.rev; konflikty rozstrzyga serwer (nowsza zmiana),
       - przy łączeniu wszystko, co jest w urządzeniu, trafia do kolejki – postępy się sumują,
       - wysyłka: start strony, kilka sekund po zmianie, wyjście z karty i powrót, odzyskanie internetu (bez odpytywania w tle),
       - dane z serwera są przepisywane pole po polu (syncClean*) – kod mógł dać ktoś obcy.
    ===================================================================== */
-const SYNC_KEY="cke_sync_v1";                  // localStorage: {code, rev, at, start} – jest = synchronizacja włączona
+const SYNC_KEY="cke_sync_v1";                  // localStorage: {code, rev, at, start, p} – jest = synchronizacja włączona
 const SYNC_Q_KEY="cke_sync_q_v1";              // localStorage: kolejka niewysłanych zmian
 const SYNC_ABC="0123456789ABCDEFGHJKMNPQRSTVWXYZ";   // bez I, L, O, U – mylą się przy przepisywaniu
 let syncBusy=false,syncAgain=false,syncT=0,syncErr="",syncMsg="",syncLast=0,syncFails=0;
@@ -1115,7 +1120,8 @@ function syncNewCode(){return[...crypto.getRandomValues(new Uint8Array(16))].map
 const syncLink=c=>location.href.split(/[?#]/)[0]+"#sync="+syncFmt(c);
 
 /* zapisz zmianę do kolejki (nic nie robi, gdy synchronizacja jest wyłączona) */
-function syncMark(...keys){if(!keys.length||!syncState())return;const q=syncQueue();keys.forEach(k=>{q[k]=Math.max(Date.now(),(q[k]||0)+1)});syncPutQueue(q);syncSoon(4000);syncButton()}
+function syncMark(...keys){const s=syncState();if(s&&!s.p)keys=keys.filter(k=>k[0]!=="p");   // serwer jeszcze nie zna wydruków – dołączy je syncPrints
+  if(!keys.length||!s)return;const q=syncQueue();keys.forEach(k=>{q[k]=Math.max(Date.now(),(q[k]||0)+1)});syncPutQueue(q);syncSoon(4000);syncButton()}
 function syncSoon(ms){clearTimeout(syncT);syncT=setTimeout(()=>syncRun(),ms)}
 function syncAll(){const q={},now=Date.now();done.forEach(id=>{q["d:"+id]=now});
   Object.keys(results).forEach(id=>{const r=results[id];if(r)q["r:"+id]=r.u||r.t||1});
@@ -1123,6 +1129,7 @@ function syncAll(){const q={},now=Date.now();done.forEach(id=>{q["d:"+id]=now});
 function syncItem(k,t){const id=k.slice(2);
   if(k[0]==="d")return{k,t,v:done.has(id)?1:0};
   if(k[0]==="r")return results[id]?{k,t,v:results[id]}:null;
+  if(k[0]==="p"){const p=loadPrints().find(x=>x.id===id);return{k,t,v:p?{...p,id:undefined}:null}}
   return{k,t,v:rawHist().find(e=>String(e.hid)===id)||null}}
 
 const syncId=id=>typeof id==="string"&&/^[\w.-]{1,120}$/.test(id)&&!(id in Object.prototype);
@@ -1137,17 +1144,26 @@ function syncCleanExam(v){const x={k:syncStr(v.k),ids:(Array.isArray(v.ids)?v.id
   if(v.ai)x.ai=syncMap(v.ai,o=>o&&typeof o==="object"?{id:syncStr(o.id),punkty:syncNum(o.punkty),status:syncStr(o.status),blad:syncStr(o.blad),wyjasnienie:syncStr(o.wyjasnienie),dalej:syncStr(o.dalej)}:undefined);
   return x}
 
+function syncCleanPrint(id,v){if(!v||typeof v!=="object"||!Array.isArray(v.ids))return null;const ids=v.ids.filter(syncId),k=syncStr(v.k),nr=Math.floor(syncNum(v.nr));
+  if(!ids.length||nr<1||prnHash(ids)!==id)return null;
+  return{nr,name:syncStr(v.name).slice(0,120)||"Zestaw zadań",own:cleanName(syncStr(v.own)),k:Object.hasOwn(SHEETS,k)||isRand({k})?k:"",level:["podstawowy","rozszerzony"].includes(v.level)?v.level:"",grid:!!v.grid,card:!!v.card,t:syncNum(v.t),mt:syncNum(v.mt),ids,id}}
+/* pierwszy kontakt z serwerem, który zna wydruki: wszystkie stąd do kolejki (przed syncApply – wtedy o konflikcie decyduje serwer),
+   a gdy starsza wersja strony mogła już pominąć cudze wydruki (rev>0) – pobranie całości jeszcze raz */
+function syncPrints(q){loadPrints().forEach(p=>{q["p:"+p.id]=p.mt||p.t||1})}
+
 /* zmiany z serwera -> pamięć urządzenia; klucze zmienione tu w międzyczasie (nadal w kolejce) zostają – pójdą w następnej wysyłce */
 function syncApply(items){const q=syncQueue();items=(Array.isArray(items)?items:[]).filter(it=>it&&typeof it.k==="string"&&!(it.k in q));if(!items.length)return true;
   loadDone();loadResults();histMem=null;                      // inna karta mogła coś zapisać
-  let nd=0,h=rawHist().slice(),nh=0;const res=[];
+  let nd=0,h=rawHist().slice(),nh=0,pr=loadPrints(),np=0;const res=[];
   items.forEach(it=>{const id=it.k.slice(2),v=it.v;
     if(it.k[0]==="d"&&syncId(id)){if(v)done.add(id);else done.delete(id);nd++}
     else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){results[id]=syncCleanRes(v);res.push(id)}
+    else if(it.k[0]==="p"){const p=syncCleanPrint(id,v);if(!p&&v)return;np++;pr=pr.filter(x=>x.id!==id);if(p)pr.push(p)}
     else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
   let ok=true;
   if(nd)ok=saveDone()&&ok;if(res.length)ok=store.set(RES_KEY,JSON.stringify(results))&&ok;
   if(nh){h.sort((a,b)=>a.hid-b.hid);histMem=h;ok=store.set(HIST_KEY,JSON.stringify(h))&&ok;updExamBtn();if(HV&&!X&&!$("study").hidden)renderHistory()}
+  if(np){ok=putPrints(pr)&&ok;prnShown();if(!$("goBg").hidden&&goMode==="print")renderPrints()}
   if(nd||res.length)syncRefresh(new Set(res));
   return ok}
 /* ten sam arkusz otwarty na ekranie wyniku albo zapamiętany pod „Wynik arkusza” */
@@ -1182,10 +1198,11 @@ async function syncRun(){
     const d=await syncPost("/sync",{code:s.code,start:s.start||"",rev:s.rev||0,now:Date.now(),items});
     s=syncState();if(!s||s.code!==s0.code)break;               // w trakcie odłączono urządzenie
     const nq=syncQueue();Object.keys(sent).forEach(k=>{if(nq[k]===sent[k])delete nq[k]});drop.forEach(k=>delete nq[k]);
+    const full=d.p&&!s.p;if(full)syncPrints(nq);
     syncPutQueue(nq);
     if(!syncApply(d.items))throw new Error("Brak miejsca w pamięci przeglądarki – nie zapisano danych z innych urządzeń.");
-    s.rev=d.rev;s.at=Date.now();delete s.start;store.set(SYNC_KEY,JSON.stringify(s));
-    if(!d.more&&!Object.keys(nq).length)break}
+    if(full)s.p=1;const again=full&&s.rev>0;s.rev=again?0:d.rev;s.at=Date.now();delete s.start;store.set(SYNC_KEY,JSON.stringify(s));
+    if(!d.more&&!again&&!Object.keys(nq).length)break}
     syncLast=Date.now();syncFails=0}
   catch(e){err=e;syncErr=e.message;
     if(e.gone&&!(syncState()||{}).start){syncOff();syncErr="Dane tego kodu usunięto z serwera – synchronizacja jest wyłączona. Postęp w tym urządzeniu został."}}
@@ -1271,10 +1288,10 @@ function syncUI(){syncButton();if($("syBg").hidden)return;const s=syncState(),vi
         +'<details id="syQr"'+(TOUCH?"":" open")+'><summary>Kod QR</summary><div></div><p class="appn">Po zeskanowaniu naciśnij „Połącz”. Na iPhonie QR otwiera Safari – w zainstalowanej aplikacji przepisz kod ręcznie.</p></details>'
         +'<p class="appn"><b>Zapisz kod i nie udostępniaj go publicznie.</b> Kto go ma, widzi i może zmienić Twój postęp. Zgubionego nie da się odzyskać.</p>'
         +'<details><summary>Odłącz lub usuń dane</summary><div class="btns sybt"><button data-sy="off">Odłącz to urządzenie</button><button data-sy="del">Usuń dane z serwera</button></div></details>'
-      :'<p class="appn">Ten sam postęp na telefonie i komputerze, bez zakładania konta: zrobione zadania, wyniki, „do powtórki” i historia arkuszy. Rozpoczęty arkusz zostaje na urządzeniu, na którym go rozwiązujesz.</p>'
+      :'<p class="appn">Ten sam postęp na telefonie i komputerze, bez zakładania konta: zrobione zadania, wyniki, „do powtórki”, historia arkuszy i lista wydruków. Rozpoczęty arkusz zostaje na urządzeniu, na którym go rozwiązujesz.</p>'
         +'<div class="btns sybt"><button class="pri" data-sy="new">Włącz i pokaż kod</button></div>'
         +'<label for="syIn">Mam już kod z innego urządzenia</label><div class="syr"><input type="text" id="syIn" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go"><button data-sy="join">Połącz</button></div>'
-        +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane. <button type="button" class="lnk" data-priv>Prywatność</button></p>'}
+        +'<p class="appn">Na serwer (Cloudflare) trafiają: zrobione zadania, wyniki i ukończone arkusze razem z wpisanymi odpowiedziami i rozwiązaniami oraz lista wydruków z ich nazwami. Bez imienia i e-maila. Dane nieużywane przez rok są usuwane. <button type="button" class="lnk" data-priv>Prywatność</button></p>'}
   syncDrawQr();
   const[m,c]=syncStatus(),st=$("sySt");st.textContent=m;st.className="st "+c;
   box.querySelectorAll('[data-sy="new"],[data-sy="join"],[data-sy="now"],[data-sy="del"]').forEach(b=>{b.disabled=syncBusy})}
@@ -1685,12 +1702,12 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
       const g=document.createElement("optgroup");g.label=name;a.forEach(s=>{const o=document.createElement("option");o.value=s.k;o.textContent=s.sheet;g.appendChild(o)});sel.appendChild(g)});
     sel.value=go.sheet[go.level];
     const sh=SHEETS[sel.value],pts=sheetPts(sh),nh=loadHist().length;
-    $("goI").textContent=rnd?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 35":"Ok. 13")+" zadań · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt"+(pr?".":" · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.");
+    $("goI").textContent=rnd?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 25 zamkniętych (25 pkt) i 10 otwartych (25 pkt), przemieszane":"Ok. 13 zadań, same otwarte")+" · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt"+(pr?".":" · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.");
     $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=pr}
   /* karta tylko do arkusza, w którym są zadania zamknięte (losowy rozszerzony ich nie ma) */
   $("goKW").hidden=!pr||study||pick||(rnd?go.level!=="podstawowy":![...SHEETS[go.sheet[go.level]].items.keys()].some(id=>isClosed(byId[id])));
   if(pr){$("goT").textContent="Drukuj zadania";$("goM").placeholder=go.what==="rand"?RAND_NAME:go.what==="set"?setName():prnName(keepOwn(newPrint()));$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
-function openGo(mode,b){prnEd=0;goMode=mode;goFrom=b;go.undone=false;
+function openGo(mode,b){prnEd="";goMode=mode;goFrom=b;go.undone=false;
   if(mode!=="study"&&F.sheet){if(mode==="print")go.what="cke";go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
   goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
 function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet,what:go.what,grid:go.grid,card:go.card});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
@@ -1716,8 +1733,13 @@ const PRN_WHAT=["cke","rand","set","pick"],PRN_NAME={cke:"arkusz CKE",rand:"loso
 let picks=new Set(),prnBusy=false;
 /* odczyt zapamiętany, dopóki zapis się nie zmieni (okno drukowania pyta o listę kilka razy przy każdym kliknięciu); wpisów nie zmieniaj w miejscu */
 let prnRaw=null,prnMem=[];
+/* wydruk rozpoznajemy po liście zadań (skrót cyrb53): numer z kartki może się powtórzyć, gdy drukowano na dwóch urządzeniach */
+function prnHash(ids){let a=0xdeadbeef,b=0x41c6ce57;for(const ch of ids.join()){const c=ch.charCodeAt(0);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}
+  a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909);b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36).padStart(4,"0")}
+/* zapis listy: najnowsze PRN_MAX wydruków; które wypadły, znikają też z synchronizacji */
+function putPrints(a){a=a.slice().sort((x,y)=>y.t-x.t);const out=a.slice(PRN_MAX),ok=store.set(PRN_KEY,JSON.stringify(a.slice(0,PRN_MAX)));if(ok&&out.length)syncMark(...out.map(p=>"p:"+p.id));return ok}
 function loadPrints(){const raw=store.get(PRN_KEY)||"[]";if(raw===prnRaw)return prnMem;prnRaw=raw;
-  try{const a=JSON.parse(raw);prnMem=Array.isArray(a)?a.filter(p=>p&&p.nr&&Array.isArray(p.ids)&&p.ids.some(id=>byId[id])):[]}catch(e){prnMem=[]}return prnMem}
+  try{const a=JSON.parse(raw);prnMem=Array.isArray(a)?a.filter(p=>p&&p.nr&&Array.isArray(p.ids)&&p.ids.some(id=>byId[id])).map(p=>({...p,id:prnHash(p.ids)})):[]}catch(e){prnMem=[]}return prnMem}
 const pickList=()=>[...picks].filter(id=>byId[id]);
 function updPrintBtn(){const n=pickList().length;$("goPrn").textContent="Drukuj zadania"+(n?" (wybrane: "+n+")":"")}
 function togglePick(b){const id=b.dataset.pick,on=!picks.has(id);if(on)picks.add(id);else picks.delete(id);store.set(PICK_KEY,JSON.stringify([...picks]));markPicks();updPrintBtn()}
@@ -1735,27 +1757,28 @@ function newPrint(){const lv=go.level,w=go.what;let ids,name,k="";
 /* nazwa: p.name jest automatyczna, p.own wpisuje użytkownik (w oknie przed wydrukiem albo „Zmień nazwę” na liście); puste = automatyczna */
 const cleanName=s=>String(s||"").replace(/\s+/g," ").trim().slice(0,60),prnName=p=>cleanName(p.own)||p.name;
 function keepOwn(p){if(!p.own){const o=loadPrints().find(x=>x.ids.join()===p.ids.join());if(o&&o.own)p.own=o.own}return p}
+/* nazwa nad listą, gdy właśnie pokazane są rozwiązania tego wydruku */
+function prnShown(){const p=F.pr&&loadPrints().find(x=>x.id===F.pr.id);if(p){F.pr.name=prnName(p);F.pr.nr=p.nr;oneText()}}
 /* zmiana nazwy w wierszu listy (nie prompt(): przeglądarki wbudowane w aplikacje, np. Messengera, potrafią go blokować) */
-let prnEd=0;
-function editPrint(nr){prnEd=nr;const i=$("prnIn");if(i)i.remove();renderPrints();const n=$("prnIn");if(n){n.focus();n.select()}}
-function endEdit(save){const nr=prnEd,i=$("prnIn"),p=loadPrints().find(x=>x.nr===nr);if(!nr)return;
-  if(save&&i&&p){const n=cleanName(i.value),own=n===p.name?"":n;store.set(PRN_KEY,JSON.stringify(loadPrints().map(x=>x.nr===nr?{...x,own}:x)));
-    if(F.pr&&F.pr.nr===nr){F.pr.name=own||p.name;oneText()}}
-  prnEd=0;goRender();const b=$("goPLl").querySelector('[data-prn="'+nr+'"]');if(b)b.focus({preventScroll:true})}
+let prnEd="";                                  // id wydruku, którego nazwa jest edytowana
+function editPrint(id){prnEd=id;const i=$("prnIn");if(i)i.remove();renderPrints();const n=$("prnIn");if(n){n.focus();n.select()}}
+function endEdit(save){const id=prnEd,i=$("prnIn"),p=loadPrints().find(x=>x.id===id);if(!id)return;
+  if(save&&i&&p){const n=cleanName(i.value),own=n===p.name?"":n;putPrints(loadPrints().map(x=>x.id===id?{...x,own,mt:Date.now()}:x));syncMark("p:"+id);prnShown()}
+  prnEd="";goRender();const b=$("goPLl").querySelector('[data-prn="'+id+'"]');if(b)b.focus({preventScroll:true})}
 /* te same zadania drukowane jeszcze raz zachowują numer i własną nazwę */
 function savePrint(p){const a=loadPrints(),key=p.ids.join(),old=a.find(x=>x.ids.join()===key);
-  const r={...p,nr:old?old.nr:Math.max(0,...a.map(x=>x.nr))+1,t:Date.now()};store.set(PRN_KEY,JSON.stringify([r,...a.filter(x=>x!==old)].slice(0,PRN_MAX)));return r}
+  const r={...p,nr:old?old.nr:Math.max(0,...a.map(x=>x.nr))+1,t:Date.now(),id:prnHash(p.ids)};putPrints([r,...a.filter(x=>x!==old)]);syncMark("p:"+r.id);return r}
 let prnFmt=null;const prnDate=t=>(prnFmt||(prnFmt=new Intl.DateTimeFormat("pl-PL",{day:"numeric",month:"long",year:"numeric"}))).format(t);
 function renderPrints(){const a=loadPrints(),typed=$("prnIn")&&$("prnIn").value;$("goPL").hidden=goMode!=="print"||!a.length;$("goPLs").textContent="Twoje wydruki ("+a.length+")";
   if($("goPL").hidden||!$("goPL").open){$("goPLl").textContent="";return}   // zwinięta lista nie istnieje w DOM; powstaje po rozwinięciu
-  $("goPLl").innerHTML=a.map(p=>p.nr===prnEd?'<div class="prw1 pre"><label for="prnIn">Nazwa wydruku nr '+p.nr+'</label><input type="text" id="prnIn" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="'+esc(p.name)+'" value="'+esc(typed==null?prnName(p):typed)+'"><div class="btns"><button type="button" class="pri" data-pre="1">Zapisz</button><button type="button" data-pre="0">Anuluj</button></div></div>':'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(prnName(p))+"</b><span>"+(p.own?esc(p.name)+" · ":"")+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span> <button type="button" class="lnk" data-prn="'+p.nr+'" aria-label="Zmień nazwę wydruku nr '+p.nr+'"><span>Zmień nazwę</span><i aria-hidden="true">✎</i></button></div><div class="btns"><button type="button" class="pri" data-prs="'+p.nr+'">Rozwiązania</button><button type="button" data-prp="'+p.nr+'">Drukuj</button><button type="button" data-prx="'+p.nr+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
+  $("goPLl").innerHTML=a.map(p=>p.id===prnEd?'<div class="prw1 pre"><label for="prnIn">Nazwa wydruku nr '+p.nr+'</label><input type="text" id="prnIn" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="'+esc(p.name)+'" value="'+esc(typed==null?prnName(p):typed)+'"><div class="btns"><button type="button" class="pri" data-pre="1">Zapisz</button><button type="button" data-pre="0">Anuluj</button></div></div>':'<div class="prw1"><div><b>Nr '+p.nr+" · "+esc(prnName(p))+"</b><span>"+(p.own?esc(p.name)+" · ":"")+(p.level?esc(p.level)+" · ":"")+p.ids.length+" "+plural(p.ids.length)+" · "+prnDate(p.t)+'</span> <button type="button" class="lnk" data-prn="'+p.id+'" aria-label="Zmień nazwę wydruku nr '+p.nr+'"><span>Zmień nazwę</span><i aria-hidden="true">✎</i></button></div><div class="btns"><button type="button" class="pri" data-prs="'+p.id+'">Rozwiązania</button><button type="button" data-prp="'+p.id+'">Drukuj</button><button type="button" data-prx="'+p.id+'" aria-label="Usuń wydruk nr '+p.nr+' z listy">✕</button></div></div>').join("")}
 /* rozwiązania wydruku: zwykła lista, tylko zadania z wydruku, w tej samej kolejności i z numerami z kartki */
-function showPrint(p){F={...DEFAULT_FILTERS,pr:{nr:p.nr,name:prnName(p),ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
-function printsClick(e){const b=e.target.closest("button");if(!b)return;const d=b.dataset;if(d.pre){endEdit(d.pre==="1");return}const nr=+(d.prs||d.prp||d.prx||d.prn),p=loadPrints().find(x=>x.nr===nr);if(!p)return;
+function showPrint(p){F={...DEFAULT_FILTERS,pr:{id:p.id,nr:p.nr,name:prnName(p),ord:new Map(p.ids.map((id,i)=>[id,i])),num:printNums(p)}};clearHash();applyFilters();$("oneBar").scrollIntoView({block:"start"})}
+function printsClick(e){const b=e.target.closest("button");if(!b)return;const d=b.dataset;if(d.pre){endEdit(d.pre==="1");return}const id=d.prs||d.prp||d.prx||d.prn,p=loadPrints().find(x=>x.id===id);if(!p)return;
   if(d.prs){goFrom=null;closeGo();showPrint(p)}
-  else if(d.prn)editPrint(nr);
+  else if(d.prn)editPrint(id);
   else if(d.prp)doPrint({...p,grid:go.grid,card:go.card});
-  else if(confirm("Usunąć wydruk nr "+nr+" („"+prnName(p)+"”) z listy?")){store.set(PRN_KEY,JSON.stringify(loadPrints().filter(x=>x.nr!==nr)));renderPrints()}}
+  else if(confirm("Usunąć wydruk nr "+p.nr+" („"+prnName(p)+"”) z listy?")){putPrints(loadPrints().filter(x=>x.id!==id));syncMark("p:"+id);renderPrints()}}
 
 /* kratka jako rysunek wektorowy: tło CSS przeglądarki domyślnie pomijają na wydruku */
 function gridSVG(h){let d="";for(let x=0;x<=PG_W;x+=5)d+="M"+x+" 0V"+h;for(let y=0;y<=h;y+=5)d+="M0 "+y+"H"+PG_W;
@@ -1805,7 +1828,7 @@ async function doPrint(p){if(prnBusy)return;prnBusy=true;const st=$("goI"),btn=$
     setTimeout(()=>{const c=()=>{["pointerdown","keydown"].forEach(x=>removeEventListener(x,c,true));if(!prnBusy)prnClean()};["pointerdown","keydown"].forEach(x=>addEventListener(x,c,true))},800);
   }catch(e){prnClean();alert(e.message||"Nie udało się przygotować wydruku.")}
   finally{prnBusy=false;btn.disabled=false;st.textContent=old}}
-function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);$("goPL").addEventListener("toggle",()=>{if(!$("goPL").open)prnEd=0;renderPrints()});
+function initPrint(){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();$("goPrn").onclick=e=>openGo("print",e.currentTarget);$("goPLl").addEventListener("click",printsClick);$("goPL").addEventListener("toggle",()=>{if(!$("goPL").open)prnEd="";renderPrints()});
   $("goPLl").addEventListener("keydown",e=>{if(e.target.id!=="prnIn")return;if(e.key==="Enter"){e.preventDefault();endEdit(true)}else if(e.key==="Escape"){e.stopPropagation();endEdit(false)}});
   $("goM").onkeydown=e=>{if(e.key==="Enter")e.target.blur()};$("goG").onchange=e=>{go.grid=e.target.checked};$("goK2").onchange=e=>{go.card=e.target.checked};document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pick]");if(b)togglePick(b)});
   addEventListener("storage",e=>{if(e.key===PICK_KEY||e.key===null){picks=new Set(parseIds(store.get(PICK_KEY)));updPrintBtn();markPicks()}})}
@@ -1986,23 +2009,22 @@ function bindFracZoom(){let pt="mouse";
 const IMG_FIT_MAX=3,IMG_ZOOM=2.2,IMG_PINCH=6;  // najwyżej ile razy większy od oryginału po otwarciu; przybliżenie po kliknięciu (telefon); granica dla dwóch palców
 let izFrom=null,izK=1,izAt=0,izOvf="";
 function imgFit(){const im=$("izImg"),w=im.naturalWidth||+izFrom.getAttribute("width")||300,h=im.naturalHeight||+izFrom.getAttribute("height")||300;
-  return[w,h,Math.min((innerWidth-24)/w,(innerHeight-(innerHeight<500?24:120))/h,IMG_FIT_MAX)]}   // telefon poziomo: cała wysokość na rysunek
+  return[w,h,innerWidth<=640?Math.min(innerWidth/w,(innerHeight-120)/h):Math.min((innerWidth-24)/w,(innerHeight-(innerHeight<500?24:120))/h,IMG_FIT_MAX)]}   // telefon poziomo: cała wysokość na rysunek
 function sizeImg(){const im=$("izImg"),[w,h,f]=imgFit(),big=izK>1.02;im.style.width=w*f*izK+"px";im.style.height=h*f*izK+"px";im.classList.toggle("izb",big);
   $("izHint").textContent=(TOUCH?"Dotknij rysunku":"Kliknij rysunek")+(big?": cały":": przybliż")+(TOUCH?" · dwa palce: wielkość":"")}
 /* przybliżenie k; punkt rysunku o ułamkowych współrzędnych (fx, fy) trafia w miejsce ekranu (cx, cy) */
 function zoomImg(k,fx,fy,cx,cy){const im=$("izImg"),bg=$("izBg");izK=k;sizeImg();const n=im.getBoundingClientRect();
   bg.scrollLeft+=n.left+fx*n.width-cx;bg.scrollTop+=n.top+fy*n.height-cy}
 const fracIn=(el,x,y)=>{const r=el.getBoundingClientRect();return[(x-r.left)/r.width,(y-r.top)/r.height]};
-function openImg(el,x,y){izFrom=el;izK=1;izAt=Date.now();const im=$("izImg"),tw=el.clientWidth||1,p=x===undefined?[.5,.5]:fracIn(el,x,y);im.onload=sizeImg;im.src=el.currentSrc||el.src;
+/* otwiera się zawsze cały rysunek (na telefonie na szerokość ekranu); przybliżanie dopiero dotknięciem lub dwoma palcami */
+function openImg(el){izFrom=el;izK=1;izAt=Date.now();const im=$("izImg");im.onload=sizeImg;im.src=el.currentSrc||el.src;
   izOvf=document.body.style.overflow;document.body.style.overflow="hidden";$("izBg").hidden=false;sizeImg();
-  const [w,,f]=imgFit(),gain=w*f/tw;                                     // telefon: szeroki rysunek i tak wypełnia ekran – od razu przybliż dotknięte miejsce
-  if(innerWidth<=640&&gain<1.25)zoomImg(1.9/gain,p[0],p[1],innerWidth/2,innerHeight/2);
   $("izClose").focus({preventScroll:true})}
 function closeImg(){$("izBg").hidden=true;$("izImg").onload=null;$("izImg").removeAttribute("src");document.body.style.overflow=izOvf;
   if(izFrom&&izFrom.isConnected)izFrom.focus({preventScroll:true});izFrom=null}
 function toggleImg(x,y){const p=fracIn($("izImg"),x,y);zoomImg(izK>1.02?1:innerWidth>700&&!TOUCH?1.6:IMG_ZOOM,p[0],p[1],innerWidth/2,innerHeight/2)}
 function bindImgZoom(){const bg=$("izBg"),fig=e=>e.target.closest&&e.target.closest("img.fi");
-  document.addEventListener("click",e=>{const im=fig(e);if(im)openImg(im,e.clientX,e.clientY)});
+  document.addEventListener("click",e=>{const im=fig(e);if(im)openImg(im)});
   let pz=null;const two=e=>{const[a,b]=e.touches;return{d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1,x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2}};
   bg.addEventListener("touchstart",e=>{pz=e.touches.length===2?two(e):null},{passive:true});
   bg.addEventListener("touchmove",e=>{if(!pz||e.touches.length!==2)return;e.preventDefault();const t=two(e),p=fracIn($("izImg"),pz.x,pz.y);

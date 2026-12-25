@@ -312,7 +312,7 @@ body:has(.mbg:not([hidden])){overflow:hidden}}   /* strona pod oknem nie przewij
 #izClose{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:max(10px,env(safe-area-inset-right,0px));width:44px;height:44px;padding:0;border-radius:50%;font-size:1.1rem;background:var(--card);color:var(--tx)}
 .izh{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:max-content;max-width:calc(100vw - 24px);padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.7);color:#fff;font-size:.85rem;text-align:center;pointer-events:none;animation:izh 4s forwards}
 @keyframes izh{0%,80%{opacity:1}100%{opacity:0}}
-@media (max-height:499px){.izm{padding:12px}}
+@media (max-width:640px){.izm{padding:60px 0}.izm img{border-radius:0}}@media (max-height:499px){.izm{padding:12px}}
 /* kilka sposobów rozwiązania – zakładki */
 .sps{margin-top:12px;scroll-margin-top:76px}.spq{font-size:.85rem;color:var(--mut);margin-bottom:6px}
 .spn{display:flex;flex-wrap:wrap;gap:6px}.spn button{border-radius:999px;padding:7px 14px;font-weight:600;font-size:.88rem}.spn button[aria-selected="true"]{background:var(--ac);border-color:var(--ac);color:var(--card)}

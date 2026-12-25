@@ -2,12 +2,13 @@
    - POST /sync       {code, start:""|"nowy"|"dolacz", rev, now, items:[{k, t, v}]}
                       -> {rev, more, items:[{k, v}]}  (zmiany z innych urządzeń od wersji rev)
    - POST /sync/usun  {code} -> usuwa wszystkie dane tego kodu
-   Klucze: "d:<id>" zrobione (v: 0|1), "r:<id>" ostatni wynik zadania, "h:<chwila>" arkusz z historii (null = usunięty).
+   Klucze: "d:<id>" zrobione (v: 0|1), "r:<id>" ostatni wynik zadania, "h:<chwila>" arkusz z historii (null = usunięty),
+   "p:<skrót listy zadań>" wydruk (null = usunięty); odpowiedź ma p:1, bo strona wysyła wydruki tylko serwerowi, który je zna.
    Każdy kod ma własny Durable Object z SQLite. Konflikt: wygrywa nowsza zmiana (t) – osobno dla każdego klucza;
    przegrana wersja wraca do urządzenia zastąpiona aktualną. Dane nieużywane przez rok są kasowane (alarm). */
 
 const CODE_RE = /^[0-9A-HJKMNP-TV-Z]{16}$/;            // Crockford base32: 80 losowych bitów
-const KEY_RE = /^(d:|r:)[\w.-]{1,120}$|^h:\d{10,16}$/;
+const KEY_RE = /^(d:|r:)[\w.-]{1,120}$|^h:\d{10,16}$|^p:[0-9a-z]{4,16}$/;
 const MAX_BODY = 1.5e6, MAX_ITEMS = 500, MAX_ITEM = 5e5, MAX_DB = 20e6;   // znaki / sztuki / znaki / bajty na kod
 const PAGE_ITEMS = 500, PAGE_SIZE = 8e5;
 const DAY = 864e5, KEEP = 365 * DAY, PER_MIN = 120;
@@ -42,6 +43,13 @@ function cleanValue(k, v) {
     return JSON.stringify(o);
   }
   if (v === null) return "null";
+  if (k[0] === "p") {
+    if (typeof v !== "object" || !Array.isArray(v.ids)) return undefined;
+    const str = (x, n) => typeof x === "string" ? x.slice(0, n) : "";
+    const ids = v.ids.filter(x => typeof x === "string" && /^[\w.-]{1,120}$/.test(x));
+    if (!ids.length || ids.length !== v.ids.length || ids.length > 2000) return undefined;
+    return JSON.stringify({ nr: int(v.nr, 1e6), name: str(v.name, 120), own: str(v.own, 60), k: str(v.k, 120), level: str(v.level, 20), grid: !!v.grid, card: !!v.card, t: int(v.t, 1e14), mt: int(v.mt, 1e14), ids });
+  }
   if (typeof v !== "object" || Array.isArray(v) || "h:" + v.hid !== k || typeof v.k !== "string" || !Array.isArray(v.ids)) return undefined;
   const s = JSON.stringify(v);
   return s.length <= MAX_ITEM ? s : undefined;
@@ -105,7 +113,7 @@ export class Sync {
       if (own.has(r.k)) continue;                     // urządzenie samo to właśnie wysłało (albo dostaje w „lost”)
       size += r.v.length; out.push({ k: r.k, v: JSON.parse(r.v) });
     }
-    return { rev: more ? last : rev, more, items: out };
+    return { rev: more ? last : rev, more, items: out, p: 1 };
   }
 
   async wipe() { await this.ctx.storage.deleteAlarm(); await this.ctx.storage.deleteAll(); }
