@@ -575,7 +575,7 @@ TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type];
 const AI_ALL = JSON.parse(document.getElementById("ai-tasks-data").textContent), AI_TASKS = AI_ALL.filter(t=>t.stan!=="glowna"), aiExtra = t=>!!t.ai&&t.stan0!=="glowna";
 TASKS.push(...AI_ALL.filter(t=>t.stan==="glowna"));
 AI_ALL.forEach((t,i)=>{Object.assign(t,{ai:true,stan0:t.stan,options:t.options||null,i:TASKS.length+i,kind:TYPE_LABEL[t.type],formulas:t.formulas||["2023"],also:[],review:[],sheet:"Zadanie ułożone przez AI",number:t.id,page:"–",sheetKey:0,numKey:0});byId[t.id]=t});
-const aiNote=(t,study)=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE'+(aiExtra(t)?" i może zawierać błędy.":". Sprawdził je autor strony, ale nadal może zawierać błędy.")+(study?"":" Jeśli coś się nie zgadza, zgłoś błąd.")+'</p>':"";
+const aiNote=t=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE'+(aiExtra(t)?" i może zawierać błędy.":". Sprawdził je autor strony, ale nadal może zawierać błędy.")+" Jeśli coś się nie zgadza, zgłoś błąd."+'</p>':"";
 const SECTIONS = [...new Set(TASKS.map(t=>t.section))].sort((a,b)=>a.localeCompare(b,"pl"));
 /* arkusze: klucz „poziom|nazwa” -> zadania z numerem i stroną w TYM arkuszu (zadanie scalone należy do dwóch arkuszy) */
 const sheetKeyOf = name => {const m=String(name).match(/^(\S+) (\d{4})/);return m?(+m[2])*100+(MONTHS[m[1]]||0):0};
@@ -1146,14 +1146,14 @@ async function copyText(txt){try{await navigator.clipboard.writeText(txt);return
 /* =====================================================================
    6. ZGŁASZANIE BŁĘDÓW (Web3Forms + kopiowanie)
    ===================================================================== */
-let reportTask=null;
+let reportTask=null,reportFrom=null;
 function reportText(t,when){return["ZGŁOSZENIE BŁĘDU W ZADANIU","ID zadania: "+t.id,"Data zgłoszenia: "+(when||new Date().toISOString()),"Arkusz: "+t.sheet+" ("+t.level+")","Numer zadania: "+t.number,"Strona PDF arkusza: "+t.page,"Kategoria: "+$("rpCat").value,"Opis: "+($("rpDesc").value.trim()||"(brak opisu)"),"","Aktualna treść zadania (question):",t.question+(t.options?"\n"+["A","B","C","D"].map(k=>k+". "+t.options[k]).join("\n"):"")].join("\n")}
 function setStatus(msg,cls){const s=$("rpSt");s.textContent=msg;s.className="st "+(cls||"")}
-function openReport(id){reportTask=byId[id];const t=reportTask;
+function openReport(id){reportFrom=document.activeElement;reportTask=byId[id];const t=reportTask;
   $("rpPrev").innerHTML="<b>ID:</b> "+esc(t.id)+"<br><b>Arkusz:</b> "+esc(t.sheet)+" · <b>zadanie:</b> "+esc(t.number)+" · <b>strona PDF:</b> "+t.page;
   const c=$("rpCat");c.innerHTML="";REPORT_CATEGORIES.forEach(x=>{const o=document.createElement("option");o.textContent=x;c.appendChild(o)});
   $("rpDesc").value="";setStatus("");$("rpSend").disabled=false;$("rpBg").hidden=false;$("rpDesc").focus()}
-function closeReport(){$("rpBg").hidden=true;reportTask=null}
+function closeReport(){$("rpBg").hidden=true;reportTask=null;if(reportFrom&&reportFrom.isConnected)reportFrom.focus({preventScroll:true});reportFrom=null}
 async function sendReport(){
   const t=reportTask;if(!t)return;
   if(!$("rpDesc").value.trim()){setStatus("Opisz krótko problem przed wysłaniem.","er");$("rpDesc").focus();return}
@@ -1182,10 +1182,11 @@ function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floo
 function startStudy(list){loadSolutions();stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
 function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
+const studyRep=t=>'<div class="foot"><button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd w zadaniu</button></div>';
 function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
-  const t=S.list[S.i],bl=blankParts(t);S.answered=false;
-  let h=head()+'<div class="card">'+aiNote(t,true)+'<div class="bds" style="margin:'+(t.ai?"8px":"0")+' 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+"</div>"+coreNote(t)
+  const t=S.list[S.i],bl=blankParts(t);S.answered=false;S.fin=S.ai=null;
+  let h=head()+'<div class="card">'+aiNote(t)+'<div class="bds" style="margin:'+(t.ai?"8px":"0")+' 0 8px"><span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+"</div>"+coreNote(t)
    +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
@@ -1193,18 +1194,18 @@ function renderStudy(){
   else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="'+aiHint("wskaże błąd albo poprowadzi dalej")+'" autocapitalize="off" spellcheck="false"></textarea>')+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else if(t.type==="proof"){h+=aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea>')+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
-  h+='<div id="sFb"></div></div>';setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;if(t.type==="open"||t.type==="proof")aiCheck();const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
+  h+='<div id="sFb"></div>'+studyRep(t)+"</div>";setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;if(t.type==="open"||t.type==="proof")aiCheck();const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML){
-  const t=S.list[S.i];S.answered=true;S.res.push({t,ok});recordResult(t.id,ok);
+  const t=S.list[S.i];S.answered=true;if(!S.rs){S.res.push({t,ok});recordResult(t.id,ok)}   // S.rs – odtwarzanie po odświeżeniu
   document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);
   const sim=similarTo(t,SIM_STUDY,new Set(S.list.map(x=>x.id)));S.sim=sim.map(x=>x.t);
   $("sFb").innerHTML='<div class="fb '+(ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
    +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button>"+(sim.length?'<button id="sSim"'+(ok?"":' class="simw"')+">Poćwicz podobne ("+sim.length+")</button>":"")+"</div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
-function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();
+function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();S.fin={k:"abcd",v:k};
   document.querySelectorAll(".optb").forEach(b=>{b.disabled=true;if(b.dataset.opt===good)b.classList.add("good");else if(b.dataset.opt===k)b.classList.add("bad")});
   finishItem(k===good,k===good?"Dobrze! Poprawna odpowiedź: <b>"+good+"</b>.":"Niepoprawnie. Poprawna odpowiedź: <b>"+good+"</b>.")}
 function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim()),got=[...document.querySelectorAll("[data-pf]")].map(g=>{const b=g.querySelector('[aria-pressed="true"]');return b?b.dataset.v:""});
-  if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}
+  if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}S.fin={k:"pf"};
   const ok=got.every((v,i)=>v===want[i]);document.querySelectorAll("#sCheck").forEach(b=>b.disabled=true);document.querySelectorAll("tr[data-pf]").forEach((r,k)=>{r.classList.add(got[k]===want[k]?"good":"bad");r.querySelectorAll("button").forEach(x=>x.disabled=true)});
   finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t))}
 function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,ok=!skip&&c===good.length;
@@ -1212,7 +1213,9 @@ function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document
   let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb)}
-function checkOpen(skip){if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
+function selfCheck(ok){S.fin={k:"self",ok};document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.")}
+function overrideUI(){const b=$("sOverride");document.querySelector("#sFb .fb").className="fb good";if(b)b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku."}
+function checkOpen(skip){S.fin={k:"open",skip};if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
   $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip").forEach(b=>b.disabled=true);   // przyciski matematyczne dalej działają w polu rozwiązania
   let fb=ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
   const al=answerLines(t.answer).split("\n");
@@ -1228,7 +1231,7 @@ function renderSummary(){
   if(!bad.length)h+='<p>Wszystkie zadania zaliczone. Świetnie!</p>';
   else{h+="<h3>Do powtórki</h3>";bad.forEach(r=>{const t=r.t;
     h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+"</span></div></div><div class=\"d\">"+rich(t.question)+optionsHTML(t)+"</div>"
-     +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details></div>"})}
+     +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>"+studyRep(t)+"</div>"})}
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.addEventListener("visibilitychange",aiRetryNet);addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
   addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>sheetOf(x).level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
@@ -1242,13 +1245,14 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
   $("studyBody").addEventListener("change",e=>{if(X&&X.done&&e.target.dataset.xp)setExamPts(e.target.dataset.xp,+e.target.value)});
   $("studyBody").addEventListener("click",e=>{if(X){examClick(e);return}if(HV){histClick(e);return}if(!S)return;const b=e.target.closest("button");if(!b)return;
     if(b.id==="sExit"){closeStudy();return}
+    if(b.dataset.report){openReport(b.dataset.report);return}
     if(b.dataset.opt&&!S.answered){checkAbcd(b.dataset.opt);return}
     if(b.closest("[data-pf]")&&!S.answered){const g=b.closest("[data-pf]");g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));return}
     if(b.id==="sCheck"&&!S.answered){S.list[S.i].type==="pf"?checkPf():checkOpen(false);return}
     if(b.id==="sSkip"&&!S.answered){checkOpen(true);return}
     if(b.dataset.ins!==undefined){const f=curField();if(f)insertMath(+b.dataset.ins,f);return}
-    if(b.dataset.self!==undefined&&!S.answered){const ok=b.dataset.self==="1";document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.");return}
-    if(b.id==="sOverride"){const r=S.res[S.res.length-1];r.ok=true;recordResult(r.t.id,true,true);const fb=document.querySelector("#sFb .fb");fb.className="fb good";b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku.";return}
+    if(b.dataset.self!==undefined&&!S.answered){selfCheck(b.dataset.self==="1");return}
+    if(b.id==="sOverride"){const r=S.res[S.res.length-1];r.ok=true;recordResult(r.t.id,true,true);S.fin.ov=true;overrideUI();return}
     if(b.id==="sAi"){aiStudy(b);return}
     if(b.id==="sNext"){S.i++;renderStudy();return}
     if(b.id==="sSim"){S.list=[...S.list.slice(0,S.i+1),...S.sim,...S.list.slice(S.i+1)];S.i++;renderStudy();return}
@@ -1498,9 +1502,10 @@ function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientW
   el.onpointerover=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i)};
   el.onpointerout=ev=>{if(ev.pointerType==="mouse"&&ev.target.closest(".thit"))hide()};
   el.onclick=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i);else hide()}}
+function openHist(hid){let x=loadHist().find(v=>String(v.hid)===String(hid));if(!x)return;x=JSON.parse(JSON.stringify(x));x.ids=x.ids.filter(id=>byId[id]);x.pts=x.pts||{};x.auto=x.auto||{};x.ans=x.ans||{};x.hist=true;X=x;renderExamResult()}
 function histClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.id==="hClose"){closeStudy();updExamBtn();return}
-  if(b.dataset.hopen){let x=loadHist().find(v=>String(v.hid)===b.dataset.hopen);if(!x)return;x=JSON.parse(JSON.stringify(x));x.ids=x.ids.filter(id=>byId[id]);x.pts=x.pts||{};x.auto=x.auto||{};x.ans=x.ans||{};x.hist=true;X=x;renderExamResult();return}
+  if(b.dataset.hopen){openHist(b.dataset.hopen);return}
   if(b.dataset.hdel){if(!confirm("Usunąć ten arkusz z historii? Tego nie da się cofnąć."))return;histDel(+b.dataset.hdel);renderHistory();updExamBtn()}}
 
 /* =====================================================================
@@ -1574,6 +1579,9 @@ function aiField(ta){return'<div class="aifld">'+ta+'<span class="aiic" title="T
 /* przy polach, których treść może trafić do AI */
 function aiPrivHTML(exam){return'<p class="aipr">'+(exam?"Po zakończeniu arkusza wpisana treść może zostać wysłana do oceny przez sztuczną inteligencję (Cloudflare Workers AI) – tylko po akceptacji zasad.":"„Oceń z AI” wysyła wpisaną treść do sztucznej inteligencji (Cloudflare Workers AI).")+' Nie wpisuj danych osobowych. <button type="button" class="lnk" data-priv>Zasady i prywatność</button></p>'}
 function aiBarHTML(any){return'<div class="aibar" id="sAiBox"><button id="sAi">Oceń z AI</button><span class="xmeta">'+(any?"AI oceni wpisane rozwiązanie, wskaże błąd albo poprowadzi dalej.":"Wpisz swoje obliczenia w polu „Twoje rozwiązanie” powyżej, a AI je oceni.")+"</span></div>"}
+/* ocena AI w miejscu przycisku; wzory składane tylko w niej (rozwiązanie wyżej jest już złożone) */
+function aiStudyShow(o){S.ai=o;const box=$("sAiBox"),w=$("sWork");if(w)w.disabled=true;if(!box)return;
+  const node=document.createElement("div");node.className="aiw";node.innerHTML=aiHTML(o,S.list[S.i].points);box.replaceWith(node);typeset(node)}
 async function aiStudy(b){if(aiBusy||!S)return;const t=S.list[S.i],w=$("sWork"),work=w?w.value.trim():"",res=$("sIn")?$("sIn").value.trim():"";
   const msg=m=>aiMsg(b,m);
   if(!work&&!res){msg("Wpisz najpierw swoje rozwiązanie (albo chociaż wynik).");if(w){w.disabled=false;w.focus()}return}
@@ -1583,11 +1591,9 @@ async function aiStudy(b){if(aiBusy||!S)return;const t=S.list[S.i],w=$("sWork"),
   aiBusy=true;b.disabled=true;b.textContent="Oceniam…";msg("");
   try{const d=await aiFetch(()=>[aiItem(t,res,work)]),o=d.oceny[0];if(!S||S.list[S.i]!==t)return;
     if(w)w.disabled=true;const full=o.punkty>=t.points;
-    if(t.type==="proof"&&!S.answered){finishItem(full,aiHTML(o,t.points));return}
-    const box=$("sAiBox");let node=null;
-    if(box){node=document.createElement("div");node.className="aiw";node.innerHTML=aiHTML(o,t.points);box.replaceWith(node)}
-    if(full){const r=S.res[S.res.length-1];if(r&&r.t===t&&!r.ok){r.ok=true;recordResult(t.id,true,true);const fb=document.querySelector("#sFb .fb");if(fb)fb.className="fb good"}}
-    if(node)typeset(node)}   // wzory składane tylko w nowej ocenie (rozwiązanie wyżej jest już złożone)
+    if(t.type==="proof"&&!S.answered){S.fin={k:"ai",o,ok:full};finishItem(full,aiHTML(o,t.points));return}
+    aiStudyShow(o);
+    if(full){const r=S.res[S.res.length-1];if(r&&r.t===t&&!r.ok){r.ok=true;recordResult(t.id,true,true);const fb=document.querySelector("#sFb .fb");if(fb)fb.className="fb good"}}}
   catch(e){b.disabled=aiEmpty();b.textContent=aiEmpty()?"Oceń z AI":"Spróbuj ponownie";msg(e.message)}
   finally{aiBusy=false}}
 /* arkusz: które zadania wysłać (niezaliczone otwarte – bez luk – i dowody, z wpisaną treścią) */
@@ -2571,10 +2577,51 @@ function bindImgZoom(){const bg=$("izBg"),fig=e=>e.target.closest&&e.target.clos
   addEventListener("resize",()=>{if(!bg.hidden)sizeImg()})}
 
 /* =====================================================================
+   9g. POWRÓT PO ODŚWIEŻENIU (np. pasek „Są nowe zadania”): nauka, arkusz na czas, wynik i historia otwierają się w tym samym miejscu.
+       - VIEW_KEY w sessionStorage: zapis przy wyjściu ze strony lub schowaniu karty, znika po zamknięciu karty,
+       - nauka: lista zadań, wyniki, wpisana treść i sprawdzona odpowiedź (S.fin – jak sprawdzono, S.ai – ocena AI); sprawdzenie
+         odtwarza się przy S.rs = true, żeby nie zapisać wyniku drugi raz. Arkusz ma własny zapis (EXAM_KEY), tu tylko to, że był otwarty.
+   ===================================================================== */
+const VIEW_KEY="cke_view_v1",RELOAD_MAX=15000;   // ms: tyle może trwać odświeżenie, żeby arkusz nie pytał o czas nieobecności
+const pfPicked=()=>[...document.querySelectorAll("#studyBody [data-pf]")].map(g=>{const b=g.querySelector('[aria-pressed="true"]');return b?b.dataset.v:""});
+function saveView(){let v={};
+  if(!$("study").hidden){
+    if(X)v=X.hist?{m:"hres",hid:X.hid}:{m:"exam"};
+    else if(HV)v={m:"hist"};
+    else if(S)v={m:"study",ids:S.list.map(t=>t.id),i:S.i,res:S.res.map(r=>[r.t.id,r.ok]),fin:S.answered?S.fin:null,ai:S.ai,
+      in:$("sIn")?$("sIn").value:"",work:$("sWork")?$("sWork").value:"",blk:[...document.querySelectorAll("#studyBody .blk")].map(b=>b.value),pf:pfPicked()};
+    v.y=$("study").scrollTop}
+  sess.set(VIEW_KEY,v)}
+function restoreStudy(v){const ok=id=>!!byId[id],cur=v.ids[v.i],list=v.ids.filter(ok).map(id=>byId[id]);if(!list.length)return;
+  startStudy(list);S.i=v.ids.slice(0,v.i).filter(ok).length;S.res=v.res.filter(r=>ok(r[0])).map(r=>({t:byId[r[0]],ok:r[1]}));renderStudy();
+  if(!ok(cur))return;   // podsumowanie albo zadanie usunięte z bazy
+  if($("sIn"))$("sIn").value=v.in;if($("sWork"))$("sWork").value=v.work;
+  document.querySelectorAll("#studyBody .blk").forEach((b,k)=>{b.value=v.blk[k]||""});
+  document.querySelectorAll("#studyBody [data-pf]").forEach((g,k)=>g.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v.pf[k])));
+  const f=v.fin,last=S.res[S.res.length-1];if(!f)return;
+  S.rs=true;
+  try{if(f.k==="abcd")checkAbcd(f.v);else if(f.k==="pf"){if(pfPicked().every(Boolean))checkPf()}else if(f.k==="open")checkOpen(f.skip);
+    else if(f.k==="self")selfCheck(f.ok);else if(f.k==="ai"){if($("sWork"))$("sWork").disabled=true;S.fin=f;finishItem(f.ok,aiHTML(f.o,S.list[S.i].points))}}
+  finally{S.rs=false}
+  if(!S.answered){S.res.pop();return}
+  if(f.ov)overrideUI();if(v.ai)aiStudyShow(v.ai);
+  if(last&&last.ok)document.querySelector("#sFb .fb").className="fb good"}
+function restoreView(){const v=sess.get(VIEW_KEY),nav=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];sess.set(VIEW_KEY,{});
+  if(!v.m||location.hash&&!(nav&&nav.type==="reload"))return;   // link do zadania otwarty w tej samej karcie
+  try{
+    if(v.m==="study")restoreStudy(v);
+    else if(v.m==="exam"){X=loadExam();if(!X)return;if(X.away&&Date.now()-X.away<RELOAD_MAX){delete X.away;saveExam()}openExam()}
+    else if(v.m==="hist"||v.m==="hres"){renderHistory();if(v.m==="hres")openHist(v.hid)}
+  }catch(e){console.error(e);closeStudy();return}
+  const st=$("study"),y=v.y||0;st.scrollTop=y;const y1=st.scrollTop;
+  if(y1<y)loadSolutions().then(()=>{if(st.scrollTop===y1)st.scrollTop=y})}   // rozwiązanie doczytuje się chwilę później
+function initView(){restoreView();addEventListener("pagehide",saveView);document.addEventListener("visibilitychange",()=>{if(document.hidden)saveView()})}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initSync();initRemote();
+bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initView();initSync();initRemote();
 
 </script>
 </body>

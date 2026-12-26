@@ -28,18 +28,19 @@ python build_site.py
 
 ```
 node testy/uruchom.mjs            # wszystko, ok. minuty – uruchom przed każdym wypchnięciem
-node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, synchronizacja
+node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja
 ```
 
 Otwierają gotowy `index.html` w niewidocznym Chrome (komputer i telefon), klikają i na końcu wypisują, co działa, a co nie. Wymagania: Node 22+, Chrome (inna ścieżka: zmienna `CHROME`), internet (MathJax), a dla synchronizacji raz `npm install` w `ai-worker/` (bez tego grupa jest pomijana).
 
-- `dane` – czy strona jest zbudowana z aktualnych źródeł, części zadań, proporcje losowych arkuszy; `lista` – części 18.1 / 18.2, rysunki, powiększanie wzorów, sposoby rozwiązania; `wydruk` – prawdziwy PDF, karta odpowiedzi, nazwy; `synchronizacja` – dwa urządzenia i lokalna kopia serwera.
+- `dane` – czy strona jest zbudowana z aktualnych źródeł, części zadań, proporcje losowych arkuszy; `lista` – części 18.1 / 18.2, rysunki, powiększanie wzorów, sposoby rozwiązania; `wydruk` – prawdziwy PDF, karta odpowiedzi, nazwy; `odswiezenie` – powrót do nauki i arkusza po odświeżeniu; `zglaszanie` – „Zgłoś błąd” w trybie nauki (bez wysyłania); `synchronizacja` – dwa urządzenia i lokalna kopia serwera.
 - Nie łączą się z serwerem AI, synchronizacji ani zgłoszeń. Udają telefon, ale nie zastępują sprawdzenia na prawdziwym (zwłaszcza iPhonie).
 - Nowa grupa: plik `testy/<nazwa>.test.mjs` z `ekrany` i funkcją domyślną; `TEST_INDEX=<plik>` podstawia inną stronę, np. celowo zepsutą.
 
 ## Funkcje dla ucznia
 
 - **Szybki start** – u góry strony „Ucz się” (poziom, dział, po wyborze działu także temat, trudność, typ, liczba zadań, tylko niezrobione – zawsze domyślnie odznaczone, bez zadań spoza podstawy 2023) i „Rozwiąż arkusz” (poziom, arkusz, historia). Wybory nie zmieniają filtrów listy; wybory (oprócz „tylko niezrobione”) są pamiętane do zamknięcia strony (`cke_start_v1` w sessionStorage). Tak samo filtry listy, wyszukiwanie i sortowanie (`cke_filters_v1`): po odświeżeniu zostają, po zamknięciu karty lub aplikacji strona otwiera się bez filtrów. Pod nimi, gdy są potrzebne: wznowienie rozpoczętego arkusza i „Powtórz błędne zadania (N)”. Opis „O stronie” jest zwinięty.
+- **Powrót po odświeżeniu** – otwarty tryb nauki, arkusz na czas, wynik lub historia wracają po odświeżeniu strony (np. z paska „Są nowe zadania”) w to samo miejsce, z wpisaną treścią i sprawdzoną odpowiedzią (`cke_view_v1` w sessionStorage, `saveView` / `restoreView` w `src/app.js`).
 - **Link do zadania** – przycisk „Kopiuj link” na karcie daje adres `…/#z=<id zadania>`; po otwarciu strona pokazuje tylko to zadanie (pasek „Pokaż wszystkie zadania” wraca do listy).
 - **Filtr „Arkusz”** – arkusze pogrupowane według poziomu, zadania w kolejności numerów. Zadanie scalone (formuła 2015 i 2023) należy do obu arkuszy; przy arkuszu 2015 karta pokazuje numer i stronę z tego arkusza.
 - **Arkusz na czas** – przycisk „Rozwiąż arkusz” u góry strony: zadania po kolei, spis numerów, licznik 180 min (stała `EXAM_MIN` w `src/app.js`). Odpowiedzi i czas są w localStorage (`cke_exam_v1`), więc można przerwać i wznowić; czas płynie od startu, chyba że zatrzymasz go przyciskiem „Pauza” (zadania są wtedy ukryte). Po powrocie na kartę z arkuszem (zmiana karty, aplikacji, wygaszony ekran – dłużej niż 3 s, stała `AWAY_MIN`) strona pyta, czy czas miał lecieć, czy przywrócić czas sprzed wyjścia; do odpowiedzi licznik stoi. W wyniku widać łączny czas zatrzymania. Na końcu wynik w punktach: zamknięte i P/F liczone automatycznie, a przy otwartych i dowodach punkty można zmienić ręcznie.
