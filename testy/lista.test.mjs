@@ -37,6 +37,15 @@ export default async function ({ w, p }) {
   await p.ev("loadSolutions()"); await p.ev(`F={...DEFAULT_FILTERS,only:TASKS.find(t=>splitWays(t.solution||"")).id};applyFilters();[...document.querySelectorAll(".card details")].at(-1).open=true`);
   await p.klik('.spn [role="tab"]:nth-of-type(2)'); await p.az(`!document.querySelector(".spw")`);
   const s = await p.ev(`(()=>{const l=[...document.querySelectorAll(".spp")];return{widoczne:l.map(x=>!x.hidden),surowe:l[1].textContent.includes("$")}})()`); w.ok("zakładka pokazuje drugi sposób", s.widoczne[1] && s.widoczne.filter(Boolean).length === 1 && !s.surowe, s);
+  /* „Ucz się”: kilka trudności naraz */
+  await p.klik("#goStudy"); const tr = () => p.ev(`({wcisniete:[...goD.children].filter(b=>b.getAttribute("aria-pressed")==="true").map(b=>b.textContent).join(),pula:[...new Set(goPool().map(t=>t.difficulty))].sort().join(),fokus:document.activeElement.textContent})`);
+  const wszystkie = (await tr()).wcisniete, d = i => p.klik(`#goD button:nth-of-type(${i})`);
+  await d(2); await d(3); const t1 = await tr(); w.ok("nauka: łatwe i średnie razem", t1.wcisniete === "łatwe,średnie" && t1.pula === "łatwe,średnie" && t1.fokus === "średnie", t1);
+  await p.klik("#goCancel"); await p.ev("go.diff=[];loadGo()"); await p.klik("#goStudy"); const t2 = await tr(); w.ok("nauka: wybór trudności jest pamiętany", t2.wcisniete === "łatwe,średnie", t2);
+  await d(2); const t3 = await tr(); w.ok("nauka: ponowne kliknięcie odznacza", t3.wcisniete === "średnie" && t3.pula === "średnie" && t3.fokus === "łatwe", t3);
+  await d(3); const t4 = await tr(); w.ok("nauka: nic nie zaznaczone to wszystkie", t4.wcisniete === wszystkie && t4.pula.split(",").length === 3, t4);
+  await d(2); await d(3); await d(4); const t5 = await tr(); w.ok("nauka: komplet to wszystkie", t5.wcisniete === wszystkie && t5.pula.split(",").length === 3, t5);
+  await p.klik("#goCancel");
   w.ok("strona nie wystaje poza ekran", await p.ev("document.documentElement.scrollWidth<=innerWidth"));
 }
 const czekajNaOkno = p => p.az("!izBg.hidden", 3000);

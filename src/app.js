@@ -501,7 +501,7 @@ const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza"
 const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
 const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",query:"",queryRaw:"",sort:"new",only:"",pr:null};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
-function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
+function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",Array.isArray(cur)?cur.includes(v):v===cur);b.onclick=()=>set(v);el.appendChild(b)})}
 function fillSelect(el,vals,first,cur){el.innerHTML="";const o=document.createElement("option");o.value="";o.textContent=first;el.appendChild(o);vals.forEach(v=>{const p=document.createElement("option");p.value=v;p.textContent=v;el.appendChild(p)});el.value=cur||""}
 function renderControls(){
   seg("fF",[ALL,...FORMULAS],F.formula,v=>{F.formula=v;applyFilters()},v=>v===ALL?v:"formuła "+v);
@@ -1669,13 +1669,13 @@ function bindPrivacy(){const bg=$("prBg");
    9b2. SZYBKI START: przyciski „Ucz się” i „Rozwiąż arkusz” u góry strony, wspólne okno #goBg.
         Wybory w oknie nie zmieniają filtrów listy i są pamiętane w START_KEY do zamknięcia strony.
    ===================================================================== */
-const GO_N=[5,10,20,30];
-let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:ALL,kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{},what:"cke",grid:true,card:false};
+const GO_N=[5,10,20,30],DIFFS=Object.keys(DIFF_RANK);   // go.diff: zaznaczone trudności, puste = wszystkie
+let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:[],kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{},what:"cke",grid:true,card:false};
 function loadGo(){const p=sess.get(START_KEY);
-  if(p.level==="rozszerzony")go.level=p.level;if(SECTIONS.includes(p.section))go.section=p.section;if(go.section&&topicsOf(go.section).includes(p.topic))go.topic=p.topic;if(Object.keys(DIFF_RANK).includes(p.diff))go.diff=p.diff;if(["zamknięte","otwarte","dowód"].includes(p.kind))go.kind=p.kind;if(GO_N.includes(p.n))go.n=p.n;
+  if(p.level==="rozszerzony")go.level=p.level;if(SECTIONS.includes(p.section))go.section=p.section;if(go.section&&topicsOf(go.section).includes(p.topic))go.topic=p.topic;go.diff=DIFFS.filter(d=>[].concat(p.diff).includes(d));if(["zamknięte","otwarte","dowód"].includes(p.kind))go.kind=p.kind;if(GO_N.includes(p.n))go.n=p.n;
   if(p.core===false)go.core=false;go.rand=p.rand===true;if(PRN_WHAT.includes(p.what))go.what=p.what;if(p.grid===false)go.grid=false;go.card=p.card===true;
   if(p.sheet&&typeof p.sheet==="object")for(const lv of ["podstawowy","rozszerzony"]){const sh=SHEETS[p.sheet[lv]];if(sh&&sh.level===lv)go.sheet[lv]=sh.k}}
-const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(go.diff===ALL||t.difficulty===go.diff)&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
+const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(!go.diff.length||go.diff.includes(t.difficulty))&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
 function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.what==="set",pick=pr&&go.what==="pick",rnd=pr?go.what==="rand":go.rand,set=k=>v=>{go[k]=v;goRender()};
   $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study||pick;
   $("goPW").hidden=$("goGW").hidden=$("goMW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
@@ -1686,7 +1686,9 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
     const secs=SECTIONS.filter(s=>TASKS.some(t=>t.level===go.level&&t.section===s));if(!secs.includes(go.section))go.section="";
     const tops=go.section?topicsOf(go.section).filter(x=>TASKS.some(t=>t.level===go.level&&t.section===go.section&&t.topic===x)):[];if(!tops.includes(go.topic))go.topic="";
     $("goTW").hidden=!go.section;fillSelect($("goTop"),tops,"wszystkie tematy",go.topic);   // temat dopiero po wyborze działu
-    seg("goD",[ALL,"łatwe","średnie","trudne"],go.diff,set("diff"));seg("goK",[ALL,"zamknięte","otwarte","dowód"],go.kind,set("kind"));
+    seg("goD",[ALL,...DIFFS],go.diff.length?go.diff:ALL,v=>{   // można zaznaczyć kilka; komplet = wszystkie
+      const a=v===ALL?[]:DIFFS.filter(d=>go.diff.includes(d)!==(d===v));set("diff")(a.length===DIFFS.length?[]:a)});
+    seg("goK",[ALL,"zamknięte","otwarte","dowód"],go.kind,set("kind"));
     fillSelect($("goSec"),secs,"wszystkie działy",go.section);seg("goN",GO_N,go.n,set("n"));$("goU").checked=go.undone;$("goC").checked=go.core;
     const n=goPool().length;
     $("goI").textContent=n?"Do wyboru: "+n+" "+plural(n)+(n<go.n?(pr?" – wydrukują się wszystkie.":" – wszystkie trafią do nauki."):"."):"Brak zadań dla tych ustawień."+" Zmień trudność, typ albo temat"+(go.undone?" lub odznacz „tylko niezrobione”.":".");
@@ -1714,7 +1716,7 @@ function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,sect
 function initStart(){loadGo();const bg=$("goBg");
   $("goStudy").onclick=e=>openGo("study",e.currentTarget);$("goExam").onclick=e=>openGo("exam",e.currentTarget);
   // przyciski w .seg są rysowane od nowa po wyborze – zwróć na nie fokus (klawiatura, czytnik ekranu)
-  ["goL","goD","goK","goN","goR","goP"].forEach(id=>$(id).addEventListener("click",()=>{const p=$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
+  ["goL","goD","goK","goN","goR","goP"].forEach(id=>$(id).addEventListener("click",e=>{const p=id==="goD"?[...$(id).children].find(b=>b.textContent===e.target.textContent):$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
   $("goSec").onchange=e=>{go.section=e.target.value;go.topic="";goRender()};$("goTop").onchange=e=>{go.topic=e.target.value;goRender()};$("goSh").onchange=e=>{go.sheet[go.level]=e.target.value;goRender()};
   $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};
   $("goGo").onclick=()=>{if(goMode==="print"){const p=keepOwn({...newPrint(),own:cleanName($("goM").value)});if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
