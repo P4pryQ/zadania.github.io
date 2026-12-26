@@ -18,6 +18,11 @@ const it = cleanItem({ id: "a", points: 2, hitK: 1, hitN: 2, question: "q", work
 const oc = o => readResult({ choices: [{ message: { content: JSON.stringify({ blad: "", wyjasnienie: "", dalej: "", ...o }) } }] }, it);
 assert.deepStrictEqual([oc({ status: "niedokonczone", punkty: 2 }).punkty, oc({ status: "brak", punkty: 0 }).status, oc({ status: "brak", punkty: 0 }).punkty, oc({ status: "pelne", punkty: 9 }).punkty], [1, "niedokonczone", 1, 2]);
 assert.throws(() => readResult({ choices: [{ message: { content: "" }, finish_reason: "length" }] }, it));
+/* „\” na końcu linii znika, wiersze układu równań w $$…$$ zostają */
+const dal = s => oc({ status: "bledne", punkty: 0, dalej: s, wyjasnienie: s }), czy = (s, x) => { const o = dal(s); assert.strictEqual(o.dalej, x); assert.strictEqual(o.wyjasnienie, x); };
+czy("Zapisz $x<0$.\\\nOblicz $\\Delta=49$. \\\\ \nWynik: $x=2$.\\", "Zapisz $x<0$.\nOblicz $\\Delta=49$.\nWynik: $x=2$.");
+czy("Bez wzoru.\\\nDalej 2+\nkoniec", "Bez wzoru.\nDalej 2+\nkoniec");
+czy("$$\\begin{cases}x=1\\\\\ny=2\\end{cases}$$", "$\\begin{cases}x=1\\\\ y=2\\end{cases}$");
 assert.throws(() => oc({ status: "x", punkty: 1 }));
 assert(estCost("@cf/openai/gpt-oss-120b", it) > 90);
 console.log("zapis: ok");

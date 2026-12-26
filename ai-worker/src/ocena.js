@@ -55,7 +55,7 @@ Pisz po polsku, zwięźle. Nie znasz płci ucznia: NIE pisz „uczeń”, „ucz
 (źle: „pomyliłeś”, „zrobiłaś”, „obliczyłeś”). Pisz bezosobowo („w tym kroku jest błąd”, „zapisano”,
 „należy dodać”) albo w trybie rozkazującym („dodaj”, „podziel”, „sprawdź”).
 KAŻDY wzór, równanie i symbol (także krótkie: $b=12$, $x_{1}=-2$) zapisuj w LaTeX w znakach $...$
-(np. $\\frac{1}{2}$, $x^{2}$) – poza znakami $ nie używaj ^, _ ani poleceń z ukośnikiem. Kroki w "dalej" oddzielaj znakiem nowej linii.`;
+(np. $\\frac{1}{2}$, $x^{2}$) – poza znakami $ nie używaj ^, _ ani poleceń z ukośnikiem. Kroki w "dalej" oddzielaj samym znakiem nowej linii, bez ukośnika na końcu linii.`;
 
 const SCHEMA = {
   type: "object",
@@ -118,8 +118,13 @@ export function readResult(r, it) {
   const floor = it.hitN >= 2 && it.hitK > 0 ? Math.floor(it.points * it.hitK / it.hitN) : 0;
   let punkty = Math.max(0, Math.min(cap, parseInt(o.punkty) || 0));
   if (floor > punkty) { punkty = Math.min(floor, it.points); if (status === "brak") status = it.hitK < it.hitN ? "niedokonczone" : "pelne"; }
-  return { id: it.id, punkty, status, blad: cut(o.blad, 600), wyjasnienie: wrapMath(normMath(cut(o.wyjasnienie, 2000))), dalej: wrapMath(normMath(cut(o.dalej, 6000))) };
+  return { id: it.id, punkty, status, blad: cut(o.blad, 600), wyjasnienie: porzadek(cut(o.wyjasnienie, 2000)), dalej: porzadek(cut(o.dalej, 6000)) };
 }
+
+/* model często kończy linię znakiem „\” (łamanie wiersza z Markdown / LaTeX) – uczeń widziałby go jako tekst.
+   Po normMath, bo w $$…$$ na kilka linii „\\” oddziela wiersze układu równań i ma zostać. */
+export const bezUkosnikow = s => String(s).replace(/[ \t]*\\+[ \t]*(?=\r?\n|$)/g, "");
+const porzadek = s => wrapMath(bezUkosnikow(normMath(s)));
 
 export const cut = (s, n) => String(s == null ? "" : s).slice(0, n);
 export function cleanItem(it) {
