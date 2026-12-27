@@ -183,6 +183,8 @@ def main():
             sys.exit("BŁĄD: build/tasks.clean.json jest starszy niż tasks.json / images.json / umiejetnosci.json / podstawa2023.json / fixes/ – uruchom: python clean_tasks.py")
 
     tasks = json.loads(read(tasks_path))
+    if any(str(t.get("id", "")).startswith("pryw-") for t in tasks):
+        sys.exit("BŁĄD: w danych są prywatne zadania (pryw-…) – strona jest publiczna")
     from clean_tasks import load_images   # images.json + rysunki z fixes/img/
     images = load_images()
     template, css, js = read(SRC / "template.html"), read(SRC / "styles.css"), read(SRC / "app.js")

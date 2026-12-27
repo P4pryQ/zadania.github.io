@@ -28,7 +28,7 @@ python build_site.py
 
 ```
 node testy/uruchom.mjs            # wszystko, ok. minuty – uruchom przed każdym wypchnięciem
-node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja
+node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja, prywatne
 ```
 
 Otwierają gotowy `index.html` w niewidocznym Chrome (komputer i telefon), klikają i na końcu wypisują, co działa, a co nie. Wymagania: Node 22+, Chrome (inna ścieżka: zmienna `CHROME`), internet (MathJax), a dla synchronizacji raz `npm install` w `ai-worker/` (bez tego grupa jest pomijana).
@@ -75,6 +75,14 @@ Poprawka albo nowe zadanie: zmień `zadania_ai.json`, a w `sprawdz_zadania_ai.py
 ## Prywatność
 
 Okno „Prywatność” (`#prBg` w `src/template.html`) opisuje, co i dokąd jest wysyłane: ocena AI (Cloudflare Workers AI) i jej zasady, synchronizacja (Cloudflare), zgłoszenia (Web3Forms), GitHub Pages i jsDelivr. Otwiera je każdy przycisk z atrybutem `data-priv`. **Po zmianie wysyłanych danych lub dodaniu usługi popraw ten tekst.**
+
+## Zadania prywatne
+
+Strona może pokazać dodatkowe zadania z pliku JSON wczytanego przez użytkownika: adres z `#prywatne` albo `#prywatne` wpisane w wyszukiwarkę. Plik zostaje w `localStorage` tej przeglądarki (`cke_prywatne_v1`); na innym urządzeniu trzeba wczytać go osobno. Inni widzą stronę bez zmian.
+
+- Format: `{"zadania": [...]}`, pola jak w `tasks.json`, id od `pryw-`, bez rysunków. Nowy plik zastępuje poprzedni.
+- „Zgłoś błąd” i edytor ich nie obejmują. Treść jest wysyłana tylko przy ocenie AI (Cloudflare Workers AI, po akceptacji zasad). Synchronizacja przesyła id, wyniki, nazwę arkusza i wpisane odpowiedzi.
+- Repozytorium jest publiczne: takich plików nie wolno do niego dodawać (`build_site.py` odrzuca id `pryw-…`).
 
 ## Licznik do matury
 

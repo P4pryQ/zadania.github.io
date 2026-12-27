@@ -6,3 +6,6 @@ zgloszenia_*.json
 # notatki robocze – nie publikować (repozytorium jest publiczne)
 prompt.txt
 raport-scalania-formul.md
+
+# prywatne zadania (wczytywane tylko w przeglądarce) – nigdy nie publikować
+prywatne*.json

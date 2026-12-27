@@ -29,6 +29,20 @@ const JUNK_LINES = [/^brudnopis$/i,/nie podlega ocenie/i,/^matematyka$/i,/^pozio
    2. DANE  (czytane z <script id="tasks-data"> – pola: question, answer, solution)
    ===================================================================== */
 const TASKS = JSON.parse(document.getElementById("tasks-data").textContent);
+/* ZADANIA PRYWATNE: plik wczytany przez użytkownika na tym urządzeniu (sekcja 9b), tylko w localStorage tej przeglądarki. Od tego miejsca
+   działają jak zwykłe zadania (t.pryw===true), ale bez zgłaszania błędów i edytora. Treść wychodzi z przeglądarki tylko przy ocenie AI (po akceptacji jej zasad).
+   Nigdy nie dodawaj takich zadań do plików repozytorium – jest publiczne. */
+const PRYW_KEY = "cke_prywatne_v1";
+/* poprawne zadania z pliku (pola jak w tasks.json, bez rysunków); id zaczyna się od „pryw-” */
+function prywTasks(txt){let d;try{d=JSON.parse(txt)}catch(e){return[]}
+  const str=x=>typeof x==="string",ids=new Set();
+  return(d&&Array.isArray(d.zadania)?d.zadania:[]).filter(t=>{
+    const ok=t&&str(t.id)&&/^pryw-[\w.-]{1,100}$/.test(t.id)&&!ids.has(t.id)&&["podstawowy","rozszerzony"].includes(t.level)&&["abcd","pf","open","proof"].includes(t.type)&&["łatwe","średnie","trudne"].includes(t.difficulty)
+      &&["sheet","number","section","topic","question","answer","solution"].every(k=>str(t[k]))&&t.points>0&&Number.isInteger(t.points)&&Number.isInteger(t.page)&&(t.type!=="abcd"||!!t.options&&["A","B","C","D"].every(k=>str(t.options[k])));
+    if(ok)ids.add(t.id);return ok})
+    .map(t=>({id:t.id,level:t.level,type:t.type,difficulty:t.difficulty,sheet:t.sheet,number:t.number,section:t.section,topic:t.topic,question:t.question,answer:t.answer,solution:t.solution,points:t.points,page:t.page,
+      options:t.type==="abcd"?t.options:null,formulas:["2023"],skills:Array.isArray(t.skills)?t.skills.filter(str):[],also:[],review:[],has_figure:false,pryw:true}))}
+TASKS.push(...prywTasks((()=>{try{return localStorage.getItem(PRYW_KEY)}catch(e){return null}})()));
 const IMAGES = JSON.parse(document.getElementById("images-data").textContent);
 const MONTHS = {Marzec:3,"Kwiecień":4,Maj:5,Czerwiec:6,Lipiec:7,"Sierpień":8,"Wrzesień":9,"Grudzień":12};
 const DIFF_RANK = {"łatwe":0,"średnie":1,"trudne":2};
@@ -45,7 +59,7 @@ TASKS.forEach((t,i)=>{ t.i=i; byId[t.id]=t; t.kind=TYPE_LABEL[t.type];
 const AI_ALL = JSON.parse(document.getElementById("ai-tasks-data").textContent), AI_TASKS = AI_ALL.filter(t=>t.stan!=="glowna"), aiExtra = t=>!!t.ai&&t.stan0!=="glowna";
 TASKS.push(...AI_ALL.filter(t=>t.stan==="glowna"));
 AI_ALL.forEach((t,i)=>{Object.assign(t,{ai:true,stan0:t.stan,options:t.options||null,i:TASKS.length+i,kind:TYPE_LABEL[t.type],formulas:t.formulas||["2023"],also:[],review:[],sheet:"Zadanie ułożone przez AI",number:t.id,page:"–",sheetKey:0,numKey:0});byId[t.id]=t});
-const aiNote=t=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE'+(aiExtra(t)?" i może zawierać błędy.":". Sprawdził je autor strony, ale nadal może zawierać błędy.")+" Jeśli coś się nie zgadza, zgłoś błąd."+'</p>':"";
+const aiNote=t=>t.ai?'<p class="corn ain"><b>Zadanie ułożone przez AI</b> – nie pochodzi z arkusza CKE'+(aiExtra(t)?" i może zawierać błędy.":". Sprawdził je autor strony, ale nadal może zawierać błędy.")+" Jeśli coś się nie zgadza, zgłoś błąd."+'</p>':t.pryw?'<p class="corn ain"><b>Zadanie prywatne</b> – widać je tylko na tym urządzeniu. Rozwiązanie ułożyła AI, więc może zawierać błędy.</p>':"";
 const SECTIONS = [...new Set(TASKS.map(t=>t.section))].sort((a,b)=>a.localeCompare(b,"pl"));
 /* arkusze: klucz „poziom|nazwa” -> zadania z numerem i stroną w TYM arkuszu (zadanie scalone należy do dwóch arkuszy) */
 const sheetKeyOf = name => {const m=String(name).match(/^(\S+) (\d{4})/);return m?(+m[2])*100+(MONTHS[m[1]]||0):0};
@@ -246,7 +260,7 @@ function loadSolutions(){
   return solWait=new Promise(done=>{const s=document.createElement("script");
     const end=ok=>{solWait=null;s.remove();solState=ok?"ok":"err";fillSolutions();done(ok)};
     s.onload=()=>{const d=window.ROZW;if(!d){end(false);return}
-      [...TASKS,...AI_TASKS].forEach(t=>{t.solution=d[t.id]||""});delete window.ROZW;end(true)};
+      [...TASKS,...AI_TASKS].forEach(t=>{if(!t.pryw)t.solution=d[t.id]||""});delete window.ROZW;end(true)};
     s.onerror=()=>end(false);s.src=window.ROZW_SRC;document.head.appendChild(s)})}
 const solWaitHTML=()=>solState==="err"?'Nie udało się wczytać rozwiązań. Sprawdź internet albo odśwież stronę. <button type="button" data-solre>Spróbuj ponownie</button>':"Wczytuję rozwiązanie…";
 function fillSolutions(){const ty=[];document.querySelectorAll("[data-sol]").forEach(el=>{
@@ -573,7 +587,7 @@ function cardHTML(t,inSim){
   return '<article class="card'+(dn?" dn":"")+'" data-id="'+esc(t.id)+'"><header class="ch"><div>'+(F.pr&&!inSim&&F.pr.num.has(t.id)?'<span class="nr prn">Na wydruku: '+esc(F.pr.num.get(t.id))+'</span>':"")+'<span class="nr">'+(t.ai?"Zadanie dodatkowe</span>":'Zadanie '+esc(src.number)+'</span><span class="src">'+esc(src.sheet)+" · s. "+src.page+"</span>"+alsoHTML(t,src.sheet))+"</div>"
    +'<label class="chk"><input type="checkbox"'+(dn?" checked":"")+"> Zrobione</label></header>"
    +aiNote(t)+'<div class="bds">'+(t.ai?"":'<span class="bd">'+esc(formulaLabel(t))+"</span>")+'<span class="bd">'+t.level+'</span><span class="bd">'+t.difficulty+'</span><span class="bd">'+t.kind+'</span><span class="bd">'+esc(t.section)+'</span><span class="bd">'+esc(t.topic)+'</span><span class="bd">'+t.points+" pkt</span>"+coreBadge(t)+(rv?'<span class="bd rv">do powtórki</span>':"")+"</div>"+coreNote(t)
-   +sibsHTML(t,src.sheet)+'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":pickHTML(t)+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button></div></article>'}
+   +sibsHTML(t,src.sheet)+'<div class="d">'+questionHTML(t)+"</div>"+tabs.join("")+'<div class="foot">'+(!inSim&&hasSimilar(t)?'<button class="simb" data-sim aria-expanded="false">Podobne zadania</button>':"")+(rv?'<button class="lnk" data-unrev="'+esc(t.id)+'">Usuń z powtórki</button>':"")+(aiExtra(t)?"":pickHTML(t)+'<button class="lnk" data-link="'+esc(t.id)+'">Kopiuj link</button>')+(EDIT.on&&!t.pryw?(()=>{const n=reportsOf(t.id).length;return(n?'<span class="etg rp">zgłoszenia: '+n+"</span>":"")+'<button class="lnk" data-edit="'+esc(t.id)+'">Edytuj</button>'})():"")+(t.pryw?"":'<button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd</button>')+'</div></article>'}
 function showMore(){
   const sl=filtered.slice(shown,shown+PAGE_SIZE);
   if(!sl.length&&!shown){$("list").innerHTML='<div class="empty">Brak zadań dla tych filtrów.</div>'}
@@ -589,7 +603,7 @@ function bindList(){
     const pb=e.target.closest("[data-pfc] button");if(pb){pfCardClick(pb);return}const lk=e.target.closest("[data-link]");if(lk){const u=taskLink(lk.dataset.link);copyText(u).then(ok=>{lk.textContent=ok?"Skopiowano link":"Link: "+u;setTimeout(()=>{lk.textContent="Kopiuj link"},ok?2000:8000)});return}
     const ur=e.target.closest("[data-unrev]");if(ur){const r=results[ur.dataset.unrev];if(r){r.skip=1;r.u=Date.now();saveResults();syncMark("r:"+ur.dataset.unrev)}if(F.status==="do powtórki")applyFilters();else{redrawCard(ur.closest(".card"));updateProgress()}return}
     const b=e.target.closest("[data-report]");if(b)openReport(b.dataset.report);const ed=e.target.closest("[data-edit]");if(ed)openEditor(ed.dataset.edit)});
-  let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
+  let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);const v=e.target.value;if(v.trim()==="#prywatne"){e.target.value="";F.query=F.queryRaw="";applyFilters();openPryw();return}qt=setTimeout(()=>{F.query=plain(v);F.queryRaw=v;applyFilters()},220)});
   $("fD").onchange=e=>{F.section=e.target.value;F.topic="";applyFilters()};$("fA").onchange=e=>{F.sheet=e.target.value;applyFilters()};$("fM").onchange=e=>{F.topic=e.target.value;applyFilters()};
   const so=$("sortS");SORTS.forEach(s=>{const o=document.createElement("option");o.value=s[0];o.textContent=s[1];so.appendChild(o)});so.onchange=e=>{F.sort=e.target.value;rndKeys=null;applyFilters()};
   $("rst").onclick=()=>{F={...DEFAULT_FILTERS};rndKeys=null;clearHash();applyFilters()};
@@ -619,13 +633,13 @@ async function copyText(txt){try{await navigator.clipboard.writeText(txt);return
 let reportTask=null,reportFrom=null;
 function reportText(t,when){return["ZGŁOSZENIE BŁĘDU W ZADANIU","ID zadania: "+t.id,"Data zgłoszenia: "+(when||new Date().toISOString()),"Arkusz: "+t.sheet+" ("+t.level+")","Numer zadania: "+t.number,"Strona PDF arkusza: "+t.page,"Kategoria: "+$("rpCat").value,"Opis: "+($("rpDesc").value.trim()||"(brak opisu)"),"","Aktualna treść zadania (question):",t.question+(t.options?"\n"+["A","B","C","D"].map(k=>k+". "+t.options[k]).join("\n"):"")].join("\n")}
 function setStatus(msg,cls){const s=$("rpSt");s.textContent=msg;s.className="st "+(cls||"")}
-function openReport(id){reportFrom=document.activeElement;reportTask=byId[id];const t=reportTask;
+function openReport(id){if(byId[id].pryw)return;reportFrom=document.activeElement;reportTask=byId[id];const t=reportTask;
   $("rpPrev").innerHTML="<b>ID:</b> "+esc(t.id)+"<br><b>Arkusz:</b> "+esc(t.sheet)+" · <b>zadanie:</b> "+esc(t.number)+" · <b>strona PDF:</b> "+t.page;
   const c=$("rpCat");c.innerHTML="";REPORT_CATEGORIES.forEach(x=>{const o=document.createElement("option");o.textContent=x;c.appendChild(o)});
   $("rpDesc").value="";setStatus("");$("rpSend").disabled=false;$("rpBg").hidden=false;$("rpDesc").focus()}
 function closeReport(){$("rpBg").hidden=true;reportTask=null;if(reportFrom&&reportFrom.isConnected)reportFrom.focus({preventScroll:true});reportFrom=null}
 async function sendReport(){
-  const t=reportTask;if(!t)return;
+  const t=reportTask;if(!t||t.pryw)return;
   if(!$("rpDesc").value.trim()){setStatus("Opisz krótko problem przed wysłaniem.","er");$("rpDesc").focus();return}
   $("rpSend").disabled=true;setStatus("Wysyłanie…");
   const when=new Date().toISOString(),rec={task:t.id,date:when,cat:$("rpCat").value,desc:$("rpDesc").value.trim()};
@@ -652,7 +666,7 @@ function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floo
 function startStudy(list){loadSolutions();stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
 function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
-const studyRep=t=>'<div class="foot"><button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd w zadaniu</button></div>';
+const studyRep=t=>t.pryw?"":'<div class="foot"><button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd w zadaniu</button></div>';
 function renderStudy(){
   if(S.i>=S.list.length){return renderSummary()}
   const t=S.list[S.i],bl=blankParts(t);S.answered=false;S.fin=S.ai=null;
@@ -1464,7 +1478,7 @@ function editorShell(){
    +'<div class="ecn" id="eNum"></div><div class="elist" id="eList"></div></aside>'
    +'<section class="emain" id="eMain"><div class="empty">Wybierz zadanie z listy.</div></section></div>'
    +'<datalist id="efSecL">'+SECTIONS.map(s=>'<option value="'+esc(s)+'">').join("")+'</datalist><datalist id="efTopL">'+topicsOf("").map(s=>'<option value="'+esc(s)+'">').join("")+"</datalist>"}
-const EDIT_ALL=[...TASKS,...AI_TASKS];
+const EDIT_ALL=[...TASKS.filter(t=>!t.pryw),...AI_TASKS];   // eksport edytora trafia do publicznego repozytorium
 function renderEList(){
   /* zgłoszenia per zadanie: liczba otwartych/wszystkich, najstarsza i najnowsza data (otwartych, a gdy brak – wszystkich) */
   const rep={};readReports().forEach(r=>{const x=rep[r.task]||(rep[r.task]={open:0,all:0,od:[],ad:[]});x.all++;x.ad.push(r.date);if(r.status!=="done"){x.open++;x.od.push(r.date)}});
@@ -1636,7 +1650,7 @@ function seedReports(){try{const seen=new Set(JSON.parse(store.get(SEEDED_KEY)||
   if(!add.length)return;addReports(add);add.forEach(r=>seen.add(r.id));store.set(SEEDED_KEY,JSON.stringify([...seen]))}catch(e){}}
 function enableEdit(render){if(EDIT.on)return;EDIT.on=true;EDIT_ALL.forEach(t=>{const o={};EDIT_FIELDS.forEach(k=>o[k]=deep(t[k]));ORIG[t.id]=o});loadDrafts();seedReports();Object.keys(EDIT.drafts).forEach(id=>applyToTask(byId[id]));
   document.documentElement.classList.add("editing");updEditCount();if(render)applyFilters()}
-function openEditor(id){if(solState!=="ok"){loadSolutions().then(ok=>ok?openEditor(id):alert("Nie udało się wczytać rozwiązań – edytor ich potrzebuje."));return}
+function openEditor(id){if(byId[id]&&byId[id].pryw)return;if(solState!=="ok"){loadSolutions().then(ok=>ok?openEditor(id):alert("Nie udało się wczytać rozwiązań – edytor ich potrzebuje."));return}
   enableEdit(true);const ed=$("edt");
   if(!ed.dataset.ready){ed.innerHTML=editorShell();ed.dataset.ready=1;bindEditorShell()}
   ed.hidden=false;EDIT.open=true;document.body.style.overflow="hidden";
@@ -2088,8 +2102,27 @@ function restoreView(){const v=sess.get(VIEW_KEY),nav=performance.getEntriesByTy
 function initView(){restoreView();addEventListener("pagehide",saveView);document.addEventListener("visibilitychange",()=>{if(document.hidden)saveView()})}
 
 /* =====================================================================
+   9b. ZADANIA PRYWATNE (plik z dysku użytkownika; opis przy PRYW_KEY)
+      - okno otwiera adres strony z #prywatne albo wpisanie „#prywatne” w wyszukiwarce (aplikacja na telefonie nie ma paska adresu),
+      - plik zastępuje poprzedni; po zmianie strona się odświeża, bo listy, filtry i arkusze powstają przy starcie.
+   ===================================================================== */
+function openPryw(){if($("pwBg"))return;const n=TASKS.filter(t=>t.pryw).length,bg=document.createElement("div");bg.className="mbg";bg.id="pwBg";
+  bg.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="pwT"><h3 id="pwT">Prywatne zadania</h3><p>'+(n?"Wczytane na tym urządzeniu: "+n+". Nowy plik je zastąpi.":"Wczytaj plik z zadaniami.")+' Zostaną tylko w tej przeglądarce. Treść zadania jest wysyłana jedynie wtedy, gdy ocenia je AI.</p><label for="pwF">Plik JSON</label><input type="file" id="pwF" accept=".json,application/json"><div class="st" id="pwSt" role="status"></div><div class="btns">'+(n?'<button id="pwDel">Usuń z urządzenia</button>':"")+'<button id="pwX">Zamknij</button></div></div>';
+  document.body.appendChild(bg);
+  const st=(m,c)=>{$("pwSt").textContent=m;$("pwSt").className="st "+c},esc1=e=>{if(e.key==="Escape")close()},close=()=>{bg.remove();document.removeEventListener("keydown",esc1);if(location.hash==="#prywatne")clearHash()},
+    again=()=>{clearHash();location.reload()};
+  document.addEventListener("keydown",esc1);$("pwX").onclick=close;bg.addEventListener("mousedown",e=>{if(e.target===bg)close()});
+  if(n)$("pwDel").onclick=()=>{store.del(PRYW_KEY);again()};
+  $("pwF").onchange=async e=>{const f=e.target.files[0];if(!f)return;const txt=await f.text(),l=prywTasks(txt);let all=0;try{all=JSON.parse(txt).zadania.length}catch(x){}
+    if(!l.length||l.length!==all){st(all?"Plik ma błędne zadania ("+(all-l.length)+" z "+all+"). Nic nie zmieniono.":"To nie jest plik z zadaniami.","er");return}
+    if(!store.set(PRYW_KEY,JSON.stringify({zadania:l}))){st("Przeglądarka nie pozwala zapisać pliku (brak miejsca albo tryb prywatny).","er");return}
+    st("Wczytano zadania: "+l.length+".","ok");again()};
+  $("pwF").focus()}
+function initPryw(){const f=()=>{if(location.hash==="#prywatne")openPryw()};f();addEventListener("hashchange",f)}
+
+/* =====================================================================
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initView();initSync();initRemote();
+bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initView();initPryw();initSync();initRemote();
 
