@@ -718,7 +718,7 @@ function renderSummary(){
      +(t.type==="proof"?"":'<div class="ans"><b>Odpowiedź:</b> '+answerHTML(t)+"</div>")+'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>"+studyRep(t)+"</div>"})}
   setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0}
 function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.addEventListener("visibilitychange",aiRetryNet);addEventListener("storage",e=>{if(e.key===HIST_KEY||e.key===null)histMem=null});
-  addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>sheetOf(x).level===lv).sort((a,b)=>a.hid-b.hid),lv)})});
+  addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>sheetOf(x).level===lv).sort(histCmp),lv)})});
   $("goRev").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
   $("goRes").onclick=()=>{X=loadExam();if(X)openExam();else updExamBtn()};
   $("studyBody").addEventListener("input",e=>{if(!X||X.done)return;
@@ -776,7 +776,7 @@ let X=null,xTimer=null;
    W zapisie arkusza k = „poziom|losowy”, a resztę (numery) odtwarza sheetOf z samej listy ids – także z historii i synchronizacji. */
 const RAND_NAME="Losowy arkusz",randKey=lv=>lv+"|losowy",isRand=x=>/^(podstawowy|rozszerzony)\|losowy$/.test(x.k),randMem=new WeakMap();
 const isF23=sh=>!/formuła 2015|stara matura/.test(sh.sheet),sheetPts=sh=>[...sh.items.keys()].reduce((a,id)=>a+byId[id].points,0);
-function sheetOf(x){if(!isRand(x))return SHEETS[x.k];
+function sheetOf(x){if(isMan(x))return manSheet(x);if(!isRand(x))return SHEETS[x.k];
   const key=x.ids.join(),m=randMem.get(x);if(m&&m.key===key)return m.sh;
   const ids=x.ids.filter(id=>byId[id]),items=new Map(),level=x.k.split("|")[0];let n=0;
   for(let i=0;i<ids.length;){let j=i+1;while(j<ids.length&&sib(byId[ids[j]])===sib(byId[ids[i]]))j++;n++;
@@ -960,27 +960,59 @@ let HV=false;                                  // ekran historii otwarty
 let histMem=null;                              // historia w pamięci – localStorage czytany raz (przycisk odświeża się przy każdym filtrze)
 function rawHist(){if(histMem)return histMem;try{const a=JSON.parse(store.get(HIST_KEY)||"[]");histMem=Array.isArray(a)?a.filter(e=>e&&e.hid):[]}catch(e){histMem=[]}return histMem}
 function histWrite(a){histMem=a;store.set(HIST_KEY,JSON.stringify(a))}
-function loadHist(){return rawHist().filter(e=>Array.isArray(e.ids)&&e.ids.some(id=>byId[id])&&sheetOf(e))}
+function loadHist(){return rawHist().filter(e=>isMan(e)?manOk(e):Array.isArray(e.ids)&&e.ids.some(id=>byId[id])&&sheetOf(e))}
 function histPut(x){const a=rawHist().slice(),c=JSON.parse(JSON.stringify(x));["hist","i","paused","away"].forEach(k=>delete c[k]);const i=a.findIndex(e=>e.hid===c.hid),bare=o=>JSON.stringify({...o,mt:undefined});
   if(i>=0&&bare(a[i])===bare(c))return;   // bez zmian (mt = chwila ostatniej zmiany, dla synchronizacji)
   c.mt=Date.now();if(i>=0)a[i]=c;else a.push(c);histWrite(a);syncMark("h:"+c.hid)}
 function histDel(hid){histWrite(rawHist().filter(e=>e.hid!==hid));syncMark("h:"+hid)}
-function examPct(x){let p=0,m=0;x.ids.forEach(id=>{if(byId[id]){p+=(x.pts&&x.pts[id])||0;m+=byId[id].points}});return{p,m,pct:m?Math.round(100*p/m):0}}
+/* WYNIK DODANY RĘCZNIE (arkusz rozwiązany poza stroną): k = „poziom|reczny”, ids puste, ans.nazwa, pts.p / pts.m = punkty i maksimum, end = data
+   (południe). Te pola przepuszcza też syncCleanExam w starszych wersjach strony, więc synchronizacja niczego nie gubi.
+   Nazwa taka jak arkusz ze strony = znana trudność (wiersz także w tabeli z trudnością). */
+const MAN_NAME=80,manKey=lv=>lv+"|reczny",isMan=x=>/^(podstawowy|rozszerzony)\|reczny$/.test(x.k);
+const manOk=x=>!!x.ans&&typeof x.ans.nazwa==="string"&&!!x.ans.nazwa.trim()&&!!x.pts&&x.pts.m>0&&x.pts.p>=0&&x.pts.p<=x.pts.m;
+const manNorm=s=>s.toLowerCase().replace(/\s+/g," ").trim(),manFind=(lv,name)=>SHEET_LIST.find(s=>s.level===lv&&manNorm(s.sheet)===manNorm(name));
+function manSheet(x){const level=x.k.split("|")[0],sheet=String(x.ans&&x.ans.nazwa||"").slice(0,MAN_NAME),s=manFind(level,sheet);return{k:x.k,level,sheet:s?s.sheet:sheet,key:0,items:s?s.items:new Map()}}
+const histCmp=(a,b)=>(a.end||a.hid)-(b.end||b.hid)||a.hid-b.hid;   // według daty arkusza, a nie chwili dopisania
+const histDate=x=>isMan(x)?new Date(x.end).toLocaleDateString("pl-PL"):fmtDate(x.end||x.hid);
+const dayISO=t=>{const d=new Date(t);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+/* formularz: nowy wynik albo poprawka wpisu x */
+function openMan(x){const box=$("hmBox"),lv=x?x.k.split("|")[0]:go.level==="rozszerzony"?"rozszerzony":"podstawowy",today=dayISO(Date.now());
+  box.innerHTML='<form class="card hmf" id="hmF" novalidate><b>'+(x?"Popraw wynik":"Dodaj wynik")+'</b>'
+    +'<label>Poziom<select id="hmL"><option value="podstawowy">podstawowy</option><option value="rozszerzony">rozszerzony</option></select></label>'
+    +'<label>Nazwa arkusza<input type="text" id="hmN" list="hmS" maxlength="'+MAN_NAME+'" autocomplete="off" placeholder="np. Maj 2025 (główny)"></label><datalist id="hmS"></datalist>'
+    +'<div class="hmr"><label>Wynik<input type="number" id="hmP" inputmode="numeric" min="0" max="100" step="1"></label><label>Maksimum punktów<input type="number" id="hmM" inputmode="numeric" min="1" max="100" step="1" value="50"></label>'
+    +'<label>Data<input type="date" id="hmD" min="2000-01-01" max="'+today+'" value="'+today+'"></label></div>'
+    +'<p class="xmeta">Masz wynik w procentach? Wpisz maksimum 100. Jeśli wybierzesz arkusz z podpowiedzi, wynik trafi też do tabeli z trudnością.</p>'
+    +'<p class="hme" id="hmE" role="alert"></p><div class="btns"><button type="submit" class="pri">Zapisz</button><button type="button" id="hmX">Anuluj</button></div></form>';
+  const names=()=>{$("hmS").innerHTML=SHEET_LIST.filter(s=>s.level===$("hmL").value).map(s=>'<option value="'+esc(s.sheet)+'"></option>').join("")};
+  let own=!!x;const max=()=>{const s=!own&&manFind($("hmL").value,$("hmN").value);if(s)$("hmM").value=sheetPts(s)};   // maksimum z arkusza, dopóki uczeń nie wpisze swojego
+  $("hmL").value=lv;if(x){$("hmN").value=x.ans.nazwa;$("hmP").value=x.pts.p;$("hmM").value=x.pts.m;$("hmD").value=dayISO(x.end)}
+  names();$("hmL").onchange=()=>{names();max()};$("hmN").oninput=max;$("hmM").oninput=()=>{own=true};
+  $("hmF").onsubmit=e=>{e.preventDefault();saveMan(x)};$("hAdd").hidden=true;box.scrollIntoView({block:"nearest"});$("hmN").focus()}
+function closeMan(){$("hmBox").textContent="";$("hAdd").hidden=false;$("hAdd").focus()}
+function saveMan(x){const num=id=>/^\d{1,3}$/.test($(id).value.trim())?+$(id).value:NaN,name=$("hmN").value.replace(/\s+/g," ").trim(),p=num("hmP"),m=num("hmM"),d=$("hmD").value,end=new Date(d+"T12:00").getTime();
+  const bad=(id,t)=>{$("hmE").textContent=t;$(id).focus()};
+  if(!name)return bad("hmN","Wpisz nazwę arkusza.");
+  if(!(m>=1&&m<=100))return bad("hmM","Maksimum to liczba całkowita od 1 do 100.");
+  if(!(p>=0&&p<=m))return bad("hmP","Wynik to liczba całkowita od 0 do "+m+".");
+  if(!/^\d{4}-\d\d-\d\d$/.test(d)||!end||d<"2000-01-01"||d>dayISO(Date.now()))return bad("hmD","Podaj datę, nie późniejszą niż dzisiejsza.");
+  histPut({k:manKey($("hmL").value),ids:[],hid:x?x.hid:Date.now(),start:end,end,dur:0,done:true,timeUp:false,ans:{nazwa:name},pts:{p,m},auto:{}});renderHistory();updExamBtn()}
+function examPct(x){if(isMan(x))return{p:x.pts.p,m:x.pts.m,pct:Math.round(100*x.pts.p/x.pts.m)};let p=0,m=0;x.ids.forEach(id=>{if(byId[id]){p+=(x.pts&&x.pts[id])||0;m+=byId[id].points}});return{p,m,pct:m?Math.round(100*p/m):0}}
 function passHTML(level,pct){return level==="podstawowy"?(pct>=PASS_PCT?'<span class="hz ok">✓ zdany</span>':'<span class="hz bad">✗ niezdany</span>'):'<span class="hz">bez progu</span>'}
 /* arkusz ukończony przed dodaniem historii (wynik jeszcze w EXAM_KEY) – dopisz go raz */
 function initHist(){const x=loadExam();if(x&&x.done&&!x.hid){x.hid=x.end||Date.now();store.set(EXAM_KEY,JSON.stringify(x));histPut(x)}}
 const dShort=d=>new Date(d).toLocaleDateString("pl-PL",{day:"2-digit",month:"2-digit"});
 function renderHistory(){stopExam();S=null;HV=true;$("study").hidden=false;document.body.style.overflow="hidden";
-  const a=loadHist().sort((x,y)=>y.hid-x.hid);
-  let h='<div class="shd"><b>Historia arkuszy</b><button id="hClose">Zamknij</button></div>';
-  if(!a.length)h+='<p class="xmeta">Nie ma jeszcze ukończonych arkuszy. Po zakończeniu arkusza na czas jego wynik zapisze się tutaj.</p>';
+  const a=loadHist().sort((x,y)=>histCmp(y,x));
+  let h='<div class="shd"><b>Historia arkuszy</b><button id="hClose">Zamknij</button></div><button id="hAdd" class="hadd">+ Dodaj wynik</button><div id="hmBox"></div>';
+  if(!a.length)h+='<p class="xmeta">Nie ma jeszcze ukończonych arkuszy. Po zakończeniu arkusza na czas jego wynik zapisze się tutaj. Możesz też dodać wynik arkusza rozwiązanego poza stroną.</p>';
   else{["podstawowy","rozszerzony"].forEach(lv=>{const n=a.filter(x=>sheetOf(x).level===lv).length;if(!n)return;
       h+='<div class="card htr"><div class="hth"><b>Trend · poziom '+lv+'</b><span class="xmeta">'+n+" "+(n===1?"arkusz":pl3(n,"arkusze","arkuszy"))+" · "+(lv==="podstawowy"?"próg zdania "+PASS_PCT+"%":"bez progu zdania")+'</span></div><div class="hch" data-lv="'+lv+'"></div></div>'});
     h+=histDiffHTML(a);
-    h+=a.map(x=>{const sh=sheetOf(x),r=examPct(x),end=x.end||x.hid;
-      return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(fmtDate(end))+" · czas "+fmtTime(end-x.start)+(x.timeUp?" (czas minął)":"")+'</span></div>'
+    h+=a.map(x=>{const sh=sheetOf(x),r=examPct(x),man=isMan(x);
+      return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(histDate(x))+(man?" · dodany ręcznie":" · czas "+fmtTime((x.end||x.hid)-x.start)+(x.timeUp?" (czas minął)":""))+'</span></div>'
         +'<div class="hrr"><span class="hpct">'+r.pct+'%</span><span class="xmeta">'+r.p+" / "+r.m+" pkt</span>"+passHTML(sh.level,r.pct)+"</div>"
-        +'<div class="btns"><button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button><button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
+        +'<div class="btns">'+(man?'<button data-hed="'+x.hid+'">Popraw</button>':'<button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button>')+'<button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
   setHTML($("studyBody"),h);$("study").scrollTop=0;
   document.querySelectorAll("#studyBody .hch").forEach(el=>drawTrend(el,a.filter(x=>sheetOf(x).level===el.dataset.lv).reverse(),el.dataset.lv))}
 /* tabela wyników z uwzględnieniem trudności: osobno poziom podstawowy i rozszerzony (osobne skale), od najnowszych */
@@ -1005,16 +1037,18 @@ function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientW
   P.forEach((p,i)=>{s+='<circle class="thit" data-i="'+i+'" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="14"/>'});   // pole trafienia większe niż punkt
   el.innerHTML=s+'</svg><div class="ttip" hidden></div>';
   const tip=el.querySelector(".ttip"),show=i=>{const p=P[i],sh=sheetOf(p.e);
-    tip.innerHTML="<b>"+p.r.pct+"%</b> · "+p.r.p+" / "+p.r.m+" pkt<br>"+esc(sh.sheet)+"<br>"+esc(fmtDate(p.e.end||p.e.hid));tip.hidden=false;
+    tip.innerHTML="<b>"+p.r.pct+"%</b> · "+p.r.p+" / "+p.r.m+" pkt<br>"+esc(sh.sheet)+"<br>"+esc(histDate(p.e));tip.hidden=false;
     el.querySelectorAll(".tdt").forEach((c,k)=>c.classList.toggle("on",k===i));
     const w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(p.x-w/2,W-w))+"px";tip.style.top=Math.max(0,p.y-tip.offsetHeight-12)+"px"},
     hide=()=>{tip.hidden=true;el.querySelectorAll(".tdt.on").forEach(c=>c.classList.remove("on"))};
   el.onpointerover=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i)};
   el.onpointerout=ev=>{if(ev.pointerType==="mouse"&&ev.target.closest(".thit"))hide()};
   el.onclick=ev=>{const c=ev.target.closest(".thit");if(c)show(+c.dataset.i);else hide()}}
-function openHist(hid){let x=loadHist().find(v=>String(v.hid)===String(hid));if(!x)return;x=JSON.parse(JSON.stringify(x));x.ids=x.ids.filter(id=>byId[id]);x.pts=x.pts||{};x.auto=x.auto||{};x.ans=x.ans||{};x.hist=true;X=x;renderExamResult()}
+function openHist(hid){let x=loadHist().find(v=>String(v.hid)===String(hid));if(!x||isMan(x))return;x=JSON.parse(JSON.stringify(x));x.ids=x.ids.filter(id=>byId[id]);x.pts=x.pts||{};x.auto=x.auto||{};x.ans=x.ans||{};x.hist=true;X=x;renderExamResult()}
 function histClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.id==="hClose"){closeStudy();updExamBtn();return}
+  if(b.id==="hAdd"){openMan();return}if(b.id==="hmX"){closeMan();return}
+  if(b.dataset.hed){const x=loadHist().find(v=>String(v.hid)===b.dataset.hed);if(x)openMan(x);return}
   if(b.dataset.hopen){openHist(b.dataset.hopen);return}
   if(b.dataset.hdel){if(!confirm("Usunąć ten arkusz z historii? Tego nie da się cofnąć."))return;histDel(+b.dataset.hdel);renderHistory();updExamBtn()}}
 
@@ -1208,7 +1242,7 @@ function syncApply(items){const q=syncQueue();items=(Array.isArray(items)?items:
     else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
   let ok=true;
   if(nd)ok=saveDone()&&ok;if(res.length)ok=store.set(RES_KEY,JSON.stringify(results))&&ok;
-  if(nh){h.sort((a,b)=>a.hid-b.hid);histMem=h;ok=store.set(HIST_KEY,JSON.stringify(h))&&ok;updExamBtn();if(HV&&!X&&!$("study").hidden)renderHistory()}
+  if(nh){h.sort((a,b)=>a.hid-b.hid);histMem=h;ok=store.set(HIST_KEY,JSON.stringify(h))&&ok;updExamBtn();if(HV&&!X&&!$("study").hidden&&!$("hmF"))renderHistory()}   // otwarty formularz wyniku zostaje
   if(np){ok=putPrints(pr)&&ok;prnShown();if(!$("goBg").hidden&&goMode==="print")renderPrints()}
   if(nd||res.length)syncRefresh(new Set(res));
   return ok}
