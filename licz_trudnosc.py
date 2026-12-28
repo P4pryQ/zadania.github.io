@@ -104,15 +104,19 @@ def main():
 
     if "--sprawdz" in sys.argv:
         for lv in LV:
-            P = []
+            P, R = [], []
             for k in sorted({k for k, _, _ in dane if k[0] == lv}):
                 rok = re.search(r"\d{4}", k[1])[0]
                 _, w, _ = ucz([d for d in dane if rok not in d[0][1]], sekcje, um)
                 q = [(z, il(t, w)) for kk, t, z in dane if kk == k]
                 m = [sum(c) / len(q) for c in zip(*q)]
                 P += [(a - m[0], b - m[1]) for a, b in q]
+                g = [(t["points"] * sigm(z) * (1 - sigm(z)), z - il(t, w)) for kk, t, z in dane if kk == k]
+                R.append(50 * sum(a * b for a, b in g) / sum(a for a, _ in g))
             r = sum(a * b for a, b in P) / math.sqrt(sum(a * a for a, _ in P) * sum(b * b for _, b in P))
             print(f"{lv}: zadań {len(P)}, korelacja przewidywania z danymi CKE {r:.2f}")
+            s = sum(R) / len(R)   # zawiera też różnice między rocznikami, więc to raczej górne oszacowanie błędu
+            print(f"   błąd trudności arkusza (punkty skali): typowo ±{math.sqrt(sum((x - s) ** 2 for x in R) / (len(R) - 1)):.0f}, największy ±{max(abs(x - s) for x in R):.0f}")
         return
 
     ef, w, sg = ucz(dane, sekcje, um)

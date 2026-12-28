@@ -82,7 +82,7 @@ Okno „Prywatność” (`#prBg` w `src/template.html`) opisuje, co i dokąd jes
 
 - `wyniki_cke.json` – procent punktów za każde zadanie ze sprawozdań CKE (termin główny 2020–2026), `licz_trudnosc.py` – metoda i obliczenia, `trudnosc.json` – wynik.
 - Po dodaniu arkusza: `python clean_tasks.py && python licz_trudnosc.py && python build_site.py`. `--sprawdz` pokazuje, jak model przewiduje lata, których nie widział.
-- To szacunek: trudność pojedynczych zadań model odtwarza przyzwoicie (korelacja ok. 0,65), ale średnich całych arkuszy nie da się nim potwierdzić, bo zależą też od rocznika.
+- To szacunek: trudność pojedynczych zadań model odtwarza przyzwoicie (korelacja ok. 0,65), ale średnich całych arkuszy nie da się nim potwierdzić, bo zależą też od rocznika. Błąd trudności arkusza: typowo ok. ±10 punktów, do ok. ±15 (podany w wyjaśnieniu na stronie; liczy go `--sprawdz`).
 
 ## Zadania prywatne
 

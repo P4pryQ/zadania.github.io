@@ -1354,7 +1354,8 @@ const adjPct=(p,d)=>p<=0?0:p>=1?100:Math.round(100/(1+Math.exp(-logit(p)-(d-50)/
 function diffHTML(sh){const d=sheetDiff(sh);if(d===null)return"";
   return'<details class="trd"><summary>Trudność arkusza: '+(isRand(X)?"szacunkowo ":"")+d+'/100</summary><p><b>50</b> to przeciętny arkusz formuły 2023 na poziomie '+(sh.level==="podstawowy"?"podstawowym":"rozszerzonym")+'. Więcej oznacza trudniejszy, mniej – łatwiejszy. Arkusze z formuły 2015 są na tej samej skali.</p>'
     +'<p><b>Jak ją liczymy:</b> z tego, jaki procent punktów zdający zdobywają za poszczególne zadania. Dla matur w terminie głównym z lat 2020–2026 są to dane CKE, z poprawką na różnice między rocznikami. Dla pozostałych arkuszy to szacunek na podstawie podobnych zadań.</p>'
-    +'<p><b>Co daje:</b> po zakończeniu zobaczysz też wynik przeliczony na arkusz o trudności 50, więc łatwiej porównasz różne arkusze. To nie jest ocena CKE i nie zmienia punktów ani progu zdania.</p></details>'}
+    +'<p><b>Co daje:</b> po zakończeniu zobaczysz też wynik przeliczony na arkusz o trudności 50, więc łatwiej porównasz różne arkusze. To nie jest ocena CKE i nie zmienia punktów ani progu zdania.</p>'
+    +'<p><b>Błąd pomiaru:</b> zwykle ok. ±10 punktów trudności, czasem do ±15. W przeliczonym wyniku to ok. ±5 punktów procentowych (czasem do ±7), a przy wynikach bliskich 0% lub 100% mniej. Arkusze, które różnią się o mniej niż 10 punktów, mogą być w rzeczywistości równie trudne. Najmniej pewne jest porównanie formuły 2015 z 2023.</p></details>'}
 const adjText=(sh,p,m)=>{const d=sheetDiff(sh);return d===null||!m?"":"Po uwzględnieniu trudności arkusza ("+d+"/100): ok. "+adjPct(p/m,d)+"%"};
 let saveT=0;
 function saveExamSoon(){clearTimeout(saveT);saveT=setTimeout(saveExam,600)}   // pisanie w polu: zapis po chwili przerwy

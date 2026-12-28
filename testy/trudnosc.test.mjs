@@ -7,7 +7,7 @@ export default async function ({ w, p }) {
   await p.ev(`goExam.click();1`); w.ok("okno wyboru arkusza bez trudności", !await p.ev(`goBg.innerText.includes("Trudność arkusza")`)); await p.klawisz("Escape");
   await p.ev(`startExam(SHEET_LIST.find(x=>x.level==="podstawowy"&&isF23(x)).k);1`);
   w.ok("odnośnik przy pierwszym zadaniu, zwinięty", await p.ev(`(()=>{const d=document.querySelector("#studyBody .trd");return!!d&&!d.open&&/^Trudność arkusza: \\d+\\/100$/.test(d.firstChild.textContent)})()`));
-  await p.klik(".trd summary"); w.ok("po kliknięciu wyjaśnienie", await p.ev(`document.querySelector(".trd").open&&document.querySelector(".trd").innerText.includes("Jak ją liczymy")`));
+  await p.klik(".trd summary"); w.ok("po kliknięciu wyjaśnienie", await p.ev(`document.querySelector(".trd").open&&document.querySelector(".trd").innerText.includes("Jak ją liczymy")&&document.querySelector(".trd").innerText.includes("Błąd pomiaru")`));
   await p.klik("#xNext"); w.ok("przy drugim zadaniu go nie ma", await p.ev(`X.i===1&&!document.querySelector(".trd")`));
   await p.ev(`X.ids.forEach((id,i)=>{const t=byId[id];if(t.type==="abcd")X.ans[id]=t.answer.trim()});finishExam(false);1`);
   const r = await p.ev(`(()=>{const[a,m]=examTotals(),d=sheetDiff(sheetOf(X));return{t:xAdj.textContent,d,v:adjPct(a/m,d)}})()`); w.ok("wynik przeliczony pod zwykłym", r.t.includes(`(${r.d}/100): ok. ${r.v}%`), r);
