@@ -40,7 +40,7 @@ function prywTasks(txt){let d;try{d=JSON.parse(txt)}catch(e){return[]}
     const ok=t&&str(t.id)&&/^pryw-[\w.-]{1,100}$/.test(t.id)&&!ids.has(t.id)&&["podstawowy","rozszerzony"].includes(t.level)&&["abcd","pf","open","proof"].includes(t.type)&&["łatwe","średnie","trudne"].includes(t.difficulty)
       &&["sheet","number","section","topic","question","answer","solution"].every(k=>str(t[k]))&&t.points>0&&Number.isInteger(t.points)&&Number.isInteger(t.page)&&(t.type!=="abcd"||!!t.options&&["A","B","C","D"].every(k=>str(t.options[k])));
     if(ok)ids.add(t.id);return ok})
-    .map(t=>({id:t.id,level:t.level,type:t.type,difficulty:t.difficulty,sheet:t.sheet,number:t.number,section:t.section,topic:t.topic,question:t.question,answer:t.answer,solution:t.solution,points:t.points,page:t.page,
+    .map(t=>({id:t.id,level:t.level,type:t.type,difficulty:t.difficulty,sheet:t.sheet,number:t.number,section:t.section,topic:t.topic,question:t.question,answer:t.answer,solution:t.solution,points:t.points,page:t.page,...(t.lz>0&&t.lz<100?{lz:t.lz}:{}),
       options:t.type==="abcd"?t.options:null,formulas:["2023"],skills:Array.isArray(t.skills)?t.skills.filter(str):[],also:[],review:[],has_figure:false,pryw:true}))}
 TASKS.push(...prywTasks((()=>{try{return localStorage.getItem(PRYW_KEY)}catch(e){return null}})()));
 const IMAGES = JSON.parse(document.getElementById("images-data").textContent);
@@ -807,6 +807,22 @@ function randomSheet(level){
   rest.sort((a,b)=>a.n-b.n).forEach(r=>{let c=pool.filter(t=>same(t,r.s)&&free(t));if(!c.length)c=pool.filter(t=>fits(t,r.s)&&free(t));
     r.o.got[r.i]=c.length?take([best(c,t=>score(t,r.s))])[0]:r.s});
   return out.flatMap(o=>o.got.map(t=>t.id))}
+/* TRUDNOŚĆ ARKUSZA 0–100 (50 = przeciętny arkusz formuły 2023 na tym poziomie; osobna skala dla podstawy i rozszerzenia).
+   t.lz – oczekiwany % punktów za zadanie (licz_trudnosc.py). Różnica 50 punktów skali = 1 logit średniego wyniku, a wynik
+   ucznia przelicza się o tyle samo logitów, więc 0% i 100% zostają bez zmian. */
+const DIFF_K=50,logit=p=>Math.log(p/(1-p));let diffRef=null;
+function sheetLz(sh){let p=0,m=0;sh.items.forEach((_,id)=>{const t=byId[id];if(t&&t.lz){p+=t.lz*t.points;m+=t.points}});return m?p/m/100:0}
+function sheetDiff(sh){const e=sheetLz(sh);if(!e)return null;
+  if(!diffRef){diffRef={};["podstawowy","rozszerzony"].forEach(lv=>{const l=SHEET_LIST.filter(s=>s.level===lv&&isF23(s)&&![...s.items.keys()].some(id=>byId[id].pryw)).map(sheetLz).filter(Boolean);
+    diffRef[lv]=l.reduce((a,x)=>a+logit(x),0)/l.length})}
+  return Math.max(0,Math.min(100,Math.round(50+DIFF_K*(diffRef[sh.level]-logit(e)))))}
+/* wynik (ułamek 0–1) w przeliczeniu na arkusz o trudności 50, w % */
+const adjPct=(p,d)=>p<=0?0:p>=1?100:Math.round(100/(1+Math.exp(-logit(p)-(d-50)/DIFF_K)));
+function diffHTML(sh){const d=sheetDiff(sh);if(d===null)return"";
+  return'<details class="trd"><summary>Trudność arkusza: '+(isRand(X)?"szacunkowo ":"")+d+'/100</summary><p><b>50</b> to przeciętny arkusz formuły 2023 na poziomie '+(sh.level==="podstawowy"?"podstawowym":"rozszerzonym")+'. Więcej oznacza trudniejszy, mniej – łatwiejszy. Arkusze z formuły 2015 są na tej samej skali.</p>'
+    +'<p><b>Jak ją liczymy:</b> z tego, jaki procent punktów zdający zdobywają za poszczególne zadania. Dla matur w terminie głównym z lat 2020–2026 są to dane CKE, z poprawką na różnice między rocznikami. Dla pozostałych arkuszy to szacunek na podstawie podobnych zadań.</p>'
+    +'<p><b>Co daje:</b> po zakończeniu zobaczysz też wynik przeliczony na arkusz o trudności 50, więc łatwiej porównasz różne arkusze. To nie jest ocena CKE i nie zmienia punktów ani progu zdania.</p></details>'}
+const adjText=(sh,p,m)=>{const d=sheetDiff(sh);return d===null||!m?"":"Po uwzględnieniu trudności arkusza ("+d+"/100): ok. "+adjPct(p/m,d)+"%"};
 let saveT=0;
 function saveExamSoon(){clearTimeout(saveT);saveT=setTimeout(saveExam,600)}   // pisanie w polu: zapis po chwili przerwy
 function saveExam(){clearTimeout(saveT);saveT=0;if(!X){store.del(EXAM_KEY);return}if(!X.hist)store.set(EXAM_KEY,JSON.stringify(X));if(X.done&&X.hid)histPut(X)}   // ukończony arkusz trafia też do historii
@@ -848,7 +864,7 @@ function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xI
   if(X.paused){h+='<div class="card xpz"><p><b>Czas zatrzymany.</b></p><p class="xmeta">Zadania są ukryte na czas pauzy. Odpowiedzi są zapisane.</p><div class="btns"><button class="pri" id="xPause2">▶ Wznów czas</button></div></div>';
     setHTML($("studyBody"),h);$("study").scrollTop=0;return}
   h+='<div class="xnav" aria-label="Spis zadań">'+X.ids.map((id,j)=>'<button data-xj="'+j+'" class="'+(xAnswered(id)?"an":"")+'"'+(j===X.i?' aria-current="true"':"")+">"+esc(xItem(id).number)+"</button>").join("")+"</div>";
-  h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"
+  h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(it.number)+'</span><span class="src">'+t.points+" pkt · "+X.ids.length+" zadań w arkuszu</span></div></div>"+(X.i?"":diffHTML(sh))
    +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k,av[k]):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd")h+=["A","B","C","D"].map(k=>'<button class="optb'+(a===k?" sel":"")+'" data-xo="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("");
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
@@ -894,7 +910,7 @@ function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if
   saveExam();$("study").hidden=false;document.body.style.overflow="hidden";renderExamResult();if(aiExamItems().length)aiCheck();aiExam()}
 function examTotals(){let p=0,m=0;X.ids.forEach(id=>{p+=X.pts[id]||0;m+=byId[id].points});return[p,m]}
 function setExamPts(id,v){const t=byId[id];X.pts[id]=v;saveExam();recordResult(id,v>=t.points,X.auto[id]!==null);
-  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));$("xAdj").textContent=adjText(sheetOf(X),p,m);
   const c=document.querySelector('.xr[data-xr="'+CSS.escape(id)+'"]');if(c){c.classList.toggle("ok",v>=t.points);c.classList.toggle("bad",v<t.points)}}
 function yourAnswerHTML(t,a){
   if(t.type==="proof")return a&&String(a).trim()?esc(a):'<span class="muted">dowód – oceń sam, porównując z rozwiązaniem</span>';
@@ -905,7 +921,7 @@ function yourAnswerHTML(t,a){
   return esc(a)}
 function renderExamResult(){const sh=sheetOf(X),[p,m]=examTotals(),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
-   +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span> <span id=\"xPass\">"+passHTML(sh.level,Math.round(100*p/m))+"</span></div>"
+   +'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)</span> <span id=\"xPass\">"+passHTML(sh.level,Math.round(100*p/m))+'</span></div><p class="xmeta" id="xAdj">'+adjText(sh,p,m)+"</p>"
    +'<p class="xmeta">Data: '+esc(fmtDate(X.end||X.hid||Date.now()))+'. Czas: '+fmtTime(used)+(X.pz?" (bez pauz; zatrzymany łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
    +'<div class="btns" style="margin:0 0 14px"><button class="pri" id="xRev">Powtórz błędne w trybie nauki</button></div><div id="xAiSt" aria-live="polite">'+aiExamStatus()+"</div>";
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],pt=X.pts[id]||0,au=X.auto[id];
@@ -959,12 +975,21 @@ function renderHistory(){stopExam();S=null;HV=true;$("study").hidden=false;docum
   if(!a.length)h+='<p class="xmeta">Nie ma jeszcze ukończonych arkuszy. Po zakończeniu arkusza na czas jego wynik zapisze się tutaj.</p>';
   else{["podstawowy","rozszerzony"].forEach(lv=>{const n=a.filter(x=>sheetOf(x).level===lv).length;if(!n)return;
       h+='<div class="card htr"><div class="hth"><b>Trend · poziom '+lv+'</b><span class="xmeta">'+n+" "+(n===1?"arkusz":pl3(n,"arkusze","arkuszy"))+" · "+(lv==="podstawowy"?"próg zdania "+PASS_PCT+"%":"bez progu zdania")+'</span></div><div class="hch" data-lv="'+lv+'"></div></div>'});
+    h+=histDiffHTML(a);
     h+=a.map(x=>{const sh=sheetOf(x),r=examPct(x),end=x.end||x.hid;
       return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(fmtDate(end))+" · czas "+fmtTime(end-x.start)+(x.timeUp?" (czas minął)":"")+'</span></div>'
         +'<div class="hrr"><span class="hpct">'+r.pct+'%</span><span class="xmeta">'+r.p+" / "+r.m+" pkt</span>"+passHTML(sh.level,r.pct)+"</div>"
         +'<div class="btns"><button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button><button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
   setHTML($("studyBody"),h);$("study").scrollTop=0;
   document.querySelectorAll("#studyBody .hch").forEach(el=>drawTrend(el,a.filter(x=>sheetOf(x).level===el.dataset.lv).reverse(),el.dataset.lv))}
+/* tabela wyników z uwzględnieniem trudności: osobno poziom podstawowy i rozszerzony (osobne skale), od najnowszych */
+function histDiffHTML(a){const b=["podstawowy","rozszerzony"].map(lv=>{
+    const l=a.filter(x=>sheetOf(x).level===lv).map(x=>{const sh=sheetOf(x),r=examPct(x),d=sheetDiff(sh);return d===null||!r.m?null:{x,sh,r,d,v:adjPct(r.p/r.m,d)}}).filter(Boolean);if(!l.length)return"";
+    const av=k=>Math.round(l.reduce((s,q)=>s+k(q),0)/l.length);
+    return'<div class="hdt"><table><caption>Poziom '+lv+'</caption><thead><tr><th scope="col">Arkusz</th><th scope="col">Trudność</th><th scope="col">Wynik</th><th scope="col">Po korekcie</th></tr></thead><tbody>'
+      +l.map(q=>'<tr><td>'+esc(q.sh.sheet)+'<span class="xmeta">'+esc(new Date(q.x.end||q.x.hid).toLocaleDateString("pl-PL"))+"</span></td><td>"+q.d+"</td><td>"+q.r.pct+"%</td><td><b>"+q.v+"%</b></td></tr>").join("")
+      +(l.length>1?'</tbody><tfoot><tr><th scope="row">Średnio</th><td>'+av(q=>q.d)+"</td><td>"+av(q=>q.r.pct)+"%</td><td><b>"+av(q=>q.v)+"%</b></td></tr></tfoot>":"</tbody>")+"</table></div>"}).join("");
+  return b?'<div class="card hdc"><b>Wyniki z uwzględnieniem trudności</b><p class="xmeta">Wynik przeliczony na przeciętny arkusz formuły 2023 (trudność 50). To szacunek.</p>'+b+"</div>":""}
 /* wykres trendu: oś Y 0–100 %, punkty w kolejności rozwiązania, linia progu dla podstawy, wartość przy ostatnim punkcie */
 function drawTrend(el,e,lv){el._w=el.clientWidth;const W=Math.max(240,el.clientWidth||600),H=180,L=38,R=18,T=18,B=26,iw=W-L-R,ih=H-T-B,Y=v=>T+ih*(1-v/100);
   const P=e.map((x,i)=>{const r=examPct(x);return{x:L+(e.length===1?iw/2:iw*i/(e.length-1)),y:Y(r.pct),r,e:x}});
@@ -1109,7 +1134,7 @@ function aiApplyExam(ids){const st=$("xAiSt");if(!st){renderExamResult();return}
     const pt=X.pts[id]||0;c.classList.toggle("ok",pt>=t.points);c.classList.toggle("bad",pt<t.points);
     const src=c.querySelector(".src");if(src)src.textContent=pt>=t.points?"dobrze":pt>0?"częściowo":"źle";
     if(pt>=t.points){const ov=c.querySelector(".ovr");if(ov)ov.remove()}});
-  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));
+  const[p,m]=examTotals();$("xTot").textContent=p+" / "+m+" pkt ("+Math.round(100*p/m)+"%)";$("xPass").innerHTML=passHTML(sheetOf(X).level,Math.round(100*p/m));$("xAdj").textContent=adjText(sheetOf(X),p,m);
   if(nodes.length)typeset(nodes)}
 /* telefon odzyskał zasięg / wrócono do aplikacji – ponów ocenę arkusza, która nie doszła z powodu sieci */
 function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&&navigator.onLine!==false&&$("xAiSt"))aiExam(true)}

@@ -216,7 +216,11 @@ def main():
         for t in ai_tasks if t.get("stan") != "glowna"]
     solutions = write_solutions(tasks + ai_tasks)
     ai_light = [{k: v for k, v in t.items() if k != "solution" and v is not None} for t in ai_tasks]
-    light = [{k: v for k, v in t.items() if k != "solution"} for t in tasks]
+    # trudność zadań (licz_trudnosc.py) – pole „lz” do skali trudności arkuszy
+    lz = json.loads(read(ROOT / "trudnosc.json"))["zadania"]
+    if brak := [t["id"] for t in tasks if t["id"] not in lz]:
+        print(f"UWAGA: {len(brak)} zadań bez trudności – uruchom: python licz_trudnosc.py")
+    light = [{**{k: v for k, v in t.items() if k != "solution"}, **({"lz": lz[t["id"]]} if t["id"] in lz else {})} for t in tasks]
     parts = {"STYLES": css, "SOLUTIONS_SRC": solutions, "TASKS_JSON": embed(light), "AI_TASKS_JSON": embed(ai_light), "IMAGES_JSON": embed(images), "EDITOR_META": embed(meta), "APP_JS": js}
     missing = [k for k in parts if "{{%s}}" % k not in template]
     if missing:

@@ -28,7 +28,7 @@ python build_site.py
 
 ```
 node testy/uruchom.mjs            # wszystko, ok. minuty – uruchom przed każdym wypchnięciem
-node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja, prywatne
+node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja, prywatne, trudnosc
 ```
 
 Otwierają gotowy `index.html` w niewidocznym Chrome (komputer i telefon), klikają i na końcu wypisują, co działa, a co nie. Wymagania: Node 22+, Chrome (inna ścieżka: zmienna `CHROME`), internet (MathJax), a dla synchronizacji raz `npm install` w `ai-worker/` (bez tego grupa jest pomijana).
@@ -75,6 +75,14 @@ Poprawka albo nowe zadanie: zmień `zadania_ai.json`, a w `sprawdz_zadania_ai.py
 ## Prywatność
 
 Okno „Prywatność” (`#prBg` w `src/template.html`) opisuje, co i dokąd jest wysyłane: ocena AI (Cloudflare Workers AI) i jej zasady, synchronizacja (Cloudflare), zgłoszenia (Web3Forms), GitHub Pages i jsDelivr. Otwiera je każdy przycisk z atrybutem `data-priv`. **Po zmianie wysyłanych danych lub dodaniu usługi popraw ten tekst.**
+
+## Trudność arkuszy (0–100)
+
+50 = przeciętny arkusz formuły 2023, osobno dla podstawy i rozszerzenia; formuła 2015 jest na tej samej skali. Widać ją w arkuszu przy pierwszym zadaniu, pod wynikiem i w tabeli w historii.
+
+- `wyniki_cke.json` – procent punktów za każde zadanie ze sprawozdań CKE (termin główny 2020–2026), `licz_trudnosc.py` – metoda i obliczenia, `trudnosc.json` – wynik.
+- Po dodaniu arkusza: `python clean_tasks.py && python licz_trudnosc.py && python build_site.py`. `--sprawdz` pokazuje, jak model przewiduje lata, których nie widział.
+- To szacunek: trudność pojedynczych zadań model odtwarza przyzwoicie (korelacja ok. 0,65), ale średnich całych arkuszy nie da się nim potwierdzić, bo zależą też od rocznika.
 
 ## Zadania prywatne
 
