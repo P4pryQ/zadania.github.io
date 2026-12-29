@@ -176,6 +176,32 @@ def malejaca(a, b):
 def zbior():
     v = [3 * math.sin(2 * x / 1000) - 1 for x in range(7000)]; return round(min(v), 3), round(max(v), 3)
 def bez_powt_sasiad(s): return all(a != b for a, b in zip(s, s[1:]))
+def kwadrat(a, c):
+    """Wierzchołki A, B, C, D kwadratu o przekątnej AC"""
+    s = ((a[0] + c[0]) / 2, (a[1] + c[1]) / 2); u = (a[0] - s[0], a[1] - s[1])
+    return [a, (s[0] - u[1], s[1] + u[0]), c, (s[0] + u[1], s[1] - u[0])]
+def na_okregu(punkty, s, r2): return all(rowne(odl(p, s) ** 2, r2) for p in punkty)
+def okrag_z(tex):
+    """„$(x+1)^{2}+(y-5)^{2}=25$” -> ((-1, 5), 25)"""
+    m = re.fullmatch(r"\$\(x([+-]\d+)\)\^\{2\}\+\(y([+-]\d+)\)\^\{2\}=(\d+)\$", tex); return (-int(m[1]), -int(m[2])), int(m[3])
+def trojkat(a, b, c): return 2 * max(a, b, c) < a + b + c
+def prost_wys(alfa):
+    """Trójkąt prostokątny o kącie alfa (w stopniach) przy A: A, B, C oraz spodek D wysokości z C"""
+    x = math.radians(alfa); a, b, c = (math.cos(x), 0), (0, math.sin(x)), (0, 0)
+    u = (b[0] - a[0], b[1] - a[1]); t = -(a[0] * u[0] + a[1] * u[1]) / (u[0] ** 2 + u[1] ** 2)
+    return a, b, c, (a[0] + t * u[0], a[1] + t * u[1])
+def talesa(a, b):
+    """Punkty C, z których odcinek AB widać pod kątem prostym (szukane na półprostych z A)"""
+    w = []
+    for k in (0.3, 0.6, 0.9, 1.2):
+        u = (b[0] - a[0], b[1] - a[1]); e = (u[0] * math.cos(k) - u[1] * math.sin(k), u[0] * math.sin(k) + u[1] * math.cos(k))
+        t = (u[0] * e[0] + u[1] * e[1]) / (e[0] ** 2 + e[1] ** 2); c = (a[0] + t * e[0], a[1] + t * e[1])
+        assert abs((a[0] - c[0]) * (b[0] - c[0]) + (a[1] - c[1]) * (b[1] - c[1])) < 1e-6; w.append(c)
+    return w
+def kat(p, w, q):
+    """Miara kąta PWQ w radianach"""
+    u = [x - y for x, y in zip(p, w)]; v = [x - y for x, y in zip(q, w)]
+    return math.acos(sum(x * y for x, y in zip(u, v)) / math.hypot(*u) / math.hypot(*v))
 f3 = lambda x: x**3 - 3 * x * x - 9 * x + 5
 fw = lambda x: x / (x * x + 4)
 W43 = lambda x: (x**3 - 2) - x * (x * x + x)
@@ -230,6 +256,35 @@ SPRAWDZENIA = {
  "ai-p-44": (["(x-2)^{2}", "2x+1", "$b$"], lambda: [mnoz(mnoz([-2, 1], [-2, 1]), [1, 2])[2]]),
  "ai-p-45": (["Liczba $2$", "2x^{3}+kx^{2}-5x+6"], lambda: [k for k in range(-99, 99) if wart([6, -5, k, 2], 2) == 0]),
  "ai-p-46": (["Liczba $3$", "x^{3}-2x^{2}+mx+6"], lambda: next([m] + [x for x in range(-50, 50) if x != 3 and wart([6, m, -2, 1], x) == 0] for m in range(-99, 99) if wart([6, m, -2, 1], 3) == 0)),
+ "ai-p-47": ([r"4\cdot (-1)^{n}+7", "dziewięciu"], lambda: [sum(4 * (-1)**n + 7 for n in range(1, 10))]),
+ "ai-p-48": ([r"5\cdot (-1)^{n+1}-2", "arytmetyczny", "dwunastu", "$-24$"], lambda: (lambda a: ", ".join("P" if x else "F" for x in (len({y - x for x, y in zip(a, a[1:])}) == 1, sum(a) == -24)))([5 * (-1)**(n + 1) - 2 for n in range(1, 13)])),
+ "ai-p-49": (["$1$, $2$, $4$, $6$, $9$", "pięciocyfrowe", "parzystych"], lambda: [ile(10000, 100000, lambda s: sorted(s) == list("12469") and int(s) % 2 == 0)]),
+ "ai-p-50": (["$(3,0)$", "$(0,6)$"], lambda: [math.tan(math.atan2(6, -3))]),
+ "ai-p-51": (["(-1,2)", "(3,8)", "f(5)"], lambda: [math.tan(math.atan2(8 - 2, 3 + 1)), F(2 * (3 - 5) + 8 * (5 + 1), 3 + 1)]),
+ "ai-p-52": (["(1,-2)", "(7,6)", "osi $Ox$"], lambda: "$(x-4)^{2}+(y+2)^{2}=25$" if na_okregu([(x, -y) for x, y in kwadrat((1, -2), (7, 6))], (4, -2), 25) else "?"),
+ "ai-p-53": (["(-2,1)", "(4,9)", "względem punktu $(0,0)$"], lambda: (lambda o: na_okregu([(-x, -y) for x, y in kwadrat((-2, 1), (4, 9))], *okrag_z(o)))),
+ "ai-p-54": (["(-1,3)", "(5,1)"], lambda: (lambda k: [odl(k[0], k[1]) * odl(k[1], k[2]), odl(k[0], ((k[1][0] + k[3][0]) / 2, (k[1][1] + k[3][1]) / 2))])(kwadrat((-1, 3), (5, 1)))),
+ "ai-p-55": (["7(x-2)-x^{2}(x-2)=0", "Jednym z rozwiązań"], lambda: (lambda o: wart([-14, 7, 2, -1], liczba(o)) == 0)),
+ "ai-p-56": (["x^{2}(x+3)-4(x+3)=0", "nie jest"], lambda: (lambda o: wart([-12, -4, 3, 1], liczba(o)) != 0)),
+ "ai-p-57": (["x^{2}(x-4)=9(x-4)"], lambda: [x for x in range(-60, 60) if wart([36, -9, -4, 1], x) == 0]),
+ "ai-p-58": (["$6$ i $14$", "Bok"], lambda: (lambda o: abs((3**2 + 7**2 - liczba(o)**2) / (2 * 3 * 7)) < 1)),
+ "ai-p-60": (["$4$", "$9$", "równoramiennym", "Obwód"], lambda: [4 + 9 + x for x in (4, 9) if trojkat(4, 9, x)]),
+ "ai-p-61": ([r"|CD|^{2}=|AD|\cdot |DB|", "spodkiem wysokości"], lambda: all(rowne(odl(c, d)**2, odl(a, d) * odl(d, b)) for a, b, c, d in map(prost_wys, range(5, 90, 5)))),
+ "ai-p-62": ([r"|\angle CAB|=60^{\circ}", "środkiem odcinka $AE$"], lambda: (lambda a, b, c, d: rowne(odl(a, d), odl(a, b) / 4))(*prost_wys(60))),
+ "ai-p-63": ([r"|\angle CAB|=30^{\circ}", r"|CD|=\frac{\sqrt{3}}{4}\cdot |AB|"], lambda: (lambda a, b, c, d: rowne(odl(c, d), sq(3) / 4 * odl(a, b)))(*prost_wys(30))),
+ "ai-p-64": (["A=(10,0)", "B=(0,5)", "C=(0,0)"], lambda: "$D=(2,4)$, $|CD|=2\\sqrt{5}$" if rowne(10 * 4, 5 * (10 - 2)) and 2 * 10 == 4 * 5 and rowne(10 * 5 / odl((10, 0), (0, 5)), 2 * sq(5)) else "?"),
+ "ai-p-65": (["D=(4,2)", "$A$ leży na osi $Ox$", "$B$ – na osi $Oy$"], lambda: (lambda a, b: f"$A=({a},0)$, $B=(0,{b})$, $|AB|=5\\sqrt{{5}}$" if rowne(odl((a, 0), (0, b)), 5 * sq(5)) else "?")(*next((a, b) for a in range(1, 60) for b in range(1, 60) if 4 * b + 2 * a == a * b and 4 * a == 2 * b))),
+ "ai-p-66": (["(14,-3)", "(-8,11)", "wierzchołku $C$"], lambda: (lambda o: (lambda s: all(rowne(odl(s, p), odl(s, (14, -3))) for p in talesa((14, -3), (-8, 11))))(tuple(map(int, o.strip("$()").split(",")))))),
+ "ai-p-67": (["(-3,2)", "(5,-4)", "Promień"], lambda: [(lambda c: odl((-3, 2), c) * odl((5, -4), c) * odl((-3, 2), (5, -4)) / (4 * abs((c[0] + 3) * (-6) - (c[1] - 2) * 8) / 2))(talesa((-3, 2), (5, -4))[2])]),
+ "ai-p-68": (["(-2,1)", "(4,1)", "(4,9)"], lambda: next(f"$S=({x},{y})$, $R={round(odl((x, y), (4, 1)))}$" for x in range(-20, 21) for y in range(-20, 21) if rowne(odl((x, y), (-2, 1)), odl((x, y), (4, 1))) and rowne(odl((x, y), (4, 9)), odl((x, y), (4, 1))))),
+ "ai-p-69": ([r"\frac{n^{2}+n}{2}", "suma"], lambda: all(math.isqrt(s)**2 == s for n in range(1, 500) for s in [(n*n + n) // 2 + ((n + 1)**2 + n + 1) // 2])),
+ "ai-p-70": (["2n-1", "powiększony o $1$"], lambda: all(math.isqrt(s)**2 == s for n in range(1, 500) for s in [(2*n - 1) * (2*(n + 1) - 1) + 1])),
+ "ai-p-71": ([r"\frac{1}{a}+\frac{1}{b}=1", "(a-1)(b-1)=1"], lambda: all((a - 1) * (1 / (1 - 1 / a) - 1) == 1 for a in (F(i, 7) for i in range(-60, 61)) if a not in (0, 1))),
+ "ai-p-72": (["a+b+c=0", "=-3"], lambda: all((a + b) / c + (b + c) / a + (c + a) / b == -3 for i in range(-20, 21) for j in range(-20, 21) if i and j and i + j for a, b, c in [(F(i, 3), F(j, 3), F(-i - j, 3))])),
+ "ai-p-73": (["dwucyfrowych", "bez zwracania", "mniejsza od $25$"], lambda: [F(sum(1 for a, b in permutations(range(10, 100), 2) if a + b < 25), 90 * 89)]),
+ "ai-p-74": ([r"|\angle BOD|=136^{\circ}", "$BCD$", "tym samym łuku"], lambda: [kat(*[(math.cos(math.radians(x)), math.sin(math.radians(x))) for x in (0, 50, 136)])]),
+ "ai-p-75": (["długości $4$", r"4\sqrt{2}", "$ASC$"], lambda: [kat((-2, -2, 0), (0, 0, sq(32 - 8)), (2, 2, 0))]),
+ "ai-p-76": (["|AB|=4", "|AD|=3", "długości $5$", "$BSD$"], lambda: [kat((4, 3, 0), (0, 0, 5), (0, 0, 0))]),
  "ai-r-01": (["x^{3}-3x^{2}-9x+5"], lambda: [f3(maks(f3, -3, 1)), f3(maks(lambda x: -f3(x), 1, 6))]),
  "ai-r-02": (["x^{4}-8x^{2}+3", "malejąca"], lambda: (lambda o: malejaca(*[liczba(x) for x in re.split(",", o.strip("$").replace("[", "").replace("]", "").rstrip(") "))]))),
  "ai-r-03": ([r"\frac{x}{x^{2}+4}", "[0,4]"], lambda: [fw(maks(fw, 0, 4)), min(fw(i / 1000) for i in range(4001))]),

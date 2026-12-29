@@ -545,7 +545,7 @@ function applyFilters(){saveFilters();if(F.sort==="rnd"&&!rndKeys)rndKeys=TASKS.
 /* PODOBNE ZADANIA: wspólne umiejętności (t.skills z umiejetnosci.json); rzadsza umiejętność waży więcej.
    Potem liczą się podobieństwo treści (wspólne słowa, dzięki temu w dużej grupie nie wracają ciągle te same zadania), poziom, trudność, typ i formuła; zrobione zadania spadają niżej. Słabsze dopasowania (poniżej połowy najlepszego)
    tylko uzupełniają listę do SIM_FILL, więc bywa krótsza niż SIM_MAX. Pomijane: zadania rozszerzone przy podstawowych, niemal identyczne zadania (t.same) i części tego samego zadania.
-   Żeby nie podpowiadać samych najnowszych arkuszy, take() miesza lata: 2020–2022 i od 2023 (najwyżej 2 z 3 i 3 z 5 z jednej grupy, o ile druga ma zadanie tego samego poziomu, niewiele słabsze).
+   Żeby nie podpowiadać samych najnowszych arkuszy, take() miesza lata: do 2022 i od 2023 (najwyżej 2 z 3 i 3 z 5 z jednej grupy, o ile druga ma zadanie tego samego poziomu, niewiele słabsze).
    Gdy zadań CKE, które dobrze pasują (sim od .5), jest mniej niż SIM_FILL, listę uzupełniają do tej liczby zadania ułożone przez AI (AI_TASKS), a dopiero potem słabsze dopasowania z arkuszy.
    Pod zadaniem widać najpierw SIM_SHOW zadań, resztę odsłania przycisk „Pokaż jeszcze”; na telefonie widać jedno zadanie naraz (‹ 1 z 5 ›). Wzory w ukrytych składają się dopiero po odsłonięciu. */
 const SIM_MAX=5,SIM_STUDY=3,SIM_FILL=3,SIM_SHOW=3,skillN={};

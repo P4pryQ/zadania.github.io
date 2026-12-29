@@ -1185,6 +1185,576 @@
    "options": null,
    "answer": "$m=-5$, $x_{1}=-2$, $x_{2}=1$",
    "solution": "$W(3)=27-18+3m+6=15+3m=0$, więc $m=-5$.\n$W(x)=x^{3}-2x^{2}-5x+6$ jest podzielny przez $x-3$: $W(x)=(x-3)(x^{2}+x-2)$.\n$x^{2}+x-2=(x+2)(x-1)$, więc pozostałe pierwiastki to $-2$ oraz $1$."
+  },
+  {
+   "id": "ai-p-47",
+   "level": "podstawowy",
+   "section": "Ciągi",
+   "topic": "Ciągi (ogólne, rekurencyjne)",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "wyrazy ciągu ze wzoru ogólnego",
+    "ciąg o powtarzających się wyrazach"
+   ],
+   "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=4\\cdot (-1)^{n}+7$ dla każdej liczby naturalnej $n\\ge 1$.\nSuma dziewięciu początkowych kolejnych wyrazów tego ciągu jest równa",
+   "options": {
+    "A": "$55$",
+    "B": "$59$",
+    "C": "$63$",
+    "D": "$67$"
+   },
+   "answer": "B",
+   "solution": "Dla $n$ nieparzystych $(-1)^{n}=-1$, więc wyraz jest równy $-4+7=3$.\nDla $n$ parzystych $(-1)^{n}=1$, więc wyraz jest równy $4+7=11$.\nWśród liczb od $1$ do $9$ jest pięć nieparzystych i cztery parzyste. Suma jest więc równa\n$5\\cdot 3+4\\cdot 11=15+44=59$."
+  },
+  {
+   "id": "ai-p-48",
+   "level": "podstawowy",
+   "section": "Ciągi",
+   "topic": "Ciągi (ogólne, rekurencyjne)",
+   "difficulty": "łatwe",
+   "type": "pf",
+   "points": 1,
+   "skills": [
+    "wyrazy ciągu ze wzoru ogólnego",
+    "ciąg o powtarzających się wyrazach",
+    "sprawdzanie, czy ciąg jest arytmetyczny lub geometryczny"
+   ],
+   "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=5\\cdot (-1)^{n+1}-2$ dla każdej liczby naturalnej $n\\ge 1$.\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.\n1. Ciąg $(a_{n})$ jest arytmetyczny.\n2. Suma dwunastu początkowych kolejnych wyrazów ciągu $(a_{n})$ jest równa $-24$.",
+   "options": null,
+   "answer": "F, P",
+   "solution": "Kolejne wyrazy: $a_{1}=5-2=3$, $a_{2}=-5-2=-7$, $a_{3}=3$, $a_{4}=-7$ i tak dalej.\n1. $a_{2}-a_{1}=-7-3=-10$, a $a_{3}-a_{2}=3-(-7)=10$. Różnice nie są równe, więc ciąg nie jest arytmetyczny – fałsz.\n2. Wśród dwunastu wyrazów jest sześć trójek i sześć liczb $-7$: $6\\cdot 3+6\\cdot (-7)=18-42=-24$ – prawda."
+  },
+  {
+   "id": "ai-p-49",
+   "level": "podstawowy",
+   "section": "Kombinatoryka",
+   "topic": "Zliczanie (reguła mnożenia, wybory)",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "liczby o podanych cyfrach – reguła mnożenia",
+    "permutacje (ustawienia)"
+   ],
+   "question": "Rozważamy wszystkie liczby pięciocyfrowe, w których zapisie dziesiętnym każda z cyfr $1$, $2$, $4$, $6$, $9$ występuje dokładnie jeden raz.\nLiczb parzystych jest wśród nich",
+   "options": {
+    "A": "$24$",
+    "B": "$48$",
+    "C": "$72$",
+    "D": "$120$"
+   },
+   "answer": "C",
+   "solution": "Liczba jest parzysta, gdy jej cyfra jedności jest parzysta. Cyfrę jedności wybieramy spośród $2$, $4$, $6$, czyli na $3$ sposoby.\nPozostałe cztery cyfry ustawiamy na czterech wolnych miejscach na $4\\cdot 3\\cdot 2\\cdot 1=24$ sposoby.\nRazem: $3\\cdot 24=72$."
+  },
+  {
+   "id": "ai-p-50",
+   "level": "podstawowy",
+   "section": "Funkcje",
+   "topic": "Funkcja liniowa",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "tangens kąta nachylenia prostej",
+    "współczynnik kierunkowy z dwóch punktów"
+   ],
+   "question": "Wykres funkcji liniowej $f$ przecina osie układu współrzędnych $(x,y)$ w punktach $(3,0)$ oraz $(0,6)$. Ten wykres jest nachylony do osi $Ox$ pod kątem o mierze $\\alpha $.\nTangens kąta o mierze $\\alpha $ jest równy",
+   "options": {
+    "A": "$-2$",
+    "B": "$-\\frac{1}{2}$",
+    "C": "$\\frac{1}{2}$",
+    "D": "$2$"
+   },
+   "answer": "A",
+   "solution": "Tangens kąta nachylenia prostej do osi $Ox$ jest równy współczynnikowi kierunkowemu tej prostej. Obliczamy go z dwóch punktów:\n$\\operatorname{tg}\\alpha =\\frac{6-0}{0-3}=-2$\nWynik jest ujemny, bo funkcja jest malejąca i kąt $\\alpha $ jest rozwarty."
+  },
+  {
+   "id": "ai-p-51",
+   "level": "podstawowy",
+   "section": "Funkcje",
+   "topic": "Funkcja liniowa",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "wykres i monotoniczność funkcji liniowej",
+    "tangens kąta nachylenia prostej",
+    "współczynnik kierunkowy z dwóch punktów"
+   ],
+   "question": "Do wykresu funkcji liniowej $f$ należą punkty $A=(-1,2)$ oraz $B=(3,8)$. Wykres tej funkcji jest nachylony do osi $Ox$ pod kątem o mierze $\\alpha $.\nOblicz tangens kąta $\\alpha $ oraz wartość $f(5)$. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$\\operatorname{tg}\\alpha =\\frac{3}{2}$; $f(5)=11$",
+   "solution": "Tangens kąta nachylenia jest równy współczynnikowi kierunkowemu prostej $AB$:\n$\\operatorname{tg}\\alpha =\\frac{8-2}{3-(-1)}=\\frac{6}{4}=\\frac{3}{2}$\nZatem $f(x)=\\frac{3}{2}x+b$. Punkt $B$ należy do wykresu, więc\n$\\frac{3}{2}\\cdot 3+b=8$\n$b=8-\\frac{9}{2}=\\frac{7}{2}$\nObliczamy wartość funkcji:\n$f(5)=\\frac{3}{2}\\cdot 5+\\frac{7}{2}=\\frac{22}{2}=11$"
+  },
+  {
+   "id": "ai-p-52",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Okręgi",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "okrąg o danej średnicy",
+    "obraz okręgu w symetrii",
+    "kwadrat w układzie współrzędnych"
+   ],
+   "question": "Punkty $A=(1,-2)$ oraz $C=(7,6)$ są końcami przekątnej kwadratu $ABCD$ w układzie współrzędnych $(x,y)$. Kwadrat $A'B'C'D'$ jest obrazem kwadratu $ABCD$ w symetrii osiowej względem osi $Ox$.\nWyznacz równanie okręgu opisanego na kwadracie $A'B'C'D'$. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$(x-4)^{2}+(y+2)^{2}=25$",
+   "solution": "Przekątna kwadratu jest średnicą okręgu opisanego na tym kwadracie.\nŚrodek okręgu opisanego na kwadracie $ABCD$ jest środkiem odcinka $AC$:\n$S=\\left(\\frac{1+7}{2},\\frac{-2+6}{2}\\right)=(4,2)$\nPromień jest równy połowie długości odcinka $AC$:\n$r=\\frac{1}{2}\\sqrt{(7-1)^{2}+(6-(-2))^{2}}=\\frac{1}{2}\\sqrt{100}=5$\nW symetrii względem osi $Ox$ zmienia się znak drugiej współrzędnej, a promień pozostaje taki sam. Środkiem okręgu opisanego na kwadracie $A'B'C'D'$ jest więc punkt $S'=(4,-2)$.\nOdpowiedź: $(x-4)^{2}+(y+2)^{2}=25$."
+  },
+  {
+   "id": "ai-p-53",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Okręgi",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "okrąg o danej średnicy",
+    "obraz okręgu w symetrii"
+   ],
+   "question": "Odcinek o końcach $A=(-2,1)$ i $B=(4,9)$ jest średnicą okręgu $\\mathcal{O}$. Okrąg $\\mathcal{K}$ jest obrazem okręgu $\\mathcal{O}$ w symetrii środkowej względem punktu $(0,0)$.\nOkrąg $\\mathcal{K}$ jest określony równaniem",
+   "options": {
+    "A": "$(x-1)^{2}+(y-5)^{2}=25$",
+    "B": "$(x+1)^{2}+(y+5)^{2}=25$",
+    "C": "$(x+1)^{2}+(y+5)^{2}=100$",
+    "D": "$(x-1)^{2}+(y-5)^{2}=100$"
+   },
+   "answer": "B",
+   "solution": "Środek okręgu $\\mathcal{O}$ jest środkiem odcinka $AB$:\n$S=\\left(\\frac{-2+4}{2},\\frac{1+9}{2}\\right)=(1,5)$\nŚrednica ma długość $\\sqrt{(4-(-2))^{2}+(9-1)^{2}}=\\sqrt{100}=10$, więc promień jest równy $5$.\nW symetrii względem punktu $(0,0)$ zmieniają się znaki obu współrzędnych, a promień pozostaje taki sam. Środkiem okręgu $\\mathcal{K}$ jest więc punkt $(-1,-5)$, a jego równanie to\n$(x+1)^{2}+(y+5)^{2}=25$"
+  },
+  {
+   "id": "ai-p-54",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Okręgi",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "okrąg o danej średnicy",
+    "kwadrat w układzie współrzędnych"
+   ],
+   "question": "Punkty $A=(-1,3)$ oraz $C=(5,1)$ są przeciwległymi wierzchołkami kwadratu $ABCD$ w układzie współrzędnych $(x,y)$.\nOblicz pole tego kwadratu oraz promień okręgu opisanego na tym kwadracie. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$P=20$; $R=\\sqrt{10}$",
+   "solution": "Odcinek $AC$ jest przekątną kwadratu:\n$|AC|=\\sqrt{(5-(-1))^{2}+(1-3)^{2}}$\n$|AC|=\\sqrt{40}=2\\sqrt{10}$\nPole kwadratu jest równe połowie kwadratu długości przekątnej:\n$P=\\frac{40}{2}=20$\nPrzekątna kwadratu jest średnicą okręgu opisanego na tym kwadracie, więc\n$R=\\frac{2\\sqrt{10}}{2}=\\sqrt{10}$"
+  },
+  {
+   "id": "ai-p-55",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "iloczyn równy zero",
+    "równanie wielomianowe – grupowanie wyrazów",
+    "sprawdzanie, czy liczba spełnia równanie lub nierówność"
+   ],
+   "question": "Jednym z rozwiązań równania $7(x-2)-x^{2}(x-2)=0$ jest liczba",
+   "options": {
+    "A": "$-7$",
+    "B": "$-2$",
+    "C": "$2$",
+    "D": "$7$"
+   },
+   "answer": "C",
+   "solution": "Wyłączamy wspólny czynnik $(x-2)$ przed nawias:\n$(x-2)\\left(7-x^{2}\\right)=0$\n$x-2=0$ lub $7-x^{2}=0$\n$x=2$ lub $x=\\sqrt{7}$ lub $x=-\\sqrt{7}$\nSpośród podanych liczb rozwiązaniem jest tylko $2$."
+  },
+  {
+   "id": "ai-p-56",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "iloczyn równy zero",
+    "równanie wielomianowe – grupowanie wyrazów",
+    "sprawdzanie, czy liczba spełnia równanie lub nierówność"
+   ],
+   "question": "Rozwiązaniem równania $x^{2}(x+3)-4(x+3)=0$ nie jest liczba",
+   "options": {
+    "A": "$-3$",
+    "B": "$-2$",
+    "C": "$2$",
+    "D": "$4$"
+   },
+   "answer": "D",
+   "solution": "Wyłączamy wspólny czynnik $(x+3)$ przed nawias:\n$(x+3)\\left(x^{2}-4\\right)=0$\n$x+3=0$ lub $x^{2}-4=0$\n$x=-3$ lub $x=-2$ lub $x=2$\nSpośród podanych liczb rozwiązaniem nie jest tylko $4$."
+  },
+  {
+   "id": "ai-p-57",
+   "level": "podstawowy",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "iloczyn równy zero",
+    "równanie wielomianowe – grupowanie wyrazów"
+   ],
+   "question": "Rozwiąż równanie $x^{2}(x-4)=9(x-4)$. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$x=-3$; $x=3$; $x=4$",
+   "solution": "Przenosimy wszystko na lewą stronę i wyłączamy wspólny czynnik:\n$x^{2}(x-4)-9(x-4)=0$\n$(x-4)\\left(x^{2}-9\\right)=0$\n$(x-4)(x-3)(x+3)=0$\n$x=4$ lub $x=3$ lub $x=-3$\nNie wolno od razu dzielić obu stron przez $x-4$, bo zgubilibyśmy rozwiązanie $x=4$."
+  },
+  {
+   "id": "ai-p-58",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "przekątne równoległoboku, rombu i prostokąta",
+    "nierówność trójkąta"
+   ],
+   "question": "Przekątne równoległoboku mają długości $6$ i $14$.\nBok tego równoległoboku może mieć długość",
+   "options": {
+    "A": "$3$",
+    "B": "$4$",
+    "C": "$8$",
+    "D": "$10$"
+   },
+   "answer": "C",
+   "solution": "Przekątne równoległoboku przecinają się w połowie. Bok równoległoboku i połowy przekątnych, czyli odcinki długości $3$ i $7$, tworzą trójkąt.\nDługość boku $a$ musi być większa od różnicy i mniejsza od sumy długości dwóch pozostałych boków tego trójkąta:\n$7-3<a<7+3$\n$4<a<10$\nZ podanych liczb tylko $8$ spełnia ten warunek."
+  },
+  {
+   "id": "ai-p-60",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "nierówność trójkąta"
+   ],
+   "question": "W trójkącie równoramiennym jeden z boków ma długość $4$, a inny bok ma długość $9$.\nObwód tego trójkąta jest równy",
+   "options": {
+    "A": "$13$",
+    "B": "$17$",
+    "C": "$22$",
+    "D": "$26$"
+   },
+   "answer": "C",
+   "solution": "Trójkąt jest równoramienny, więc trzeci bok ma długość $4$ albo $9$.\nBoki $4$, $4$, $9$: trójkąt nie istnieje, bo $4+4<9$.\nBoki $4$, $9$, $9$: trójkąt istnieje, bo $4+9>9$.\nObwód jest więc równy $4+9+9=22$."
+  },
+  {
+   "id": "ai-p-61",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód z podobieństwem trójkątów",
+    "dowód geometryczny",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "Dany jest trójkąt prostokątny $ABC$ o kącie prostym przy wierzchołku $C$. Punkt $D$ jest spodkiem wysokości poprowadzonej z wierzchołka $C$ na przeciwprostokątną $AB$.\nWykaż, że $|CD|^{2}=|AD|\\cdot |DB|$.",
+   "options": null,
+   "answer": "",
+   "solution": "Oznaczmy $|\\angle CAB|=\\alpha $. Trójkąt $ABC$ jest prostokątny, więc $|\\angle ABC|=90^{\\circ}-\\alpha $.\nTrójkąt $ADC$ ma kąt prosty przy $D$, więc $|\\angle ACD|=90^{\\circ}-\\alpha $.\nTrójkąt $CDB$ ma kąt prosty przy $D$, a jego kąt przy wierzchołku $B$ ma miarę $90^{\\circ}-\\alpha $, więc $|\\angle DCB|=\\alpha $.\nTrójkąty $ADC$ i $CDB$ mają takie same kąty, więc są podobne (cecha kąt–kąt). Naprzeciw kątów o mierze $\\alpha $ leżą boki $CD$ i $DB$, a naprzeciw kątów o mierze $90^{\\circ}-\\alpha $ boki $AD$ i $CD$. Zatem\n$\\frac{|CD|}{|DB|}=\\frac{|AD|}{|CD|}$\nMnożymy obie strony przez $|CD|\\cdot |DB|$:\n$|CD|^{2}=|AD|\\cdot |DB|$\nTo należało wykazać."
+  },
+  {
+   "id": "ai-p-62",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód geometryczny",
+    "trójkąty o kątach 30°, 60°, 90° i 45°, 45°, 90°",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "W trójkącie prostokątnym $ABC$ kąt przy wierzchołku $C$ jest prosty, a $|\\angle CAB|=60^{\\circ}$. Punkt $E$ jest środkiem przeciwprostokątnej $AB$, a punkt $D$ jest spodkiem wysokości poprowadzonej z wierzchołka $C$ na przeciwprostokątną $AB$.\nWykaż, że punkt $D$ jest środkiem odcinka $AE$.",
+   "options": null,
+   "answer": "",
+   "solution": "Trójkąt $ABC$ jest prostokątny, a $|\\angle CAB|=60^{\\circ}$, więc\n$\\frac{|AC|}{|AB|}=\\cos 60^{\\circ}$, czyli $|AC|=\\frac{1}{2}|AB|$.\nPunkt $E$ jest środkiem odcinka $AB$, więc także $|AE|=\\frac{1}{2}|AB|$. Zatem $|AC|=|AE|$.\nTrójkąt $AEC$ jest więc równoramienny, a kąt między jego ramionami $AC$ i $AE$ ma miarę $60^{\\circ}$. Pozostałe dwa kąty są równe i mają razem $120^{\\circ}$, więc każdy z nich ma $60^{\\circ}$. Trójkąt $AEC$ jest równoboczny.\nOdcinek $CD$ jest prostopadły do prostej $AE$, więc jest wysokością trójkąta równobocznego $AEC$. Wysokość trójkąta równobocznego dzieli bok na połowy, więc $D$ jest środkiem odcinka $AE$. To należało wykazać."
+  },
+  {
+   "id": "ai-p-63",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód geometryczny",
+    "trójkąty o kątach 30°, 60°, 90° i 45°, 45°, 90°",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "W trójkącie prostokątnym $ABC$ kąt przy wierzchołku $C$ jest prosty, a $|\\angle CAB|=30^{\\circ}$. Odcinek $CD$ jest wysokością tego trójkąta poprowadzoną na przeciwprostokątną $AB$.\nWykaż, że $|CD|=\\frac{\\sqrt{3}}{4}\\cdot |AB|$.",
+   "options": null,
+   "answer": "",
+   "solution": "Oznaczmy $|AB|=c$. W trójkącie prostokątnym $ABC$:\n$\\frac{|AC|}{|AB|}=\\cos 30^{\\circ}$, czyli $|AC|=\\frac{\\sqrt{3}}{2}c$.\nOdcinek $CD$ jest wysokością, więc trójkąt $ADC$ jest prostokątny (kąt prosty przy $D$), a jego kąt przy wierzchołku $A$ ma miarę $30^{\\circ}$. Zatem\n$\\frac{|CD|}{|AC|}=\\sin 30^{\\circ}=\\frac{1}{2}$\n$|CD|=\\frac{1}{2}|AC|=\\frac{1}{2}\\cdot \\frac{\\sqrt{3}}{2}c=\\frac{\\sqrt{3}}{4}c$\nOtrzymaliśmy $|CD|=\\frac{\\sqrt{3}}{4}\\cdot |AB|$. To należało wykazać."
+  },
+  {
+   "id": "ai-p-64",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Punkty i figury na płaszczyźnie",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "prosta równoległa lub prostopadła przez punkt",
+    "trójkąt prostokątny w układzie współrzędnych",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "Punkty $A=(10,0)$, $B=(0,5)$ oraz $C=(0,0)$ są wierzchołkami trójkąta prostokątnego. Wysokość tego trójkąta poprowadzona z wierzchołka $C$ przecina przeciwprostokątną $AB$ w punkcie $D$.\nOblicz współrzędne punktu $D$ oraz długość odcinka $CD$. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$D=(2,4)$, $|CD|=2\\sqrt{5}$",
+   "solution": "Wyznaczamy równanie prostej $AB$. Przecina ona oś $Oy$ w punkcie $(0,5)$, a jej współczynnik kierunkowy jest równy\n$\\frac{5-0}{0-10}=-\\frac{1}{2}$\nProsta $AB$ ma więc równanie $y=-\\frac{1}{2}x+5$.\nProsta $CD$ jest prostopadła do prostej $AB$, więc jej współczynnik kierunkowy jest równy $2$. Przechodzi przez punkt $(0,0)$, więc ma równanie $y=2x$.\nPunkt $D$ leży na obu prostych:\n$2x=-\\frac{1}{2}x+5$\n$\\frac{5}{2}x=5$\n$x=2$, więc $y=2\\cdot 2=4$.\nZatem $D=(2,4)$. Obliczamy długość wysokości:\n$|CD|=\\sqrt{2^{2}+4^{2}}=\\sqrt{20}=2\\sqrt{5}$"
+  },
+  {
+   "id": "ai-p-65",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Punkty i figury na płaszczyźnie",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "prosta równoległa lub prostopadła przez punkt",
+    "trójkąt prostokątny w układzie współrzędnych",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "Punkt $C=(0,0)$ jest wierzchołkiem kąta prostego trójkąta prostokątnego $ABC$. Wierzchołek $A$ leży na osi $Ox$, a wierzchołek $B$ – na osi $Oy$. Wysokość tego trójkąta poprowadzona z wierzchołka $C$ przecina przeciwprostokątną $AB$ w punkcie $D=(4,2)$.\nOblicz współrzędne wierzchołków $A$ i $B$ oraz długość przeciwprostokątnej $AB$. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$A=(5,0)$, $B=(0,10)$, $|AB|=5\\sqrt{5}$",
+   "solution": "Prosta $CD$ przechodzi przez punkty $(0,0)$ i $(4,2)$, więc jej współczynnik kierunkowy jest równy $\\frac{2}{4}=\\frac{1}{2}$.\nProsta $AB$ jest do niej prostopadła, więc ma współczynnik kierunkowy $-2$ i równanie $y=-2x+b$. Punkt $D$ leży na prostej $AB$:\n$2=-2\\cdot 4+b$\n$b=10$\nProsta $AB$ ma równanie $y=-2x+10$.\nPunkt $B$ leży na osi $Oy$, więc $B=(0,10)$.\nPunkt $A$ leży na osi $Ox$, więc $0=-2x+10$, stąd $x=5$ i $A=(5,0)$.\nObliczamy długość przeciwprostokątnej:\n$|AB|=\\sqrt{5^{2}+10^{2}}=\\sqrt{125}=5\\sqrt{5}$"
+  },
+  {
+   "id": "ai-p-66",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Punkty i figury na płaszczyźnie",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "trójkąt prostokątny w układzie współrzędnych",
+    "środek odcinka",
+    "okrąg wpisany w trójkąt i opisany na trójkącie"
+   ],
+   "question": "Punkty $A=(14,-3)$ i $B=(-8,11)$ są wierzchołkami trójkąta prostokątnego $ABC$. Kąt przy wierzchołku $C$ tego trójkąta jest prosty.\nŚrodkiem okręgu opisanego na tym trójkącie jest punkt o współrzędnych",
+   "options": {
+    "A": "$(11,-7)$",
+    "B": "$(6,8)$",
+    "C": "$(3,4)$",
+    "D": "$(-3,-4)$"
+   },
+   "answer": "C",
+   "solution": "Środek okręgu opisanego na trójkącie prostokątnym jest środkiem przeciwprostokątnej. Kąt prosty jest przy wierzchołku $C$, więc przeciwprostokątną jest odcinek $AB$.\nObliczamy współrzędne środka odcinka $AB$:\n$x=\\frac{14+(-8)}{2}=3$\n$y=\\frac{-3+11}{2}=4$\nŚrodkiem okręgu jest punkt $(3,4)$."
+  },
+  {
+   "id": "ai-p-67",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Punkty i figury na płaszczyźnie",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "trójkąt prostokątny w układzie współrzędnych",
+    "okrąg wpisany w trójkąt i opisany na trójkącie"
+   ],
+   "question": "Punkty $A=(-3,2)$ i $B=(5,-4)$ są wierzchołkami trójkąta prostokątnego $ABC$. Kąt przy wierzchołku $C$ tego trójkąta jest prosty.\nPromień okręgu opisanego na tym trójkącie jest równy",
+   "options": {
+    "A": "$\\sqrt{2}$",
+    "B": "$5$",
+    "C": "$10$",
+    "D": "$25$"
+   },
+   "answer": "B",
+   "solution": "Kąt prosty jest przy wierzchołku $C$, więc przeciwprostokątną jest odcinek $AB$. Jest on średnicą okręgu opisanego na trójkącie.\n$|AB|=\\sqrt{(5-(-3))^{2}+(-4-2)^{2}}$\n$|AB|=\\sqrt{64+36}=10$\nPromień jest równy połowie średnicy, czyli $\\frac{10}{2}=5$."
+  },
+  {
+   "id": "ai-p-68",
+   "level": "podstawowy",
+   "section": "Geometria analityczna",
+   "topic": "Punkty i figury na płaszczyźnie",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "trójkąt prostokątny w układzie współrzędnych",
+    "środek odcinka",
+    "okrąg wpisany w trójkąt i opisany na trójkącie"
+   ],
+   "question": "Dany jest trójkąt o wierzchołkach $A=(-2,1)$, $B=(4,1)$, $C=(4,9)$.\nWyznacz współrzędne środka $S$ oraz promień $R$ okręgu opisanego na tym trójkącie. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$S=(1,5)$, $R=5$",
+   "solution": "Punkty $A$ i $B$ mają równe drugie współrzędne, więc odcinek $AB$ jest poziomy. Punkty $B$ i $C$ mają równe pierwsze współrzędne, więc odcinek $BC$ jest pionowy. Kąt przy wierzchołku $B$ jest zatem prosty, a przeciwprostokątną jest $AC$.\nŚrodek okręgu opisanego na trójkącie prostokątnym jest środkiem przeciwprostokątnej:\n$S=\\left(\\frac{-2+4}{2},\\frac{1+9}{2}\\right)=(1,5)$\nPromień jest równy połowie długości przeciwprostokątnej:\n$R=\\frac{1}{2}\\sqrt{(4-(-2))^{2}+(9-1)^{2}}=\\frac{1}{2}\\sqrt{100}=5$"
+  },
+  {
+   "id": "ai-p-69",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "wyrazy ciągu ze wzoru ogólnego",
+    "dowód równości liczb",
+    "różnica kwadratów i kwadrat sumy"
+   ],
+   "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=\\frac{n^{2}+n}{2}$ dla każdej liczby naturalnej $n\\ge 1$.\nWykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
+   "options": null,
+   "answer": "",
+   "solution": "Niech $a_{n}$ i $a_{n+1}$ będą dowolnymi dwoma kolejnymi wyrazami ciągu. Obliczamy wyraz $a_{n+1}$:\n$a_{n+1}=\\frac{(n+1)^{2}+(n+1)}{2}=\\frac{n^{2}+3n+2}{2}$\nDodajemy oba wyrazy:\n$a_{n}+a_{n+1}=\\frac{n^{2}+n+n^{2}+3n+2}{2}$\n$a_{n}+a_{n+1}=\\frac{2n^{2}+4n+2}{2}$\n$a_{n}+a_{n+1}=n^{2}+2n+1=(n+1)^{2}$\nLiczba $n+1$ jest naturalna, więc suma jest kwadratem liczby naturalnej. To należało wykazać."
+  },
+  {
+   "id": "ai-p-70",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "wyrazy ciągu ze wzoru ogólnego",
+    "dowód równości liczb",
+    "różnica kwadratów i kwadrat sumy"
+   ],
+   "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=2n-1$ dla każdej liczby naturalnej $n\\ge 1$.\nWykaż, że iloczyn każdych dwóch kolejnych wyrazów tego ciągu powiększony o $1$ jest kwadratem liczby naturalnej.",
+   "options": null,
+   "answer": "",
+   "solution": "Niech $a_{n}$ i $a_{n+1}$ będą dowolnymi dwoma kolejnymi wyrazami ciągu. Obliczamy wyraz $a_{n+1}$:\n$a_{n+1}=2(n+1)-1=2n+1$\nObliczamy iloczyn powiększony o $1$, korzystając ze wzoru na różnicę kwadratów:\n$a_{n}\\cdot a_{n+1}+1=(2n-1)(2n+1)+1$\n$a_{n}\\cdot a_{n+1}+1=4n^{2}-1+1$\n$a_{n}\\cdot a_{n+1}+1=(2n)^{2}$\nLiczba $2n$ jest naturalna, więc otrzymaliśmy kwadrat liczby naturalnej. To należało wykazać."
+  },
+  {
+   "id": "ai-p-71",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód równości liczb"
+   ],
+   "question": "Różne od zera liczby rzeczywiste $a$ i $b$ spełniają warunek $\\frac{1}{a}+\\frac{1}{b}=1$.\nWykaż, że $(a-1)(b-1)=1$.",
+   "options": null,
+   "answer": "",
+   "solution": "Liczby $a$ i $b$ są różne od zera, więc możemy pomnożyć obie strony danej równości przez $ab$:\n$b+a=ab$\nPrzekształcamy lewą stronę równości, którą mamy wykazać:\n$(a-1)(b-1)=ab-a-b+1$\n$(a-1)(b-1)=ab-(a+b)+1$\nPodstawiamy $a+b=ab$:\n$(a-1)(b-1)=ab-ab+1=1$\nTo należało wykazać."
+  },
+  {
+   "id": "ai-p-72",
+   "level": "podstawowy",
+   "section": "Dowody",
+   "topic": "Algebra i liczby",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "dowód równości liczb"
+   ],
+   "question": "Różne od zera liczby rzeczywiste $a$, $b$, $c$ spełniają warunek $a+b+c=0$.\nWykaż, że $\\frac{a+b}{c}+\\frac{b+c}{a}+\\frac{c+a}{b}=-3$.",
+   "options": null,
+   "answer": "",
+   "solution": "Z warunku $a+b+c=0$ otrzymujemy\n$a+b=-c$\n$b+c=-a$\n$c+a=-b$\nLiczby $a$, $b$, $c$ są różne od zera, więc możemy przez nie dzielić. Podstawiamy:\n$\\frac{a+b}{c}+\\frac{b+c}{a}+\\frac{c+a}{b}=\\frac{-c}{c}+\\frac{-a}{a}+\\frac{-b}{b}$\n$=-1-1-1=-3$\nTo należało wykazać."
+  },
+  {
+   "id": "ai-p-73",
+   "level": "podstawowy",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo klasyczne",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "losowanie dwóch liczb z jednego zbioru",
+    "suma wylosowanych liczb",
+    "losowanie liczby dwucyfrowej"
+   ],
+   "question": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy kolejno dwa razy po jednej liczbie bez zwracania.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie mniejsza od $25$. Wynik zapisz w postaci ułamka zwykłego nieskracalnego. Zapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{2}{1335}$",
+   "solution": "Liczb dwucyfrowych jest $99-9=90$. Losujemy dwa razy bez zwracania i uwzględniamy kolejność, więc\n$|\\Omega |=90\\cdot 89=8010$\nWypisujemy pary różnych liczb dwucyfrowych o sumie mniejszej od $25$:\n$(10,11)$, $(10,12)$, $(10,13)$, $(10,14)$, $(11,12)$, $(11,13)$\nKażdą parę można wylosować także w odwrotnej kolejności, więc\n$|A|=2\\cdot 6=12$\nPrawdopodobieństwo:\n$P(A)=\\frac{12}{8010}=\\frac{2}{1335}$"
+  },
+  {
+   "id": "ai-p-74",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "czworokąt wpisany w okrąg lub opisany na okręgu",
+    "kąt wpisany i środkowy"
+   ],
+   "question": "Czworokąt $ABCD$ jest wpisany w okrąg o środku $O$. Kąt wpisany $BAD$ i kąt środkowy $BOD$ są oparte na tym samym łuku, a $|\\angle BOD|=136^{\\circ}$.\nMiara kąta $BCD$ jest równa",
+   "options": {
+    "A": "$44^{\\circ}$",
+    "B": "$68^{\\circ}$",
+    "C": "$112^{\\circ}$",
+    "D": "$136^{\\circ}$"
+   },
+   "answer": "C",
+   "solution": "Kąt wpisany jest dwa razy mniejszy od kąta środkowego opartego na tym samym łuku:\n$|\\angle BAD|=\\frac{136^{\\circ}}{2}=68^{\\circ}$\nCzworokąt $ABCD$ jest wpisany w okrąg, więc suma miar jego przeciwległych kątów jest równa $180^{\\circ}$:\n$|\\angle BCD|=180^{\\circ}-68^{\\circ}=112^{\\circ}$"
+  },
+  {
+   "id": "ai-p-75",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "kąt nachylenia ściany lub krawędzi ostrosłupa",
+    "kąt między ścianami lub krawędziami ostrosłupa"
+   ],
+   "question": "Podstawą ostrosłupa prawidłowego czworokątnego $ABCDS$ jest kwadrat $ABCD$ o boku długości $4$. Każda krawędź boczna tego ostrosłupa ma długość $4\\sqrt{2}$.\nMiara kąta $ASC$ jest równa",
+   "options": {
+    "A": "$30^{\\circ}$",
+    "B": "$45^{\\circ}$",
+    "C": "$60^{\\circ}$",
+    "D": "$90^{\\circ}$"
+   },
+   "answer": "C",
+   "solution": "Odcinek $AC$ jest przekątną kwadratu o boku długości $4$, więc $|AC|=4\\sqrt{2}$.\nKrawędzie boczne $AS$ i $CS$ też mają długość $4\\sqrt{2}$.\nTrójkąt $ASC$ ma wszystkie boki równe, więc jest równoboczny i $|\\angle ASC|=60^{\\circ}$."
+  },
+  {
+   "id": "ai-p-76",
+   "level": "podstawowy",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "średnie",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "trójkąt prostokątny w bryle",
+    "kąt między ścianami lub krawędziami ostrosłupa"
+   ],
+   "question": "Podstawą ostrosłupa $ABCDS$ jest prostokąt $ABCD$, w którym $|AB|=4$ i $|AD|=3$. Wysokością tego ostrosłupa jest krawędź $DS$ o długości $5$.\nMiara kąta $BSD$, jaki tworzą krawędzie $BS$ i $DS$, jest równa",
+   "options": {
+    "A": "$30^{\\circ}$",
+    "B": "$45^{\\circ}$",
+    "C": "$60^{\\circ}$",
+    "D": "$90^{\\circ}$"
+   },
+   "answer": "B",
+   "solution": "Odcinek $BD$ jest przekątną prostokąta $ABCD$. Z twierdzenia Pitagorasa:\n$|BD|=\\sqrt{4^{2}+3^{2}}=\\sqrt{25}=5$\nKrawędź $DS$ jest prostopadła do podstawy, więc trójkąt $BDS$ ma kąt prosty przy wierzchołku $D$. Jego przyprostokątne są równe: $|BD|=|DS|=5$.\nTrójkąt $BDS$ jest więc prostokątny i równoramienny, a każdy z jego kątów ostrych ma miarę $45^{\\circ}$. Zatem $|\\angle BSD|=45^{\\circ}$."
   }
  ]
 }
