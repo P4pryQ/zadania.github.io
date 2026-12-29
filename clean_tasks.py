@@ -329,7 +329,7 @@ def add_repeats(clean):
 
     for sh in sheets:
         taken = {n for n, _ in in_sheet(sh)}
-        if not taken:
+        if not taken and not sh.get("only_repeats"):   # literówka w nazwie arkusza; "only_repeats" = cały arkusz to powtórki
             errors.append(f"{REPEATS.name}: nie ma arkusza „{sh['sheet']}” ({sh['level']})")
             continue
         for it in sh["tasks"]:
