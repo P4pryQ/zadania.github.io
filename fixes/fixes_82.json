@@ -1,0 +1,841 @@
+{
+ "p-2018majmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $2\\log_{3}6-\\log_{3}4$ jest równa",
+  "options": {
+   "A": "$4$",
+   "B": "$2$",
+   "C": "$2\\log_{3}2$",
+   "D": "$\\log_{3}8$"
+  },
+  "answer": "B",
+  "solution": "Liczbę stojącą przed logarytmem zapisujemy jako wykładnik potęgi:\n$2\\log_{3}6=\\log_{3}6^{2}=\\log_{3}36$\nRóżnica logarytmów o tej samej podstawie jest równa logarytmowi ilorazu:\n$\\log_{3}36-\\log_{3}4=\\log_{3}\\frac{36}{4}=\\log_{3}9=2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\sqrt[3]{\\frac{7}{3}}\\cdot \\sqrt[3]{\\frac{81}{56}}$ jest równa",
+  "options": {
+   "A": "$\\frac{\\sqrt{3}}{2}$",
+   "B": "$\\frac{3}{2\\sqrt[3]{21}}$",
+   "C": "$\\frac{3}{2}$",
+   "D": "$\\frac{9}{4}$"
+  },
+  "answer": "C",
+  "solution": "Iloczyn pierwiastków tego samego stopnia zapisujemy pod jednym pierwiastkiem i skracamy ułamki:\n$\\sqrt[3]{\\frac{7}{3}\\cdot \\frac{81}{56}}=\\sqrt[3]{\\frac{81}{3}\\cdot \\frac{7}{56}}$\n$=\\sqrt[3]{27\\cdot \\frac{1}{8}}=\\sqrt[3]{\\frac{27}{8}}=\\frac{3}{2}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są liczby $a=3{,}6\\cdot 10^{-12}$ oraz $b=2{,}4\\cdot 10^{-20}$. Wtedy iloraz $\\frac{a}{b}$ jest równy",
+  "options": {
+   "A": "$8{,}64\\cdot 10^{-32}$",
+   "B": "$1{,}5\\cdot 10^{-8}$",
+   "C": "$1{,}5\\cdot 10^{8}$",
+   "D": "$8{,}64\\cdot 10^{32}$"
+  },
+  "answer": "C",
+  "solution": "Dzielimy osobno liczby i osobno potęgi liczby $10$:\n$\\frac{3{,}6}{2{,}4}=1{,}5$\n$\\frac{10^{-12}}{10^{-20}}=10^{-12-(-20)}=10^{8}$\nZatem $\\frac{a}{b}=1{,}5\\cdot 10^{8}$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Cena roweru po obniżce o $15\\%$ była równa $850$ zł. Przed obniżką ten rower kosztował",
+  "options": {
+   "A": "$865{,}00$ zł",
+   "B": "$850{,}15$ zł",
+   "C": "$1000{,}00$ zł",
+   "D": "$977{,}50$ zł"
+  },
+  "answer": "C",
+  "solution": "Oznaczmy przez $x$ cenę przed obniżką. Po obniżce o $15\\%$ zostaje $85\\%$ tej ceny:\n$0{,}85x=850$\n$x=\\frac{850}{0{,}85}=1000$\nRower kosztował $1000$ zł.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Zbiorem wszystkich rozwiązań nierówności $\\frac{1-2x}{2}>\\frac{1}{3}$ jest przedział",
+  "options": {
+   "A": "$\\left(-\\infty ,\\frac{1}{6}\\right)$",
+   "B": "$\\left(-\\infty ,\\frac{2}{3}\\right)$",
+   "C": "$\\left(\\frac{1}{6},+\\infty \\right)$",
+   "D": "$\\left(\\frac{2}{3},+\\infty \\right)$"
+  },
+  "answer": "A",
+  "solution": "Mnożymy obie strony przez $6$:\n$3(1-2x)>2$\n$3-6x>2$\n$-6x>-1$\nDzielimy przez liczbę ujemną $-6$, więc zmieniamy zwrot nierówności:\n$x<\\frac{1}{6}$\nZbiorem rozwiązań jest przedział $\\left(-\\infty ,\\frac{1}{6}\\right)$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja kwadratowa jest określona wzorem $f(x)=-2(x+3)(x-5)$. Liczby $x_{1}$, $x_{2}$ są różnymi miejscami zerowymi funkcji $f$. Zatem",
+  "options": {
+   "A": "$x_{1}+x_{2}=-8$",
+   "B": "$x_{1}+x_{2}=-2$",
+   "C": "$x_{1}+x_{2}=2$",
+   "D": "$x_{1}+x_{2}=8$"
+  },
+  "answer": "C",
+  "solution": "Wzór jest w postaci iloczynowej, więc miejsca zerowe odczytujemy z nawiasów:\n$x+3=0$, czyli $x_{1}=-3$\n$x-5=0$, czyli $x_{2}=5$\nZatem $x_{1}+x_{2}=-3+5=2$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $\\frac{x^{2}+2x}{x^{2}-4}=0$",
+  "options": {
+   "A": "ma trzy rozwiązania: $x=-2$, $x=0$, $x=2$.",
+   "B": "ma dwa rozwiązania: $x=0$, $x=-2$.",
+   "C": "ma dwa rozwiązania: $x=-2$, $x=2$.",
+   "D": "ma jedno rozwiązanie: $x=0$."
+  },
+  "answer": "D",
+  "solution": "Mianownik musi być różny od zera:\n$x^{2}-4\\ne 0$, czyli $x\\ne 2$ i $x\\ne -2$\nUłamek jest równy $0$, gdy jego licznik jest równy $0$:\n$x^{2}+2x=0$\n$x(x+2)=0$\n$x=0$ lub $x=-2$\nLiczba $-2$ nie należy do dziedziny, więc jedynym rozwiązaniem jest $x=0$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja liniowa $f$ określona jest wzorem $f(x)=\\frac{1}{3}x-1$, dla wszystkich liczb rzeczywistych $x$. Wskaż zdanie prawdziwe.",
+  "options": {
+   "A": "Funkcja $f$ jest malejąca i jej wykres przecina oś $Oy$ w punkcie $P=\\left(0,\\frac{1}{3}\\right)$.",
+   "B": "Funkcja $f$ jest malejąca i jej wykres przecina oś $Oy$ w punkcie $P=(0,-1)$.",
+   "C": "Funkcja $f$ jest rosnąca i jej wykres przecina oś $Oy$ w punkcie $P=\\left(0,\\frac{1}{3}\\right)$.",
+   "D": "Funkcja $f$ jest rosnąca i jej wykres przecina oś $Oy$ w punkcie $P=(0,-1)$."
+  },
+  "answer": "D",
+  "solution": "Współczynnik kierunkowy jest równy $\\frac{1}{3}>0$, więc funkcja jest rosnąca.\nDla $x=0$ otrzymujemy\n$f(0)=\\frac{1}{3}\\cdot 0-1=-1$\nWykres przecina oś $Oy$ w punkcie $P=(0,-1)$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wykresem funkcji kwadratowej $f(x)=x^{2}-6x-3$ jest parabola, której wierzchołkiem jest punkt o współrzędnych",
+  "options": {
+   "A": "$(-6,-3)$",
+   "B": "$(-6,69)$",
+   "C": "$(3,-12)$",
+   "D": "$(6,-3)$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy pierwszą współrzędną wierzchołka:\n$p=-\\frac{b}{2a}=-\\frac{-6}{2\\cdot 1}=3$\nDruga współrzędna to wartość funkcji dla $x=3$:\n$q=f(3)=3^{2}-6\\cdot 3-3=9-18-3=-12$\nWierzchołkiem jest punkt $(3,-12)$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $1$ jest miejscem zerowym funkcji liniowej $f(x)=ax+b$, a punkt $M=(3,-2)$ należy do wykresu tej funkcji. Współczynnik $a$ we wzorze tej funkcji jest równy",
+  "options": {
+   "A": "$1$",
+   "B": "$\\frac{3}{2}$",
+   "C": "$-\\frac{3}{2}$",
+   "D": "$-1$"
+  },
+  "answer": "D",
+  "solution": "Liczba $1$ jest miejscem zerowym, więc do wykresu należy punkt $(1,0)$. Drugi punkt to $M=(3,-2)$.\nObliczamy współczynnik kierunkowy prostej przechodzącej przez te punkty:\n$a=\\frac{-2-0}{3-1}=\\frac{-2}{2}=-1$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "11",
+  "page": 4,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest ciąg $(a_{n})$ określony wzorem $a_{n}=\\frac{5-2n}{6}$ dla $n\\ge 1$. Ciąg ten jest",
+  "options": {
+   "A": "arytmetyczny i jego różnica jest równa $r=-\\frac{1}{3}$.",
+   "B": "arytmetyczny i jego różnica jest równa $r=-2$.",
+   "C": "geometryczny i jego iloraz jest równy $q=-\\frac{1}{3}$.",
+   "D": "geometryczny i jego iloraz jest równy $q=\\frac{5}{6}$."
+  },
+  "answer": "A",
+  "solution": "Obliczamy różnicę dwóch kolejnych wyrazów:\n$a_{n+1}=\\frac{5-2(n+1)}{6}=\\frac{3-2n}{6}$\n$a_{n+1}-a_{n}=\\frac{3-2n}{6}-\\frac{5-2n}{6}=\\frac{-2}{6}=-\\frac{1}{3}$\nRóżnica nie zależy od $n$, więc ciąg jest arytmetyczny i $r=-\\frac{1}{3}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla ciągu arytmetycznego $(a_{n})$, określonego dla $n\\ge 1$, jest spełniony warunek $a_{4}+a_{5}+a_{6}=12$. Wtedy",
+  "options": {
+   "A": "$a_{5}=4$",
+   "B": "$a_{5}=3$",
+   "C": "$a_{5}=6$",
+   "D": "$a_{5}=5$"
+  },
+  "answer": "A",
+  "solution": "W ciągu arytmetycznym wyraz środkowy jest średnią arytmetyczną wyrazów sąsiednich:\n$a_{4}+a_{6}=2a_{5}$\nZatem\n$2a_{5}+a_{5}=12$\n$3a_{5}=12$\n$a_{5}=4$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dany jest ciąg geometryczny $(a_{n})$, określony dla $n\\ge 1$, w którym $a_{1}=\\sqrt{2}$, $a_{2}=2\\sqrt{2}$, $a_{3}=4\\sqrt{2}$. Wzór na $n$-ty wyraz tego ciągu ma postać",
+  "options": {
+   "A": "$a_{n}=\\left(\\sqrt{2}\\right)^{n}$",
+   "B": "$a_{n}=\\frac{2^{n}}{\\sqrt{2}}$",
+   "C": "$a_{n}=\\left(\\frac{\\sqrt{2}}{2}\\right)^{n}$",
+   "D": "$a_{n}=\\frac{\\left(\\sqrt{2}\\right)^{n}}{2}$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy iloraz ciągu:\n$q=\\frac{2\\sqrt{2}}{\\sqrt{2}}=2$\nKorzystamy ze wzoru $a_{n}=a_{1}\\cdot q^{n-1}$:\n$a_{n}=\\sqrt{2}\\cdot 2^{n-1}=\\frac{\\sqrt{2}\\cdot 2^{n}}{2}$\nPonieważ $\\frac{\\sqrt{2}}{2}=\\frac{1}{\\sqrt{2}}$, otrzymujemy\n$a_{n}=\\frac{2^{n}}{\\sqrt{2}}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Trójkąt prostokątny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przyprostokątna $LM$ trójkąta prostokątnego $KLM$ ma długość $3$, a przeciwprostokątna $KL$ ma długość $8$ (zobacz rysunek).\n[[FIG:p-2018majmaturapodstawowa-f14]]\nWtedy miara $\\alpha$ kąta ostrego $LKM$ tego trójkąta spełnia warunek",
+  "options": {
+   "A": "$27^{\\circ}<\\alpha \\le 30^{\\circ}$",
+   "B": "$24^{\\circ}<\\alpha \\le 27^{\\circ}$",
+   "C": "$21^{\\circ}<\\alpha \\le 24^{\\circ}$",
+   "D": "$18^{\\circ}<\\alpha \\le 21^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Przyprostokątna $LM$ leży naprzeciw kąta $\\alpha$, więc\n$\\sin \\alpha =\\frac{|LM|}{|KL|}=\\frac{3}{8}=0{,}375$\nZ tablic wartości funkcji trygonometrycznych odczytujemy\n$\\alpha \\approx 22^{\\circ}$\nZatem $21^{\\circ}<\\alpha \\le 24^{\\circ}$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Podobieństwo i twierdzenia",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest trójkąt o bokach długości: $2\\sqrt{5}$, $3\\sqrt{5}$, $4\\sqrt{5}$. Trójkątem podobnym do tego trójkąta jest trójkąt, którego boki mają długości",
+  "options": {
+   "A": "$10$, $15$, $20$",
+   "B": "$20$, $45$, $80$",
+   "C": "$\\sqrt{2}$, $\\sqrt{3}$, $\\sqrt{4}$",
+   "D": "$\\sqrt{5}$, $2\\sqrt{5}$, $3\\sqrt{5}$"
+  },
+  "answer": "A",
+  "solution": "Boki danego trójkąta są w stosunku $2:3:4$. Boki trójkąta podobnego muszą być w takim samym stosunku.\nA. $10:15:20=2:3:4$\nB. $20:45:80=4:9:16$\nC. $\\sqrt{2}:\\sqrt{3}:\\sqrt{4}$ – to nie jest stosunek $2:3:4$, bo $\\sqrt{4}:\\sqrt{2}=\\sqrt{2}$, a powinno być $2$\nD. $\\sqrt{5}:2\\sqrt{5}:3\\sqrt{5}=1:2:3$\nWarunek spełnia tylko trójkąt z odpowiedzi A.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest okrąg o środku $S$. Punkty $K$, $L$ i $M$ leżą na tym okręgu. Na łuku $KL$ tego okręgu są oparte kąty $KSL$ i $KML$ (zobacz rysunek), których miary $\\alpha$ i $\\beta$ spełniają warunek $\\alpha +\\beta =111^{\\circ}$. Wynika stąd, że\n[[FIG:p-2018majmaturapodstawowa-f16]]",
+  "options": {
+   "A": "$\\alpha =74^{\\circ}$",
+   "B": "$\\alpha =76^{\\circ}$",
+   "C": "$\\alpha =70^{\\circ}$",
+   "D": "$\\alpha =72^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Kąt środkowy $KSL$ i kąt wpisany $KML$ są oparte na tym samym łuku, więc\n$\\alpha =2\\beta$\nPodstawiamy do warunku z zadania:\n$2\\beta +\\beta =111^{\\circ}$\n$\\beta =37^{\\circ}$\n$\\alpha =2\\cdot 37^{\\circ}=74^{\\circ}$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest trapez prostokątny $KLMN$, którego podstawy mają długości $|KL|=a$, $|MN|=b$, $a>b$. Kąt $KLM$ ma miarę $60^{\\circ}$. Długość ramienia $LM$ tego trapezu jest równa\n[[FIG:p-2018majmaturapodstawowa-f17]]",
+  "options": {
+   "A": "$a-b$",
+   "B": "$2(a-b)$",
+   "C": "$a+\\frac{1}{2}b$",
+   "D": "$\\frac{a+b}{2}$"
+  },
+  "answer": "B",
+  "solution": "Prowadzimy wysokość trapezu z wierzchołka $M$ i oznaczamy jej spodek na podstawie $KL$ przez $P$. Trapez jest prostokątny, więc $|KP|=|MN|=b$ i\n$|PL|=a-b$\nW trójkącie prostokątnym $PLM$ kąt przy wierzchołku $L$ ma miarę $60^{\\circ}$:\n$\\cos 60^{\\circ}=\\frac{|PL|}{|LM|}$\n$\\frac{1}{2}=\\frac{a-b}{|LM|}$\n$|LM|=2(a-b)$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $K=(2,2)$ jest wierzchołkiem trójkąta równoramiennego $KLM$, w którym $|KM|=|LM|$. Odcinek $MN$ jest wysokością trójkąta i $N=(4,3)$. Zatem",
+  "options": {
+   "A": "$L=(5,3)$",
+   "B": "$L=(6,4)$",
+   "C": "$L=(3,5)$",
+   "D": "$L=(4,6)$"
+  },
+  "answer": "B",
+  "solution": "Ramionami trójkąta są $KM$ i $LM$, więc podstawą jest $KL$. Wysokość $MN$ poprowadzona do podstawy dzieli ją na połowy, czyli punkt $N$ jest środkiem odcinka $KL$. Dla $L=(x,y)$:\n$\\frac{2+x}{2}=4$, czyli $x=6$\n$\\frac{2+y}{2}=3$, czyli $y=4$\nZatem $L=(6,4)$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste o równaniach $y=(m+2)x+3$ oraz $y=(2m-1)x-3$ są równoległe, gdy",
+  "options": {
+   "A": "$m=2$",
+   "B": "$m=3$",
+   "C": "$m=0$",
+   "D": "$m=1$"
+  },
+  "answer": "B",
+  "solution": "Proste są równoległe, gdy ich współczynniki kierunkowe są równe:\n$m+2=2m-1$\n$m=3$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "20",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Podstawą ostrosłupa jest kwadrat $KLMN$ o boku długości $4$. Wysokością tego ostrosłupa jest krawędź $NS$, a jej długość też jest równa $4$ (zobacz rysunek).\n[[FIG:p-2018majmaturapodstawowa-f20]]\nKąt $\\alpha$, jaki tworzą krawędzie $KS$ i $MS$, spełnia warunek",
+  "options": {
+   "A": "$\\alpha =45^{\\circ}$",
+   "B": "$45^{\\circ}<\\alpha <60^{\\circ}$",
+   "C": "$\\alpha >60^{\\circ}$",
+   "D": "$\\alpha =60^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Krawędź $NS$ jest prostopadła do podstawy, więc trójkąty $KNS$ i $MNS$ są prostokątne i równoramienne o przyprostokątnych $4$:\n$|KS|=|MS|=4\\sqrt{2}$\nOdcinek $KM$ jest przekątną kwadratu o boku $4$:\n$|KM|=4\\sqrt{2}$\nTrójkąt $KMS$ ma wszystkie boki równe, więc jest równoboczny i $\\alpha =60^{\\circ}$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Podstawą graniastosłupa prostego jest prostokąt o bokach długości $3$ i $4$. Kąt $\\alpha$, jaki przekątna tego graniastosłupa tworzy z jego podstawą, jest równy $45^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2018majmaturapodstawowa-f21]]\nWysokość graniastosłupa jest równa",
+  "options": {
+   "A": "$5$",
+   "B": "$3\\sqrt{2}$",
+   "C": "$5\\sqrt{2}$",
+   "D": "$\\frac{5\\sqrt{3}}{3}$"
+  },
+  "answer": "A",
+  "solution": "Obliczamy długość przekątnej podstawy:\n$d=\\sqrt{3^{2}+4^{2}}=\\sqrt{25}=5$\nPrzekątna podstawy, wysokość graniastosłupa i przekątna graniastosłupa tworzą trójkąt prostokątny z kątem $45^{\\circ}$. Jest on równoramienny, więc wysokość graniastosłupa jest równa przekątnej podstawy:\n$H=d=5$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono bryłę zbudowaną z walca i półkuli. Wysokość walca jest równa $r$ i jest taka sama jak promień półkuli oraz taka sama jak promień podstawy walca.\n[[FIG:p-2018majmaturapodstawowa-f22]]\nObjętość tej bryły jest równa",
+  "options": {
+   "A": "$\\frac{5}{3}\\pi r^{3}$",
+   "B": "$\\frac{4}{3}\\pi r^{3}$",
+   "C": "$\\frac{2}{3}\\pi r^{3}$",
+   "D": "$\\frac{1}{3}\\pi r^{3}$"
+  },
+  "answer": "A",
+  "solution": "Objętość walca o promieniu podstawy $r$ i wysokości $r$:\n$V_{1}=\\pi r^{2}\\cdot r=\\pi r^{3}$\nObjętość półkuli to połowa objętości kuli:\n$V_{2}=\\frac{1}{2}\\cdot \\frac{4}{3}\\pi r^{3}=\\frac{2}{3}\\pi r^{3}$\nObjętość całej bryły:\n$V=\\pi r^{3}+\\frac{2}{3}\\pi r^{3}=\\frac{5}{3}\\pi r^{3}$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "23",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W zestawie $\\underbrace{2,2,2,\\ldots ,2}_{m\\text{ liczb}},\\underbrace{4,4,4,\\ldots ,4}_{m\\text{ liczb}}$ jest $2m$ liczb $(m\\ge 1)$, w tym $m$ liczb $2$ i $m$ liczb $4$. Odchylenie standardowe tego zestawu liczb jest równe",
+  "options": {
+   "A": "$2$",
+   "B": "$1$",
+   "C": "$\\frac{1}{\\sqrt{2}}$",
+   "D": "$\\sqrt{2}$"
+  },
+  "answer": "B",
+  "solution": "Liczb $2$ i liczb $4$ jest po tyle samo, więc średnia arytmetyczna jest równa\n$\\frac{m\\cdot 2+m\\cdot 4}{2m}=\\frac{6m}{2m}=3$\nKażda liczba różni się od średniej o $1$. Wariancja jest średnią kwadratów tych różnic:\n$\\sigma ^{2}=\\frac{m\\cdot (2-3)^{2}+m\\cdot (4-3)^{2}}{2m}=\\frac{2m}{2m}=1$\nOdchylenie standardowe:\n$\\sigma =\\sqrt{1}=1$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "24",
+  "page": 12,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ile jest wszystkich liczb naturalnych czterocyfrowych mniejszych od $2018$ i podzielnych przez $5$?",
+  "options": {
+   "A": "$402$",
+   "B": "$403$",
+   "C": "$203$",
+   "D": "$204$"
+  },
+  "answer": "D",
+  "solution": "Najmniejszą taką liczbą jest $1000$, a największą $2015$. Kolejne liczby podzielne przez $5$ różnią się o $5$, więc jest ich\n$\\frac{2015-1000}{5}+1=203+1=204$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "25",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W pudełku jest $50$ kuponów, wśród których jest $15$ kuponów przegrywających, a pozostałe kupony są wygrywające. Z tego pudełka w sposób losowy wyciągamy jeden kupon. Prawdopodobieństwo zdarzenia polegającego na tym, że wyciągniemy kupon wygrywający, jest równe",
+  "options": {
+   "A": "$\\frac{15}{35}$",
+   "B": "$\\frac{1}{50}$",
+   "C": "$\\frac{15}{50}$",
+   "D": "$\\frac{35}{50}$"
+  },
+  "answer": "D",
+  "solution": "Kuponów wygrywających jest $50-15=35$. Wszystkich kuponów jest $50$, więc\n$P=\\frac{35}{50}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "26",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność\n$2x^{2}-3x>5$",
+  "options": null,
+  "answer": "$(-\\infty ,-1)\\cup \\left(\\frac{5}{2},+\\infty \\right)$",
+  "solution": "Przenosimy wszystko na lewą stronę:\n$2x^{2}-3x-5>0$\nObliczamy miejsca zerowe:\n$\\Delta =(-3)^{2}-4\\cdot 2\\cdot (-5)=9+40=49$\n$\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{3-7}{4}=-1$\n$x_{2}=\\frac{3+7}{4}=\\frac{5}{2}$\nWspółczynnik przy $x^{2}$ jest dodatni, więc ramiona paraboli są skierowane w górę. Wartości dodatnie są na zewnątrz miejsc zerowych:\n$x\\in (-\\infty ,-1)\\cup \\left(\\frac{5}{2},+\\infty \\right)$",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "27",
+  "page": 15,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie\n$(x^{3}+125)(x^{2}-64)=0$",
+  "options": null,
+  "answer": "$x=-8$, $x=-5$, $x=8$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{3}+125=0$\n$x^{3}=-125$\n$x=-5$\nDrugi czynnik:\n$x^{2}-64=0$\n$x^{2}=64$\n$x=8$ lub $x=-8$\nOdpowiedź: rozwiązaniami równania są liczby $-8$, $-5$ i $8$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "28",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla dowolnych liczb dodatnich $a$, $b$ prawdziwa jest nierówność\n$\\frac{1}{2a}+\\frac{1}{2b}\\ge \\frac{2}{a+b}$",
+  "options": null,
+  "answer": "",
+  "solution": "Sprowadzamy lewą stronę do wspólnego mianownika:\n$\\frac{a+b}{2ab}\\ge \\frac{2}{a+b}$\nLiczby $a$ i $b$ są dodatnie, więc $2ab>0$ i $a+b>0$. Mnożymy obie strony przez $2ab(a+b)>0$ i otrzymujemy nierówność równoważną:\n$(a+b)^{2}\\ge 4ab$\n$a^{2}+2ab+b^{2}-4ab\\ge 0$\n$a^{2}-2ab+b^{2}\\ge 0$\n$(a-b)^{2}\\ge 0$\nKwadrat liczby rzeczywistej jest nieujemny, więc ostatnia nierówność jest prawdziwa. Wszystkie przekształcenia były równoważne, więc prawdziwa jest też nierówność z zadania, co należało udowodnić.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "29",
+  "page": 17,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "trudne",
+  "type": "proof",
+  "question": "Okręgi o środkach odpowiednio $A$ i $B$ są styczne zewnętrznie i każdy z nich jest styczny do obu ramion danego kąta prostego (zobacz rysunek). Promień okręgu o środku $A$ jest równy $2$.\n[[FIG:p-2018majmaturapodstawowa-f29]]\nUzasadnij, że promień okręgu o środku $B$ jest mniejszy od $\\sqrt{2}-1$.",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy: $S$ – wierzchołek kąta prostego, $r$ – promień okręgu o środku $B$, $E$ – punkt styczności obu okręgów.\nOba okręgi są styczne do ramion kąta, więc ich środki leżą na dwusiecznej kąta. Punkty $S$, $B$, $E$, $A$ leżą na tej dwusiecznej w podanej kolejności.\nŚrodek $A$ jest oddalony od obu ramion kąta prostego o $2$, więc odcinek $SA$ jest przekątną kwadratu o boku $2$:\n$|SA|=2\\sqrt{2}$\nZatem\n$|SE|=|SA|-|AE|=2\\sqrt{2}-2$\nTak samo odcinek $SB$ jest przekątną kwadratu o boku $r$, więc $|SB|=r\\sqrt{2}>r$. Stąd\n$|SE|=|SB|+|BE|=r\\sqrt{2}+r>2r$\nOtrzymujemy\n$2r<2\\sqrt{2}-2$\n$r<\\sqrt{2}-1$\nco należało uzasadnić.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "30",
+  "page": 18,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Do wykresu funkcji wykładniczej, określonej dla każdej liczby rzeczywistej $x$ wzorem $f(x)=a^{x}$ (gdzie $a>0$ i $a\\ne 1$), należy punkt $P=(2,9)$. Oblicz $a$ i zapisz zbiór wartości funkcji $g$, określonej wzorem $g(x)=f(x)-2$.",
+  "options": null,
+  "answer": "$a=3$, $(-2,+\\infty )$",
+  "solution": "Punkt $P=(2,9)$ należy do wykresu, więc $f(2)=9$:\n$a^{2}=9$\nLiczba $a$ jest dodatnia, więc $a=3$.\nZbiorem wartości funkcji wykładniczej $f(x)=3^{x}$ jest przedział $(0,+\\infty )$. Wykres funkcji $g$ otrzymujemy, przesuwając wykres funkcji $f$ o $2$ jednostki w dół, więc zbiorem wartości funkcji $g$ jest przedział $(-2,+\\infty )$.\nOdpowiedź: $a=3$, a zbiorem wartości funkcji $g$ jest $(-2,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "31",
+  "page": 19,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dwunasty wyraz ciągu arytmetycznego $(a_{n})$, określonego dla $n\\ge 1$, jest równy $30$, a suma jego dwunastu początkowych wyrazów jest równa $162$. Oblicz pierwszy wyraz tego ciągu.",
+  "options": null,
+  "answer": "$-3$",
+  "solution": "Korzystamy ze wzoru na sumę początkowych wyrazów ciągu arytmetycznego:\n$S_{12}=\\frac{a_{1}+a_{12}}{2}\\cdot 12$\n$162=\\frac{a_{1}+30}{2}\\cdot 12$\n$162=6(a_{1}+30)$\n$a_{1}+30=27$\n$a_{1}=-3$\nOdpowiedź: pierwszy wyraz ciągu jest równy $-3$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "32",
+  "page": 20,
+  "points": 5,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W układzie współrzędnych punkty $A=(4,3)$ i $B=(10,5)$ są wierzchołkami trójkąta $ABC$. Wierzchołek $C$ leży na prostej o równaniu $y=2x+3$. Oblicz współrzędne punktu $C$, dla którego kąt $ABC$ jest prosty.",
+  "options": null,
+  "answer": "$C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$",
+  "solution": "Sposób I (proste prostopadłe)\nObliczamy współczynnik kierunkowy prostej $AB$:\n$a_{AB}=\\frac{5-3}{10-4}=\\frac{1}{3}$\nKąt $ABC$ jest prosty, więc prosta $BC$ jest prostopadła do $AB$ i jej współczynnik kierunkowy jest równy $-3$:\n$y=-3x+b$\nDo tej prostej należy punkt $B=(10,5)$:\n$5=-30+b$\n$b=35$\nPunkt $C$ leży na prostych $y=-3x+35$ i $y=2x+3$:\n$2x+3=-3x+35$\n$5x=32$\n$x=\\frac{32}{5}$\n$y=2\\cdot \\frac{32}{5}+3=\\frac{79}{5}$\nOdpowiedź: $C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$.\nSposób II (twierdzenie Pitagorasa)\nPunkt $C$ leży na prostej $y=2x+3$, więc $C=(x,2x+3)$. Kąt przy wierzchołku $B$ jest prosty:\n$|AC|^{2}=|AB|^{2}+|BC|^{2}$\nObliczamy kwadraty długości boków:\n$|AC|^{2}=(x-4)^{2}+(2x)^{2}=5x^{2}-8x+16$\n$|AB|^{2}=6^{2}+2^{2}=40$\n$|BC|^{2}=(x-10)^{2}+(2x-2)^{2}$\n$=5x^{2}-28x+104$\nPodstawiamy:\n$5x^{2}-8x+16=40+5x^{2}-28x+104$\n$20x=128$\n$x=\\frac{32}{5}$\n$y=2\\cdot \\frac{32}{5}+3=\\frac{79}{5}$\nOdpowiedź: $C=\\left(\\frac{32}{5},\\frac{79}{5}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "33",
+  "page": 22,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dane są dwa zbiory: $A=\\{100,200,300,400,500,600,700\\}$ i $B=\\{10,11,12,13,14,15,16\\}$. Z każdego z nich losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie podzielna przez $3$. Obliczone prawdopodobieństwo zapisz w postaci nieskracalnego ułamka zwykłego.",
+  "options": null,
+  "answer": "$\\frac{16}{49}$",
+  "solution": "W każdym zbiorze jest $7$ liczb, więc wszystkich wyników jest\n$|\\Omega |=7\\cdot 7=49$\nSuma jest podzielna przez $3$, gdy suma reszt z dzielenia obu liczb przez $3$ jest podzielna przez $3$. Dzielimy liczby według reszt.\nZbiór $A$:\nreszta $0$: $300$, $600$ ($2$ liczby)\nreszta $1$: $100$, $400$, $700$ ($3$ liczby)\nreszta $2$: $200$, $500$ ($2$ liczby)\nZbiór $B$:\nreszta $0$: $12$, $15$ ($2$ liczby)\nreszta $1$: $10$, $13$, $16$ ($3$ liczby)\nreszta $2$: $11$, $14$ ($2$ liczby)\nPasują pary reszt $(0,0)$, $(1,2)$ i $(2,1)$. Liczba wyników sprzyjających:\n$2\\cdot 2+3\\cdot 2+2\\cdot 3=16$\nSzukane prawdopodobieństwo:\n$P=\\frac{16}{49}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{16}{49}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018majmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "34",
+  "page": 24,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dany jest graniastosłup prawidłowy trójkątny (zobacz rysunek). Pole powierzchni całkowitej tego graniastosłupa jest równe $45\\sqrt{3}$. Pole podstawy graniastosłupa jest równe polu jednej ściany bocznej. Oblicz objętość tego graniastosłupa.\n[[FIG:p-2018majmaturapodstawowa-f34]]",
+  "options": null,
+  "answer": "$\\frac{81}{2}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $h$ – wysokość graniastosłupa, $P_{p}$ – pole podstawy.\nGraniastosłup ma dwie podstawy i trzy jednakowe ściany boczne. Pole każdej ściany bocznej jest równe $P_{p}$, więc\n$5P_{p}=45\\sqrt{3}$\n$P_{p}=9\\sqrt{3}$\nPodstawa jest trójkątem równobocznym:\n$\\frac{a^{2}\\sqrt{3}}{4}=9\\sqrt{3}$\n$a^{2}=36$\n$a=6$\nŚciana boczna jest prostokątem o bokach $a$ i $h$:\n$6h=9\\sqrt{3}$\n$h=\\frac{3\\sqrt{3}}{2}$\nObjętość graniastosłupa:\n$V=P_{p}\\cdot h=9\\sqrt{3}\\cdot \\frac{3\\sqrt{3}}{2}=\\frac{81}{2}$\nOdpowiedź: objętość graniastosłupa jest równa $\\frac{81}{2}$.",
+  "has_figure": true,
+  "_note": "CKE, maj 2018 (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

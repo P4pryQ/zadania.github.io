@@ -1,0 +1,49 @@
+{
+ "p-2018majmaturastarapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, stara matura)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Średnicą okręgu jest odcinek $KL$, gdzie $K=(6,8)$, $L=(-6,-8)$. Równanie tego okręgu ma postać",
+  "options": {
+   "A": "$x^{2}+y^{2}=200$",
+   "B": "$x^{2}+y^{2}=100$",
+   "C": "$x^{2}+y^{2}=400$",
+   "D": "$x^{2}+y^{2}=300$"
+  },
+  "answer": "B",
+  "solution": "Środek okręgu jest środkiem średnicy $KL$:\n$S=\\left(\\frac{6+(-6)}{2},\\frac{8+(-8)}{2}\\right)=(0,0)$\nPromień jest równy odległości punktu $K$ od środka:\n$r^{2}=|SK|^{2}=6^{2}+8^{2}=100$\nRównanie okręgu: $x^{2}+y^{2}=100$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018, stara matura (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania własne, sprawdzone"
+ },
+ "p-2018majmaturastarapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, stara matura)",
+  "number": "27",
+  "page": 15,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie\n$x^{3}-7x^{2}-4x+28=0$",
+  "options": null,
+  "answer": "$x=-2$, $x=2$, $x=7$",
+  "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$x^{2}(x-7)-4(x-7)=0$\n$(x-7)(x^{2}-4)=0$\n$(x-7)(x-2)(x+2)=0$\nIloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x=7$ lub $x=2$ lub $x=-2$\nOdpowiedź: rozwiązaniami równania są liczby $-2$, $2$ i $7$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2018, stara matura (MMA-P1_1P-182); wyniki zgodne z zasadami oceniania CKE, rozwiązania własne, sprawdzone"
+ }
+}
