@@ -187,6 +187,9 @@
    {"task": "p-2018majmaturapodstawowa-32", "number": "32", "page": 20},
    {"task": "p-2018majmaturapodstawowa-33", "number": "33", "page": 22},
    {"task": "p-2018majmaturapodstawowa-34", "number": "34", "page": 24}
+  ]},
+  {"level": "podstawowy", "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)", "points": 50, "tasks": [
+   {"task": "p-2018czerwiecmaturapodstawowa-10", "number": "12", "page": 6}
   ]}
  ]
 }

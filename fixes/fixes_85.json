@@ -1,0 +1,815 @@
+{
+ "p-2018sierpienpoprawkowapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Cena pewnego towaru w wyniku obniżki o $10\\%$ zmniejszyła się o $2018$ zł. Ten towar po tej obniżce kosztował",
+  "options": {
+   "A": "$20\\,180$ zł",
+   "B": "$18\\,162$ zł",
+   "C": "$2\\,108$ zł",
+   "D": "$2\\,028$ zł"
+  },
+  "answer": "B",
+  "solution": "Kwota $2018$ zł to $10\\%$ ceny początkowej, więc przed obniżką towar kosztował\n$10\\cdot 2018=20\\,180$ zł\nPo obniżce kosztował\n$20\\,180-2018=18\\,162$ zł\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\sqrt{\\sqrt[3]{2}}$ jest równa",
+  "options": {
+   "A": "$2^{\\frac{1}{6}}$",
+   "B": "$2^{\\frac{1}{5}}$",
+   "C": "$2^{\\frac{1}{3}}$",
+   "D": "$2^{\\frac{2}{3}}$"
+  },
+  "answer": "A",
+  "solution": "Zamieniamy pierwiastki na potęgi:\n$\\sqrt[3]{2}=2^{\\frac{1}{3}}$\n$\\sqrt{2^{\\frac{1}{3}}}=\\left(2^{\\frac{1}{3}}\\right)^{\\frac{1}{2}}=2^{\\frac{1}{3}\\cdot \\frac{1}{2}}=2^{\\frac{1}{6}}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są liczby $x=4{,}5\\cdot 10^{-8}$ oraz $y=1{,}5\\cdot 10^{2}$. Wtedy iloraz $\\frac{x}{y}$ jest równy",
+  "options": {
+   "A": "$3\\cdot 10^{-10}$",
+   "B": "$3\\cdot 10^{-6}$",
+   "C": "$6{,}75\\cdot 10^{-10}$",
+   "D": "$6{,}75\\cdot 10^{-6}$"
+  },
+  "answer": "A",
+  "solution": "Dzielimy osobno liczby i osobno potęgi liczby $10$:\n$\\frac{4{,}5}{1{,}5}=3$\n$\\frac{10^{-8}}{10^{2}}=10^{-8-2}=10^{-10}$\nZatem $\\frac{x}{y}=3\\cdot 10^{-10}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\log_{4}96-\\log_{4}6$ jest równa",
+  "options": {
+   "A": "$\\log_{4}90$",
+   "B": "$\\log_{6}96$",
+   "C": "$4$",
+   "D": "$2$"
+  },
+  "answer": "D",
+  "solution": "Różnica logarytmów o tej samej podstawie jest równa logarytmowi ilorazu:\n$\\log_{4}96-\\log_{4}6=\\log_{4}\\frac{96}{6}=\\log_{4}16=2$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Równość $\\left(a+2\\sqrt{3}\\right)^{2}=13+4\\sqrt{3}$ jest prawdziwa dla",
+  "options": {
+   "A": "$a=\\sqrt{13}$",
+   "B": "$a=1$",
+   "C": "$a=0$",
+   "D": "$a=\\sqrt{13}+1$"
+  },
+  "answer": "B",
+  "solution": "Stosujemy wzór na kwadrat sumy:\n$\\left(a+2\\sqrt{3}\\right)^{2}=a^{2}+4a\\sqrt{3}+12$\nPodstawiamy $a=1$:\n$1+4\\sqrt{3}+12=13+4\\sqrt{3}$\nRówność jest prawdziwa dla $a=1$.\nDla $a=0$ lewa strona jest równa $12$, a dla $a=\\sqrt{13}$ i $a=\\sqrt{13}+1$ jest większa od prawej, bo $a>1$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na rysunku jest przedstawiona graficzna ilustracja układu dwóch równań stopnia pierwszego z dwiema niewiadomymi $x$ i $y$.\n[[FIG:p-2018sierpienpoprawkowapodstawowa-f6]]\nWskaż ten układ.",
+  "options": {
+   "A": "$\\begin{cases} y=-2x+8 \\\\ y=-\\frac{3}{2}x+\\frac{13}{2} \\end{cases}$",
+   "B": "$\\begin{cases} y=2x-4 \\\\ y=-\\frac{1}{2}x+\\frac{7}{2} \\end{cases}$",
+   "C": "$\\begin{cases} y=x-1 \\\\ y=\\frac{1}{2}x+\\frac{1}{2} \\end{cases}$",
+   "D": "$\\begin{cases} y=3x-7 \\\\ y=-\\frac{2}{3}x+4 \\end{cases}$"
+  },
+  "answer": "B",
+  "solution": "Proste przecinają się w punkcie $(3,2)$. Odczytujemy z rysunku po jeszcze jednym punkcie każdej prostej.\nProsta rosnąca przechodzi przez punkty $(2,0)$ i $(3,2)$:\n$a=\\frac{2-0}{3-2}=2$\n$y=2x-4$\nProsta malejąca przechodzi przez punkty $(3,2)$ i $(7,0)$:\n$a=\\frac{0-2}{7-3}=-\\frac{1}{2}$\n$y=-\\frac{1}{2}x+\\frac{7}{2}$\nTaki układ jest w odpowiedzi B.\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rozwiązaniem równania $\\frac{x-2}{3(x+2)}=\\frac{1}{9}$ jest liczba",
+  "options": {
+   "A": "$-2$",
+   "B": "$2$",
+   "C": "$4$",
+   "D": "$-4$"
+  },
+  "answer": "C",
+  "solution": "Mianownik musi być różny od zera, więc $x\\ne -2$. Mnożymy na krzyż:\n$9(x-2)=3(x+2)$\n$9x-18=3x+6$\n$6x=24$\n$x=4$\nLiczba $4$ należy do dziedziny, więc jest rozwiązaniem.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dane są funkcje $f(x)=3^{x}$ oraz $g(x)=f(-x)$, określone dla wszystkich liczb rzeczywistych $x$. Punkt wspólny wykresów funkcji $f$ i $g$",
+  "options": {
+   "A": "nie istnieje.",
+   "B": "ma współrzędne $(1,0)$.",
+   "C": "ma współrzędne $(0,1)$.",
+   "D": "ma współrzędne $(0,0)$."
+  },
+  "answer": "C",
+  "solution": "Zapisujemy wzór funkcji $g$:\n$g(x)=f(-x)=3^{-x}$\nW punkcie wspólnym wartości obu funkcji są równe:\n$3^{x}=3^{-x}$\n$x=-x$\n$x=0$\nObliczamy drugą współrzędną:\n$f(0)=3^{0}=1$\nPunkt wspólny ma współrzędne $(0,1)$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $\\left(1,\\sqrt{3}\\right)$ należy do wykresu funkcji $y=2\\sqrt{3}x+b$. Wtedy współczynnik $b$ jest równy",
+  "options": {
+   "A": "$7$",
+   "B": "$3\\sqrt{3}$",
+   "C": "$-5$",
+   "D": "$-\\sqrt{3}$"
+  },
+  "answer": "D",
+  "solution": "Podstawiamy współrzędne punktu do wzoru funkcji:\n$\\sqrt{3}=2\\sqrt{3}\\cdot 1+b$\n$b=\\sqrt{3}-2\\sqrt{3}=-\\sqrt{3}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "10",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wykresem funkcji kwadratowej $f(x)=x^{2}-2x-11$ jest parabola, której wierzchołkiem jest punkt o współrzędnych",
+  "options": {
+   "A": "$(-2,-3)$",
+   "B": "$(-2,-12)$",
+   "C": "$(1,-8)$",
+   "D": "$(1,-12)$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy pierwszą współrzędną wierzchołka:\n$p=-\\frac{b}{2a}=-\\frac{-2}{2\\cdot 1}=1$\nDruga współrzędna to wartość funkcji dla $x=1$:\n$q=f(1)=1^{2}-2\\cdot 1-11=-12$\nWierzchołkiem jest punkt $(1,-12)$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja kwadratowa jest określona wzorem $f(x)=-3(x-2)(x-9)$. Liczby $x_{1}$, $x_{2}$ są różnymi miejscami zerowymi funkcji $f$. Zatem",
+  "options": {
+   "A": "$x_{1}+x_{2}=11$",
+   "B": "$x_{1}+x_{2}=-11$",
+   "C": "$x_{1}+x_{2}=33$",
+   "D": "$x_{1}+x_{2}=-33$"
+  },
+  "answer": "A",
+  "solution": "Wzór jest w postaci iloczynowej, więc miejsca zerowe odczytujemy z nawiasów:\n$x-2=0$, czyli $x_{1}=2$\n$x-9=0$, czyli $x_{2}=9$\nZatem $x_{1}+x_{2}=2+9=11$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg arytmetyczny $(a_{n})$, określony dla $n\\ge 1$, spełnia warunek $a_{3}+a_{4}+a_{5}=15$. Wtedy",
+  "options": {
+   "A": "$a_{4}=5$",
+   "B": "$a_{4}=6$",
+   "C": "$a_{4}=3$",
+   "D": "$a_{4}=4$"
+  },
+  "answer": "A",
+  "solution": "W ciągu arytmetycznym wyraz środkowy jest średnią arytmetyczną wyrazów sąsiednich:\n$a_{3}+a_{5}=2a_{4}$\nZatem\n$2a_{4}+a_{4}=15$\n$3a_{4}=15$\n$a_{4}=5$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla pewnej liczby $x$ ciąg $(x,x+4,16)$ jest geometryczny. Liczba $x$ jest równa",
+  "options": {
+   "A": "$8$",
+   "B": "$4$",
+   "C": "$2$",
+   "D": "$0$"
+  },
+  "answer": "B",
+  "solution": "W ciągu geometrycznym kwadrat wyrazu środkowego jest równy iloczynowi wyrazów sąsiednich:\n$(x+4)^{2}=16x$\n$x^{2}+8x+16=16x$\n$x^{2}-8x+16=0$\n$(x-4)^{2}=0$\n$x=4$\nSprawdzenie: ciąg $(4,8,16)$ jest geometryczny.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Trójkąt prostokątny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W trójkącie prostokątnym przeciwprostokątna ma długość $3$, a długość przyprostokątnej leżącej naprzeciwko kąta $\\alpha $ jest równa $\\sqrt{3}$. Zatem",
+  "options": {
+   "A": "$\\alpha =60^{\\circ}$",
+   "B": "$\\alpha \\in (40^{\\circ},60^{\\circ})$",
+   "C": "$\\alpha \\in (30^{\\circ},40^{\\circ})$",
+   "D": "$\\alpha =30^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy sinus kąta $\\alpha $:\n$\\sin \\alpha =\\frac{\\sqrt{3}}{3}\\approx 0{,}577$\nZ tablic wartości funkcji trygonometrycznych odczytujemy\n$\\alpha \\approx 35^{\\circ}$\nZatem $\\alpha \\in (30^{\\circ},40^{\\circ})$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Kąt $\\alpha $ jest ostry i $\\cos \\alpha =\\frac{3}{5}$. Wtedy",
+  "options": {
+   "A": "$\\sin \\alpha \\cdot \\operatorname{tg}\\alpha =\\frac{16}{15}$",
+   "B": "$\\sin \\alpha \\cdot \\operatorname{tg}\\alpha =\\frac{15}{16}$",
+   "C": "$\\sin \\alpha \\cdot \\operatorname{tg}\\alpha =\\frac{8}{15}$",
+   "D": "$\\sin \\alpha \\cdot \\operatorname{tg}\\alpha =\\frac{6}{20}$"
+  },
+  "answer": "A",
+  "solution": "Z jedynki trygonometrycznej:\n$\\sin ^{2}\\alpha =1-\\left(\\frac{3}{5}\\right)^{2}=\\frac{16}{25}$\nKąt $\\alpha $ jest ostry, więc $\\sin \\alpha =\\frac{4}{5}$.\n$\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }=\\frac{4}{5}:\\frac{3}{5}=\\frac{4}{3}$\nZatem\n$\\sin \\alpha \\cdot \\operatorname{tg}\\alpha =\\frac{4}{5}\\cdot \\frac{4}{3}=\\frac{16}{15}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest okrąg o środku $S$. Punkty $K$, $L$ i $M$ leżą na tym okręgu. Na łuku $KL$ tego okręgu są oparte kąty $KSL$ i $KML$ (zobacz rysunek), których miary $\\alpha $ i $\\beta $ spełniają warunek $\\alpha +\\beta =114^{\\circ}$.\n[[FIG:p-2018sierpienpoprawkowapodstawowa-f17]]\nWynika stąd, że",
+  "options": {
+   "A": "$\\beta =19^{\\circ}$",
+   "B": "$\\beta =38^{\\circ}$",
+   "C": "$\\beta =57^{\\circ}$",
+   "D": "$\\beta =76^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Kąt środkowy $KSL$ i kąt wpisany $KML$ są oparte na tym samym łuku, więc\n$\\alpha =2\\beta $\nPodstawiamy do danego warunku:\n$2\\beta +\\beta =114^{\\circ}$\n$3\\beta =114^{\\circ}$\n$\\beta =38^{\\circ}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Różnica miar dwóch sąsiednich kątów wewnętrznych równoległoboku jest równa $80^{\\circ}$. Kąt rozwarty tego równoległoboku ma miarę",
+  "options": {
+   "A": "$120^{\\circ}$",
+   "B": "$125^{\\circ}$",
+   "C": "$130^{\\circ}$",
+   "D": "$135^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Oznaczmy kąt rozwarty przez $\\alpha $. Kąt ostry ma wtedy miarę $\\alpha -80^{\\circ}$.\nSuma sąsiednich kątów równoległoboku jest równa $180^{\\circ}$:\n$\\alpha +\\alpha -80^{\\circ}=180^{\\circ}$\n$2\\alpha =260^{\\circ}$\n$\\alpha =130^{\\circ}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Pole trójkąta o bokach długości $4$ oraz $9$ i kącie między nimi o mierze $60^{\\circ}$ jest równe",
+  "options": {
+   "A": "$18$",
+   "B": "$9$",
+   "C": "$18\\sqrt{3}$",
+   "D": "$9\\sqrt{3}$"
+  },
+  "answer": "D",
+  "solution": "Korzystamy ze wzoru na pole trójkąta z sinusem kąta:\n$P=\\frac{1}{2}\\cdot 4\\cdot 9\\cdot \\sin 60^{\\circ}=18\\cdot \\frac{\\sqrt{3}}{2}=9\\sqrt{3}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste o równaniach $y=(3m-4)x+2$ oraz $y=(12-m)x+3m$ są równoległe, gdy",
+  "options": {
+   "A": "$m=4$",
+   "B": "$m=3$",
+   "C": "$m=-4$",
+   "D": "$m=-3$"
+  },
+  "answer": "A",
+  "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$3m-4=12-m$\n$4m=16$\n$m=4$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $A=(-3,2)$ jest końcem odcinka $AB$, a punkt $M=(4,1)$ jest środkiem tego odcinka. Długość odcinka $AB$ jest równa",
+  "options": {
+   "A": "$2\\sqrt{5}$",
+   "B": "$4\\sqrt{5}$",
+   "C": "$5\\sqrt{2}$",
+   "D": "$10\\sqrt{2}$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy długość odcinka $AM$, czyli połowy odcinka $AB$:\n$|AM|=\\sqrt{(4+3)^{2}+(1-2)^{2}}$\n$|AM|=\\sqrt{49+1}=\\sqrt{50}=5\\sqrt{2}$\nPunkt $M$ jest środkiem odcinka $AB$, więc\n$|AB|=2|AM|=10\\sqrt{2}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Jeżeli $\\alpha $ oznacza miarę kąta między przekątną sześcianu a przekątną ściany bocznej tego sześcianu (zobacz rysunek), to\n[[FIG:p-2018sierpienpoprawkowapodstawowa-f22]]",
+  "options": {
+   "A": "$\\sin \\alpha =\\frac{\\sqrt{6}}{3}$",
+   "B": "$\\sin \\alpha =\\frac{\\sqrt{2}}{2}$",
+   "C": "$\\sin \\alpha =\\frac{\\sqrt{3}}{2}$",
+   "D": "$\\sin \\alpha =\\frac{\\sqrt{3}}{3}$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy krawędź sześcianu przez $a$. Przekątna sześcianu ma długość $a\\sqrt{3}$, a przekątna ściany $a\\sqrt{2}$.\nTe dwie przekątne i krawędź sześcianu tworzą trójkąt prostokątny. Jego przeciwprostokątną jest przekątna sześcianu, a krawędź o długości $a$ leży naprzeciw kąta $\\alpha $. Zatem\n$\\sin \\alpha =\\frac{a}{a\\sqrt{3}}=\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przekrój osiowy walca jest kwadratem o przekątnej $10\\sqrt{2}$. Pole powierzchni bocznej tego walca jest równe",
+  "options": {
+   "A": "$50\\pi $",
+   "B": "$100\\pi $",
+   "C": "$200\\pi $",
+   "D": "$250\\pi $"
+  },
+  "answer": "B",
+  "solution": "Kwadrat o przekątnej $10\\sqrt{2}$ ma bok długości $10$. Bok kwadratu jest równy średnicy podstawy i wysokości walca:\n$2r=10$, czyli $r=5$\n$h=10$\nPole powierzchni bocznej:\n$P_{b}=2\\pi rh=2\\pi \\cdot 5\\cdot 10=100\\pi $\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Abiturient jednego z liceów zestawił w tabeli oceny ze swojego świadectwa ukończenia szkoły.\n$\\begin{array}{l|c|c|c|c|c} \\text{Ocena} & 6 & 5 & 4 & 3 & 2 \\\\ \\hline \\text{Liczba ocen} & 2 & 3 & 5 & 5 & 1 \\end{array}$\nMediana przedstawionego zestawu danych jest równa",
+  "options": {
+   "A": "$3$",
+   "B": "$3{,}5$",
+   "C": "$4$",
+   "D": "$4{,}5$"
+  },
+  "answer": "C",
+  "solution": "Wszystkich ocen jest\n$2+3+5+5+1=16$\nLiczba ocen jest parzysta, więc mediana jest średnią arytmetyczną ósmej i dziewiątej oceny w kolejności rosnącej.\nPierwsza ocena to $2$, oceny od drugiej do szóstej to $3$, a od siódmej do jedenastej to $4$. Ósma i dziewiąta ocena są więc równe $4$:\n$\\frac{4+4}{2}=4$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W grupie liczącej $29$ uczniów (dziewcząt i chłopców) jest $15$ chłopców. Z tej grupy trzeba wylosować jedną osobę. Prawdopodobieństwo zdarzenia polegającego na tym, że zostanie wylosowana dziewczyna, jest równe",
+  "options": {
+   "A": "$\\frac{14}{15}$",
+   "B": "$\\frac{1}{14}$",
+   "C": "$\\frac{14}{29}$",
+   "D": "$\\frac{15}{29}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy liczbę dziewcząt:\n$29-15=14$\nLosujemy jedną z $29$ osób, więc\n$P=\\frac{14}{29}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $x^{2}+6x-16<0$.",
+  "options": null,
+  "answer": "$x\\in (-8,2)$",
+  "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =6^{2}-4\\cdot 1\\cdot (-16)=100$\n$\\sqrt{\\Delta }=10$\n$x_{1}=\\frac{-6-10}{2}=-8$\n$x_{2}=\\frac{-6+10}{2}=2$\nRamiona paraboli są skierowane w górę, więc wartości ujemne są między miejscami zerowymi.\nOdpowiedź: $x\\in (-8,2)$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\left(x^{3}+27\\right)\\left(x^{2}-16\\right)=0$.",
+  "options": null,
+  "answer": "$x=-4$, $x=-3$, $x=4$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{3}+27=0$\n$x^{3}=-27$\n$x=-3$\nDrugi czynnik:\n$x^{2}-16=0$\n$(x-4)(x+4)=0$\n$x=4$ lub $x=-4$\nOdpowiedź: rozwiązaniami równania są liczby $-4$, $-3$ i $4$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "łatwe",
+  "type": "proof",
+  "question": "W równoległoboku $ABCD$ punkt $E$ jest środkiem boku $BC$. Z wierzchołka $D$ poprowadzono prostą przecinającą bok $BC$ w punkcie $E$. Proste $AB$ i $DE$ przecinają się w punkcie $F$ (zobacz rysunek). Wykaż, że punkt $B$ jest środkiem odcinka $AF$.\n[[FIG:p-2018sierpienpoprawkowapodstawowa-f28]]",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (przystawanie trójkątów)\nRozpatrujemy trójkąty $BFE$ i $CDE$:\n$|\\angle BEF|=|\\angle CED|$, bo to kąty wierzchołkowe,\n$|\\angle FBE|=|\\angle DCE|$, bo to kąty naprzemianległe przy prostych równoległych $AB$ i $CD$,\n$|BE|=|CE|$, bo $E$ jest środkiem boku $BC$.\nTrójkąty są przystające na podstawie cechy kbk, więc $|BF|=|CD|$.\nW równoległoboku $|AB|=|CD|$, zatem $|AB|=|BF|$. Punkt $B$ leży na odcinku $AF$, więc jest jego środkiem. To kończy dowód.\nSposób II (podobieństwo trójkątów)\nRozpatrujemy trójkąty $AFD$ i $BFE$. Mają wspólny kąt przy wierzchołku $F$, a proste $AD$ i $BC$ są równoległe, więc $|\\angle DAF|=|\\angle EBF|$ (kąty odpowiadające). Trójkąty są podobne na podstawie cechy kkk:\n$\\frac{|AF|}{|BF|}=\\frac{|AD|}{|BE|}$\nPunkt $E$ jest środkiem boku $BC$, więc $|BE|=\\frac{1}{2}|BC|=\\frac{1}{2}|AD|$. Stąd\n$\\frac{|AF|}{|BF|}=2$\n$|AF|=2|BF|$\nPunkt $B$ leży na odcinku $AF$, więc jest jego środkiem. To kończy dowód.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że jeżeli $a$ i $b$ są liczbami rzeczywistymi dodatnimi, to $(a+b)\\left(\\frac{1}{a}+\\frac{1}{b}\\right)\\ge 4$.",
+  "options": null,
+  "answer": "",
+  "solution": "Przekształcamy nierówność równoważnie. Mnożymy nawiasy:\n$1+\\frac{a}{b}+\\frac{b}{a}+1\\ge 4$\n$\\frac{a}{b}+\\frac{b}{a}\\ge 2$\nLiczby $a$ i $b$ są dodatnie, więc $ab>0$. Mnożymy obie strony przez $ab$, nie zmieniając zwrotu nierówności:\n$a^{2}+b^{2}\\ge 2ab$\n$a^{2}-2ab+b^{2}\\ge 0$\n$(a-b)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc ostatnia nierówność jest prawdziwa. Przekształcenia były równoważne, zatem prawdziwa jest też nierówność dana w zadaniu. To kończy dowód.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dziewiąty wyraz ciągu arytmetycznego $(a_{n})$, określonego dla $n\\ge 1$, jest równy $34$, a suma jego ośmiu początkowych wyrazów jest równa $110$. Oblicz pierwszy wyraz i różnicę tego ciągu.",
+  "options": null,
+  "answer": "$a_{1}=-2$, $r=4{,}5$",
+  "solution": "Zapisujemy oba warunki za pomocą $a_{1}$ i $r$:\n$a_{9}=a_{1}+8r=34$\n$S_{8}=\\frac{2a_{1}+7r}{2}\\cdot 8=4(2a_{1}+7r)=110$\nZ pierwszego równania $a_{1}=34-8r$. Podstawiamy do drugiego:\n$4(68-16r+7r)=110$\n$4(68-9r)=110$\n$272-36r=110$\n$36r=162$\n$r=4{,}5$\n$a_{1}=34-8\\cdot 4{,}5=-2$\nOdpowiedź: $a_{1}=-2$, $r=4{,}5$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Punkty $A=(2,4)$, $B=(0,0)$, $C=(4,-2)$ są wierzchołkami trójkąta $ABC$. Punkt $D$ jest środkiem boku $AC$ tego trójkąta. Wyznacz równanie prostej $BD$.",
+  "options": null,
+  "answer": "$y=\\frac{1}{3}x$",
+  "solution": "Obliczamy współrzędne środka odcinka $AC$:\n$D=\\left(\\frac{2+4}{2},\\frac{4+(-2)}{2}\\right)=(3,1)$\nProsta $BD$ przechodzi przez początek układu współrzędnych, więc ma równanie $y=ax$. Podstawiamy współrzędne punktu $D$:\n$1=3a$\n$a=\\frac{1}{3}$\nOdpowiedź: prosta $BD$ ma równanie $y=\\frac{1}{3}x$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W ostrosłupie prawidłowym trójkątnym $ABCS$ krawędź podstawy ma długość $a$. Pole powierzchni bocznej tego ostrosłupa jest dwa razy większe od pola jego podstawy. Oblicz cosinus kąta nachylenia krawędzi bocznej tego ostrosłupa do płaszczyzny jego podstawy.\n[[FIG:p-2018sierpienpoprawkowapodstawowa-f32]]",
+  "options": null,
+  "answer": "$\\frac{2\\sqrt{7}}{7}$",
+  "solution": "Oznaczmy: $h$ – wysokość ściany bocznej, $\\alpha $ – szukany kąt, $O$ – spodek wysokości ostrosłupa.\nPole powierzchni bocznej jest dwa razy większe od pola podstawy:\n$3\\cdot \\frac{1}{2}ah=2\\cdot \\frac{a^{2}\\sqrt{3}}{4}$\n$h=\\frac{a\\sqrt{3}}{3}$\nWysokość ściany bocznej dzieli krawędź podstawy na połowy. Z twierdzenia Pitagorasa obliczamy krawędź boczną:\n$|AS|^{2}=h^{2}+\\left(\\frac{a}{2}\\right)^{2}$\n$|AS|^{2}=\\frac{a^{2}}{3}+\\frac{a^{2}}{4}=\\frac{7a^{2}}{12}$\n$|AS|=\\frac{a\\sqrt{7}}{2\\sqrt{3}}=\\frac{a\\sqrt{21}}{6}$\nPunkt $O$ jest środkiem trójkąta równobocznego $ABC$, więc odcinek $AO$ to $\\frac{2}{3}$ wysokości podstawy:\n$|AO|=\\frac{2}{3}\\cdot \\frac{a\\sqrt{3}}{2}=\\frac{a\\sqrt{3}}{3}$\nKąt $\\alpha $ leży w trójkącie prostokątnym $AOS$:\n$\\cos \\alpha =\\frac{|AO|}{|AS|}=\\frac{a\\sqrt{3}}{3}\\cdot \\frac{6}{a\\sqrt{21}}$\n$\\cos \\alpha =\\frac{2}{\\sqrt{7}}=\\frac{2\\sqrt{7}}{7}$\nOdpowiedź: cosinus kąta jest równy $\\frac{2\\sqrt{7}}{7}$.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Ze zbioru $A=\\{-3,-2,-1,1,2,3\\}$ losujemy liczbę $a$, natomiast ze zbioru $B=\\{-1,0,1,2\\}$ losujemy liczbę $b$. Te liczby są – odpowiednio – współczynnikiem kierunkowym i wyrazem wolnym funkcji liniowej $f(x)=ax+b$. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że otrzymana funkcja $f$ jest rosnąca i ma dodatnie miejsce zerowe.",
+  "options": null,
+  "answer": "$\\frac{1}{8}$",
+  "solution": "Wynikiem doświadczenia jest para $(a,b)$. Wszystkich par jest\n$|\\Omega |=6\\cdot 4=24$\nFunkcja jest rosnąca, gdy $a>0$, czyli $a\\in \\{1,2,3\\}$.\nMiejscem zerowym jest liczba $x=-\\frac{b}{a}$. Dla $a>0$ jest ona dodatnia, gdy $b<0$, czyli $b=-1$.\nZdarzeniu sprzyjają pary $(1,-1)$, $(2,-1)$, $(3,-1)$, czyli $3$ wyniki. Zatem\n$P=\\frac{3}{24}=\\frac{1}{8}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{1}{8}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018sierpienpoprawkowapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W trójkącie prostokątnym $ACB$ przyprostokątna $AC$ ma długość $5$, a promień okręgu wpisanego w ten trójkąt jest równy $2$. Oblicz pole trójkąta $ACB$.",
+  "options": null,
+  "answer": "$30$",
+  "solution": "Sposób I (wzór na promień okręgu wpisanego)\nOznaczmy $|BC|=a$ i $|AB|=c$, gdzie $AB$ jest przeciwprostokątną. Promień okręgu wpisanego w trójkąt prostokątny jest równy\n$\\frac{5+a-c}{2}=2$\n$c=a+1$\nZ twierdzenia Pitagorasa:\n$5^{2}+a^{2}=(a+1)^{2}$\n$25+a^{2}=a^{2}+2a+1$\n$2a=24$\n$a=12$\nPole trójkąta:\n$P=\\frac{1}{2}\\cdot 5\\cdot 12=30$\nOdpowiedź: pole trójkąta jest równe $30$.\nSposób II (odcinki stycznych)\nPromienie poprowadzone do przyprostokątnych tworzą z nimi kwadrat o boku $2$. Odcinki stycznych poprowadzone z wierzchołka $C$ mają więc długość $2$, a z wierzchołka $A$ długość $5-2=3$.\nOznaczmy przez $x$ długość odcinków stycznych poprowadzonych z wierzchołka $B$. Wtedy $|BC|=x+2$ i $|AB|=x+3$.\nZ twierdzenia Pitagorasa:\n$5^{2}+(x+2)^{2}=(x+3)^{2}$\n$25+x^{2}+4x+4=x^{2}+6x+9$\n$2x=20$\n$x=10$\nZatem $|BC|=12$ i\n$P=\\frac{1}{2}\\cdot 5\\cdot 12=30$\nOdpowiedź: pole trójkąta jest równe $30$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2018 (MMA-P1_1P-184); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

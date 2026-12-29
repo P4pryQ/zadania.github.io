@@ -81,7 +81,8 @@
       "p-2024czerwiecmaturapodstawowa-24",
       "p-2016sierpienpoprawkowapodstawowa-32",
       "p-2017czerwiecmaturapodstawowa-33",
-      "p-2018majmaturapodstawowa-32"
+      "p-2018majmaturapodstawowa-32",
+      "p-2018czerwiecmaturapodstawowa-34"
     ],
     "Podstawa wymienia obrazy okręgów i wielokątów w symetrii (IX.5), a nie wprost obrazy prostych. Da się to zrobić, przekształcając dwa punkty prostej.": [
       "p-2023majmaturastarapodstawowa-25",
@@ -122,6 +123,7 @@
       "p-2022majmaturapodstawowa-16",
       "p-2022czerwiecmaturapodstawowa-16"
     ],
+    "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, podstawiając punkty z odpowiedzi do wzorów funkcji.": ["p-2018sierpienpoprawkowapodstawowa-8"],
     "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, porównując miejsca zerowe obu parabol.": [
       "p-2022czerwiecmaturapodstawowa-8"
     ],
@@ -159,7 +161,9 @@
       "p-2015sierpienpoprawkowapodstawowa-26",
       "p-2016majmaturapodstawowa-9",
       "p-2016czerwiecmaturapodstawowa-8",
-      "p-2016czerwiecmaturapodstawowa-26"
+      "p-2016czerwiecmaturapodstawowa-26",
+      "p-2018czerwiecmaturapodstawowa-6",
+      "p-2018sierpienpoprawkowapodstawowa-7"
     ]
   }
 }

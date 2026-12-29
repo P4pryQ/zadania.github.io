@@ -1,0 +1,841 @@
+{
+ "p-2018czerwiecmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla $x=\\frac{2}{\\sqrt{2}}+1$ oraz $y=\\sqrt{2}-1$ wartość wyrażenia $x^{2}-2xy+y^{2}$ jest równa",
+  "options": {
+   "A": "$4$",
+   "B": "$1$",
+   "C": "$\\sqrt{2}$",
+   "D": "$\\frac{1}{\\sqrt{2}}$"
+  },
+  "answer": "A",
+  "solution": "Usuwamy niewymierność z mianownika:\n$\\frac{2}{\\sqrt{2}}=\\sqrt{2}$, więc $x=\\sqrt{2}+1$\nWyrażenie jest kwadratem różnicy:\n$x^{2}-2xy+y^{2}=(x-y)^{2}$\nObliczamy różnicę:\n$x-y=\\sqrt{2}+1-(\\sqrt{2}-1)=2$\nZatem $(x-y)^{2}=2^{2}=4$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dane są liczby: $a=\\log_{\\frac{1}{2}}8$, $b=\\log_{4}8$, $c=\\log_{4}\\frac{1}{2}$. Liczby te spełniają warunek",
+  "options": {
+   "A": "$a>b>c$",
+   "B": "$b>a>c$",
+   "C": "$c>b>a$",
+   "D": "$b>c>a$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy każdy logarytm z definicji:\n$a=-3$, bo $\\left(\\frac{1}{2}\\right)^{-3}=2^{3}=8$\n$b=\\frac{3}{2}$, bo $4^{\\frac{3}{2}}=2^{3}=8$\n$c=-\\frac{1}{2}$, bo $4^{-\\frac{1}{2}}=\\frac{1}{2}$\nPonieważ $\\frac{3}{2}>-\\frac{1}{2}>-3$, zachodzi $b>c>a$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wskaż liczbę spełniającą nierówność $(4-x)(x+3)(x+4)>0$.",
+  "options": {
+   "A": "$5$",
+   "B": "$16$",
+   "C": "$-4$",
+   "D": "$-2$"
+  },
+  "answer": "D",
+  "solution": "Podstawiamy kolejne liczby z odpowiedzi i sprawdzamy znak iloczynu.\nA. $(4-5)\\cdot 8\\cdot 9=-72<0$\nB. $(4-16)\\cdot 19\\cdot 20<0$\nC. $8\\cdot (-1)\\cdot 0=0$\nD. $6\\cdot 1\\cdot 2=12>0$\nNierówność spełnia tylko liczba $-2$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Po dwukrotnej obniżce, za każdym razem o $10\\%$ w stosunku do ceny obowiązującej w chwili obniżki, komputer kosztuje $1944$ złote. Stąd wynika, że przed tymi obniżkami ten komputer kosztował",
+  "options": {
+   "A": "$2200$ złotych.",
+   "B": "$2300$ złotych.",
+   "C": "$2400$ złotych.",
+   "D": "$3000$ złotych."
+  },
+  "answer": "C",
+  "solution": "Oznaczmy przez $x$ cenę przed obniżkami. Po każdej obniżce zostaje $90\\%$ poprzedniej ceny:\n$x\\cdot 0{,}9\\cdot 0{,}9=1944$\n$0{,}81x=1944$\n$x=\\frac{1944}{0{,}81}=2400$\nKomputer kosztował $2400$ złotych.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest przedział $(-10,k\\rangle $, gdzie $k$ jest liczbą całkowitą. Suma wszystkich liczb całkowitych należących do tego przedziału jest równa $21$.\n[[FIG:p-2018czerwiecmaturapodstawowa-f5]]\nStąd wynika, że",
+  "options": {
+   "A": "$k=9$",
+   "B": "$k=11$",
+   "C": "$k=21$",
+   "D": "$k=31$"
+  },
+  "answer": "B",
+  "solution": "Najmniejszą liczbą całkowitą w tym przedziale jest $-9$, bo liczba $-10$ do niego nie należy.\nLiczby przeciwne dają w sumie $0$, więc suma liczb od $-9$ do $9$ jest równa $0$.\nKolejne liczby całkowite to $10$ i $11$:\n$10+11=21$\nZatem ostatnią liczbą w przedziale jest $11$, czyli $k=11$.\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Równanie $x-\\frac{1}{2x+1}=0$",
+  "options": {
+   "A": "ma dokładnie dwa rozwiązania rzeczywiste.",
+   "B": "ma dokładnie trzy rozwiązania rzeczywiste.",
+   "C": "ma dokładnie jedno rozwiązanie rzeczywiste.",
+   "D": "nie ma rozwiązań."
+  },
+  "answer": "A",
+  "solution": "Mianownik musi być różny od zera, więc $x\\ne -\\frac{1}{2}$.\nPrzekształcamy równanie:\n$x=\\frac{1}{2x+1}$\n$x(2x+1)=1$\n$2x^{2}+x-1=0$\n$\\Delta =1^{2}-4\\cdot 2\\cdot (-1)=9$\n$x_{1}=\\frac{-1-3}{4}=-1$\n$x_{2}=\\frac{-1+3}{4}=\\frac{1}{2}$\nObie liczby należą do dziedziny, więc równanie ma dokładnie dwa rozwiązania.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Liczbę $\\frac{224}{1111}$ można zapisać w postaci nieskończonego ułamka dziesiętnego okresowego. Dwudziestą cyfrą po przecinku jego rozwinięcia jest",
+  "options": {
+   "A": "$2$",
+   "B": "$0$",
+   "C": "$1$",
+   "D": "$6$"
+  },
+  "answer": "D",
+  "solution": "Rozszerzamy ułamek przez $9$, aby otrzymać w mianowniku same dziewiątki:\n$\\frac{224}{1111}=\\frac{2016}{9999}=0{,}(2016)$\nOkres ma $4$ cyfry: $2$, $0$, $1$, $6$.\nPonieważ $20=5\\cdot 4$, dwudziesta cyfra po przecinku jest ostatnią cyfrą okresu, czyli $6$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Liczba $\\frac{8^{20}-2\\cdot 4^{20}}{2^{20}\\cdot 4^{10}}$ jest równa",
+  "options": {
+   "A": "$0$",
+   "B": "$2^{20}-2$",
+   "C": "$2^{19}$",
+   "D": "$4-2^{10}$"
+  },
+  "answer": "B",
+  "solution": "Zapisujemy wszystkie potęgi przy podstawie $2$:\n$8^{20}=2^{60}$\n$4^{20}=2^{40}$\n$2^{20}\\cdot 4^{10}=2^{20}\\cdot 2^{20}=2^{40}$\nDzielimy każdy składnik licznika przez $2^{40}$:\n$\\frac{2^{60}-2\\cdot 2^{40}}{2^{40}}=2^{20}-2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=-2(x+2)^{-1}(x-3)^{2}$ dla każdej liczby rzeczywistej $x\\ne -2$. Wartość funkcji $f$ dla argumentu $2$ jest równa",
+  "options": {
+   "A": "$-8$",
+   "B": "$-\\frac{1}{2}$",
+   "C": "$\\frac{1}{2}$",
+   "D": "$8$"
+  },
+  "answer": "B",
+  "solution": "Podstawiamy $x=2$:\n$f(2)=-2\\cdot (2+2)^{-1}\\cdot (2-3)^{2}$\n$f(2)=-2\\cdot 4^{-1}\\cdot (-1)^{2}$\n$f(2)=-2\\cdot \\frac{1}{4}\\cdot 1=-\\frac{1}{2}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Największą wartością funkcji $y=-(x-2)^{2}+4$ w przedziale $\\langle 3,5\\rangle $ jest",
+  "options": {
+   "A": "$4$",
+   "B": "$3$",
+   "C": "$0$",
+   "D": "$5$"
+  },
+  "answer": "B",
+  "solution": "Wierzchołkiem paraboli jest punkt $(2,4)$, a ramiona są skierowane w dół. Liczba $2$ nie należy do przedziału $\\langle 3,5\\rangle $.\nFunkcja maleje dla $x\\ge 2$, więc w tym przedziale największą wartość przyjmuje na jego początku, dla $x=3$:\n$-(3-2)^{2}+4=-1+4=3$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Funkcja liniowa $f(x)=\\left(1-m^{2}\\right)x+m-1$ nie ma miejsc zerowych dla",
+  "options": {
+   "A": "$m=1$",
+   "B": "$m=0$",
+   "C": "$m=-1$",
+   "D": "$m=-2$"
+  },
+  "answer": "C",
+  "solution": "Funkcja liniowa nie ma miejsc zerowych, gdy jest stała i różna od zera. Współczynnik kierunkowy musi więc być równy $0$:\n$1-m^{2}=0$\n$m=1$ lub $m=-1$\nSprawdzamy wyraz wolny $m-1$:\ndla $m=1$ otrzymujemy $f(x)=0$, więc każda liczba jest miejscem zerowym,\ndla $m=-1$ otrzymujemy $f(x)=-2$, więc miejsc zerowych nie ma.\nZatem $m=-1$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na jednym z rysunków przedstawiono fragment wykresu funkcji kwadratowej określonej wzorem $f(x)=-(x-1)(3-x)$. Wskaż ten rysunek.\n[[FIG:p-2018czerwiecmaturapodstawowa-f12]]",
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "answer": "D",
+  "solution": "Przekształcamy wzór, włączając minus do drugiego nawiasu:\n$f(x)=-(x-1)(3-x)=(x-1)(x-3)$\nMiejscami zerowymi są liczby $1$ i $3$, więc pasują tylko rysunki C i D.\nWspółczynnik przy $x^{2}$ jest równy $1>0$, więc ramiona paraboli są skierowane w górę. Tak jest na rysunku D.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wszystkie wyrazy ciągu geometrycznego $(a_{n})$ określonego dla $n\\ge 1$ są dodatnie i $3a_{2}=2a_{3}$. Stąd wynika, że iloraz $q$ tego ciągu jest równy",
+  "options": {
+   "A": "$q=\\frac{2}{3}$",
+   "B": "$q=\\frac{3}{2}$",
+   "C": "$q=6$",
+   "D": "$q=5$"
+  },
+  "answer": "B",
+  "solution": "Iloraz ciągu to iloraz dwóch kolejnych wyrazów:\n$q=\\frac{a_{3}}{a_{2}}$\nDzielimy obie strony równości $3a_{2}=2a_{3}$ przez $2a_{2}$ (wyrazy są dodatnie, więc $a_{2}\\ne 0$):\n$\\frac{3}{2}=\\frac{a_{3}}{a_{2}}$\nZatem $q=\\frac{3}{2}$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 8,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest ciąg arytmetyczny $(a_{n})$ określony wzorem $a_{n}=16-\\frac{1}{2}\\cdot n$ dla każdej liczby całkowitej $n\\ge 1$. Różnica $r$ tego ciągu jest równa",
+  "options": {
+   "A": "$r=-16$",
+   "B": "$r=-\\frac{1}{2}$",
+   "C": "$r=-\\frac{1}{32}$",
+   "D": "$r=15\\frac{1}{2}$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy dwa pierwsze wyrazy ciągu:\n$a_{1}=16-\\frac{1}{2}=15\\frac{1}{2}$\n$a_{2}=16-1=15$\nRóżnica ciągu:\n$r=a_{2}-a_{1}=15-15\\frac{1}{2}=-\\frac{1}{2}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 8,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $1-\\operatorname{tg}40^{\\circ}$ jest",
+  "options": {
+   "A": "ujemna.",
+   "B": "dodatnia, ale mniejsza od $0{,}1$.",
+   "C": "większa od $0{,}1$, ale mniejsza od $0{,}5$.",
+   "D": "większa od $0{,}5$."
+  },
+  "answer": "C",
+  "solution": "Z tablic wartości funkcji trygonometrycznych odczytujemy\n$\\operatorname{tg}40^{\\circ}\\approx 0{,}8391$\nZatem\n$1-\\operatorname{tg}40^{\\circ}\\approx 0{,}1609$\nTa liczba jest większa od $0{,}1$, ale mniejsza od $0{,}5$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Odcinek $AB$ jest średnicą okręgu o środku $O$ i promieniu $r$. Na tym okręgu wybrano punkt $C$, taki, że $|OB|=|BC|$ (zobacz rysunek).\n[[FIG:p-2018czerwiecmaturapodstawowa-f16]]\nPole trójkąta $AOC$ jest równe",
+  "options": {
+   "A": "$\\frac{1}{2}r^{2}$",
+   "B": "$\\frac{1}{4}r^{2}$",
+   "C": "$\\frac{\\pi }{4}r^{2}$",
+   "D": "$\\frac{\\sqrt{3}}{4}r^{2}$"
+  },
+  "answer": "D",
+  "solution": "Odcinki $OB$ i $OC$ są promieniami, a $|BC|=|OB|$, więc trójkąt $OBC$ jest równoboczny i $|\\angle BOC|=60^{\\circ}$.\nKąty $AOC$ i $BOC$ są przyległe:\n$|\\angle AOC|=180^{\\circ}-60^{\\circ}=120^{\\circ}$\nBoki $OA$ i $OC$ mają długość $r$, więc\n$P=\\frac{1}{2}\\cdot r\\cdot r\\cdot \\sin 120^{\\circ}=\\frac{1}{2}r^{2}\\cdot \\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{3}}{4}r^{2}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Okrąg o środku $S_{1}=(2,1)$ i promieniu $r$ oraz okrąg o środku $S_{2}=(5,5)$ i promieniu $4$ są styczne zewnętrznie. Wtedy",
+  "options": {
+   "A": "$r=1$",
+   "B": "$r=2$",
+   "C": "$r=3$",
+   "D": "$r=4$"
+  },
+  "answer": "A",
+  "solution": "Obliczamy odległość środków okręgów:\n$|S_{1}S_{2}|=\\sqrt{(5-2)^{2}+(5-1)^{2}}=\\sqrt{9+16}=5$\nOkręgi są styczne zewnętrznie, gdy odległość ich środków jest równa sumie promieni:\n$r+4=5$\n$r=1$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "18",
+  "page": 10,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Długości boków trapezu równoramiennego są równe $12$, $13$, $2$, $13$.\n[[FIG:p-2018czerwiecmaturapodstawowa-f18]]\nWysokość $h$ tego trapezu jest równa",
+  "options": {
+   "A": "$5$",
+   "B": "$8$",
+   "C": "$10$",
+   "D": "$12$"
+  },
+  "answer": "D",
+  "solution": "Podstawy trapezu mają długości $12$ i $2$, a ramiona $13$.\nWysokość odcina od trapezu trójkąt prostokątny, którego druga przyprostokątna ma długość\n$\\frac{12-2}{2}=5$\nZ twierdzenia Pitagorasa:\n$h^{2}+5^{2}=13^{2}$\n$h^{2}=144$\n$h=12$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "19",
+  "page": 10,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Miary kątów pewnego czworokąta pozostają w stosunku $2:3:3:4$. Wynika stąd, że najmniejszy kąt tego czworokąta ma miarę",
+  "options": {
+   "A": "$60^{\\circ}$",
+   "B": "$50^{\\circ}$",
+   "C": "$40^{\\circ}$",
+   "D": "$30^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Oznaczmy miary kątów przez $2x$, $3x$, $3x$, $4x$. Suma kątów czworokąta jest równa $360^{\\circ}$:\n$2x+3x+3x+4x=360^{\\circ}$\n$12x=360^{\\circ}$\n$x=30^{\\circ}$\nNajmniejszy kąt ma miarę $2x=60^{\\circ}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "20",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest walec, w którym wysokość jest równa promieniowi podstawy. Objętość tego walca jest równa $27\\pi $. Wynika stąd, że promień podstawy tego walca jest równy",
+  "options": {
+   "A": "$9$",
+   "B": "$6$",
+   "C": "$3$",
+   "D": "$2$"
+  },
+  "answer": "C",
+  "solution": "Oznaczmy promień podstawy przez $r$. Wysokość walca też jest równa $r$, więc\n$V=\\pi r^{2}\\cdot r=\\pi r^{3}$\n$\\pi r^{3}=27\\pi $\n$r^{3}=27$\n$r=3$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Stożek o promieniu podstawy $r$ i kula o tym samym promieniu mają równe objętości. Tangens kąta między tworzącą i płaszczyzną podstawy tego stożka jest równy",
+  "options": {
+   "A": "$\\frac{4}{3}$",
+   "B": "$12$",
+   "C": "$\\sqrt{17}$",
+   "D": "$4$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy wysokość stożka przez $h$. Porównujemy objętości stożka i kuli:\n$\\frac{1}{3}\\pi r^{2}h=\\frac{4}{3}\\pi r^{3}$\n$h=4r$\nKąt między tworzącą i płaszczyzną podstawy leży w trójkącie prostokątnym o przyprostokątnych $h$ i $r$, naprzeciw boku $h$:\n$\\operatorname{tg}\\alpha =\\frac{h}{r}=\\frac{4r}{r}=4$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wśród $100$ osób przeprowadzono ankietę, w której zadano pytanie o liczbę książek przeczytanych w ostatnim roku. Wyniki ankiety zebrano w poniższej tabeli.\n$\\begin{array}{c|c} \\text{Liczba książek} & \\text{Liczba osób} \\\\ \\hline 0 & 23 \\\\ 1 & 14 \\\\ 2 & 28 \\\\ 3 & 17 \\\\ 4 & 11 \\\\ 5 & 7 \\end{array}$\nŚrednia liczba przeczytanych książek przez jedną ankietowaną osobę jest równa",
+  "options": {
+   "A": "$0{,}5$",
+   "B": "$1$",
+   "C": "$2$",
+   "D": "$2{,}5$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy łączną liczbę przeczytanych książek:\n$0\\cdot 23+1\\cdot 14+2\\cdot 28+3\\cdot 17+4\\cdot 11+5\\cdot 7$\n$=0+14+56+51+44+35=200$\nDzielimy ją przez liczbę osób:\n$\\frac{200}{100}=2$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "23",
+  "page": 12,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Gdy dodamy liczbę wszystkich krawędzi pewnego graniastosłupa do liczby wszystkich jego wierzchołków, to otrzymamy w wyniku $15$. Liczba wszystkich krawędzi tego graniastosłupa jest równa",
+  "options": {
+   "A": "$9$",
+   "B": "$7$",
+   "C": "$6$",
+   "D": "$5$"
+  },
+  "answer": "A",
+  "solution": "Graniastosłup, którego podstawą jest $n$-kąt, ma $3n$ krawędzi i $2n$ wierzchołków. Zatem\n$3n+2n=15$\n$5n=15$\n$n=3$\nJest to graniastosłup trójkątny, który ma $3\\cdot 3=9$ krawędzi.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "24",
+  "page": 12,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Liczba wszystkich dodatnich liczb czterocyfrowych parzystych, w których zapisie nie występują cyfry $0$ i $2$, jest równa",
+  "options": {
+   "A": "$8\\cdot 8\\cdot 8\\cdot 3$",
+   "B": "$8\\cdot 7\\cdot 6\\cdot 3$",
+   "C": "$8\\cdot 10\\cdot 10\\cdot 4$",
+   "D": "$9\\cdot 8\\cdot 7\\cdot 4$"
+  },
+  "answer": "A",
+  "solution": "Można używać cyfr $1$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, czyli $8$ cyfr. Cyfry mogą się powtarzać.\nCyfrę tysięcy, setek i dziesiątek wybieramy na $8$ sposobów każdą.\nLiczba ma być parzysta, więc cyfrą jedności może być $4$, $6$ lub $8$, co daje $3$ sposoby.\nZ reguły mnożenia takich liczb jest $8\\cdot 8\\cdot 8\\cdot 3$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "25",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W pudełku znajdują się dwie kule: czarna i biała. Czterokrotnie losujemy ze zwracaniem jedną kulę z tego pudełka. Prawdopodobieństwo zdarzenia polegającego na tym, że dokładnie trzy razy w czterech losowaniach wyciągniemy kulę koloru białego, jest równe",
+  "options": {
+   "A": "$\\frac{1}{16}$",
+   "B": "$\\frac{3}{8}$",
+   "C": "$\\frac{1}{4}$",
+   "D": "$\\frac{3}{4}$"
+  },
+  "answer": "C",
+  "solution": "W każdym losowaniu są $2$ możliwe wyniki, więc wszystkich wyników jest\n$|\\Omega |=2^{4}=16$\nKula biała ma się pojawić dokładnie $3$ razy, więc czarna dokładnie raz. Może to być w pierwszym, drugim, trzecim albo czwartym losowaniu, co daje $4$ wyniki.\n$P=\\frac{4}{16}=\\frac{1}{4}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "26",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $2x(1-x)+1-x<0$.",
+  "options": null,
+  "answer": "$x\\in \\left(-\\infty ,-\\frac{1}{2}\\right)\\cup (1,+\\infty )$",
+  "solution": "Sposób I (wyłączenie czynnika przed nawias)\nWyłączamy czynnik $(1-x)$ przed nawias:\n$(1-x)(2x+1)<0$\nMiejscami zerowymi są $x_{1}=1$ i $x_{2}=-\\frac{1}{2}$.\nWspółczynnik przy $x^{2}$ jest równy $-2$, więc ramiona paraboli są skierowane w dół. Wartości ujemne są na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{1}{2}\\right)\\cup (1,+\\infty )$.\nSposób II (delta)\nZapisujemy lewą stronę w postaci ogólnej:\n$-2x^{2}+x+1<0$\n$\\Delta =1^{2}-4\\cdot (-2)\\cdot 1=9$\n$x_{1}=\\frac{-1-3}{-4}=1$\n$x_{2}=\\frac{-1+3}{-4}=-\\frac{1}{2}$\nRamiona paraboli są skierowane w dół, więc wartości ujemne są na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{1}{2}\\right)\\cup (1,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "27",
+  "page": 15,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Wykresem funkcji kwadratowej $f$ określonej wzorem $f(x)=x^{2}+bx+c$ jest parabola, na której leży punkt $A=(0,-5)$. Osią symetrii tej paraboli jest prosta o równaniu $x=7$. Oblicz wartości współczynników $b$ i $c$.",
+  "options": null,
+  "answer": "$b=-14$, $c=-5$",
+  "solution": "Sposób I (wzór na oś symetrii)\nOś symetrii paraboli przechodzi przez wierzchołek, więc $p=7$:\n$-\\frac{b}{2a}=7$\n$-\\frac{b}{2}=7$\n$b=-14$\nPunkt $A=(0,-5)$ należy do wykresu, więc $f(0)=-5$, czyli $c=-5$.\nOdpowiedź: $b=-14$, $c=-5$.\nSposób II (postać kanoniczna)\nWspółczynnik przy $x^{2}$ jest równy $1$, a pierwsza współrzędna wierzchołka to $7$, więc\n$f(x)=(x-7)^{2}+q$\nPunkt $A=(0,-5)$ należy do wykresu:\n$-5=49+q$\n$q=-54$\nZapisujemy wzór w postaci ogólnej:\n$f(x)=(x-7)^{2}-54=x^{2}-14x-5$\nOdpowiedź: $b=-14$, $c=-5$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "28",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że reszta z dzielenia sumy kwadratów czterech kolejnych liczb naturalnych przez $8$ jest równa $6$.",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy kolejne liczby naturalne przez $n$, $n+1$, $n+2$, $n+3$. Obliczamy sumę ich kwadratów:\n$n^{2}+(n+1)^{2}+(n+2)^{2}+(n+3)^{2}$\n$=4n^{2}+12n+14$\nWydzielamy resztę $6$:\n$4n^{2}+12n+14=4\\left(n^{2}+3n+2\\right)+6$\n$=4(n+1)(n+2)+6$\nLiczby $n+1$ i $n+2$ są kolejnymi liczbami całkowitymi, więc jedna z nich jest parzysta. Iloczyn $(n+1)(n+2)$ dzieli się zatem przez $2$, a liczba $4(n+1)(n+2)$ dzieli się przez $8$.\nSuma kwadratów jest więc o $6$ większa od liczby podzielnej przez $8$, czyli przy dzieleniu przez $8$ daje resztę $6$. To kończy dowód.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "29",
+  "page": 17,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest prostokąt $ABCD$. Na boku $CD$ tego prostokąta wybrano taki punkt $E$, że $|EC|=2|DE|$, a na boku $AB$ wybrano taki punkt $F$, że $|BF|=|DE|$. Niech $P$ oznacza punkt przecięcia prostej $EF$ z prostą $BC$ (zobacz rysunek). Wykaż, że trójkąty $AED$ i $FPB$ są przystające.\n[[FIG:p-2018czerwiecmaturapodstawowa-f29]]",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (podobieństwo trójkątów)\nProste $AB$ i $CD$ są równoległe, więc $FB\\parallel EC$. Trójkąty $PBF$ i $PCE$ mają wspólny kąt przy wierzchołku $P$ oraz kąty proste przy wierzchołkach $B$ i $C$, więc są podobne (cecha kkk).\nSkala podobieństwa:\n$\\frac{|EC|}{|BF|}=\\frac{2|DE|}{|DE|}=2$\nZatem $|PC|=2|PB|$, a stąd $|PB|=|BC|$.\nW prostokącie $|BC|=|AD|$, więc $|PB|=|AD|$.\nW trójkątach $AED$ i $FPB$ mamy:\n$|AD|=|PB|$\n$|DE|=|BF|$\n$|\\angle ADE|=|\\angle PBF|=90^{\\circ}$\nTrójkąty są przystające na podstawie cechy bkb. To kończy dowód.\nSposób II (dodatkowy odcinek)\nNiech $G$ będzie środkiem odcinka $EC$. Wtedy $|EG|=|GC|=|DE|=|BF|$.\nOdcinki $GC$ i $FB$ są równe i równoległe, a kąt przy wierzchołku $C$ jest prosty, więc $FBCG$ jest prostokątem. Zatem $FG\\perp EC$ i $|FG|=|BC|=|AD|$.\nTrójkąty $AED$ i $FEG$ są prostokątne, $|AD|=|FG|$ i $|DE|=|GE|$, więc są przystające (cecha bkb).\nProste $FG$ i $PC$ są równoległe, więc $|\\angle EFG|=|\\angle FPB|$ (kąty odpowiadające). Trójkąty prostokątne $FEG$ i $PFB$ mają więc równe kąty oraz $|EG|=|FB|$, czyli są przystające (cecha kbk).\nOba trójkąty $AED$ i $FPB$ są przystające do trójkąta $FEG$, więc są przystające do siebie. To kończy dowód.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "30",
+  "page": 18,
+  "points": 2,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Kąt $\\alpha $ jest ostry i $\\sin \\alpha +\\cos \\alpha =\\sqrt{2}$. Oblicz wartość wyrażenia $\\operatorname{tg}\\alpha +\\frac{1}{\\operatorname{tg}\\alpha }$.",
+  "options": null,
+  "answer": "$2$",
+  "solution": "Podnosimy obie strony danej równości do kwadratu:\n$\\sin ^{2}\\alpha +2\\sin \\alpha \\cos \\alpha +\\cos ^{2}\\alpha =2$\nPonieważ $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$, otrzymujemy\n$1+2\\sin \\alpha \\cos \\alpha =2$\n$\\sin \\alpha \\cos \\alpha =\\frac{1}{2}$\nPrzekształcamy wyrażenie, korzystając z $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$:\n$\\operatorname{tg}\\alpha +\\frac{1}{\\operatorname{tg}\\alpha }=\\frac{\\sin \\alpha }{\\cos \\alpha }+\\frac{\\cos \\alpha }{\\sin \\alpha }$\n$=\\frac{\\sin ^{2}\\alpha +\\cos ^{2}\\alpha }{\\sin \\alpha \\cos \\alpha }=\\frac{1}{\\frac{1}{2}}=2$\nOdpowiedź: wartość wyrażenia jest równa $2$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "31",
+  "page": 19,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rzucamy cztery razy symetryczną monetą. Po przeprowadzonym doświadczeniu zapisujemy liczbę uzyskanych orłów (od $0$ do $4$) i liczbę uzyskanych reszek (również od $0$ do $4$). Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że w tych czterech rzutach liczba uzyskanych orłów będzie większa niż liczba uzyskanych reszek.",
+  "options": null,
+  "answer": "$\\frac{5}{16}$",
+  "solution": "W każdym rzucie są $2$ możliwe wyniki: orzeł ($O$) lub reszka ($R$). Wszystkich wyników jest\n$|\\Omega |=2^{4}=16$\nOrłów jest więcej niż reszek, gdy wypadną $4$ orły albo $3$ orły i $1$ reszka. Wypisujemy te wyniki:\n$(O,O,O,O)$\n$(O,O,O,R)$, $(O,O,R,O)$\n$(O,R,O,O)$, $(R,O,O,O)$\nJest ich $5$, więc\n$P=\\frac{5}{16}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{5}{16}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "32",
+  "page": 20,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dany jest ostrosłup prawidłowy czworokątny o wysokości $H=16$. Cosinus kąta nachylenia krawędzi bocznej do płaszczyzny podstawy tego ostrosłupa jest równy $\\frac{3}{5}$. Oblicz pole powierzchni bocznej tego ostrosłupa.",
+  "options": null,
+  "answer": "$96\\sqrt{41}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $b$ – krawędź boczna, $x$ – połowa przekątnej podstawy, $h$ – wysokość ściany bocznej.\nKąt nachylenia krawędzi bocznej leży w trójkącie prostokątnym o przyprostokątnych $x$ i $H$ oraz przeciwprostokątnej $b$:\n$\\frac{x}{b}=\\frac{3}{5}$, czyli $x=\\frac{3}{5}b$\nZ twierdzenia Pitagorasa:\n$\\left(\\frac{3}{5}b\\right)^{2}+16^{2}=b^{2}$\n$\\frac{16}{25}b^{2}=256$\n$b^{2}=400$\n$b=20$\nZatem $x=\\frac{3}{5}\\cdot 20=12$.\nPrzekątna kwadratu ma długość $a\\sqrt{2}=2x=24$, więc\n$a=\\frac{24}{\\sqrt{2}}=12\\sqrt{2}$\nWysokość ściany bocznej obliczamy z trójkąta prostokątnego o bokach $h$, $\\frac{a}{2}$ i $b$:\n$h^{2}+\\left(6\\sqrt{2}\\right)^{2}=20^{2}$\n$h^{2}=400-72=328$\n$h=2\\sqrt{82}$\nPole powierzchni bocznej:\n$P_{b}=4\\cdot \\frac{1}{2}ah=2\\cdot 12\\sqrt{2}\\cdot 2\\sqrt{82}$\n$P_{b}=48\\sqrt{164}=96\\sqrt{41}$\nOdpowiedź: pole powierzchni bocznej jest równe $96\\sqrt{41}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "33",
+  "page": 22,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla liczb naturalnych $n\\ge 1$, wyraz szósty jest liczbą dwa razy większą od wyrazu piątego, a suma dziesięciu początkowych wyrazów tego ciągu jest równa $S_{10}=\\frac{15}{4}$. Oblicz wyraz pierwszy oraz różnicę tego ciągu.",
+  "options": null,
+  "answer": "$a_{1}=-\\frac{3}{4}$, $r=\\frac{1}{4}$",
+  "solution": "Zapisujemy pierwszy warunek $a_{6}=2a_{5}$:\n$a_{1}+5r=2(a_{1}+4r)$\n$a_{1}+5r=2a_{1}+8r$\n$a_{1}=-3r$\nZapisujemy warunek dla sumy:\n$S_{10}=\\frac{2a_{1}+9r}{2}\\cdot 10=5(2a_{1}+9r)$\n$5(2a_{1}+9r)=\\frac{15}{4}$\n$2a_{1}+9r=\\frac{3}{4}$\nPodstawiamy $a_{1}=-3r$:\n$-6r+9r=\\frac{3}{4}$\n$3r=\\frac{3}{4}$\n$r=\\frac{1}{4}$\n$a_{1}=-3\\cdot \\frac{1}{4}=-\\frac{3}{4}$\nOdpowiedź: $a_{1}=-\\frac{3}{4}$, $r=\\frac{1}{4}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2018czerwiecmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2018 (dodatkowy, formuła 2015)",
+  "number": "34",
+  "page": 24,
+  "points": 4,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Punkty $A=(-1,1)$ i $C=(1,9)$ są wierzchołkami trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Podstawa $AB$ tego trójkąta zawiera się w prostej o równaniu $y=\\frac{1}{2}x+\\frac{3}{2}$. Oblicz współrzędne wierzchołka $B$ tego trójkąta.",
+  "options": null,
+  "answer": "$B=\\left(\\frac{43}{5},\\frac{29}{5}\\right)$",
+  "solution": "Sposób I (wysokość trójkąta)\nWysokość poprowadzona z wierzchołka $C$ dzieli podstawę $AB$ na połowy. Jest prostopadła do prostej $AB$, więc jej współczynnik kierunkowy jest równy $-2$:\n$y=-2x+b$\nDo tej prostej należy punkt $C=(1,9)$:\n$9=-2+b$\n$b=11$\nObliczamy punkt $D$ przecięcia prostych $y=-2x+11$ i $y=\\frac{1}{2}x+\\frac{3}{2}$:\n$-2x+11=\\frac{1}{2}x+\\frac{3}{2}$\n$\\frac{5}{2}x=\\frac{19}{2}$\n$x=\\frac{19}{5}$\n$y=-2\\cdot \\frac{19}{5}+11=\\frac{17}{5}$\nPunkt $D=\\left(\\frac{19}{5},\\frac{17}{5}\\right)$ jest środkiem odcinka $AB$. Oznaczmy $B=(x_{B},y_{B})$:\n$\\frac{-1+x_{B}}{2}=\\frac{19}{5}$, więc $x_{B}=\\frac{43}{5}$\n$\\frac{1+y_{B}}{2}=\\frac{17}{5}$, więc $y_{B}=\\frac{29}{5}$\nOdpowiedź: $B=\\left(\\frac{43}{5},\\frac{29}{5}\\right)$.\nSposób II (odległość punktów)\nPunkt $B$ leży na podanej prostej, więc $B=\\left(x,\\frac{1}{2}x+\\frac{3}{2}\\right)$.\nObliczamy kwadraty długości ramion:\n$|AC|^{2}=(1+1)^{2}+(9-1)^{2}=68$\n$|BC|^{2}=(x-1)^{2}+\\left(\\frac{1}{2}x-\\frac{15}{2}\\right)^{2}$\nPorównujemy je i mnożymy równanie przez $4$:\n$4(x-1)^{2}+(x-15)^{2}=272$\n$5x^{2}-38x+229=272$\n$5x^{2}-38x-43=0$\n$\\Delta =38^{2}+4\\cdot 5\\cdot 43=2304$\n$\\sqrt{\\Delta }=48$\n$x_{1}=\\frac{38-48}{10}=-1$\n$x_{2}=\\frac{38+48}{10}=\\frac{43}{5}$\nDla $x=-1$ otrzymujemy punkt $A$, więc $x=\\frac{43}{5}$ i\n$y=\\frac{1}{2}\\cdot \\frac{43}{5}+\\frac{3}{2}=\\frac{29}{5}$\nOdpowiedź: $B=\\left(\\frac{43}{5},\\frac{29}{5}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2018 (MMA-P1_1P-183); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}
