@@ -1,0 +1,107 @@
+{
+ "p-2016majmaturastarapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, stara matura)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $2x^{2}+5x-3>0$.",
+  "options": null,
+  "answer": "$(-\\infty ,-3)\\cup \\left(\\frac{1}{2},+\\infty \\right)$",
+  "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =5^{2}-4\\cdot 2\\cdot (-3)=49$, $\\sqrt{\\Delta }=7$\n$x_{1}=\\frac{-5-7}{4}=-3$, $x_{2}=\\frac{-5+7}{4}=\\frac{1}{2}$\nRamiona paraboli są skierowane w górę, więc trójmian jest dodatni na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in (-\\infty ,-3)\\cup \\left(\\frac{1}{2},+\\infty \\right)$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016, stara matura; wynik zgodny z zasadami oceniania CKE. Pozostałe zadania arkusza są w arkusze_powtorki.json"
+ },
+ "p-2016majmaturastarapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, stara matura)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $x^{3}+3x^{2}+2x+6=0$.",
+  "options": null,
+  "answer": "$x=-3$",
+  "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$x^{2}(x+3)+2(x+3)=0$\n$(x+3)(x^{2}+2)=0$\nIloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\n$x+3=0$, czyli $x=-3$\n$x^{2}+2=0$ nie ma rozwiązań rzeczywistych, bo $x^{2}+2\\ge 2$ dla każdej liczby $x$.\nOdpowiedź: jedynym rozwiązaniem jest $x=-3$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016, stara matura; wynik zgodny z zasadami oceniania CKE. Pozostałe zadania arkusza są w arkusze_powtorki.json"
+ },
+ "p-2016majmaturastarapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, stara matura)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Kąt $\\alpha$ jest ostry i $(\\sin \\alpha +\\cos \\alpha )^{2}=\\frac{3}{2}$. Oblicz wartość wyrażenia $\\sin \\alpha \\cdot \\cos \\alpha$.",
+  "options": null,
+  "answer": "$\\frac{1}{4}$",
+  "solution": "Korzystamy ze wzoru na kwadrat sumy:\n$\\sin ^{2}\\alpha +2\\sin \\alpha \\cos \\alpha +\\cos ^{2}\\alpha =\\frac{3}{2}$\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$, więc\n$1+2\\sin \\alpha \\cos \\alpha =\\frac{3}{2}$\n$2\\sin \\alpha \\cos \\alpha =\\frac{1}{2}$\n$\\sin \\alpha \\cdot \\cos \\alpha =\\frac{1}{4}$\nOdpowiedź: $\\sin \\alpha \\cdot \\cos \\alpha =\\frac{1}{4}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016, stara matura; wynik zgodny z zasadami oceniania CKE. Pozostałe zadania arkusza są w arkusze_powtorki.json"
+ },
+ "p-2016majmaturastarapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, stara matura)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W skończonym ciągu arytmetycznym $(a_{n})$ pierwszy wyraz $a_{1}$ jest równy $7$ oraz ostatni wyraz $a_{n}$ jest równy $89$. Suma wszystkich wyrazów tego ciągu jest równa $2016$. Oblicz, ile wyrazów ma ten ciąg.",
+  "options": null,
+  "answer": "$42$",
+  "solution": "Korzystamy ze wzoru na sumę $n$ wyrazów ciągu arytmetycznego:\n$\\frac{a_{1}+a_{n}}{2}\\cdot n=2016$\n$\\frac{7+89}{2}\\cdot n=2016$\n$48n=2016$\n$n=42$\nOdpowiedź: ciąg ma $42$ wyrazy.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016, stara matura; wynik zgodny z zasadami oceniania CKE. Pozostałe zadania arkusza są w arkusze_powtorki.json"
+ },
+ "p-2016majmaturastarapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, stara matura)",
+  "number": "33",
+  "page": 20,
+  "points": 5,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Zadania z kontekstem (układy, tekstowe)",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Grupa znajomych wyjeżdżających na biwak wynajęła bus. Koszt wynajęcia busa jest równy $960$ złotych i tę kwotę rozłożono po równo pomiędzy uczestników wyjazdu. Do grupy wyjeżdżających dołączyło w ostatniej chwili dwóch znajomych. Wtedy koszt wyjazdu przypadający na jednego uczestnika zmniejszył się o $16$ złotych. Oblicz, ile osób wyjechało na biwak.",
+  "options": null,
+  "answer": "$12$ osób",
+  "solution": "Oznaczmy:\n$x$ – początkowa liczba uczestników,\n$y$ – początkowy koszt na jedną osobę (w zł).\nZapisujemy koszt wynajęcia busa przed dołączeniem dwóch osób i po ich dołączeniu:\n$\\begin{cases}x\\cdot y=960\\\\ (x+2)(y-16)=960\\end{cases}$\nWymnażamy nawiasy w drugim równaniu:\n$xy-16x+2y-32=960$\nPodstawiamy $xy=960$:\n$-16x+2y-32=0$\n$y=8x+16$\nPodstawiamy do pierwszego równania:\n$x(8x+16)=960$\n$x^{2}+2x-120=0$\n$\\Delta =2^{2}-4\\cdot 1\\cdot (-120)=484$, $\\sqrt{\\Delta }=22$\n$x_{1}=\\frac{-2-22}{2}=-12$, $x_{2}=\\frac{-2+22}{2}=10$\nLiczba osób jest dodatnia, więc $x=10$. Na biwak wyjechało $10+2=12$ osób.\nSprawdzenie: $960:10=96$, $960:12=80$ i $96-80=16$.\nOdpowiedź: na biwak wyjechało $12$ osób.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016, stara matura; wynik zgodny z zasadami oceniania CKE. Pozostałe zadania arkusza są w arkusze_powtorki.json"
+ }
+}

@@ -5,14 +5,14 @@
      a przy instalacji pobierana jest tylko strona i pliki, których jeszcze nie ma w telefonie –
      rysunki (nazwa = skrót treści), karta wzorów i MathJax są kopiowane ze starej wersji, bez pobierania,
    - postęp ucznia (localStorage) nie jest tu ruszany – zostaje przy aktualizacjach. */
-const VERSION = "c11efc61d518";
+const VERSION = "8e8b202e52ec";
 const CACHE = "matura-" + VERSION;
 const PRECACHE = [
 "./",
 "manifest.webmanifest",
 "wybrane_wzory_matematyczne.pdf",
 "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js",
-"rozwiazania-e6586e27d680.js",
+"rozwiazania-3cac692ad813.js",
 "icons/apple-touch-icon.png",
 "icons/favicon-48.png",
 "icons/icon-192.png",
@@ -34,6 +34,7 @@ const PRECACHE = [
 "img/092114f237ad8bb4.png",
 "img/0ae6c824eeaa6baf.png",
 "img/0bec6c92bdc8a87a.png",
+"img/0d7f1ef24063c8d0.png",
 "img/0f5427e49302e796.png",
 "img/0fbe28d852c6ac6d.png",
 "img/0fc5dd9cc1a93f1c.png",
@@ -116,6 +117,7 @@ const PRECACHE = [
 "img/3ad7f4535c306070.png",
 "img/3b1430f0ad0d1a77.png",
 "img/3b27b98667643787.png",
+"img/3b2ff423a7dc0498.png",
 "img/3c1bee6a2558d18b.png",
 "img/3c91881a194b6235.png",
 "img/3cde4c583349ec97.png",
@@ -204,6 +206,7 @@ const PRECACHE = [
 "img/6e9cd636e799771c.png",
 "img/6ec54d34e896708d.png",
 "img/6ed24412b982baef.png",
+"img/6ee8df196b8b705f.png",
 "img/6fa4aae01fb142fd.png",
 "img/6fc05de727d2e62c.png",
 "img/6fccfa94ec90378b.png",
@@ -245,6 +248,7 @@ const PRECACHE = [
 "img/87cd90f7a5e01df2.png",
 "img/87d83294d6bfc792.png",
 "img/88a7628d4e2dfa9f.png",
+"img/88bc910a2bbaff3e.png",
 "img/89106048b49ab590.png",
 "img/896cf5af0c703e1e.png",
 "img/8a856d0e6b81daab.png",
@@ -334,6 +338,7 @@ const PRECACHE = [
 "img/b626cf9b883f63bd.png",
 "img/b689de07d90a2fc2.png",
 "img/b6cc6cf7d96cbb55.png",
+"img/b729cc7b78f42c03.png",
 "img/b7ce6a522238e39e.png",
 "img/b7e2f761d4b5809a.png",
 "img/b84b5066e7620428.png",
@@ -350,6 +355,7 @@ const PRECACHE = [
 "img/bc76e370efec82f5.png",
 "img/bdb0fadc36d219c9.png",
 "img/bdbeab720e446f02.png",
+"img/bdea47b4dce1cbe8.png",
 "img/be393d1eb3434bd8.png",
 "img/be4cb45695e0e1f3.png",
 "img/bee8d8598e967235.png",
@@ -447,6 +453,7 @@ const PRECACHE = [
 "img/fb70971fdc1ec80b.png",
 "img/fb804017d86616f5.png",
 "img/fbc60da78852d794.png",
+"img/fbf5c43850d48e05.png",
 "img/fc023571a139c075.png",
 "img/fc5630ed18d546b7.png",
 "img/fc63d95b3eb0b10b.png",

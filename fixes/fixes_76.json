@@ -1,0 +1,841 @@
+{
+ "p-2016majmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla każdej dodatniej liczby $a$ iloraz $\\frac{a^{-2{,}6}}{a^{1{,}3}}$ jest równy",
+  "options": {
+   "A": "$a^{-3{,}9}$",
+   "B": "$a^{-2}$",
+   "C": "$a^{-1{,}3}$",
+   "D": "$a^{1{,}3}$"
+  },
+  "answer": "A",
+  "solution": "Dzieląc potęgi o tej samej podstawie, odejmujemy wykładniki:\n$\\frac{a^{-2{,}6}}{a^{1{,}3}}=a^{-2{,}6-1{,}3}=a^{-3{,}9}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\log_{\\sqrt{2}}(2\\sqrt{2})$ jest równa",
+  "options": {
+   "A": "$\\frac{3}{2}$",
+   "B": "$2$",
+   "C": "$\\frac{5}{2}$",
+   "D": "$3$"
+  },
+  "answer": "D",
+  "solution": "Zapisujemy liczbę logarytmowaną jako potęgę podstawy $\\sqrt{2}$:\n$2\\sqrt{2}=(\\sqrt{2})^{2}\\cdot \\sqrt{2}=(\\sqrt{2})^{3}$\nZ definicji logarytmu\n$\\log_{\\sqrt{2}}(2\\sqrt{2})=3$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczby $a$ i $c$ są dodatnie. Liczba $b$ stanowi $48\\%$ liczby $a$ oraz $32\\%$ liczby $c$. Wynika stąd, że",
+  "options": {
+   "A": "$c=1{,}5a$",
+   "B": "$c=1{,}6a$",
+   "C": "$c=0{,}8a$",
+   "D": "$c=0{,}16a$"
+  },
+  "answer": "A",
+  "solution": "Zapisujemy liczbę $b$ na dwa sposoby:\n$b=0{,}48a$ oraz $b=0{,}32c$\nZatem\n$0{,}32c=0{,}48a$\n$c=\\frac{0{,}48}{0{,}32}a=1{,}5a$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równość $(2\\sqrt{2}-a)^{2}=17-12\\sqrt{2}$ jest prawdziwa dla",
+  "options": {
+   "A": "$a=3$",
+   "B": "$a=1$",
+   "C": "$a=-2$",
+   "D": "$a=-3$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na kwadrat różnicy:\n$(2\\sqrt{2}-a)^{2}=8-4\\sqrt{2}\\,a+a^{2}$\nPodstawiamy $a=3$:\n$8-12\\sqrt{2}+9=17-12\\sqrt{2}$\nRówność jest prawdziwa. Dla pozostałych liczb nie zachodzi:\ndla $a=1$ otrzymujemy $9-4\\sqrt{2}$,\ndla $a=-2$ otrzymujemy $12+8\\sqrt{2}$,\ndla $a=-3$ otrzymujemy $17+12\\sqrt{2}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Jedną z liczb, które spełniają nierówność $-x^{5}+x^{3}-x<-2$, jest",
+  "options": {
+   "A": "$1$",
+   "B": "$-1$",
+   "C": "$2$",
+   "D": "$-2$"
+  },
+  "answer": "C",
+  "solution": "Podstawiamy kolejne liczby do lewej strony nierówności:\ndla $x=1$: $-1+1-1=-1$, a $-1$ nie jest mniejsze od $-2$\ndla $x=-1$: $1-1+1=1$, a $1$ nie jest mniejsze od $-2$\ndla $x=2$: $-32+8-2=-26$ i $-26<-2$\ndla $x=-2$: $32-8+2=26$, a $26$ nie jest mniejsze od $-2$\nNierówność spełnia tylko liczba $2$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste o równaniach $2x-3y=4$ i $5x-6y=7$ przecinają się w punkcie $P$. Stąd wynika, że",
+  "options": {
+   "A": "$P=(1,2)$",
+   "B": "$P=(-1,2)$",
+   "C": "$P=(-1,-2)$",
+   "D": "$P=(1,-2)$"
+  },
+  "answer": "C",
+  "solution": "Współrzędne punktu przecięcia spełniają oba równania, więc rozwiązujemy układ:\n$\\begin{cases}2x-3y=4\\\\ 5x-6y=7\\end{cases}$\nPierwsze równanie mnożymy przez $2$: $4x-6y=8$.\nOdejmujemy je od drugiego:\n$x=-1$\nPodstawiamy do pierwszego równania:\n$-2-3y=4$\n$y=-2$\nZatem $P=(-1,-2)$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "7",
+  "page": 2,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkty $ABCD$ leżą na okręgu o środku $S$ (zobacz rysunek).\n[[FIG:p-2016majmaturapodstawowa-f7]]\nMiara kąta $BDC$ jest równa",
+  "options": {
+   "A": "$91^{\\circ}$",
+   "B": "$72{,}5^{\\circ}$",
+   "C": "$18^{\\circ}$",
+   "D": "$32^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Kąt wpisany $ADC$ jest oparty na tym samym łuku co kąt środkowy $ASC$, więc jest od niego dwa razy mniejszy:\n$|\\measuredangle ADC|=\\frac{118^{\\circ}}{2}=59^{\\circ}$\nPółprosta $DB$ dzieli kąt $ADC$ na kąty $ADB$ i $BDC$, a $|\\measuredangle ADB|=27^{\\circ}$. Zatem\n$|\\measuredangle BDC|=59^{\\circ}-27^{\\circ}=32^{\\circ}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dana jest funkcja liniowa $f(x)=\\frac{3}{4}x+6$. Miejscem zerowym tej funkcji jest liczba",
+  "options": {
+   "A": "$8$",
+   "B": "$6$",
+   "C": "$-6$",
+   "D": "$-8$"
+  },
+  "answer": "D",
+  "solution": "Miejsce zerowe to argument, dla którego funkcja przyjmuje wartość $0$:\n$\\frac{3}{4}x+6=0$\n$\\frac{3}{4}x=-6$\n$x=-6\\cdot \\frac{4}{3}=-8$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie wymierne $\\frac{3x-1}{x+5}=3$, gdzie $x\\ne -5$,",
+  "options": {
+   "A": "nie ma rozwiązań rzeczywistych.",
+   "B": "ma dokładnie jedno rozwiązanie rzeczywiste.",
+   "C": "ma dokładnie dwa rozwiązania rzeczywiste.",
+   "D": "ma dokładnie trzy rozwiązania rzeczywiste."
+  },
+  "answer": "A",
+  "solution": "Mnożymy obie strony równania przez $x+5$ (dla $x\\ne -5$ to liczba różna od zera):\n$3x-1=3(x+5)$\n$3x-1=3x+15$\n$-1=15$\nOtrzymaliśmy sprzeczność, więc równanie nie ma rozwiązań.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(1,9)$. Liczby $-2$ i $4$ to miejsca zerowe funkcji $f$.\n[[FIG:p-2016majmaturapodstawowa-f10]]\nZbiorem wartości funkcji $f$ jest przedział",
+  "options": {
+   "A": "$(-\\infty ,-2\\rangle$",
+   "B": "$\\langle -2,4\\rangle$",
+   "C": "$\\langle 4,+\\infty )$",
+   "D": "$(-\\infty ,9\\rangle$"
+  },
+  "answer": "D",
+  "solution": "Ramiona paraboli są skierowane w dół, więc funkcja przyjmuje największą wartość w wierzchołku. Druga współrzędna wierzchołka $W=(1,9)$ jest równa $9$, a najmniejszej wartości funkcja nie ma.\nZbiorem wartości jest przedział $(-\\infty ,9\\rangle$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "11",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(1,9)$. Liczby $-2$ i $4$ to miejsca zerowe funkcji $f$.\n[[FIG:p-2016majmaturapodstawowa-f10]]\nNajmniejsza wartość funkcji $f$ w przedziale $\\langle -1,2\\rangle$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$5$",
+   "C": "$8$",
+   "D": "$9$"
+  },
+  "answer": "B",
+  "solution": "Ramiona paraboli są skierowane w dół, więc najmniejszą wartość w przedziale $\\langle -1,2\\rangle$ funkcja przyjmuje na jednym z jego końców.\nWyznaczamy wzór funkcji z miejsc zerowych: $f(x)=a(x+2)(x-4)$. Wierzchołek $(1,9)$ daje\n$a\\cdot 3\\cdot (-3)=9$\n$a=-1$\nObliczamy wartości na końcach przedziału:\n$f(-1)=-(-1+2)(-1-4)=5$\n$f(2)=-(2+2)(2-4)=8$\nNajmniejsza wartość jest równa $5$ (zgadza się to z wykresem).\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ określona jest wzorem $f(x)=\\frac{2x^{3}}{x^{6}+1}$ dla każdej liczby rzeczywistej $x$. Wtedy $f(-\\sqrt[3]{3})$ jest równa",
+  "options": {
+   "A": "$-\\frac{\\sqrt[3]{9}}{2}$",
+   "B": "$-\\frac{3}{5}$",
+   "C": "$\\frac{3}{5}$",
+   "D": "$\\frac{\\sqrt[3]{3}}{2}$"
+  },
+  "answer": "B",
+  "solution": "Dla $x=-\\sqrt[3]{3}$ obliczamy potęgi:\n$x^{3}=-3$\n$x^{6}=(x^{3})^{2}=(-3)^{2}=9$\nPodstawiamy do wzoru:\n$f(-\\sqrt[3]{3})=\\frac{2\\cdot (-3)}{9+1}=-\\frac{6}{10}=-\\frac{3}{5}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Trójkąt prostokątny",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W okręgu o środku w punkcie $S$ poprowadzono cięciwę $AB$, która utworzyła z promieniem $AS$ kąt o mierze $31^{\\circ}$ (zobacz rysunek). Promień tego okręgu ma długość $10$.\n[[FIG:p-2016majmaturapodstawowa-f13]]\nOdległość punktu $S$ od cięciwy $AB$ jest liczbą z przedziału",
+  "options": {
+   "A": "$\\left\\langle \\frac{9}{2},\\frac{11}{2}\\right\\rangle$",
+   "B": "$\\left(\\frac{11}{2},\\frac{13}{2}\\right\\rangle$",
+   "C": "$\\left(\\frac{13}{2},\\frac{19}{2}\\right\\rangle$",
+   "D": "$\\left(\\frac{19}{2},\\frac{37}{2}\\right\\rangle$"
+  },
+  "answer": "A",
+  "solution": "Odległość punktu $S$ od cięciwy to długość odcinka $SK$ prostopadłego do $AB$. Trójkąt $AKS$ jest prostokątny, a jego przeciwprostokątną jest promień $|AS|=10$:\n$\\sin 31^{\\circ}=\\frac{|SK|}{10}$\nZ tablic $\\sin 31^{\\circ}\\approx 0{,}515$, więc\n$|SK|\\approx 10\\cdot 0{,}515=5{,}15$\nTa liczba należy do przedziału $\\left\\langle \\frac{9}{2},\\frac{11}{2}\\right\\rangle =\\langle 4{,}5;\\,5{,}5\\rangle$.\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Czternasty wyraz ciągu arytmetycznego jest równy $8$, a różnica tego ciągu jest równa $\\left(-\\frac{3}{2}\\right)$. Siódmy wyraz tego ciągu jest równy",
+  "options": {
+   "A": "$\\frac{37}{2}$",
+   "B": "$-\\frac{37}{2}$",
+   "C": "$-\\frac{5}{2}$",
+   "D": "$\\frac{5}{2}$"
+  },
+  "answer": "A",
+  "solution": "Od siódmego do czternastego wyrazu dodajemy różnicę $7$ razy:\n$a_{14}=a_{7}+7r$\n$8=a_{7}+7\\cdot \\left(-\\frac{3}{2}\\right)$\n$a_{7}=8+\\frac{21}{2}=\\frac{37}{2}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg $(x,\\,2x+3,\\,4x+3)$ jest geometryczny. Pierwszy wyraz tego ciągu jest równy",
+  "options": {
+   "A": "$-4$",
+   "B": "$1$",
+   "C": "$0$",
+   "D": "$-1$"
+  },
+  "answer": "D",
+  "solution": "W ciągu geometrycznym kwadrat środkowego wyrazu jest równy iloczynowi sąsiednich:\n$(2x+3)^{2}=x(4x+3)$\n$4x^{2}+12x+9=4x^{2}+3x$\n$9x=-9$\n$x=-1$\nSprawdzenie: dla $x=-1$ otrzymujemy ciąg $(-1,1,-1)$, który jest geometryczny o ilorazie $-1$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "16",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Podobieństwo i twierdzenia",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przedstawione na rysunku trójkąty $ABC$ i $PQR$ są podobne.\n[[FIG:p-2016majmaturapodstawowa-f16]]\nBok $AB$ trójkąta $ABC$ ma długość",
+  "options": {
+   "A": "$8$",
+   "B": "$8{,}5$",
+   "C": "$9{,}5$",
+   "D": "$10$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy brakujące kąty:\n$|\\measuredangle ACB|=180^{\\circ}-70^{\\circ}-48^{\\circ}=62^{\\circ}$\n$|\\measuredangle PQR|=180^{\\circ}-70^{\\circ}-62^{\\circ}=48^{\\circ}$\nOdpowiadające sobie wierzchołki to $A$ i $P$ ($70^{\\circ}$), $B$ i $Q$ ($48^{\\circ}$), $C$ i $R$ ($62^{\\circ}$). Bokowi $AB$ odpowiada więc bok $PQ$, a bokowi $BC$ bok $QR$:\n$\\frac{|AB|}{|PQ|}=\\frac{|BC|}{|QR|}$\n$\\frac{x}{17}=\\frac{9}{18}$\n$x=8{,}5$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Kąt $\\alpha$ jest ostry i $\\operatorname{tg}\\alpha =\\frac{2}{3}$. Wtedy",
+  "options": {
+   "A": "$\\sin \\alpha =\\frac{3\\sqrt{13}}{26}$",
+   "B": "$\\sin \\alpha =\\frac{\\sqrt{13}}{13}$",
+   "C": "$\\sin \\alpha =\\frac{2\\sqrt{13}}{13}$",
+   "D": "$\\sin \\alpha =\\frac{3\\sqrt{13}}{13}$"
+  },
+  "answer": "C",
+  "solution": "Rozważmy trójkąt prostokątny, w którym przyprostokątna naprzeciw kąta $\\alpha$ ma długość $2$, a druga przyprostokątna ma długość $3$. Wtedy $\\operatorname{tg}\\alpha =\\frac{2}{3}$.\nPrzeciwprostokątna ma długość\n$\\sqrt{2^{2}+3^{2}}=\\sqrt{13}$\nZatem\n$\\sin \\alpha =\\frac{2}{\\sqrt{13}}=\\frac{2\\sqrt{13}}{13}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Z odcinków o długościach: $5$, $2a+1$, $a-1$ można zbudować trójkąt równoramienny. Wynika stąd, że",
+  "options": {
+   "A": "$a=6$",
+   "B": "$a=4$",
+   "C": "$a=3$",
+   "D": "$a=2$"
+  },
+  "answer": "D",
+  "solution": "Sprawdzamy kolejne odpowiedzi. Dwa odcinki muszą być równe, a suma dwóch krótszych musi być większa od najdłuższego.\nDla $a=6$ odcinki mają długości $5$, $13$, $5$. Trójkąt nie istnieje, bo $5+5<13$.\nDla $a=4$ odcinki mają długości $5$, $9$, $3$. Żadne dwa nie są równe.\nDla $a=3$ odcinki mają długości $5$, $7$, $2$. Żadne dwa nie są równe.\nDla $a=2$ odcinki mają długości $5$, $5$, $1$. Trójkąt równoramienny istnieje, bo $1+5>5$.\nZatem $a=2$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Okręgi o promieniach $3$ i $4$ są styczne zewnętrznie. Prosta styczna do okręgu o promieniu $4$ w punkcie $P$ przechodzi przez środek okręgu o promieniu $3$ (zobacz rysunek).\n[[FIG:p-2016majmaturapodstawowa-f19]]\nPole trójkąta, którego wierzchołkami są środki okręgów i punkt styczności $P$, jest równe",
+  "options": {
+   "A": "$14$",
+   "B": "$2\\sqrt{33}$",
+   "C": "$4\\sqrt{33}$",
+   "D": "$12$"
+  },
+  "answer": "B",
+  "solution": "Okręgi są styczne zewnętrznie, więc odległość ich środków jest sumą promieni:\n$|O_{1}O_{2}|=3+4=7$\nPromień $O_{2}P$ jest prostopadły do stycznej, więc trójkąt $O_{1}O_{2}P$ jest prostokątny, a kąt prosty ma przy wierzchołku $P$. Z twierdzenia Pitagorasa:\n$|O_{1}P|=\\sqrt{7^{2}-4^{2}}=\\sqrt{33}$\nPole trójkąta:\n$\\frac{1}{2}\\cdot |O_{1}P|\\cdot |O_{2}P|=\\frac{1}{2}\\cdot \\sqrt{33}\\cdot 4=2\\sqrt{33}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste opisane równaniami $y=\\frac{2}{m-1}x+m-2$ oraz $y=mx+\\frac{1}{m+1}$ są prostopadłe, gdy",
+  "options": {
+   "A": "$m=2$",
+   "B": "$m=\\frac{1}{2}$",
+   "C": "$m=\\frac{1}{3}$",
+   "D": "$m=-2$"
+  },
+  "answer": "C",
+  "solution": "Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$:\n$\\frac{2}{m-1}\\cdot m=-1$\n$2m=-(m-1)$\n$2m=-m+1$\n$3m=1$\n$m=\\frac{1}{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W układzie współrzędnych dane są punkty $A=(a,6)$ oraz $B=(7,b)$. Środkiem odcinka $AB$ jest punkt $M=(3,4)$. Wynika stąd, że",
+  "options": {
+   "A": "$a=5$ i $b=5$",
+   "B": "$a=-1$ i $b=2$",
+   "C": "$a=4$ i $b=10$",
+   "D": "$a=-4$ i $b=-2$"
+  },
+  "answer": "B",
+  "solution": "Współrzędne środka odcinka to średnie arytmetyczne współrzędnych jego końców:\n$\\frac{a+7}{2}=3$, czyli $a+7=6$ i $a=-1$\n$\\frac{6+b}{2}=4$, czyli $6+b=8$ i $b=2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rzucamy trzy razy symetryczną monetą. Niech $p$ oznacza prawdopodobieństwo otrzymania dokładnie dwóch orłów w tych trzech rzutach. Wtedy",
+  "options": {
+   "A": "$0\\le p<0{,}2$",
+   "B": "$0{,}2\\le p\\le 0{,}35$",
+   "C": "$0{,}35<p\\le 0{,}5$",
+   "D": "$0{,}5<p\\le 1$"
+  },
+  "answer": "C",
+  "solution": "Każdy rzut ma $2$ możliwe wyniki, więc wszystkich wyników jest $2^{3}=8$.\nDokładnie dwa orły są w wynikach: $(O,O,R)$, $(O,R,O)$, $(R,O,O)$, czyli w $3$ przypadkach. Zatem\n$p=\\frac{3}{8}=0{,}375$\nTa liczba spełnia warunek $0{,}35<p\\le 0{,}5$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Kąt rozwarcia stożka ma miarę $120^{\\circ}$, a tworząca tego stożka ma długość $4$. Objętość tego stożka jest równa",
+  "options": {
+   "A": "$36\\pi$",
+   "B": "$18\\pi$",
+   "C": "$24\\pi$",
+   "D": "$8\\pi$"
+  },
+  "answer": "D",
+  "solution": "Wysokość stożka dzieli kąt rozwarcia na połowy, więc tworząca, wysokość i promień podstawy są bokami trójkąta prostokątnego, w którym kąt między tworzącą i wysokością ma miarę $60^{\\circ}$.\nWysokość: $h=4\\cos 60^{\\circ}=2$\nPromień: $r=4\\sin 60^{\\circ}=2\\sqrt{3}$\nObjętość:\n$V=\\frac{1}{3}\\pi r^{2}h=\\frac{1}{3}\\pi \\cdot 12\\cdot 2=8\\pi$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przekątna podstawy graniastosłupa prawidłowego czworokątnego jest dwa razy dłuższa od wysokości graniastosłupa. Graniastosłup przecięto płaszczyzną przechodzącą przez przekątną podstawy i jeden wierzchołek drugiej podstawy (patrz rysunek).\n[[FIG:p-2016majmaturapodstawowa-f24]]\nPłaszczyzna przekroju tworzy z podstawą graniastosłupa kąt $\\alpha$ o mierze",
+  "options": {
+   "A": "$30^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "$75^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy wysokość graniastosłupa przez $h$. Przekątna podstawy ma długość $2h$.\nKąt $\\alpha$ leży w trójkącie prostokątnym, którego przyprostokątnymi są krawędź boczna o długości $h$ i połowa drugiej przekątnej podstawy. Przekątne kwadratu są równe i dzielą się na połowy, więc ta połowa ma długość $\\frac{2h}{2}=h$. Zatem\n$\\operatorname{tg}\\alpha =\\frac{h}{h}=1$\n$\\alpha =45^{\\circ}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Średnia arytmetyczna sześciu liczb naturalnych: $31, 16, 25, 29, 27, x$, jest równa $\\frac{x}{2}$. Mediana tych liczb jest równa",
+  "options": {
+   "A": "$26$",
+   "B": "$27$",
+   "C": "$28$",
+   "D": "$29$"
+  },
+  "answer": "C",
+  "solution": "Zapisujemy średnią arytmetyczną:\n$\\frac{31+16+25+29+27+x}{6}=\\frac{x}{2}$\n$128+x=3x$\n$x=64$\nPorządkujemy liczby rosnąco: $16, 25, 27, 29, 31, 64$.\nLiczb jest $6$, więc mediana to średnia arytmetyczna trzeciej i czwartej z nich:\n$\\frac{27+29}{2}=28$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W tabeli przedstawiono roczne przyrosty wysokości pewnej sosny w ciągu sześciu kolejnych lat.\n$\\begin{array}{c|c} \\text{kolejne lata} & \\text{przyrost (w cm)} \\\\ \\hline 1 & 10 \\\\ 2 & 10 \\\\ 3 & 7 \\\\ 4 & 8 \\\\ 5 & 8 \\\\ 6 & 7 \\end{array}$\nOblicz średni roczny przyrost wysokości tej sosny w badanym okresie sześciu lat. Otrzymany wynik zaokrąglij do $1$ cm. Oblicz błąd względny otrzymanego przybliżenia. Podaj ten błąd w procentach.",
+  "options": null,
+  "answer": "$8\\frac{1}{3}$ cm, $4\\%$",
+  "solution": "Obliczamy średni roczny przyrost (w cm):\n$\\frac{10+10+7+8+8+7}{6}=\\frac{50}{6}=8\\frac{1}{3}$\nPo zaokrągleniu do $1$ cm otrzymujemy $8$ cm.\nBłąd bezwzględny przybliżenia:\n$\\left|8\\frac{1}{3}-8\\right|=\\frac{1}{3}$\nBłąd względny to błąd bezwzględny podzielony przez dokładną wartość:\n$\\frac{1}{3}:8\\frac{1}{3}=\\frac{1}{3}\\cdot \\frac{3}{25}=\\frac{1}{25}=4\\%$\nOdpowiedź: średni przyrost jest równy $8\\frac{1}{3}$ cm, czyli około $8$ cm, a błąd względny przybliżenia jest równy $4\\%$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $2x^{2}-4x>3x^{2}-6x$.",
+  "options": null,
+  "answer": "$(0,2)$",
+  "solution": "Przenosimy wszystko na lewą stronę:\n$-x^{2}+2x>0$\n$-x(x-2)>0$\nMiejsca zerowe trójmianu to $x=0$ i $x=2$.\nRamiona paraboli są skierowane w dół, więc trójmian jest dodatni między miejscami zerowymi.\nOdpowiedź: $x\\in (0,2)$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $(4-x)(x^{2}+2x-15)=0$.",
+  "options": null,
+  "answer": "$x=-5$, $x=3$, $x=4$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik: $4-x=0$, czyli $x=4$.\nDrugi czynnik:\n$x^{2}+2x-15=0$\n$\\Delta =2^{2}-4\\cdot 1\\cdot (-15)=64$, $\\sqrt{\\Delta }=8$\n$x_{1}=\\frac{-2-8}{2}=-5$, $x_{2}=\\frac{-2+8}{2}=3$\nOdpowiedź: $x=-5$ lub $x=3$, lub $x=4$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest trójkąt prostokątny $ABC$. Na przyprostokątnych $AC$ i $AB$ tego trójkąta obrano odpowiednio punkty $D$ i $G$. Na przeciwprostokątnej $BC$ wyznaczono punkty $E$ i $F$ takie, że $|\\measuredangle DEC|=|\\measuredangle BGF|=90^{\\circ}$ (zobacz rysunek). Wykaż, że trójkąt $CDE$ jest podobny do trójkąta $FBG$.\n[[FIG:p-2016majmaturapodstawowa-f29]]",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy $|\\measuredangle ACB|=\\alpha$. Trójkąt $ABC$ jest prostokątny, a kąt prosty ma przy wierzchołku $A$, więc\n$|\\measuredangle ABC|=90^{\\circ}-\\alpha$\nW trójkącie $CDE$ kąt przy wierzchołku $E$ jest prosty, a kąt przy wierzchołku $C$ jest kątem $ACB$, więc ma miarę $\\alpha$. Zatem\n$|\\measuredangle CDE|=90^{\\circ}-\\alpha$\nW trójkącie $FBG$ kąt przy wierzchołku $G$ jest prosty, a kąt przy wierzchołku $B$ jest kątem $ABC$, więc ma miarę $90^{\\circ}-\\alpha$. Zatem\n$|\\measuredangle BFG|=\\alpha$\nOba trójkąty mają kąty o miarach $\\alpha$, $90^{\\circ}-\\alpha$ i $90^{\\circ}$, przy czym wierzchołkom $C$, $D$, $E$ odpowiadają kolejno $F$, $B$, $G$.\nNa podstawie cechy kąt–kąt–kąt trójkąt $CDE$ jest podobny do trójkąta $FBG$. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=2n^{2}+2n$ dla $n\\ge 1$. Wykaż, że suma każdych dwóch kolejnych wyrazów tego ciągu jest kwadratem liczby naturalnej.",
+  "options": null,
+  "answer": "",
+  "solution": "Niech $a_{n}$ i $a_{n+1}$ będą dowolnymi dwoma kolejnymi wyrazami ciągu. Obliczamy wyraz $a_{n+1}$:\n$a_{n+1}=2(n+1)^{2}+2(n+1)$\n$a_{n+1}=2n^{2}+4n+2+2n+2=2n^{2}+6n+4$\nDodajemy oba wyrazy:\n$a_{n}+a_{n+1}=2n^{2}+2n+2n^{2}+6n+4$\n$a_{n}+a_{n+1}=4n^{2}+8n+4$\n$a_{n}+a_{n+1}=(2n+2)^{2}$\nLiczba $n$ jest naturalna, więc $2n+2$ też jest liczbą naturalną. Suma jest więc kwadratem liczby naturalnej. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Skala Richtera służy do określania siły trzęsień ziemi. Siła ta opisana jest wzorem $R=\\log \\frac{A}{A_{0}}$, gdzie $A$ oznacza amplitudę trzęsienia wyrażoną w centymetrach, $A_{0}=10^{-4}$ cm jest stałą, nazywaną amplitudą wzorcową. $5$ maja $2014$ roku w Tajlandii miało miejsce trzęsienie ziemi o sile $6{,}2$ w skali Richtera. Oblicz amplitudę trzęsienia ziemi w Tajlandii i rozstrzygnij, czy jest ona większa, czy – mniejsza od $100$ cm.",
+  "options": null,
+  "answer": "$A=10^{2{,}2}$ cm, większa od $100$ cm",
+  "solution": "Podstawiamy dane do wzoru:\n$6{,}2=\\log \\frac{A}{10^{-4}}$\nZ definicji logarytmu dziesiętnego:\n$\\frac{A}{10^{-4}}=10^{6{,}2}$\n$A=10^{6{,}2}\\cdot 10^{-4}=10^{2{,}2}$\nPorównujemy z liczbą $100=10^{2}$. Podstawa $10$ jest większa od $1$, więc większy wykładnik daje większą potęgę:\n$10^{2{,}2}>10^{2}=100$\nOdpowiedź: amplituda jest równa $10^{2{,}2}$ cm i jest większa od $100$ cm.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Jeden z kątów trójkąta jest trzy razy większy od mniejszego z dwóch pozostałych kątów, które różnią się o $50^{\\circ}$. Oblicz kąty tego trójkąta.",
+  "options": null,
+  "answer": "$26^{\\circ}$, $76^{\\circ}$, $78^{\\circ}$",
+  "solution": "Oznaczmy przez $\\alpha$ mniejszy z dwóch kątów, które różnią się o $50^{\\circ}$. Wtedy kąty trójkąta mają miary:\n$\\alpha$, $\\alpha +50^{\\circ}$, $3\\alpha$\nSuma kątów trójkąta jest równa $180^{\\circ}$:\n$\\alpha +\\alpha +50^{\\circ}+3\\alpha =180^{\\circ}$\n$5\\alpha =130^{\\circ}$\n$\\alpha =26^{\\circ}$\nPozostałe kąty:\n$26^{\\circ}+50^{\\circ}=76^{\\circ}$\n$3\\cdot 26^{\\circ}=78^{\\circ}$\nSprawdzenie: $26^{\\circ}+76^{\\circ}+78^{\\circ}=180^{\\circ}$.\nOdpowiedź: kąty trójkąta mają miary $26^{\\circ}$, $76^{\\circ}$, $78^{\\circ}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Podstawą ostrosłupa prawidłowego trójkątnego $ABCS$ jest trójkąt równoboczny $ABC$. Wysokość $SO$ tego ostrosłupa jest równa wysokości jego podstawy. Objętość tego ostrosłupa jest równa $27$. Oblicz pole powierzchni bocznej ostrosłupa $ABCS$ oraz cosinus kąta, jaki tworzą wysokość ściany bocznej i płaszczyzna podstawy ostrosłupa.",
+  "options": null,
+  "answer": "$9\\sqrt{30}$, $\\frac{\\sqrt{10}}{10}$",
+  "solution": "Oznaczmy krawędź podstawy przez $a$. Wysokość podstawy i wysokość ostrosłupa są równe:\n$H=\\frac{a\\sqrt{3}}{2}$\nZ objętości obliczamy $a$:\n$\\frac{1}{3}\\cdot \\frac{a^{2}\\sqrt{3}}{4}\\cdot \\frac{a\\sqrt{3}}{2}=27$\n$\\frac{a^{3}}{8}=27$\n$a^{3}=216$\n$a=6$\nZatem $H=\\frac{6\\sqrt{3}}{2}=3\\sqrt{3}$.\nNiech $M$ będzie środkiem krawędzi podstawy. Odcinek $OM$ to $\\frac{1}{3}$ wysokości podstawy:\n$|OM|=\\frac{1}{3}\\cdot 3\\sqrt{3}=\\sqrt{3}$\nWysokość ściany bocznej $SM$ obliczamy z twierdzenia Pitagorasa w trójkącie $SOM$:\n$|SM|^{2}=(3\\sqrt{3})^{2}+(\\sqrt{3})^{2}=27+3=30$\n$|SM|=\\sqrt{30}$\nPole powierzchni bocznej:\n$P_{b}=3\\cdot \\frac{1}{2}\\cdot 6\\cdot \\sqrt{30}=9\\sqrt{30}$\nSzukany kąt to kąt $SMO$:\n$\\cos \\measuredangle SMO=\\frac{|OM|}{|SM|}=\\frac{\\sqrt{3}}{\\sqrt{30}}=\\frac{1}{\\sqrt{10}}=\\frac{\\sqrt{10}}{10}$\nOdpowiedź: pole powierzchni bocznej jest równe $9\\sqrt{30}$, a cosinus kąta jest równy $\\frac{\\sqrt{10}}{10}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016majmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy kolejno dwa razy po jednej liczbie bez zwracania. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że suma wylosowanych liczb będzie równa $30$. Wynik zapisz w postaci ułamka zwykłego nieskracalnego.",
+  "options": null,
+  "answer": "$\\frac{1}{801}$",
+  "solution": "Liczb dwucyfrowych jest $99-9=90$. Losujemy dwa razy bez zwracania i uwzględniamy kolejność, więc\n$|\\Omega |=90\\cdot 89=8010$\nSuma dwóch liczb dwucyfrowych jest równa $30$ dla par:\n$(10,20)$, $(11,19)$, $(12,18)$, $(13,17)$, $(14,16)$\noraz tych samych par w odwrotnej kolejności. Para $(15,15)$ odpada, bo losujemy bez zwracania. Zatem\n$|A|=2\\cdot 5=10$\nPrawdopodobieństwo:\n$P(A)=\\frac{10}{8010}=\\frac{1}{801}$\nOdpowiedź: szukane prawdopodobieństwo jest równe $\\frac{1}{801}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2016 (MMA-P1_1P-162); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

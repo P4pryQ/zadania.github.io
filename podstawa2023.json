@@ -28,7 +28,8 @@
       "p-2025czerwiecmaturastarapodstawowa-1",
       "p-2020lipiecmaturapodstawowa-4",
       "p-2020wrzesienpoprawkowapodstawowa-5",
-      "p-2015czerwiecmaturapodstawowa-22"
+      "p-2015czerwiecmaturapodstawowa-22",
+      "p-2016majmaturapodstawowa-26"
     ],
     "Wykresu funkcji y = f(a·x) (rozciąganie wzdłuż osi Ox) nie ma w podstawie; zostały przesunięcia oraz −f(x) i f(−x).": [
       "r-2023czerwiecmaturastararozszerzona-4"
@@ -50,7 +51,8 @@
       "p-2023sierpienpoprawkowapodstawowa-9",
       "p-2024czerwiecmaturapodstawowa-10",
       "p-2024majmaturapodstawowa-9",
-      "p-2024sierpienpoprawkowapodstawowa-7"
+      "p-2024sierpienpoprawkowapodstawowa-7",
+      "p-2016majmaturastarapodstawowa-27"
     ],
     "Odchylenia standardowego nie ma w podstawie dla liceum i technikum; w statystyce zostały średnia, mediana i dominanta (XII.2).": [
       "p-2022grudzienprobnapodstawowa-33"
@@ -97,7 +99,8 @@
       "p-2023majmaturapodstawowa-23",
       "p-2023przykladowyarkuszckepodstawowa-19",
       "p-2023sierpienpoprawkowapodstawowa-27",
-      "p-2015majmaturapodstawowa-19"
+      "p-2015majmaturapodstawowa-19",
+      "p-2016majmaturapodstawowa-20"
     ],
     "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; zbiór wartości da się ustalić z własności wartości bezwzględnej.": [
       "r-2024majmaturastararozszerzona-3"
@@ -144,7 +147,8 @@
       "p-2026czerwiecmaturapodstawowa-8",
       "p-2025sierpienpoprawkowapodstawowa-8",
       "p-2015majmaturapodstawowa-7",
-      "p-2015sierpienpoprawkowapodstawowa-26"
+      "p-2015sierpienpoprawkowapodstawowa-26",
+      "p-2016majmaturapodstawowa-9"
     ]
   }
 }

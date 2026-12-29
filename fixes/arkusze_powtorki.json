@@ -50,6 +50,37 @@
    {"task": "r-2020czerwiecmaturarozszerzona-12", "number": "9", "page": 14},
    {"task": "r-2020czerwiecmaturarozszerzona-13", "number": "11", "page": 18},
    {"task": "r-2020czerwiecmaturarozszerzona-14", "number": "12", "page": 20}
+  ]},
+  {"level": "podstawowy", "sheet": "Maj 2016 (główny, stara matura)", "points": 50, "tasks": [
+   {"task": "p-2016majmaturapodstawowa-1", "number": "1", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-2", "number": "2", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-3", "number": "3", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-4", "number": "4", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-5", "number": "5", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-6", "number": "6", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-7", "number": "7", "page": 2},
+   {"task": "p-2016majmaturapodstawowa-8", "number": "8", "page": 4},
+   {"task": "p-2016majmaturapodstawowa-9", "number": "9", "page": 4},
+   {"task": "p-2016majmaturapodstawowa-10", "number": "10", "page": 4},
+   {"task": "p-2016majmaturapodstawowa-11", "number": "11", "page": 4},
+   {"task": "p-2016majmaturapodstawowa-12", "number": "12", "page": 6},
+   {"task": "p-2016majmaturapodstawowa-13", "number": "13", "page": 6},
+   {"task": "p-2016majmaturapodstawowa-14", "number": "14", "page": 6},
+   {"task": "p-2016majmaturapodstawowa-15", "number": "15", "page": 6},
+   {"task": "p-2016majmaturapodstawowa-16", "number": "16", "page": 6},
+   {"task": "p-2016majmaturapodstawowa-17", "number": "17", "page": 8},
+   {"task": "p-2016majmaturapodstawowa-18", "number": "18", "page": 8},
+   {"task": "p-2016majmaturapodstawowa-19", "number": "19", "page": 8},
+   {"task": "p-2016majmaturapodstawowa-20", "number": "20", "page": 8},
+   {"task": "p-2016majmaturapodstawowa-21", "number": "21", "page": 10},
+   {"task": "p-2016majmaturapodstawowa-22", "number": "22", "page": 10},
+   {"task": "p-2016majmaturapodstawowa-23", "number": "23", "page": 10},
+   {"task": "p-2016majmaturapodstawowa-24", "number": "24", "page": 10},
+   {"task": "p-2016majmaturapodstawowa-25", "number": "25", "page": 10},
+   {"task": "p-2016majmaturapodstawowa-29", "number": "29", "page": 15},
+   {"task": "p-2016majmaturapodstawowa-30", "number": "30", "page": 16},
+   {"task": "p-2016majmaturapodstawowa-32", "number": "32", "page": 18},
+   {"task": "p-2016majmaturapodstawowa-34", "number": "34", "page": 22}
   ]}
  ]
 }
