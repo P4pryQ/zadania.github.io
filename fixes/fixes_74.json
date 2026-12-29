@@ -1,0 +1,841 @@
+{
+ "p-2015czerwiecmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $2\\sqrt{18}-\\sqrt{32}$ jest równa",
+  "options": {
+   "A": "$2^{-\\frac{3}{2}}$",
+   "B": "$2^{-\\frac{1}{2}}$",
+   "C": "$2^{\\frac{1}{2}}$",
+   "D": "$2^{\\frac{3}{2}}$"
+  },
+  "answer": "D",
+  "solution": "Wyłączamy czynniki przed znak pierwiastka:\n$2\\sqrt{18}=2\\sqrt{9\\cdot 2}=6\\sqrt{2}$\n$\\sqrt{32}=\\sqrt{16\\cdot 2}=4\\sqrt{2}$\nZatem\n$2\\sqrt{18}-\\sqrt{32}=6\\sqrt{2}-4\\sqrt{2}=2\\sqrt{2}$\nZapisujemy wynik jako potęgę liczby $2$:\n$2\\sqrt{2}=2^{1}\\cdot 2^{\\frac{1}{2}}=2^{\\frac{3}{2}}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $\\frac{\\sqrt[5]{-32}\\cdot 2^{-1}}{4}\\cdot 2^{2}$ jest równa",
+  "options": {
+   "A": "$-\\frac{1}{2}$",
+   "B": "$\\frac{1}{2}$",
+   "C": "$1$",
+   "D": "$-1$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy kolejno:\n$\\sqrt[5]{-32}=-2$, bo $(-2)^{5}=-32$\n$2^{-1}=\\frac{1}{2}$\n$2^{2}=4$\nPodstawiamy:\n$\\frac{-2\\cdot \\frac{1}{2}}{4}\\cdot 4=\\frac{-1}{4}\\cdot 4=-1$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przy $23$-procentowej stawce podatku VAT cena brutto samochodu jest równa $45\\,018$ zł. Jaka jest cena netto tego samochodu?",
+  "options": {
+   "A": "$34\\,663{,}86$ zł",
+   "B": "$36\\,600$ zł",
+   "C": "$44\\,995$ zł",
+   "D": "$55\\,372{,}14$ zł"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy cenę netto przez $x$. Cena brutto to cena netto powiększona o $23\\%$ ceny netto:\n$x+0{,}23x=45\\,018$\n$1{,}23x=45\\,018$\n$x=\\frac{45\\,018}{1{,}23}=36\\,600$\nCena netto jest równa $36\\,600$ zł.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wyrażenie $3a^{2}-12ab+12b^{2}$ może być przekształcone do postaci",
+  "options": {
+   "A": "$3(a^{2}-b^{2})^{2}$",
+   "B": "$3(a-2b^{2})^{2}$",
+   "C": "$3(a-2b)^{2}$",
+   "D": "$3(a+2b)^{2}$"
+  },
+  "answer": "C",
+  "solution": "Wyłączamy $3$ przed nawias:\n$3a^{2}-12ab+12b^{2}=3(a^{2}-4ab+4b^{2})$\nW nawiasie jest kwadrat różnicy, bo $a^{2}-2\\cdot a\\cdot 2b+(2b)^{2}=(a-2b)^{2}$. Zatem\n$3(a^{2}-4ab+4b^{2})=3(a-2b)^{2}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Para liczb $x=2$ i $y=1$ jest rozwiązaniem układu równań $\\begin{cases}x+ay=5\\\\ 2x-y=3\\end{cases}$, gdy",
+  "options": {
+   "A": "$a=-3$",
+   "B": "$a=-2$",
+   "C": "$a=2$",
+   "D": "$a=3$"
+  },
+  "answer": "D",
+  "solution": "Para $x=2$, $y=1$ spełnia drugie równanie: $2\\cdot 2-1=3$.\nPodstawiamy ją do pierwszego równania:\n$2+a\\cdot 1=5$\n$a=3$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $2x^{2}+11x+3=0$",
+  "options": {
+   "A": "nie ma rozwiązań rzeczywistych.",
+   "B": "ma dokładnie jedno rozwiązanie rzeczywiste.",
+   "C": "ma dwa dodatnie rozwiązania rzeczywiste.",
+   "D": "ma dwa ujemne rozwiązania rzeczywiste."
+  },
+  "answer": "D",
+  "solution": "Obliczamy wyróżnik:\n$\\Delta =11^{2}-4\\cdot 2\\cdot 3=121-24=97$\n$\\Delta >0$, więc równanie ma dwa różne rozwiązania:\n$x_{1}=\\frac{-11-\\sqrt{97}}{4}$, $x_{2}=\\frac{-11+\\sqrt{97}}{4}$\nPierwsze jest ujemne. Drugie też, bo $\\sqrt{97}<\\sqrt{121}=11$, więc $-11+\\sqrt{97}<0$.\nRównanie ma dwa ujemne rozwiązania.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $\\sin 120^{\\circ}-\\cos 30^{\\circ}$ jest równa",
+  "options": {
+   "A": "$\\sin 90^{\\circ}$",
+   "B": "$\\sin 150^{\\circ}$",
+   "C": "$\\sin 0^{\\circ}$",
+   "D": "$\\sin 60^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzoru $\\sin (180^{\\circ}-\\alpha )=\\sin \\alpha$:\n$\\sin 120^{\\circ}=\\sin 60^{\\circ}=\\frac{\\sqrt{3}}{2}$\nPonadto $\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}$. Zatem\n$\\sin 120^{\\circ}-\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}-\\frac{\\sqrt{3}}{2}=0$\n$\\sin 0^{\\circ}=0$, więc wartość wyrażenia jest równa $\\sin 0^{\\circ}$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wyrażenie $3\\sin ^{3}\\alpha \\cos \\alpha +3\\sin \\alpha \\cos ^{3}\\alpha$ może być przekształcone do postaci",
+  "options": {
+   "A": "$3$",
+   "B": "$3\\sin \\alpha \\cos \\alpha$",
+   "C": "$3\\sin ^{3}\\alpha \\cos ^{3}\\alpha$",
+   "D": "$6\\sin ^{4}\\alpha \\cos ^{4}\\alpha$"
+  },
+  "answer": "B",
+  "solution": "Wyłączamy wspólny czynnik $3\\sin \\alpha \\cos \\alpha$ przed nawias:\n$3\\sin \\alpha \\cos \\alpha (\\sin ^{2}\\alpha +\\cos ^{2}\\alpha )$\nZ jedynki trygonometrycznej $\\sin ^{2}\\alpha +\\cos ^{2}\\alpha =1$, więc wyrażenie jest równe\n$3\\sin \\alpha \\cos \\alpha$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment prostej o równaniu $y=ax+b$ przechodzącej przez punkty $(0,-2)$ i $(6,2)$.\n[[FIG:p-2015czerwiecmaturapodstawowa-f9]]\nWtedy",
+  "options": {
+   "A": "$a=\\frac{2}{3},\\ b=-2$",
+   "B": "$a=3,\\ b=-2$",
+   "C": "$a=\\frac{3}{2},\\ b=2$",
+   "D": "$a=-3,\\ b=2$"
+  },
+  "answer": "A",
+  "solution": "Prosta przecina oś $Oy$ w punkcie $(0,-2)$, więc $b=-2$.\nWspółczynnik kierunkowy obliczamy z dwóch punktów:\n$a=\\frac{2-(-2)}{6-0}=\\frac{4}{6}=\\frac{2}{3}$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Prosta $k$ przecina oś $Oy$ układu współrzędnych w punkcie $(0,6)$ i jest równoległa do prostej o równaniu $y=-3x$. Wówczas prosta $k$ przecina oś $Ox$ układu współrzędnych w punkcie",
+  "options": {
+   "A": "$(-12,0)$",
+   "B": "$(-2,0)$",
+   "C": "$(2,0)$",
+   "D": "$(6,0)$"
+  },
+  "answer": "C",
+  "solution": "Prosta $k$ jest równoległa do prostej $y=-3x$, więc ma współczynnik kierunkowy $-3$. Przecina oś $Oy$ w punkcie $(0,6)$, więc jej równanie to\n$y=-3x+6$\nPunkt przecięcia z osią $Ox$ ma drugą współrzędną równą $0$:\n$-3x+6=0$\n$x=2$\nSzukany punkt to $(2,0)$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba niewymiernych rozwiązań równania $x^{2}(x+5)(2x-3)(x^{2}-7)=0$ jest równa",
+  "options": {
+   "A": "$0$",
+   "B": "$1$",
+   "C": "$5$",
+   "D": "$2$"
+  },
+  "answer": "D",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x^{2}=0$, czyli $x=0$\n$x+5=0$, czyli $x=-5$\n$2x-3=0$, czyli $x=\\frac{3}{2}$\n$x^{2}-7=0$, czyli $x=\\sqrt{7}$ lub $x=-\\sqrt{7}$\nLiczby $0$, $-5$, $\\frac{3}{2}$ są wymierne, a $\\sqrt{7}$ i $-\\sqrt{7}$ są niewymierne. Niewymierne rozwiązania są więc dwa.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono wykres funkcji $f$.\n[[FIG:p-2015czerwiecmaturapodstawowa-f12]]\nFunkcja $f$ jest rosnąca w przedziale",
+  "options": {
+   "A": "$\\langle -1,1\\rangle$",
+   "B": "$\\langle 1,5\\rangle$",
+   "C": "$\\langle 5,6\\rangle$",
+   "D": "$\\langle 6,8\\rangle$"
+  },
+  "answer": "C",
+  "solution": "Funkcja jest rosnąca tam, gdzie wykres (czytany od lewej do prawej) wznosi się.\nW przedziale $\\langle -1,1\\rangle$ wykres jest poziomy, więc funkcja jest stała.\nW przedziale $\\langle 1,5\\rangle$ wykres opada, więc funkcja jest malejąca.\nW przedziale $\\langle 5,6\\rangle$ wykres wznosi się od punktu $(5,-1)$ do punktu $(6,1)$, więc funkcja jest rosnąca.\nW przedziale $\\langle 6,8\\rangle$ wykres jest poziomy, więc funkcja jest stała.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg geometryczny $(a_{n})$ jest określony wzorem $a_{n}=2^{n}$ dla $n\\ge 1$. Suma dziesięciu początkowych kolejnych wyrazów tego ciągu jest równa",
+  "options": {
+   "A": "$2(1-2^{10})$",
+   "B": "$-2(1-2^{10})$",
+   "C": "$2(1+2^{10})$",
+   "D": "$-2(1+2^{10})$"
+  },
+  "answer": "B",
+  "solution": "Pierwszy wyraz ciągu to $a_{1}=2$, a iloraz $q=2$. Korzystamy ze wzoru na sumę $n$ początkowych wyrazów ciągu geometrycznego:\n$S_{10}=a_{1}\\cdot \\frac{1-q^{10}}{1-q}$\n$S_{10}=2\\cdot \\frac{1-2^{10}}{1-2}$\n$S_{10}=2\\cdot \\frac{1-2^{10}}{-1}=-2(1-2^{10})$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Suma pierwszego i szóstego wyrazu pewnego ciągu arytmetycznego jest równa $13$. Wynika stąd, że suma trzeciego i czwartego wyrazu tego ciągu jest równa",
+  "options": {
+   "A": "$13$",
+   "B": "$12$",
+   "C": "$7$",
+   "D": "$6$"
+  },
+  "answer": "A",
+  "solution": "Oznaczmy pierwszy wyraz przez $a_{1}$, a różnicę przez $r$. Z treści zadania:\n$a_{1}+a_{6}=a_{1}+(a_{1}+5r)=2a_{1}+5r=13$\nSuma trzeciego i czwartego wyrazu:\n$a_{3}+a_{4}=(a_{1}+2r)+(a_{1}+3r)=2a_{1}+5r$\nTo to samo wyrażenie, więc $a_{3}+a_{4}=13$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Miary kątów wewnętrznych pewnego trójkąta pozostają w stosunku $3:4:5$. Najmniejszy kąt wewnętrzny tego trójkąta ma miarę",
+  "options": {
+   "A": "$45^{\\circ}$",
+   "B": "$90^{\\circ}$",
+   "C": "$75^{\\circ}$",
+   "D": "$60^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Oznaczmy miary kątów przez $3x$, $4x$, $5x$. Suma kątów trójkąta jest równa $180^{\\circ}$:\n$3x+4x+5x=180^{\\circ}$\n$12x=180^{\\circ}$\n$x=15^{\\circ}$\nNajmniejszy kąt ma miarę $3\\cdot 15^{\\circ}=45^{\\circ}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W trójkącie $ABC$, w którym $|AC|=|BC|$, na boku $AB$ wybrano punkt $D$ taki, że $|BD|=|CD|$ oraz $|\\measuredangle ACD|=21^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2015czerwiecmaturapodstawowa-f16]]\nWynika stąd, że kąt $BCD$ ma miarę",
+  "options": {
+   "A": "$57^{\\circ}$",
+   "B": "$53^{\\circ}$",
+   "C": "$51^{\\circ}$",
+   "D": "$55^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy $|\\measuredangle BCD|=\\beta$.\nTrójkąt $BCD$ jest równoramienny ($|BD|=|CD|$), więc $|\\measuredangle CBD|=\\beta$.\nTrójkąt $ABC$ też jest równoramienny ($|AC|=|BC|$), więc $|\\measuredangle CAB|=|\\measuredangle CBA|=\\beta$.\nKąt $ACB$ ma miarę $21^{\\circ}+\\beta$. Suma kątów trójkąta $ABC$:\n$\\beta +\\beta +(21^{\\circ}+\\beta )=180^{\\circ}$\n$3\\beta =159^{\\circ}$\n$\\beta =53^{\\circ}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Długości boków trójkąta są liczbami całkowitymi. Jeden bok ma $7\\text{ cm}$, a drugi ma $2\\text{ cm}$. Trzeci bok tego trójkąta może mieć długość",
+  "options": {
+   "A": "$12\\text{ cm}$",
+   "B": "$9\\text{ cm}$",
+   "C": "$6\\text{ cm}$",
+   "D": "$3\\text{ cm}$"
+  },
+  "answer": "C",
+  "solution": "W każdym trójkącie długość boku jest mniejsza od sumy i większa od różnicy długości dwóch pozostałych boków. Oznaczmy długość trzeciego boku (w cm) przez $x$:\n$7-2<x<7+2$\n$5<x<9$\nZ podanych liczb tylko $6$ spełnia ten warunek.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Boki trójkąta mają długości $20$ i $12$, a kąt między tymi bokami ma miarę $120^{\\circ}$. Pole tego trójkąta jest równe",
+  "options": {
+   "A": "$60$",
+   "B": "$120$",
+   "C": "$60\\sqrt{3}$",
+   "D": "$120\\sqrt{3}$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzoru na pole trójkąta z sinusem kąta między bokami:\n$P=\\frac{1}{2}\\cdot 20\\cdot 12\\cdot \\sin 120^{\\circ}$\n$\\sin 120^{\\circ}=\\sin 60^{\\circ}=\\frac{\\sqrt{3}}{2}$, więc\n$P=120\\cdot \\frac{\\sqrt{3}}{2}=60\\sqrt{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Tworząca stożka o promieniu podstawy $3$ ma długość $6$ (zobacz rysunek).\n[[FIG:p-2015czerwiecmaturapodstawowa-f19]]\nKąt $\\alpha$ rozwarcia tego stożka jest równy",
+  "options": {
+   "A": "$30^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "$90^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Przekrój osiowy stożka to trójkąt równoramienny. Jego ramiona to tworzące o długości $6$, a podstawa to średnica podstawy stożka, czyli $2\\cdot 3=6$.\nWszystkie boki tego trójkąta są równe, więc jest on równoboczny i każdy jego kąt ma miarę $60^{\\circ}$.\nKąt rozwarcia stożka to kąt między ramionami, więc $\\alpha =60^{\\circ}$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "20",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Graniastosłup o podstawie ośmiokąta ma dokładnie",
+  "options": {
+   "A": "$16$ wierzchołków.",
+   "B": "$9$ wierzchołków.",
+   "C": "$16$ krawędzi.",
+   "D": "$8$ krawędzi."
+  },
+  "answer": "A",
+  "solution": "Graniastosłup ma dwie podstawy, a każda jest ośmiokątem, więc ma $2\\cdot 8=16$ wierzchołków.\nKrawędzi jest $3\\cdot 8=24$: po $8$ w każdej podstawie i $8$ bocznych. Odpowiedzi C i D są więc błędne.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W ostrosłupie czworokątnym, w którym wszystkie krawędzie mają tę samą długość, kąt nachylenia krawędzi bocznej do płaszczyzny podstawy ma miarę",
+  "options": {
+   "A": "$30^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "$75^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy długość każdej krawędzi przez $a$. Wszystkie krawędzie są równe, więc ostrosłup jest prawidłowy, a jego podstawa jest kwadratem o przekątnej $a\\sqrt{2}$.\nRozważmy trójkąt, którego bokami są dwie przeciwległe krawędzie boczne i przekątna podstawy. Ma boki $a$, $a$, $a\\sqrt{2}$ i\n$a^{2}+a^{2}=(a\\sqrt{2})^{2}$\nwięc jest prostokątny równoramienny, a jego kąty przy przekątnej podstawy mają po $45^{\\circ}$.\nWysokość ostrosłupa leży w płaszczyźnie tego trójkąta, więc rzut krawędzi bocznej na podstawę leży na przekątnej. Szukany kąt to kąt między krawędzią boczną i przekątną podstawy, czyli $45^{\\circ}$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $0{,}3$ jest jednym z przybliżeń liczby $\\frac{5}{16}$. Błąd względny tego przybliżenia, wyrażony w procentach, jest równy",
+  "options": {
+   "A": "$4\\%$",
+   "B": "$0{,}04\\%$",
+   "C": "$2{,}5\\%$",
+   "D": "$0{,}025\\%$"
+  },
+  "answer": "A",
+  "solution": "Błąd względny to błąd bezwzględny podzielony przez dokładną wartość liczby.\n$\\frac{5}{16}=0{,}3125$\nBłąd bezwzględny:\n$|0{,}3125-0{,}3|=0{,}0125$\nBłąd względny:\n$\\frac{0{,}0125}{0{,}3125}=0{,}04=4\\%$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Średnia arytmetyczna zestawu danych: $2, 4, 7, 8, x$ jest równa $n$, natomiast średnia arytmetyczna zestawu danych: $2, 4, 7, 8, x, 2x$ jest równa $2n$. Wynika stąd, że",
+  "options": {
+   "A": "$x=49$",
+   "B": "$x=21$",
+   "C": "$x=14$",
+   "D": "$x=7$"
+  },
+  "answer": "A",
+  "solution": "Zapisujemy obie średnie:\n$\\frac{2+4+7+8+x}{5}=n$, czyli $21+x=5n$\n$\\frac{2+4+7+8+x+2x}{6}=2n$, czyli $21+3x=12n$\nZ pierwszego równania $x=5n-21$. Podstawiamy do drugiego:\n$21+3(5n-21)=12n$\n$15n-42=12n$\n$n=14$\n$x=5\\cdot 14-21=49$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Ile jest wszystkich liczb naturalnych dwucyfrowych podzielnych przez $6$ i niepodzielnych przez $9$?",
+  "options": {
+   "A": "$6$",
+   "B": "$10$",
+   "C": "$12$",
+   "D": "$15$"
+  },
+  "answer": "B",
+  "solution": "Liczby dwucyfrowe podzielne przez $6$ to $12, 18, 24, \\ldots , 96$. Jest ich\n$\\frac{96-12}{6}+1=15$\nTrzeba odrzucić te, które dzielą się także przez $9$. Liczba podzielna przez $6$ i przez $9$ dzieli się przez $18$. Są to: $18, 36, 54, 72, 90$, czyli $5$ liczb.\nZostaje $15-5=10$ liczb.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na loterię przygotowano pulę $100$ losów, w tym $4$ wygrywające. Po wylosowaniu pewnej liczby losów, wśród których był dokładnie jeden wygrywający, szansa na wygraną była taka sama jak przed rozpoczęciem loterii. Stąd wynika, że wylosowano",
+  "options": {
+   "A": "$4$ losy.",
+   "B": "$20$ losów.",
+   "C": "$50$ losów.",
+   "D": "$25$ losów."
+  },
+  "answer": "D",
+  "solution": "Przed loterią szansa na wygraną była równa $\\frac{4}{100}=\\frac{1}{25}$.\nOznaczmy liczbę wylosowanych losów przez $k$. Zostało $100-k$ losów, w tym $4-1=3$ wygrywające:\n$\\frac{3}{100-k}=\\frac{1}{25}$\n$100-k=75$\n$k=25$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $3x^{2}-9x\\le x-3$.",
+  "options": null,
+  "answer": "$\\left\\langle \\frac{1}{3},3\\right\\rangle$",
+  "solution": "Przenosimy wszystko na lewą stronę:\n$3x^{2}-10x+3\\le 0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-10)^{2}-4\\cdot 3\\cdot 3=64$, $\\sqrt{\\Delta }=8$\n$x_{1}=\\frac{10-8}{6}=\\frac{1}{3}$, $x_{2}=\\frac{10+8}{6}=3$\nRamiona paraboli są skierowane w górę, więc trójmian jest niedodatni między miejscami zerowymi, razem z nimi.\nOdpowiedź: $x\\in \\left\\langle \\frac{1}{3},3\\right\\rangle$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $x(x^{2}-2x+3)=0$.",
+  "options": null,
+  "answer": "$x=0$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik daje rozwiązanie $x=0$.\nDrugi czynnik:\n$x^{2}-2x+3=0$\n$\\Delta =(-2)^{2}-4\\cdot 1\\cdot 3=-8<0$\nTo równanie nie ma rozwiązań rzeczywistych.\nOdpowiedź: jedynym rozwiązaniem jest $x=0$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Czworokąt $ABCD$ wpisano w okrąg tak, że bok $AB$ jest średnicą tego okręgu (zobacz rysunek). Udowodnij, że $|AD|^{2}+|BD|^{2}=|BC|^{2}+|AC|^{2}$.\n[[FIG:p-2015czerwiecmaturapodstawowa-f28]]",
+  "options": null,
+  "answer": "",
+  "solution": "Kąt $ADB$ jest kątem wpisanym opartym na średnicy $AB$, więc jest prosty. Trójkąt $ABD$ jest prostokątny, a jego przeciwprostokątną jest $AB$. Z twierdzenia Pitagorasa:\n$|AD|^{2}+|BD|^{2}=|AB|^{2}$\nKąt $ACB$ też jest wpisany i oparty na średnicy $AB$, więc jest prosty. Trójkąt $ABC$ jest prostokątny, a jego przeciwprostokątną jest $AB$. Z twierdzenia Pitagorasa:\n$|BC|^{2}+|AC|^{2}=|AB|^{2}$\nObie sumy są równe $|AB|^{2}$, więc\n$|AD|^{2}+|BD|^{2}=|BC|^{2}+|AC|^{2}$\nTo należało udowodnić.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla dowolnych liczb rzeczywistych $x$, $y$ prawdziwa jest nierówność\n$3x^{2}+5y^{2}-4xy\\ge 0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Rozdzielamy składniki tak, aby otrzymać kwadrat różnicy:\n$3x^{2}+5y^{2}-4xy$\n$=2x^{2}+y^{2}+(x^{2}-4xy+4y^{2})$\n$=2x^{2}+y^{2}+(x-2y)^{2}$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc $2x^{2}\\ge 0$, $y^{2}\\ge 0$ i $(x-2y)^{2}\\ge 0$.\nSuma liczb nieujemnych jest nieujemna, więc nierówność jest prawdziwa dla dowolnych liczb rzeczywistych $x$, $y$. To należało udowodnić.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Funkcja kwadratowa $f$ dla $x=-3$ przyjmuje wartość największą równą $4$. Do wykresu funkcji $f$ należy punkt $A=(-1,3)$. Zapisz wzór funkcji kwadratowej $f$.",
+  "options": null,
+  "answer": "$f(x)=-\\frac{1}{4}(x+3)^{2}+4$",
+  "solution": "Funkcja przyjmuje największą wartość $4$ dla $x=-3$, więc wierzchołkiem paraboli jest punkt $W=(-3,4)$. Zapisujemy wzór w postaci kanonicznej:\n$f(x)=a(x+3)^{2}+4$\nPunkt $A=(-1,3)$ należy do wykresu, więc $f(-1)=3$:\n$a(-1+3)^{2}+4=3$\n$4a=-1$\n$a=-\\frac{1}{4}$\nOdpowiedź: $f(x)=-\\frac{1}{4}(x+3)^{2}+4$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Ze zbioru liczb naturalnych dwucyfrowych losowo wybieramy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że otrzymamy liczbę podzielną przez $8$ lub liczbę podzielną przez $12$.",
+  "options": null,
+  "answer": "$\\frac{1}{6}$",
+  "solution": "Liczb dwucyfrowych jest $99-9=90$, więc $|\\Omega |=90$.\nLiczby dwucyfrowe podzielne przez $8$: $16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96$ – jest ich $11$.\nLiczby dwucyfrowe podzielne przez $12$: $12, 24, 36, 48, 60, 72, 84, 96$ – jest ich $8$.\nLiczby $24, 48, 72, 96$ są na obu listach, więc liczymy je tylko raz:\n$|A|=11+8-4=15$\nZatem\n$P(A)=\\frac{15}{90}=\\frac{1}{6}$\nOdpowiedź: $P(A)=\\frac{1}{6}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest nieskończony rosnący ciąg arytmetyczny $(a_{n})$, dla $n\\ge 1$, taki, że $a_{5}=18$. Wyrazy $a_{1}$, $a_{3}$ oraz $a_{13}$ tego ciągu są odpowiednio pierwszym, drugim i trzecim wyrazem pewnego ciągu geometrycznego. Wyznacz wzór na $n$-ty wyraz ciągu $(a_{n})$.",
+  "options": null,
+  "answer": "$a_{n}=4n-2$",
+  "solution": "Oznaczmy różnicę ciągu arytmetycznego przez $r$. Ciąg jest rosnący, więc $r>0$. Zapisujemy wyrazy za pomocą $a_{5}=18$:\n$a_{1}=18-4r$\n$a_{3}=18-2r$\n$a_{13}=18+8r$\nTe liczby tworzą ciąg geometryczny, więc kwadrat środkowego wyrazu jest równy iloczynowi pozostałych:\n$(18-2r)^{2}=(18-4r)(18+8r)$\n$324-72r+4r^{2}=324+144r-72r-32r^{2}$\n$36r^{2}-144r=0$\n$36r(r-4)=0$\n$r=0$ lub $r=4$\nWarunek $r>0$ spełnia tylko $r=4$. Wtedy\n$a_{1}=18-16=2$\n$a_{n}=2+(n-1)\\cdot 4=4n-2$\nSprawdzenie: $a_{1}=2$, $a_{3}=10$, $a_{13}=50$ i $10^{2}=2\\cdot 50$.\nOdpowiedź: $a_{n}=4n-2$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "33",
+  "page": 19,
+  "points": 4,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Ponadto wiadomo, że $A=(-2,4)$ i $B=(6,-2)$. Wierzchołek $C$ należy do osi $Oy$. Oblicz współrzędne wierzchołka $C$.",
+  "options": null,
+  "answer": "$\\left(0,-\\frac{5}{3}\\right)$",
+  "solution": "Punkt $C$ leży na osi $Oy$, więc $C=(0,y)$.\nZ równości $|AC|=|BC|$ wynika $|AC|^{2}=|BC|^{2}$. Korzystamy ze wzoru na długość odcinka:\n$(0+2)^{2}+(y-4)^{2}=(0-6)^{2}+(y+2)^{2}$\n$4+y^{2}-8y+16=36+y^{2}+4y+4$\n$20-8y=40+4y$\n$-12y=20$\n$y=-\\frac{5}{3}$\nPunkt $C$ nie leży na prostej $AB$: ta prosta przechodzi przez środek odcinka $AB$, czyli $(2,1)$, i przecina oś $Oy$ w punkcie $\\left(0,\\frac{5}{2}\\right)$. Trójkąt więc istnieje.\nOdpowiedź: $C=\\left(0,-\\frac{5}{3}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015czerwiecmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "34",
+  "page": 20,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Objętość ostrosłupa prawidłowego trójkątnego $ABCS$ jest równa $27\\sqrt{3}$. Długość krawędzi $AB$ podstawy ostrosłupa jest równa $6$ (zobacz rysunek). Oblicz pole powierzchni całkowitej tego ostrosłupa.\n[[FIG:p-2015czerwiecmaturapodstawowa-f34]]",
+  "options": null,
+  "answer": "$9\\sqrt{3}+18\\sqrt{21}$",
+  "solution": "Podstawą jest trójkąt równoboczny o boku $6$. Jego pole:\n$P_{p}=\\frac{6^{2}\\sqrt{3}}{4}=9\\sqrt{3}$\nZ objętości obliczamy wysokość ostrosłupa $H$:\n$\\frac{1}{3}\\cdot 9\\sqrt{3}\\cdot H=27\\sqrt{3}$\n$H=9$\nOznaczmy: $O$ – spodek wysokości, $M$ – środek krawędzi $AB$. Odcinek $OM$ to $\\frac{1}{3}$ wysokości podstawy:\n$|OM|=\\frac{1}{3}\\cdot \\frac{6\\sqrt{3}}{2}=\\sqrt{3}$\nTrójkąt $SOM$ jest prostokątny, a $SM$ jest wysokością ściany bocznej $ABS$:\n$|SM|^{2}=9^{2}+(\\sqrt{3})^{2}=84$\n$|SM|=\\sqrt{84}=2\\sqrt{21}$\nTrzy ściany boczne są przystające, więc pole powierzchni bocznej:\n$P_{b}=3\\cdot \\frac{1}{2}\\cdot 6\\cdot 2\\sqrt{21}=18\\sqrt{21}$\nPole powierzchni całkowitej:\n$P_{c}=P_{p}+P_{b}=9\\sqrt{3}+18\\sqrt{21}$\nOdpowiedź: $P_{c}=9\\sqrt{3}+18\\sqrt{21}$.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2015, termin dodatkowy (MMA-P1_1P-153); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

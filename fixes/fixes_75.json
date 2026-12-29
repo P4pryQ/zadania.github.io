@@ -1,0 +1,841 @@
+{
+ "p-2015sierpienpoprawkowapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Jeśli $a=\\frac{3}{2}$ i $b=2$, to wartość wyrażenia $\\frac{a\\cdot b}{a+b}$ jest równa",
+  "options": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$1$",
+   "C": "$\\frac{6}{7}$",
+   "D": "$\\frac{27}{6}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy licznik i mianownik:\n$a\\cdot b=\\frac{3}{2}\\cdot 2=3$\n$a+b=\\frac{3}{2}+2=\\frac{7}{2}$\nDzielimy:\n$\\frac{a\\cdot b}{a+b}=3:\\frac{7}{2}=3\\cdot \\frac{2}{7}=\\frac{6}{7}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest prostokąt o wymiarach $40\\text{ cm}\\times 100\\text{ cm}$. Jeżeli każdy z dłuższych boków tego prostokąta wydłużymy o $20\\%$, a każdy z krótszych boków skrócimy o $20\\%$, to w wyniku obu przekształceń pole tego prostokąta",
+  "options": {
+   "A": "zwiększy się o $8\\%$.",
+   "B": "zwiększy się o $4\\%$.",
+   "C": "zmniejszy się o $8\\%$.",
+   "D": "zmniejszy się o $4\\%$."
+  },
+  "answer": "D",
+  "solution": "Pole początkowe (w cm²): $40\\cdot 100=4000$.\nNowe długości boków:\n$1{,}2\\cdot 100=120$\n$0{,}8\\cdot 40=32$\nNowe pole: $120\\cdot 32=3840$.\nPole zmniejszyło się o $4000-3840=160$, czyli o\n$\\frac{160}{4000}\\cdot 100\\%=4\\%$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{9^{5}\\cdot 5^{9}}{45^{5}}$ jest równa",
+  "options": {
+   "A": "$45^{40}$",
+   "B": "$45^{9}$",
+   "C": "$9^{4}$",
+   "D": "$5^{4}$"
+  },
+  "answer": "D",
+  "solution": "Rozkładamy mianownik: $45^{5}=(9\\cdot 5)^{5}=9^{5}\\cdot 5^{5}$.\nSkracamy $9^{5}$ i dzielimy potęgi o tej samej podstawie:\n$\\frac{9^{5}\\cdot 5^{9}}{9^{5}\\cdot 5^{5}}=5^{9-5}=5^{4}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\sqrt{\\frac{9}{7}}+\\sqrt{\\frac{7}{9}}$ jest równa",
+  "options": {
+   "A": "$\\sqrt{\\frac{16}{63}}$",
+   "B": "$\\frac{16}{3\\sqrt{7}}$",
+   "C": "$1$",
+   "D": "$\\frac{3+\\sqrt{7}}{3\\sqrt{7}}$"
+  },
+  "answer": "B",
+  "solution": "Pierwiastek z ułamka to iloraz pierwiastków:\n$\\sqrt{\\frac{9}{7}}+\\sqrt{\\frac{7}{9}}=\\frac{3}{\\sqrt{7}}+\\frac{\\sqrt{7}}{3}$\nSprowadzamy do wspólnego mianownika $3\\sqrt{7}$:\n$\\frac{3\\cdot 3}{3\\sqrt{7}}+\\frac{\\sqrt{7}\\cdot \\sqrt{7}}{3\\sqrt{7}}=\\frac{9+7}{3\\sqrt{7}}=\\frac{16}{3\\sqrt{7}}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $\\log_{5}0{,}04-\\frac{1}{2}\\log_{25}5\\cdot \\log_{25}1$ jest równa",
+  "options": {
+   "A": "$-3$",
+   "B": "$-2\\frac{1}{4}$",
+   "C": "$-2$",
+   "D": "$0$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy logarytmy z definicji:\n$\\log_{5}0{,}04=\\log_{5}\\frac{1}{25}=-2$, bo $5^{-2}=\\frac{1}{25}$\n$\\log_{25}1=0$, bo $25^{0}=1$\nDrugi składnik zawiera czynnik $\\log_{25}1=0$, więc cały jest równy $0$. Zatem\n$-2-0=-2$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $(a+5)^{2}$ jest większa od wartości wyrażenia $(a^{2}+10a)$ o",
+  "options": {
+   "A": "$50$",
+   "B": "$10$",
+   "C": "$5$",
+   "D": "$25$"
+  },
+  "answer": "D",
+  "solution": "Korzystamy ze wzoru na kwadrat sumy i odejmujemy drugie wyrażenie:\n$(a+5)^{2}-(a^{2}+10a)$\n$=a^{2}+10a+25-a^{2}-10a$\n$=25$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na jednym z poniższych rysunków przedstawiono interpretację geometryczną układu równań\n$\\begin{cases}x+3y=-5\\\\ 3x-2y=-4\\end{cases}$\nWskaż ten rysunek.\n[[FIG:p-2015sierpienpoprawkowapodstawowa-f7]]",
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "answer": "A",
+  "solution": "Zapisujemy oba równania w postaci kierunkowej:\n$x+3y=-5$, czyli $y=-\\frac{1}{3}x-\\frac{5}{3}$\n$3x-2y=-4$, czyli $y=\\frac{3}{2}x+2$\nPierwsza prosta opada i przecina oś $Oy$ poniżej zera, w punkcie $\\left(0,-\\frac{5}{3}\\right)$. Druga rośnie i przecina oś $Oy$ w punkcie $(0,2)$.\nNa rysunkach B i C obie proste rosną, a na rysunku D prosta rosnąca przecina oś $Oy$ poniżej zera. Oba warunki spełnia tylko rysunek A.\nSprawdzenie: na rysunku A proste przecinają się w punkcie $(-2,-1)$ i ta para spełnia oba równania.\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Najmniejszą liczbą całkowitą spełniającą nierówność $2(x-2)\\le 4(x-1)+1$ jest",
+  "options": {
+   "A": "$-2$",
+   "B": "$-1$",
+   "C": "$0$",
+   "D": "$1$"
+  },
+  "answer": "C",
+  "solution": "Rozwiązujemy nierówność:\n$2x-4\\le 4x-4+1$\n$2x-4\\le 4x-3$\n$-2x\\le 1$\nDzielimy przez $-2$ i zmieniamy zwrot nierówności:\n$x\\ge -\\frac{1}{2}$\nNajmniejszą liczbą całkowitą nie mniejszą od $-\\frac{1}{2}$ jest $0$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rozwiązaniem równania $x^{2}(x+1)=x^{2}-8$ jest",
+  "options": {
+   "A": "$-9$",
+   "B": "$-2$",
+   "C": "$2$",
+   "D": "$7$"
+  },
+  "answer": "B",
+  "solution": "Wymnażamy nawias i upraszczamy:\n$x^{3}+x^{2}=x^{2}-8$\n$x^{3}=-8$\n$x=\\sqrt[3]{-8}=-2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{2x-8}{x}$ dla każdej liczby rzeczywistej $x\\ne 0$. Wówczas wartość funkcji $f(\\sqrt{2})$ jest równa",
+  "options": {
+   "A": "$2-4\\sqrt{2}$",
+   "B": "$1-2\\sqrt{2}$",
+   "C": "$1+2\\sqrt{2}$",
+   "D": "$2+4\\sqrt{2}$"
+  },
+  "answer": "A",
+  "solution": "Podstawiamy $x=\\sqrt{2}$ i rozdzielamy ułamek:\n$f(\\sqrt{2})=\\frac{2\\sqrt{2}-8}{\\sqrt{2}}=2-\\frac{8}{\\sqrt{2}}$\nUsuwamy niewymierność z mianownika:\n$\\frac{8}{\\sqrt{2}}=\\frac{8\\sqrt{2}}{2}=4\\sqrt{2}$\nZatem $f(\\sqrt{2})=2-4\\sqrt{2}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Parabola o wierzchołku $W=(-3,5)$ i ramionach skierowanych w dół może być wykresem funkcji określonej wzorem",
+  "options": {
+   "A": "$y=2\\cdot (x+3)^{2}+5$",
+   "B": "$y=-2\\cdot (x-3)^{2}+5$",
+   "C": "$y=-2\\cdot (x+3)^{2}+5$",
+   "D": "$y=-2\\cdot (x-3)^{2}-5$"
+  },
+  "answer": "C",
+  "solution": "Funkcja w postaci kanonicznej $y=a(x-p)^{2}+q$ ma wierzchołek $(p,q)$. Tu $p=-3$ i $q=5$, więc\n$y=a(x+3)^{2}+5$\nRamiona są skierowane w dół, więc $a<0$. Oba warunki spełnia tylko $y=-2\\cdot (x+3)^{2}+5$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wykres funkcji liniowej $y=2x-3$ przecina oś $Oy$ w punkcie o współrzędnych",
+  "options": {
+   "A": "$(0,-3)$",
+   "B": "$(-3,0)$",
+   "C": "$(0,2)$",
+   "D": "$(0,3)$"
+  },
+  "answer": "A",
+  "solution": "Punkt na osi $Oy$ ma pierwszą współrzędną równą $0$. Podstawiamy $x=0$:\n$y=2\\cdot 0-3=-3$\nWykres przecina oś $Oy$ w punkcie $(0,-3)$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wierzchołek paraboli będącej wykresem funkcji kwadratowej $y=f(x)$ ma współrzędne $(2,2)$. Wówczas wierzchołek paraboli będącej wykresem funkcji $g(x)=f(x+2)$ ma współrzędne",
+  "options": {
+   "A": "$(4,2)$",
+   "B": "$(0,2)$",
+   "C": "$(2,0)$",
+   "D": "$(2,4)$"
+  },
+  "answer": "B",
+  "solution": "Wykres funkcji $g(x)=f(x+2)$ powstaje z wykresu funkcji $f$ przez przesunięcie o $2$ jednostki w lewo.\nPierwsza współrzędna wierzchołka zmniejsza się o $2$, a druga się nie zmienia:\n$(2-2,2)=(0,2)$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wszystkie dwucyfrowe liczby naturalne podzielne przez $7$ tworzą rosnący ciąg arytmetyczny. Dwunastym wyrazem tego ciągu jest liczba",
+  "options": {
+   "A": "$77$",
+   "B": "$84$",
+   "C": "$91$",
+   "D": "$98$"
+  },
+  "answer": "C",
+  "solution": "Najmniejsza dwucyfrowa liczba podzielna przez $7$ to $14$, więc $a_{1}=14$. Kolejne liczby podzielne przez $7$ różnią się o $7$, więc $r=7$.\n$a_{12}=a_{1}+11r=14+11\\cdot 7=14+77=91$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg liczbowy określony jest wzorem $a_{n}=\\frac{2^{n}-1}{2^{n}+1}$, dla $n\\ge 1$. Piąty wyraz tego ciągu jest równy",
+  "options": {
+   "A": "$-1$",
+   "B": "$\\frac{31}{33}$",
+   "C": "$\\frac{9}{11}$",
+   "D": "$1$"
+  },
+  "answer": "B",
+  "solution": "Podstawiamy $n=5$. Ponieważ $2^{5}=32$, mamy\n$a_{5}=\\frac{32-1}{32+1}=\\frac{31}{33}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "16",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Sinus kąta ostrego $\\alpha$ jest równy $\\frac{3}{4}$. Wówczas",
+  "options": {
+   "A": "$\\cos \\alpha =\\frac{1}{4}$",
+   "B": "$\\cos \\alpha =\\frac{\\sqrt{7}}{4}$",
+   "C": "$\\cos \\alpha =\\frac{7}{16}$",
+   "D": "$\\cos \\alpha =\\frac{\\sqrt{13}}{16}$"
+  },
+  "answer": "B",
+  "solution": "Korzystamy z jedynki trygonometrycznej:\n$\\cos ^{2}\\alpha =1-\\sin ^{2}\\alpha =1-\\frac{9}{16}=\\frac{7}{16}$\nKąt $\\alpha$ jest ostry, więc $\\cos \\alpha >0$:\n$\\cos \\alpha =\\sqrt{\\frac{7}{16}}=\\frac{\\sqrt{7}}{4}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Trójkąt prostokątny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W trójkącie prostokątnym o długościach przyprostokątnych $2$ i $5$ cosinus większego z kątów ostrych jest równy",
+  "options": {
+   "A": "$\\frac{5}{2}$",
+   "B": "$\\frac{2}{5}$",
+   "C": "$\\frac{2}{\\sqrt{29}}$",
+   "D": "$\\frac{5}{\\sqrt{29}}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy długość przeciwprostokątnej z twierdzenia Pitagorasa:\n$c=\\sqrt{2^{2}+5^{2}}=\\sqrt{29}$\nWiększy kąt ostry leży naprzeciw dłuższej przyprostokątnej, czyli boku $5$. Przy tym kącie leży przyprostokątna $2$, więc jego cosinus jest równy\n$\\frac{2}{\\sqrt{29}}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Pole rombu o boku $6$ i kącie rozwartym $150^{\\circ}$ jest równe",
+  "options": {
+   "A": "$18\\sqrt{2}$",
+   "B": "$18$",
+   "C": "$36\\sqrt{2}$",
+   "D": "$36$"
+  },
+  "answer": "B",
+  "solution": "Kąt ostry rombu ma miarę $180^{\\circ}-150^{\\circ}=30^{\\circ}$.\nPole rombu o boku $a$ i kącie $\\alpha$ jest równe $a^{2}\\sin \\alpha$:\n$P=6^{2}\\cdot \\sin 30^{\\circ}=36\\cdot \\frac{1}{2}=18$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W okręgu o środku $O$ dany jest kąt o mierze $50^{\\circ}$, zaznaczony na rysunku.\n[[FIG:p-2015sierpienpoprawkowapodstawowa-f19]]\nMiara kąta oznaczonego na rysunku literą $\\alpha$ jest równa",
+  "options": {
+   "A": "$40^{\\circ}$",
+   "B": "$50^{\\circ}$",
+   "C": "$20^{\\circ}$",
+   "D": "$25^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Odcinek przechodzący przez punkt $O$ jest średnicą okręgu. Kąt wpisany oparty na średnicy jest prosty, więc trójkąt nad średnicą (ten z kątem $50^{\\circ}$) jest prostokątny. Jego trzeci kąt, przy lewym końcu średnicy, ma miarę\n$180^{\\circ}-90^{\\circ}-50^{\\circ}=40^{\\circ}$\nTen kąt i kąt $\\alpha$ są kątami wpisanymi opartymi na tym samym łuku (między górnym wierzchołkiem trójkąta i prawym końcem średnicy), więc są równe:\n$\\alpha =40^{\\circ}$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Współczynnik kierunkowy prostej, na której leżą punkty $A=(-4,3)$ oraz $B=(8,7)$, jest równy",
+  "options": {
+   "A": "$a=3$",
+   "B": "$a=-1$",
+   "C": "$a=\\frac{5}{6}$",
+   "D": "$a=\\frac{1}{3}$"
+  },
+  "answer": "D",
+  "solution": "Korzystamy ze wzoru na współczynnik kierunkowy prostej przechodzącej przez dwa punkty:\n$a=\\frac{7-3}{8-(-4)}=\\frac{4}{12}=\\frac{1}{3}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $S=(2,-5)$ jest środkiem odcinka $AB$, gdzie $A=(-4,3)$ i $B=(8,b)$. Wtedy",
+  "options": {
+   "A": "$b=-13$",
+   "B": "$b=-2$",
+   "C": "$b=-1$",
+   "D": "$b=6$"
+  },
+  "answer": "A",
+  "solution": "Druga współrzędna środka odcinka to średnia drugich współrzędnych jego końców:\n$\\frac{3+b}{2}=-5$\n$3+b=-10$\n$b=-13$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest trójkąt prostokątny o długościach boków $a$, $b$, $c$, gdzie $a<b<c$. Obracając ten trójkąt wokół prostej zawierającej dłuższą przyprostokątną o kąt $360^{\\circ}$, otrzymujemy bryłę, której objętość jest równa",
+  "options": {
+   "A": "$V=\\frac{1}{3}a^{2}b\\pi$",
+   "B": "$V=a^{2}b\\pi$",
+   "C": "$V=\\frac{1}{3}b^{2}a\\pi$",
+   "D": "$V=a^{2}\\pi +\\pi ac$"
+  },
+  "answer": "A",
+  "solution": "Najdłuższy bok $c$ jest przeciwprostokątną, a przyprostokątne to $a$ i $b$, przy czym $b$ jest dłuższa.\nPo obrocie wokół przyprostokątnej $b$ powstaje stożek o wysokości $b$ i promieniu podstawy $a$. Jego objętość:\n$V=\\frac{1}{3}\\pi a^{2}\\cdot b=\\frac{1}{3}a^{2}b\\pi$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przekątna przekroju osiowego walca, którego promień podstawy jest równy $4$ i wysokość jest równa $6$, ma długość",
+  "options": {
+   "A": "$\\sqrt{10}$",
+   "B": "$\\sqrt{20}$",
+   "C": "$\\sqrt{52}$",
+   "D": "$10$"
+  },
+  "answer": "D",
+  "solution": "Przekrój osiowy walca to prostokąt, którego boki to średnica podstawy $2\\cdot 4=8$ i wysokość $6$.\nPrzekątną obliczamy z twierdzenia Pitagorasa:\n$d=\\sqrt{8^{2}+6^{2}}=\\sqrt{100}=10$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W grupie jest $15$ kobiet i $18$ mężczyzn. Losujemy jedną osobę z tej grupy. Prawdopodobieństwo tego, że będzie to kobieta, jest równe",
+  "options": {
+   "A": "$\\frac{1}{15}$",
+   "B": "$\\frac{1}{33}$",
+   "C": "$\\frac{15}{33}$",
+   "D": "$\\frac{15}{18}$"
+  },
+  "answer": "C",
+  "solution": "W grupie jest $15+18=33$ osób i wylosowanie każdej jest jednakowo prawdopodobne. Kobiet jest $15$, więc prawdopodobieństwo jest równe\n$\\frac{15}{33}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ile jest wszystkich liczb czterocyfrowych, większych od $3000$, utworzonych wyłącznie z cyfr $1$, $2$, $3$, przy założeniu, że cyfry mogą się powtarzać, ale nie wszystkie z tych cyfr muszą być wykorzystane?",
+  "options": {
+   "A": "$3$",
+   "B": "$6$",
+   "C": "$9$",
+   "D": "$27$"
+  },
+  "answer": "D",
+  "solution": "Liczba ma być większa od $3000$, więc cyfrą tysięcy musi być $3$ (jedna możliwość). Każda taka liczba jest większa od $3000$, bo jej pozostałe cyfry nie są zerami.\nCyfry setek, dziesiątek i jedności wybieramy dowolnie spośród $1$, $2$, $3$, czyli każdą na $3$ sposoby.\nZ reguły mnożenia liczb jest\n$1\\cdot 3\\cdot 3\\cdot 3=27$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\frac{2x-4}{x}=\\frac{x}{2x-4}$, gdzie $x\\ne 0$ i $x\\ne 2$.",
+  "options": null,
+  "answer": "$x=\\frac{4}{3}$, $x=4$",
+  "solution": "Mnożymy na krzyż:\n$(2x-4)^{2}=x^{2}$\n$4x^{2}-16x+16=x^{2}$\n$3x^{2}-16x+16=0$\nRozwiązujemy równanie kwadratowe:\n$\\Delta =(-16)^{2}-4\\cdot 3\\cdot 16=64$, $\\sqrt{\\Delta }=8$\n$x_{1}=\\frac{16-8}{6}=\\frac{4}{3}$, $x_{2}=\\frac{16+8}{6}=4$\nObie liczby są różne od $0$ i od $2$.\nOdpowiedź: $x=\\frac{4}{3}$ lub $x=4$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Mamy dwa pudełka: w pierwszym znajduje się $6$ kul ponumerowanych kolejnymi liczbami od $1$ do $6$, a w drugim – $8$ kul ponumerowanych kolejnymi liczbami od $1$ do $8$. Losujemy po jednej kuli z każdego pudełka i tworzymy liczbę dwucyfrową w ten sposób, że numer kuli wylosowanej z pierwszego pudełka jest cyfrą dziesiątek, a numer kuli wylosowanej z drugiego – cyfrą jedności tej liczby. Oblicz prawdopodobieństwo, że utworzona liczba jest podzielna przez $11$.",
+  "options": null,
+  "answer": "$\\frac{1}{8}$",
+  "solution": "Z pierwszego pudełka możemy wylosować jedną z $6$ kul, a z drugiego jedną z $8$, więc\n$|\\Omega |=6\\cdot 8=48$\nLiczba dwucyfrowa jest podzielna przez $11$, gdy ma obie cyfry równe. Z wylosowanych cyfr można utworzyć takie liczby:\n$11, 22, 33, 44, 55, 66$\nJest ich $6$, więc prawdopodobieństwo jest równe\n$\\frac{6}{48}=\\frac{1}{8}$\nOdpowiedź: szukane prawdopodobieństwo jest równe $\\frac{1}{8}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $20x\\ge 4x^{2}+24$.",
+  "options": null,
+  "answer": "$\\langle 2,3\\rangle$",
+  "solution": "Przenosimy wszystko na prawą stronę i dzielimy przez $4$:\n$4x^{2}-20x+24\\le 0$\n$x^{2}-5x+6\\le 0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-5)^{2}-4\\cdot 1\\cdot 6=1$, $\\sqrt{\\Delta }=1$\n$x_{1}=\\frac{5-1}{2}=2$, $x_{2}=\\frac{5+1}{2}=3$\nRamiona paraboli są skierowane w górę, więc trójmian jest niedodatni między miejscami zerowymi, razem z nimi.\nOdpowiedź: $x\\in \\langle 2,3\\rangle$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Kąt $\\alpha$ jest ostry i spełnia równość $\\operatorname{tg}\\alpha +\\frac{1}{\\operatorname{tg}\\alpha }=\\frac{7}{2}$. Oblicz wartość wyrażenia $\\sin \\alpha \\cdot \\cos \\alpha$.",
+  "options": null,
+  "answer": "$\\frac{2}{7}$",
+  "solution": "Korzystamy ze wzoru $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha }{\\cos \\alpha }$:\n$\\frac{\\sin \\alpha }{\\cos \\alpha }+\\frac{\\cos \\alpha }{\\sin \\alpha }=\\frac{7}{2}$\nSprowadzamy lewą stronę do wspólnego mianownika:\n$\\frac{\\sin ^{2}\\alpha +\\cos ^{2}\\alpha }{\\sin \\alpha \\cdot \\cos \\alpha }=\\frac{7}{2}$\nZ jedynki trygonometrycznej licznik jest równy $1$:\n$\\frac{1}{\\sin \\alpha \\cdot \\cos \\alpha }=\\frac{7}{2}$\n$\\sin \\alpha \\cdot \\cos \\alpha =\\frac{2}{7}$\nOdpowiedź: $\\sin \\alpha \\cdot \\cos \\alpha =\\frac{2}{7}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla wszystkich nieujemnych liczb rzeczywistych $x$, $y$ prawdziwa jest nierówność\n$x^{3}+y^{3}\\ge x^{2}y+xy^{2}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Przenosimy wszystko na lewą stronę i grupujemy wyrazy. Nierówność jest równoważna kolejno:\n$x^{3}-x^{2}y+y^{3}-xy^{2}\\ge 0$\n$x^{2}(x-y)-y^{2}(x-y)\\ge 0$\n$(x-y)(x^{2}-y^{2})\\ge 0$\n$(x-y)(x-y)(x+y)\\ge 0$\n$(x-y)^{2}(x+y)\\ge 0$\nKwadrat liczby rzeczywistej jest nieujemny, więc $(x-y)^{2}\\ge 0$. Liczby $x$ i $y$ są nieujemne, więc $x+y\\ge 0$.\nIloczyn dwóch liczb nieujemnych jest nieujemny, więc ostatnia nierówność jest prawdziwa, a z nią także równoważna jej nierówność wyjściowa. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "W prostokącie $ABCD$ punkt $P$ jest środkiem boku $BC$, a punkt $R$ jest środkiem boku $CD$. Wykaż, że pole trójkąta $APR$ jest równe sumie pól trójkątów $ADR$ oraz $PCR$.\n[[FIG:p-2015sierpienpoprawkowapodstawowa-f31]]",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy $|AB|=|CD|=2a$ i $|BC|=|AD|=2b$. Punkty $P$ i $R$ są środkami boków, więc\n$|BP|=|PC|=b$ oraz $|CR|=|RD|=a$.\nTrójkąty $ADR$, $PCR$ i $ABP$ są prostokątne. Obliczamy ich pola:\n$P_{ADR}=\\frac{1}{2}\\cdot 2b\\cdot a=ab$\n$P_{PCR}=\\frac{1}{2}\\cdot b\\cdot a=\\frac{1}{2}ab$\n$P_{ABP}=\\frac{1}{2}\\cdot 2a\\cdot b=ab$\nPole prostokąta jest równe $2a\\cdot 2b=4ab$. Trójkąt $APR$ powstaje przez odcięcie od prostokąta tych trzech trójkątów, więc\n$P_{APR}=4ab-ab-\\frac{1}{2}ab-ab=\\frac{3}{2}ab$\nSuma pól trójkątów $ADR$ i $PCR$ też jest równa\n$ab+\\frac{1}{2}ab=\\frac{3}{2}ab$\nZatem $P_{APR}=P_{ADR}+P_{PCR}$. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz równanie osi symetrii trójkąta o wierzchołkach $A=(-2,2)$, $B=(6,-2)$, $C=(10,6)$.",
+  "options": null,
+  "answer": "$y=-3x+16$",
+  "solution": "Obliczamy kwadraty długości boków:\n$|AB|^{2}=(6+2)^{2}+(-2-2)^{2}=64+16=80$\n$|BC|^{2}=(10-6)^{2}+(6+2)^{2}=16+64=80$\n$|AC|^{2}=(10+2)^{2}+(6-2)^{2}=144+16=160$\n$|AB|=|BC|$ i $|AC|\\ne |AB|$, więc trójkąt jest równoramienny (ale nie równoboczny) i ma jedną oś symetrii. Przechodzi ona przez wierzchołek $B$ i środek $S$ podstawy $AC$:\n$S=\\left(\\frac{-2+10}{2},\\frac{2+6}{2}\\right)=(4,4)$\nWyznaczamy równanie prostej $BS$. Współczynnik kierunkowy:\n$a=\\frac{4-(-2)}{4-6}=\\frac{6}{-2}=-3$\nPodstawiamy współrzędne punktu $S$ do równania $y=-3x+b$:\n$4=-3\\cdot 4+b$\n$b=16$\nOdpowiedź: oś symetrii ma równanie $y=-3x+16$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Podstawą ostrosłupa $ABCDS$ jest prostokąt, którego boki pozostają w stosunku $3:4$, a pole jest równe $192$ (zobacz rysunek). Punkt $E$ jest wyznaczony przez przecinające się przekątne podstawy, a odcinek $SE$ jest wysokością ostrosłupa. Każda krawędź boczna tego ostrosłupa jest nachylona do płaszczyzny podstawy pod kątem $30^{\\circ}$. Oblicz objętość ostrosłupa.\n[[FIG:p-2015sierpienpoprawkowapodstawowa-f33]]",
+  "options": null,
+  "answer": "$\\frac{640\\sqrt{3}}{3}$",
+  "solution": "Oznaczmy boki podstawy przez $3x$ i $4x$, gdzie $x>0$. Z pola podstawy:\n$3x\\cdot 4x=192$\n$x^{2}=16$\n$x=4$\nBoki podstawy mają długości $12$ i $16$. Przekątna podstawy:\n$|AC|=\\sqrt{12^{2}+16^{2}}=\\sqrt{400}=20$\nPrzekątne prostokąta dzielą się na połowy, więc $|AE|=10$.\nKąt nachylenia krawędzi $AS$ do podstawy to kąt $SAE$ o mierze $30^{\\circ}$. W trójkącie prostokątnym $AES$:\n$\\operatorname{tg}30^{\\circ}=\\frac{|SE|}{|AE|}$\n$\\frac{\\sqrt{3}}{3}=\\frac{|SE|}{10}$\n$|SE|=\\frac{10\\sqrt{3}}{3}$\nObliczamy objętość:\n$V=\\frac{1}{3}\\cdot 192\\cdot \\frac{10\\sqrt{3}}{3}=64\\cdot \\frac{10\\sqrt{3}}{3}=\\frac{640\\sqrt{3}}{3}$\nOdpowiedź: $V=\\frac{640\\sqrt{3}}{3}$.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2015sierpienpoprawkowapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2015 (poprawkowy, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 5,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Funkcja kwadratowa $f$ określona jest wzorem $f(x)=ax^{2}+bx+c$. Zbiorem rozwiązań nierówności $f(x)>0$ jest przedział $(0,12)$. Największa wartość funkcji $f$ jest równa $9$. Oblicz współczynniki $a$, $b$ i $c$ funkcji $f$.",
+  "options": null,
+  "answer": "$a=-\\frac{1}{4}$, $b=3$, $c=0$",
+  "solution": "Nierówność $f(x)>0$ jest spełniona dokładnie w przedziale $(0,12)$, więc miejscami zerowymi funkcji są $0$ i $12$, a ramiona paraboli są skierowane w dół. Zapisujemy wzór w postaci iloczynowej:\n$f(x)=a(x-0)(x-12)=ax(x-12)$, gdzie $a<0$\nPierwsza współrzędna wierzchołka leży w połowie między miejscami zerowymi:\n$p=\\frac{0+12}{2}=6$\nNajwiększa wartość funkcji jest równa $9$, więc $f(6)=9$:\n$a\\cdot 6\\cdot (6-12)=9$\n$-36a=9$\n$a=-\\frac{1}{4}$\nWymnażamy nawias:\n$f(x)=-\\frac{1}{4}x(x-12)=-\\frac{1}{4}x^{2}+3x$\nOdpowiedź: $a=-\\frac{1}{4}$, $b=3$, $c=0$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2015, termin poprawkowy (MMA-P1_1P-154); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

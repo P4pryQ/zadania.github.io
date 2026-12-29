@@ -27,7 +27,8 @@
     "Błędu względnego i bezwzględnego przybliżenia nie ma w podstawie dla liceum i technikum.": [
       "p-2025czerwiecmaturastarapodstawowa-1",
       "p-2020lipiecmaturapodstawowa-4",
-      "p-2020wrzesienpoprawkowapodstawowa-5"
+      "p-2020wrzesienpoprawkowapodstawowa-5",
+      "p-2015czerwiecmaturapodstawowa-22"
     ],
     "Wykresu funkcji y = f(a·x) (rozciąganie wzdłuż osi Ox) nie ma w podstawie; zostały przesunięcia oraz −f(x) i f(−x).": [
       "r-2023czerwiecmaturastararozszerzona-4"
@@ -142,7 +143,8 @@
       "p-2025sierpienpoprawkowastarapodstawowa-28",
       "p-2026czerwiecmaturapodstawowa-8",
       "p-2025sierpienpoprawkowapodstawowa-8",
-      "p-2015majmaturapodstawowa-7"
+      "p-2015majmaturapodstawowa-7",
+      "p-2015sierpienpoprawkowapodstawowa-26"
     ]
   }
 }
