@@ -1,0 +1,841 @@
+{
+ "p-2015majmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wskaż rysunek, na którym przedstawiono przedział, będący zbiorem wszystkich rozwiązań nierówności $-4\\le x-1\\le 4$.\n[[FIG:p-2015majmaturapodstawowa-f1]]",
+  "options": {
+   "A": "rysunek A",
+   "B": "rysunek B",
+   "C": "rysunek C",
+   "D": "rysunek D"
+  },
+  "answer": "C",
+  "solution": "Do każdej części nierówności dodajemy $1$:\n$-4+1\\le x\\le 4+1$\n$-3\\le x\\le 5$\nZbiorem rozwiązań jest przedział $\\langle -3,5\\rangle$. Końce należą do zbioru, więc na osi są zaznaczone zamalowanymi kółkami. Tak jest na rysunku C.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są liczby $a=-\\frac{1}{27}$, $b=\\log_{\\frac{1}{4}}64$, $c=\\log_{\\frac{1}{3}}27$. Iloczyn $abc$ jest równy",
+  "options": {
+   "A": "$-9$",
+   "B": "$-\\frac{1}{3}$",
+   "C": "$\\frac{1}{3}$",
+   "D": "$3$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy logarytmy z definicji:\n$b=\\log_{\\frac{1}{4}}64=-3$, bo $\\left(\\frac{1}{4}\\right)^{-3}=4^{3}=64$\n$c=\\log_{\\frac{1}{3}}27=-3$, bo $\\left(\\frac{1}{3}\\right)^{-3}=3^{3}=27$\nZatem\n$abc=-\\frac{1}{27}\\cdot (-3)\\cdot (-3)=-\\frac{9}{27}=-\\frac{1}{3}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Kwotę $1000$ zł ulokowano w banku na roczną lokatę oprocentowaną w wysokości $4\\%$ w stosunku rocznym. Po zakończeniu lokaty od naliczonych odsetek odprowadzany jest podatek w wysokości $19\\%$. Maksymalna kwota, jaką po upływie roku będzie można wypłacić z banku, jest równa",
+  "options": {
+   "A": "$1000\\cdot \\left(1-\\frac{81}{100}\\cdot \\frac{4}{100}\\right)$",
+   "B": "$1000\\cdot \\left(1+\\frac{19}{100}\\cdot \\frac{4}{100}\\right)$",
+   "C": "$1000\\cdot \\left(1+\\frac{81}{100}\\cdot \\frac{4}{100}\\right)$",
+   "D": "$1000\\cdot \\left(1-\\frac{19}{100}\\cdot \\frac{4}{100}\\right)$"
+  },
+  "answer": "C",
+  "solution": "Odsetki po roku są równe $1000\\cdot \\frac{4}{100}$.\nPodatek zabiera $19\\%$ odsetek, więc klientowi zostaje $100\\%-19\\%=81\\%$ odsetek:\n$\\frac{81}{100}\\cdot 1000\\cdot \\frac{4}{100}$\nDodajemy wpłaconą kwotę i wyłączamy $1000$ przed nawias:\n$1000+1000\\cdot \\frac{81}{100}\\cdot \\frac{4}{100}=1000\\cdot \\left(1+\\frac{81}{100}\\cdot \\frac{4}{100}\\right)$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równość $\\frac{m}{5-\\sqrt{5}}=\\frac{5+\\sqrt{5}}{5}$ zachodzi dla",
+  "options": {
+   "A": "$m=5$",
+   "B": "$m=4$",
+   "C": "$m=1$",
+   "D": "$m=-5$"
+  },
+  "answer": "B",
+  "solution": "Mnożymy obie strony przez $5-\\sqrt{5}$ i korzystamy ze wzoru na różnicę kwadratów:\n$m=\\frac{(5+\\sqrt{5})(5-\\sqrt{5})}{5}$\n$m=\\frac{5^{2}-(\\sqrt{5})^{2}}{5}$\n$m=\\frac{25-5}{5}=4$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Układ równań $\\begin{cases}x-y=3\\\\ 2x+0{,}5y=4\\end{cases}$ opisuje w układzie współrzędnych na płaszczyźnie",
+  "options": {
+   "A": "zbiór pusty.",
+   "B": "dokładnie jeden punkt.",
+   "C": "dokładnie dwa różne punkty.",
+   "D": "zbiór nieskończony."
+  },
+  "answer": "B",
+  "solution": "Każde równanie opisuje prostą. Zapisujemy je w postaci kierunkowej:\n$x-y=3$, czyli $y=x-3$\n$2x+0{,}5y=4$, czyli $y=-4x+8$\nWspółczynniki kierunkowe $1$ i $-4$ są różne, więc proste przecinają się w dokładnie jednym punkcie.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Suma wszystkich pierwiastków równania $(x+3)(x+7)(x-11)=0$ jest równa",
+  "options": {
+   "A": "$-1$",
+   "B": "$21$",
+   "C": "$1$",
+   "D": "$-21$"
+  },
+  "answer": "C",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x+3=0$, czyli $x=-3$\n$x+7=0$, czyli $x=-7$\n$x-11=0$, czyli $x=11$\nSuma pierwiastków:\n$-3+(-7)+11=1$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Równanie $\\frac{x-1}{x+1}=x-1$",
+  "options": {
+   "A": "ma dokładnie jedno rozwiązanie: $x=1$.",
+   "B": "ma dokładnie jedno rozwiązanie: $x=0$.",
+   "C": "ma dokładnie jedno rozwiązanie: $x=-1$.",
+   "D": "ma dokładnie dwa rozwiązania: $x=0$, $x=1$."
+  },
+  "answer": "D",
+  "solution": "Mianownik nie może być równy $0$, więc $x\\ne -1$. Mnożymy obie strony przez $x+1$:\n$x-1=(x-1)(x+1)$\nPrzenosimy wszystko na jedną stronę i wyłączamy $x-1$ przed nawias:\n$(x-1)(x+1)-(x-1)=0$\n$(x-1)(x+1-1)=0$\n$(x-1)\\cdot x=0$\n$x=1$ lub $x=0$\nObie liczby są różne od $-1$, więc równanie ma dokładnie dwa rozwiązania.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono wykres funkcji $f$.\n[[FIG:p-2015majmaturapodstawowa-f8]]\nZbiorem wartości funkcji $f$ jest",
+  "options": {
+   "A": "$(-2,2)$",
+   "B": "$\\langle -2,2)$",
+   "C": "$\\langle -2,2\\rangle$",
+   "D": "$(-2,2\\rangle$"
+  },
+  "answer": "D",
+  "solution": "Zbiór wartości odczytujemy z osi $Oy$.\nNajwyżej położone punkty wykresu mają drugą współrzędną $2$. Punkt $(0,2)$ nie należy do wykresu, ale należy do niego na przykład punkt $(1,2)$, więc liczba $2$ jest wartością funkcji.\nWykres zbliża się do punktu $(0,-2)$, ale ten punkt do niego nie należy (puste kółko) i żaden inny punkt nie ma drugiej współrzędnej $-2$. Liczba $-2$ nie jest więc wartością funkcji.\nWszystkie liczby między $-2$ i $2$ są wartościami funkcji, bo odcinek opadający od punktu $(1,2)$ do $(2,-1)$ i odcinek od $(-1,0)$ do $(0,-2)$ razem je obejmują.\nZbiorem wartości jest $(-2,2\\rangle$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na wykresie funkcji liniowej określonej wzorem $f(x)=(m-1)x+3$ leży punkt $S=(5,-2)$. Zatem",
+  "options": {
+   "A": "$m=-1$",
+   "B": "$m=0$",
+   "C": "$m=1$",
+   "D": "$m=2$"
+  },
+  "answer": "B",
+  "solution": "Punkt $S=(5,-2)$ leży na wykresie, więc $f(5)=-2$:\n$(m-1)\\cdot 5+3=-2$\n$5(m-1)=-5$\n$m-1=-1$\n$m=0$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "10",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja liniowa $f$ określona wzorem $f(x)=2x+b$ ma takie samo miejsce zerowe, jakie ma funkcja liniowa $g(x)=-3x+4$. Stąd wynika, że",
+  "options": {
+   "A": "$b=4$",
+   "B": "$b=-\\frac{3}{2}$",
+   "C": "$b=-\\frac{8}{3}$",
+   "D": "$b=\\frac{4}{3}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy miejsce zerowe funkcji $g$:\n$-3x+4=0$\n$x=\\frac{4}{3}$\nTo samo miejsce zerowe ma funkcja $f$, więc $f\\left(\\frac{4}{3}\\right)=0$:\n$2\\cdot \\frac{4}{3}+b=0$\n$b=-\\frac{8}{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja kwadratowa określona jest wzorem $f(x)=x^{2}+x+c$. Jeżeli $f(3)=4$, to",
+  "options": {
+   "A": "$f(1)=-6$",
+   "B": "$f(1)=0$",
+   "C": "$f(1)=6$",
+   "D": "$f(1)=18$"
+  },
+  "answer": "A",
+  "solution": "Z warunku $f(3)=4$ wyznaczamy $c$:\n$3^{2}+3+c=4$\n$12+c=4$\n$c=-8$\nZatem $f(x)=x^{2}+x-8$ i\n$f(1)=1+1-8=-6$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Ile liczb całkowitych $x$ spełnia nierówność $\\frac{2}{7}<\\frac{x}{14}<\\frac{4}{3}$?",
+  "options": {
+   "A": "$14$",
+   "B": "$15$",
+   "C": "$16$",
+   "D": "$17$"
+  },
+  "answer": "A",
+  "solution": "Mnożymy wszystkie części nierówności przez $14$:\n$\\frac{2}{7}\\cdot 14<x<\\frac{4}{3}\\cdot 14$\n$4<x<\\frac{56}{3}$\n$4<x<18\\frac{2}{3}$\nSpełniają ją liczby całkowite $5,6,7,\\ldots ,18$. Jest ich\n$18-5+1=14$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W rosnącym ciągu geometrycznym $(a_{n})$, określonym dla $n\\ge 1$, spełniony jest warunek $a_{4}=3a_{1}$. Iloraz $q$ tego ciągu jest równy",
+  "options": {
+   "A": "$q=\\frac{1}{3}$",
+   "B": "$q=\\frac{1}{\\sqrt[3]{3}}$",
+   "C": "$q=\\sqrt[3]{3}$",
+   "D": "$q=3$"
+  },
+  "answer": "C",
+  "solution": "Ze wzoru na $n$-ty wyraz ciągu geometrycznego mamy $a_{4}=a_{1}q^{3}$, więc\n$a_{1}q^{3}=3a_{1}$\nCiąg jest rosnący, więc $a_{1}\\ne 0$ i możemy podzielić obie strony przez $a_{1}$:\n$q^{3}=3$\n$q=\\sqrt[3]{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Tangens kąta $\\alpha$ zaznaczonego na rysunku jest równy\n[[FIG:p-2015majmaturapodstawowa-f14]]",
+  "options": {
+   "A": "$-\\frac{\\sqrt{3}}{3}$",
+   "B": "$-\\frac{4}{5}$",
+   "C": "$-1$",
+   "D": "$-\\frac{5}{4}$"
+  },
+  "answer": "D",
+  "solution": "Wierzchołek kąta $\\alpha$ jest w początku układu współrzędnych, jedno ramię to dodatnia półoś $Ox$, a na drugim ramieniu leży punkt $P=(-4,5)$. Dla punktu $(x,y)$ na drugim ramieniu\n$\\operatorname{tg}\\alpha =\\frac{y}{x}$\nZatem\n$\\operatorname{tg}\\alpha =\\frac{5}{-4}=-\\frac{5}{4}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Jeżeli $0^{\\circ}<\\alpha <90^{\\circ}$ oraz $\\operatorname{tg}\\alpha =2\\sin \\alpha$, to",
+  "options": {
+   "A": "$\\cos \\alpha =\\frac{1}{2}$",
+   "B": "$\\cos \\alpha =\\frac{\\sqrt{2}}{2}$",
+   "C": "$\\cos \\alpha =\\frac{\\sqrt{3}}{2}$",
+   "D": "$\\cos \\alpha =1$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru $\\operatorname{tg}\\alpha =\\frac{\\sin \\alpha}{\\cos \\alpha}$:\n$\\frac{\\sin \\alpha}{\\cos \\alpha}=2\\sin \\alpha$\nKąt $\\alpha$ jest ostry, więc $\\sin \\alpha \\ne 0$ i możemy podzielić obie strony przez $\\sin \\alpha$:\n$\\frac{1}{\\cos \\alpha}=2$\n$\\cos \\alpha =\\frac{1}{2}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Miara kąta wpisanego w okrąg jest o $20^{\\circ}$ mniejsza od miary kąta środkowego opartego na tym samym łuku. Wynika stąd, że miara kąta wpisanego jest równa",
+  "options": {
+   "A": "$5^{\\circ}$",
+   "B": "$10^{\\circ}$",
+   "C": "$20^{\\circ}$",
+   "D": "$30^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Oznaczmy miarę kąta wpisanego przez $\\alpha$. Kąt środkowy oparty na tym samym łuku jest dwa razy większy, czyli ma miarę $2\\alpha$. Z treści zadania:\n$\\alpha =2\\alpha -20^{\\circ}$\n$\\alpha =20^{\\circ}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Pole rombu o obwodzie $8$ jest równe $1$. Kąt ostry tego rombu ma miarę $\\alpha$. Wtedy",
+  "options": {
+   "A": "$14^{\\circ}<\\alpha <15^{\\circ}$",
+   "B": "$29^{\\circ}<\\alpha <30^{\\circ}$",
+   "C": "$60^{\\circ}<\\alpha <61^{\\circ}$",
+   "D": "$75^{\\circ}<\\alpha <76^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Wszystkie boki rombu są równe, więc bok ma długość $a=8:4=2$.\nPole rombu o boku $a$ i kącie ostrym $\\alpha$ jest równe $a^{2}\\sin \\alpha$:\n$2^{2}\\cdot \\sin \\alpha =1$\n$\\sin \\alpha =\\frac{1}{4}=0{,}25$\nZ tablic: $\\sin 14^{\\circ}\\approx 0{,}2419$ i $\\sin 15^{\\circ}\\approx 0{,}2588$. Liczba $0{,}25$ leży między tymi wartościami, więc $14^{\\circ}<\\alpha <15^{\\circ}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Prosta $l$ o równaniu $y=m^{2}x+3$ jest równoległa do prostej $k$ o równaniu $y=(4m-4)x-3$. Zatem",
+  "options": {
+   "A": "$m=2$",
+   "B": "$m=-2$",
+   "C": "$m=-2-2\\sqrt{2}$",
+   "D": "$m=2+2\\sqrt{2}$"
+  },
+  "answer": "A",
+  "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$m^{2}=4m-4$\n$m^{2}-4m+4=0$\n$(m-2)^{2}=0$\n$m=2$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Proste o równaniach: $y=2mx-m^{2}-1$ oraz $y=4m^{2}x+m^{2}+1$ są prostopadłe dla",
+  "options": {
+   "A": "$m=-\\frac{1}{2}$",
+   "B": "$m=\\frac{1}{2}$",
+   "C": "$m=1$",
+   "D": "$m=2$"
+  },
+  "answer": "A",
+  "solution": "Proste są prostopadłe, gdy iloczyn ich współczynników kierunkowych jest równy $-1$:\n$2m\\cdot 4m^{2}=-1$\n$8m^{3}=-1$\n$m^{3}=-\\frac{1}{8}$\n$m=-\\frac{1}{2}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są punkty $M=(-2,1)$ i $N=(-1,3)$. Punkt $K$ jest środkiem odcinka $MN$. Obrazem punktu $K$ w symetrii względem początku układu współrzędnych jest punkt",
+  "options": {
+   "A": "$K'=\\left(2,-\\frac{3}{2}\\right)$",
+   "B": "$K'=\\left(2,\\frac{3}{2}\\right)$",
+   "C": "$K'=\\left(\\frac{3}{2},2\\right)$",
+   "D": "$K'=\\left(\\frac{3}{2},-2\\right)$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy współrzędne środka odcinka $MN$:\n$K=\\left(\\frac{-2+(-1)}{2},\\frac{1+3}{2}\\right)=\\left(-\\frac{3}{2},2\\right)$\nW symetrii względem początku układu współrzędnych obie współrzędne zmieniają znak:\n$K'=\\left(\\frac{3}{2},-2\\right)$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "21",
+  "page": 8,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W graniastosłupie prawidłowym czworokątnym $EFGHIJKL$ wierzchołki $E$, $G$, $L$ połączono odcinkami (tak jak na rysunku).\n[[FIG:p-2015majmaturapodstawowa-f21]]\nWskaż kąt między wysokością $OL$ trójkąta $EGL$ i płaszczyzną podstawy tego graniastosłupa.",
+  "options": {
+   "A": "$\\measuredangle HOL$",
+   "B": "$\\measuredangle OGL$",
+   "C": "$\\measuredangle HLO$",
+   "D": "$\\measuredangle OHL$"
+  },
+  "answer": "A",
+  "solution": "Kąt między odcinkiem a płaszczyzną to kąt między tym odcinkiem i jego rzutem prostokątnym na tę płaszczyznę.\nKrawędź $HL$ jest prostopadła do podstawy, więc rzutem punktu $L$ na płaszczyznę podstawy jest punkt $H$. Punkt $O$ leży w podstawie, więc rzutem odcinka $OL$ jest odcinek $OH$.\nSzukany kąt to kąt między $OL$ i $OH$, czyli $\\measuredangle HOL$.\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przekrojem osiowym stożka jest trójkąt równoboczny o boku długości $6$. Objętość tego stożka jest równa",
+  "options": {
+   "A": "$27\\pi \\sqrt{3}$",
+   "B": "$9\\pi \\sqrt{3}$",
+   "C": "$18\\pi$",
+   "D": "$6\\pi$"
+  },
+  "answer": "B",
+  "solution": "Bok trójkąta będącego przekrojem osiowym to średnica podstawy stożka, więc promień podstawy jest równy $r=3$.\nWysokość stożka jest wysokością trójkąta równobocznego o boku $6$:\n$h=\\frac{6\\sqrt{3}}{2}=3\\sqrt{3}$\nObliczamy objętość:\n$V=\\frac{1}{3}\\pi r^{2}h=\\frac{1}{3}\\pi \\cdot 9\\cdot 3\\sqrt{3}=9\\pi \\sqrt{3}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Każda krawędź graniastosłupa prawidłowego trójkątnego ma długość równą $8$. Pole powierzchni całkowitej tego graniastosłupa jest równe",
+  "options": {
+   "A": "$\\frac{8^{2}}{3}\\left(\\frac{\\sqrt{3}}{2}+3\\right)$",
+   "B": "$8^{2}\\cdot \\sqrt{3}$",
+   "C": "$\\frac{8^{2}\\sqrt{6}}{3}$",
+   "D": "$8^{2}\\left(\\frac{\\sqrt{3}}{2}+3\\right)$"
+  },
+  "answer": "D",
+  "solution": "Podstawami są dwa trójkąty równoboczne o boku $8$. Ich łączne pole:\n$2\\cdot \\frac{8^{2}\\sqrt{3}}{4}=8^{2}\\cdot \\frac{\\sqrt{3}}{2}$\nŚciany boczne to trzy kwadraty o boku $8$. Ich łączne pole:\n$3\\cdot 8^{2}$\nPole powierzchni całkowitej:\n$8^{2}\\cdot \\frac{\\sqrt{3}}{2}+3\\cdot 8^{2}=8^{2}\\left(\\frac{\\sqrt{3}}{2}+3\\right)$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Średnia arytmetyczna zestawu danych:\n$2,\\ 4,\\ 7,\\ 8,\\ 9$\njest taka sama jak średnia arytmetyczna zestawu danych:\n$2,\\ 4,\\ 7,\\ 8,\\ 9,\\ x$\nWynika stąd, że",
+  "options": {
+   "A": "$x=0$",
+   "B": "$x=3$",
+   "C": "$x=5$",
+   "D": "$x=6$"
+  },
+  "answer": "D",
+  "solution": "Średnia pierwszego zestawu:\n$\\frac{2+4+7+8+9}{5}=\\frac{30}{5}=6$\nŚrednia drugiego zestawu też jest równa $6$:\n$\\frac{30+x}{6}=6$\n$30+x=36$\n$x=6$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W każdym z trzech pojemników znajduje się para kul, z których jedna jest czerwona, a druga – niebieska. Z każdego pojemnika losujemy jedną kulę. Niech $p$ oznacza prawdopodobieństwo zdarzenia polegającego na tym, że dokładnie dwie z trzech wylosowanych kul będą czerwone. Wtedy",
+  "options": {
+   "A": "$p=\\frac{1}{4}$",
+   "B": "$p=\\frac{3}{8}$",
+   "C": "$p=\\frac{1}{2}$",
+   "D": "$p=\\frac{2}{3}$"
+  },
+  "answer": "B",
+  "solution": "Z każdego pojemnika możemy wylosować jedną z dwóch kul, więc wszystkich wyników jest\n$|\\Omega |=2\\cdot 2\\cdot 2=8$\nSą one jednakowo prawdopodobne. Oznaczmy kulę czerwoną przez $c$, a niebieską przez $n$. Dokładnie dwie kule czerwone są w wynikach:\n$(c,c,n)$, $(c,n,c)$, $(n,c,c)$\nJest ich $3$, więc\n$p=\\frac{3}{8}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $2x^{2}-4x>(x+3)(x-2)$.",
+  "options": null,
+  "answer": "$(-\\infty ,2)\\cup (3,+\\infty )$",
+  "solution": "Wymnażamy nawiasy i przenosimy wszystko na lewą stronę:\n$2x^{2}-4x>x^{2}+x-6$\n$x^{2}-5x+6>0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =(-5)^{2}-4\\cdot 1\\cdot 6=1$, $\\sqrt{\\Delta }=1$\n$x_{1}=\\frac{5-1}{2}=2$, $x_{2}=\\frac{5+1}{2}=3$\nRamiona paraboli są skierowane w górę, więc trójmian jest dodatni na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in (-\\infty ,2)\\cup (3,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla każdej liczby rzeczywistej $x$ i dla każdej liczby rzeczywistej $y$ prawdziwa jest nierówność\n$4x^{2}-8xy+5y^{2}\\ge 0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Zapisujemy $5y^{2}$ jako $4y^{2}+y^{2}$ i przekształcamy lewą stronę nierówności:\n$4x^{2}-8xy+5y^{2}$\n$=4x^{2}-8xy+4y^{2}+y^{2}$\n$=4(x^{2}-2xy+y^{2})+y^{2}$\n$=4(x-y)^{2}+y^{2}$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc $4(x-y)^{2}\\ge 0$ i $y^{2}\\ge 0$.\nSuma dwóch liczb nieujemnych jest nieujemna, więc $4(x-y)^{2}+y^{2}\\ge 0$ dla wszystkich liczb rzeczywistych $x$ i $y$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest kwadrat $ABCD$. Przekątne $AC$ i $BD$ przecinają się w punkcie $E$. Punkty $K$ i $M$ są środkami odcinków – odpowiednio – $AE$ i $EC$. Punkty $L$ i $N$ leżą na przekątnej $BD$ tak, że $|BL|=\\frac{1}{3}|BE|$ i $|DN|=\\frac{1}{3}|DE|$ (zobacz rysunek). Wykaż, że stosunek pola czworokąta $KLMN$ do pola kwadratu $ABCD$ jest równy $1:3$.\n[[FIG:p-2015majmaturapodstawowa-f28]]",
+  "options": null,
+  "answer": "",
+  "solution": "Przekątne kwadratu są równe, prostopadłe i dzielą się na połowy. Oznaczmy\n$|AE|=|EC|=|BE|=|DE|=6x$, gdzie $x>0$.\nPunkty $K$ i $M$ są środkami odcinków $AE$ i $EC$, więc\n$|KE|=|EM|=3x$\n$|KM|=3x+3x=6x$\nZ warunków zadania $|BL|=|DN|=\\frac{1}{3}\\cdot 6x=2x$, więc\n$|LE|=|EN|=6x-2x=4x$\n$|LN|=4x+4x=8x$\nOdcinki $KM$ i $LN$ są przekątnymi czworokąta $KLMN$. Leżą na przekątnych kwadratu, więc są prostopadłe. Pole czworokąta o prostopadłych przekątnych to połowa ich iloczynu:\n$P_{KLMN}=\\frac{1}{2}\\cdot 6x\\cdot 8x=24x^{2}$\nPrzekątne kwadratu mają długość $12x$, więc\n$P_{ABCD}=\\frac{1}{2}\\cdot 12x\\cdot 12x=72x^{2}$\nZatem\n$\\frac{P_{KLMN}}{P_{ABCD}}=\\frac{24x^{2}}{72x^{2}}=\\frac{1}{3}$\nTo należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Oblicz najmniejszą i największą wartość funkcji kwadratowej $f(x)=x^{2}-6x+3$ w przedziale $\\langle 0,4\\rangle$.",
+  "options": null,
+  "answer": "najmniejsza: $-6$, największa: $3$",
+  "solution": "Obliczamy pierwszą współrzędną wierzchołka paraboli:\n$p=\\frac{-b}{2a}=\\frac{6}{2}=3$\nLiczba $3$ należy do przedziału $\\langle 0,4\\rangle$, a ramiona paraboli są skierowane w górę, więc najmniejszą wartość funkcja przyjmuje dla $x=3$:\n$f(3)=9-18+3=-6$\nNajwiększą wartość funkcja przyjmuje na jednym z końców przedziału:\n$f(0)=3$\n$f(4)=16-24+3=-5$\nWiększa z tych liczb to $3$.\nOdpowiedź: najmniejsza wartość funkcji w tym przedziale jest równa $-6$, a największa $3$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W układzie współrzędnych są dane punkty $A=(-43,-12)$, $B=(50,19)$. Prosta $AB$ przecina oś $Ox$ w punkcie $P$. Oblicz pierwszą współrzędną punktu $P$.",
+  "options": null,
+  "answer": "$-7$",
+  "solution": "Obliczamy współczynnik kierunkowy prostej $AB$:\n$a=\\frac{19-(-12)}{50-(-43)}=\\frac{31}{93}=\\frac{1}{3}$\nProsta ma równanie $y=\\frac{1}{3}x+b$. Podstawiamy współrzędne punktu $B$:\n$19=\\frac{50}{3}+b$\n$b=\\frac{57}{3}-\\frac{50}{3}=\\frac{7}{3}$\nPunkt $P$ leży na osi $Ox$, więc jego druga współrzędna jest równa $0$:\n$\\frac{1}{3}x+\\frac{7}{3}=0$\n$x=-7$\nOdpowiedź: pierwsza współrzędna punktu $P$ jest równa $-7$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Jeżeli do licznika i do mianownika nieskracalnego dodatniego ułamka dodamy połowę jego licznika, to otrzymamy $\\frac{4}{7}$, a jeżeli do licznika i do mianownika dodamy $1$, to otrzymamy $\\frac{1}{2}$. Wyznacz ten ułamek.",
+  "options": null,
+  "answer": "$\\frac{8}{17}$",
+  "solution": "Oznaczmy licznik ułamka przez $x$, a mianownik przez $y$. Z treści zadania:\n$\\frac{x+\\frac{1}{2}x}{y+\\frac{1}{2}x}=\\frac{4}{7}$ oraz $\\frac{x+1}{y+1}=\\frac{1}{2}$\nZ drugiego równania:\n$2(x+1)=y+1$\n$y=2x+1$\nZ pierwszego równania:\n$7\\cdot \\frac{3}{2}x=4\\left(y+\\frac{1}{2}x\\right)$\n$\\frac{21}{2}x=4y+2x$\n$\\frac{17}{2}x=4y$\n$17x=8y$\nPodstawiamy $y=2x+1$:\n$17x=16x+8$\n$x=8$\n$y=2\\cdot 8+1=17$\nUłamek $\\frac{8}{17}$ jest nieskracalny i spełnia warunki zadania: $\\frac{8+4}{17+4}=\\frac{12}{21}=\\frac{4}{7}$ oraz $\\frac{9}{18}=\\frac{1}{2}$.\nOdpowiedź: szukany ułamek to $\\frac{8}{17}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wysokość graniastosłupa prawidłowego czworokątnego jest równa $16$. Przekątna graniastosłupa jest nachylona do płaszczyzny jego podstawy pod kątem, którego cosinus jest równy $\\frac{3}{5}$. Oblicz pole powierzchni całkowitej tego graniastosłupa.",
+  "options": null,
+  "answer": "$144+384\\sqrt{2}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $d$ – przekątna podstawy, $\\alpha$ – kąt nachylenia przekątnej graniastosłupa do podstawy.\nPrzekątna graniastosłupa, jego wysokość $16$ i przekątna podstawy $d$ tworzą trójkąt prostokątny z kątem $\\alpha$ przy podstawie.\nCosinus to stosunek $d$ do przekątnej graniastosłupa, więc możemy oznaczyć $d=3x$ i przekątną graniastosłupa jako $5x$, gdzie $x>0$. Z twierdzenia Pitagorasa:\n$(3x)^{2}+16^{2}=(5x)^{2}$\n$16x^{2}=256$\n$x^{2}=16$\n$x=4$\nZatem $d=3\\cdot 4=12$. Podstawą jest kwadrat, więc $d=a\\sqrt{2}$:\n$a=\\frac{12}{\\sqrt{2}}=6\\sqrt{2}$\nObliczamy pole powierzchni całkowitej:\n$P_{c}=2a^{2}+4a\\cdot 16$\n$=2\\cdot 72+4\\cdot 6\\sqrt{2}\\cdot 16$\n$=144+384\\sqrt{2}$\nOdpowiedź: pole powierzchni całkowitej jest równe $144+384\\sqrt{2}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wśród $115$ osób przeprowadzono badania ankietowe, związane z zakupami w pewnym kiosku. W poniższej tabeli przedstawiono informacje o tym, ile osób kupiło bilety tramwajowe ulgowe oraz ile osób kupiło bilety tramwajowe normalne.\n$\\begin{array}{c|c} \\begin{array}{c}\\text{Rodzaj kupionych}\\\\ \\text{biletów}\\end{array} & \\text{Liczba osób} \\\\ \\hline \\text{ulgowe} & 76 \\\\ \\text{normalne} & 41 \\end{array}$\nUwaga! $27$ osób spośród ankietowanych kupiło oba rodzaje biletów.\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że osoba losowo wybrana spośród ankietowanych nie kupiła żadnego biletu. Wynik przedstaw w formie nieskracalnego ułamka.",
+  "options": null,
+  "answer": "$\\frac{5}{23}$",
+  "solution": "Losujemy jedną osobę ze $115$, więc $|\\Omega |=115$.\nOsoby, które kupiły oba rodzaje biletów, są policzone i wśród $76$, i wśród $41$. Liczba osób, które kupiły co najmniej jeden bilet:\n$76+41-27=90$\nŻadnego biletu nie kupiło\n$115-90=25$ osób.\nPrawdopodobieństwo jest równe\n$\\frac{25}{115}=\\frac{5}{23}$\nOdpowiedź: szukane prawdopodobieństwo jest równe $\\frac{5}{23}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ },
+ "p-2015majmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 5,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W nieskończonym ciągu arytmetycznym $(a_{n})$, określonym dla $n\\ge 1$, suma jedenastu początkowych wyrazów tego ciągu jest równa $187$. Średnia arytmetyczna pierwszego, trzeciego i dziewiątego wyrazu tego ciągu jest równa $12$. Wyrazy $a_{1}$, $a_{3}$, $a_{k}$ ciągu $(a_{n})$, w podanej kolejności, tworzą nowy ciąg – trzywyrazowy ciąg geometryczny $(b_{n})$. Oblicz $k$.",
+  "options": null,
+  "answer": "$k=11$",
+  "solution": "Oznaczmy różnicę ciągu arytmetycznego przez $r$.\nSuma jedenastu początkowych wyrazów jest równa $187$:\n$\\frac{2a_{1}+10r}{2}\\cdot 11=187$\n$a_{1}+5r=17$\nŚrednia wyrazów $a_{1}$, $a_{3}$, $a_{9}$ jest równa $12$:\n$\\frac{a_{1}+(a_{1}+2r)+(a_{1}+8r)}{3}=12$\n$3a_{1}+10r=36$\nZ pierwszego równania $a_{1}=17-5r$. Podstawiamy do drugiego:\n$3(17-5r)+10r=36$\n$51-5r=36$\n$r=3$\n$a_{1}=17-15=2$\nZatem\n$a_{3}=2+2\\cdot 3=8$\n$a_{k}=2+(k-1)\\cdot 3=3k-1$\nLiczby $a_{1}$, $a_{3}$, $a_{k}$ tworzą ciąg geometryczny, więc kwadrat środkowego wyrazu jest równy iloczynowi pozostałych:\n$8^{2}=2\\cdot (3k-1)$\n$3k-1=32$\n$k=11$\nOdpowiedź: $k=11$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2015, termin główny (MMA-P1_1P-152, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania sprawdzone"
+ }
+}

@@ -5,14 +5,14 @@
      a przy instalacji pobierana jest tylko strona i pliki, których jeszcze nie ma w telefonie –
      rysunki (nazwa = skrót treści), karta wzorów i MathJax są kopiowane ze starej wersji, bez pobierania,
    - postęp ucznia (localStorage) nie jest tu ruszany – zostaje przy aktualizacjach. */
-const VERSION = "95698573eafb";
+const VERSION = "f5d0684ed366";
 const CACHE = "matura-" + VERSION;
 const PRECACHE = [
 "./",
 "manifest.webmanifest",
 "wybrane_wzory_matematyczne.pdf",
 "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js",
-"rozwiazania-9a278ad6b32f.js",
+"rozwiazania-f23a19f0b759.js",
 "icons/apple-touch-icon.png",
 "icons/favicon-48.png",
 "icons/icon-192.png",
@@ -152,6 +152,7 @@ const PRECACHE = [
 "img/55cc4e6d62853df4.png",
 "img/55d093289d7695d2.png",
 "img/5682d3436de5395d.png",
+"img/575694a2b6375350.png",
 "img/57d714bf130e02c5.png",
 "img/5806acaa2a5e486e.png",
 "img/58119e51c60ed887.png",
@@ -229,6 +230,8 @@ const PRECACHE = [
 "img/83c834883b36abbf.png",
 "img/83c8f1ebf908d88f.png",
 "img/8406e84f90b86bf4.png",
+"img/8443c6514ef58d10.png",
+"img/8592cc2a077f0dfd.png",
 "img/85af87a519da00a0.png",
 "img/85e4c804d1979c1b.png",
 "img/878d7aeaec2e7178.png",
@@ -335,6 +338,7 @@ const PRECACHE = [
 "img/baf0a4f396f053da.png",
 "img/bafac962f5a66509.png",
 "img/bb360d1ccb232acd.png",
+"img/bc76e370efec82f5.png",
 "img/bdb0fadc36d219c9.png",
 "img/bdbeab720e446f02.png",
 "img/be4cb45695e0e1f3.png",
@@ -351,6 +355,7 @@ const PRECACHE = [
 "img/c5f358a6e5139d84.png",
 "img/c5f73b3d596e57dc.png",
 "img/c6c4584b6437f171.png",
+"img/c708e491275573df.png",
 "img/c7cd2a37b96df6cd.png",
 "img/c9133b66127559f4.png",
 "img/c91e85031aa14eaf.png",
