@@ -1,0 +1,815 @@
+{
+ "p-2019sierpienpoprawkowapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\log_{\\sqrt{7}}7$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$7$",
+   "C": "$\\sqrt{7}$",
+   "D": "$\\frac{1}{2}$"
+  },
+  "answer": "A",
+  "solution": "Szukamy wykładnika potęgi, do której trzeba podnieść $\\sqrt{7}$, aby otrzymać $7$:\n$\\left(\\sqrt{7}\\right)^{2}=7$\nZatem $\\log_{\\sqrt{7}}7=2$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Kwadrat liczby $8-3\\sqrt{7}$ jest równy",
+  "options": {
+   "A": "$127+48\\sqrt{7}$",
+   "B": "$127-48\\sqrt{7}$",
+   "C": "$1-48\\sqrt{7}$",
+   "D": "$1+48\\sqrt{7}$"
+  },
+  "answer": "B",
+  "solution": "Korzystamy ze wzoru na kwadrat różnicy:\n$\\left(8-3\\sqrt{7}\\right)^{2}=8^{2}-2\\cdot 8\\cdot 3\\sqrt{7}+\\left(3\\sqrt{7}\\right)^{2}$\n$=64-48\\sqrt{7}+63=127-48\\sqrt{7}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Jeżeli $75\\%$ liczby $a$ jest równe $177$ i $59\\%$ liczby $b$ jest równe $177$, to",
+  "options": {
+   "A": "$b-a=26$",
+   "B": "$b-a=64$",
+   "C": "$a-b=26$",
+   "D": "$a-b=64$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy obie liczby:\n$0{,}75a=177$, więc $a=\\frac{177}{0{,}75}=236$\n$0{,}59b=177$, więc $b=\\frac{177}{0{,}59}=300$\nZatem $b-a=300-236=64$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $x(5x+1)=5x+1$ ma dokładnie",
+  "options": {
+   "A": "jedno rozwiązanie: $x=1$.",
+   "B": "dwa rozwiązania: $x=1$ i $x=-1$.",
+   "C": "dwa rozwiązania: $x=-\\frac{1}{5}$ i $x=1$.",
+   "D": "dwa rozwiązania: $x=\\frac{1}{5}$ i $x=-1$."
+  },
+  "answer": "C",
+  "solution": "Przenosimy wszystko na lewą stronę i wyłączamy wspólny czynnik:\n$x(5x+1)-(5x+1)=0$\n$(5x+1)(x-1)=0$\n$5x+1=0$ lub $x-1=0$\n$x=-\\frac{1}{5}$ lub $x=1$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Para liczb $x=3$ i $y=1$ jest rozwiązaniem układu równań $\\begin{cases} -x+12y=a^{2} \\\\ 2x+ay=9 \\end{cases}$ dla",
+  "options": {
+   "A": "$a=\\frac{7}{3}$",
+   "B": "$a=-3$",
+   "C": "$a=3$",
+   "D": "$a=-\\frac{7}{3}$"
+  },
+  "answer": "C",
+  "solution": "Podstawiamy $x=3$ i $y=1$ do drugiego równania:\n$6+a=9$\n$a=3$\nSprawdzamy pierwsze równanie dla $a=3$:\n$-3+12=9$ oraz $a^{2}=9$\nOba równania są spełnione dla $a=3$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $\\frac{(x-2)(x+4)}{(x-4)^{2}}=0$ ma dokładnie",
+  "options": {
+   "A": "jedno rozwiązanie: $x=2$.",
+   "B": "jedno rozwiązanie: $x=-2$.",
+   "C": "dwa rozwiązania: $x=2$, $x=-4$.",
+   "D": "dwa rozwiązania: $x=-2$, $x=4$."
+  },
+  "answer": "C",
+  "solution": "Mianownik musi być różny od zera, więc $x\\ne 4$.\nUłamek jest równy $0$, gdy jego licznik jest równy $0$:\n$(x-2)(x+4)=0$\n$x=2$ lub $x=-4$\nObie liczby należą do dziedziny, więc równanie ma dwa rozwiązania: $x=2$, $x=-4$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Miejscami zerowymi funkcji kwadratowej $f$ określonej wzorem $f(x)=9-(3-x)^{2}$ są liczby",
+  "options": {
+   "A": "$0$ oraz $3$",
+   "B": "$-6$ oraz $6$",
+   "C": "$0$ oraz $-6$",
+   "D": "$0$ oraz $6$"
+  },
+  "answer": "D",
+  "solution": "Rozwiązujemy równanie $f(x)=0$:\n$(3-x)^{2}=9$\n$3-x=3$ lub $3-x=-3$\n$x=0$ lub $x=6$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono fragment paraboli będącej wykresem funkcji kwadratowej $g$. Wierzchołkiem tej paraboli jest punkt $W=(1,1)$.\n[[FIG:p-2019sierpienpoprawkowapodstawowa-f8]]\nZbiorem wartości funkcji $g$ jest przedział",
+  "options": {
+   "A": "$(-\\infty ,0\\rangle $",
+   "B": "$\\langle 0,2\\rangle $",
+   "C": "$\\langle 1,+\\infty )$",
+   "D": "$(-\\infty ,1\\rangle $"
+  },
+  "answer": "D",
+  "solution": "Ramiona paraboli są skierowane w dół, więc największą wartość funkcja przyjmuje w wierzchołku $W=(1,1)$. Jest ona równa $1$. Funkcja przyjmuje też wszystkie wartości mniejsze od $1$.\nZbiorem wartości jest przedział $(-\\infty ,1\\rangle $.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczbą większą od $5$ jest",
+  "options": {
+   "A": "$\\left(\\frac{1}{25}\\right)^{-\\frac{1}{2}}$",
+   "B": "$\\left(\\frac{1}{25}\\right)^{-\\frac{1}{5}}$",
+   "C": "$125^{\\frac{2}{3}}$",
+   "D": "$125^{\\frac{1}{3}}$"
+  },
+  "answer": "C",
+  "solution": "Zapisujemy wszystkie liczby jako potęgi liczby $5$. Korzystamy z równości $\\frac{1}{25}=5^{-2}$ i $125=5^{3}$:\nA. $\\left(5^{-2}\\right)^{-\\frac{1}{2}}=5^{1}=5$\nB. $\\left(5^{-2}\\right)^{-\\frac{1}{5}}=5^{\\frac{2}{5}}<5$\nC. $\\left(5^{3}\\right)^{\\frac{2}{3}}=5^{2}=25>5$\nD. $\\left(5^{3}\\right)^{\\frac{1}{3}}=5^{1}=5$\nWiększa od $5$ jest tylko liczba $125^{\\frac{2}{3}}$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $A=(a,3)$ leży na prostej określonej równaniem $y=\\frac{3}{4}x+6$. Stąd wynika, że",
+  "options": {
+   "A": "$a=-4$",
+   "B": "$a=4$",
+   "C": "$a=\\frac{33}{4}$",
+   "D": "$a=\\frac{39}{4}$"
+  },
+  "answer": "A",
+  "solution": "Podstawiamy współrzędne punktu $A$ do równania prostej:\n$3=\\frac{3}{4}a+6$\n$\\frac{3}{4}a=-3$\n$a=-4$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla $n\\ge 1$, dane są dwa wyrazy: $a_{1}=-11$ i $a_{9}=5$. Suma dziewięciu początkowych wyrazów tego ciągu jest równa",
+  "options": {
+   "A": "$-24$",
+   "B": "$-27$",
+   "C": "$-16$",
+   "D": "$-18$"
+  },
+  "answer": "B",
+  "solution": "Korzystamy ze wzoru na sumę początkowych wyrazów ciągu arytmetycznego:\n$S_{9}=\\frac{a_{1}+a_{9}}{2}\\cdot 9$\n$S_{9}=\\frac{-11+5}{2}\\cdot 9=-3\\cdot 9=-27$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wszystkie wyrazy ciągu geometrycznego $(a_{n})$, określonego dla $n\\ge 1$, są liczbami dodatnimi. Drugi wyraz tego ciągu jest równy $162$, a piąty wyraz jest równy $48$. Oznacza to, że iloraz tego ciągu jest równy",
+  "options": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$\\frac{3}{4}$",
+   "C": "$\\frac{1}{3}$",
+   "D": "$\\frac{1}{2}$"
+  },
+  "answer": "A",
+  "solution": "Wyraz $a_{5}$ otrzymujemy z $a_{2}$, mnożąc trzy razy przez iloraz $q$:\n$a_{5}=a_{2}\\cdot q^{3}$\n$48=162q^{3}$\n$q^{3}=\\frac{48}{162}=\\frac{8}{27}$\n$q=\\frac{2}{3}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Cosinus kąta ostrego $\\alpha $ jest równy $\\frac{12}{13}$. Wtedy",
+  "options": {
+   "A": "$\\sin \\alpha =\\frac{13}{12}$",
+   "B": "$\\sin \\alpha =\\frac{1}{13}$",
+   "C": "$\\sin \\alpha =\\frac{5}{13}$",
+   "D": "$\\sin \\alpha =\\frac{25}{169}$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy z jedynki trygonometrycznej:\n$\\sin ^{2}\\alpha =1-\\cos ^{2}\\alpha =1-\\frac{144}{169}=\\frac{25}{169}$\nKąt $\\alpha $ jest ostry, więc $\\sin \\alpha >0$ i $\\sin \\alpha =\\frac{5}{13}$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Na podstawie $AB$ tego trójkąta leży punkt $D$, taki że $|AD|=|CD|$, $|BC|=|BD|$ oraz $|\\angle BCD|=72^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2019sierpienpoprawkowapodstawowa-f14]]\nWynika stąd, że kąt $ACD$ ma miarę",
+  "options": {
+   "A": "$38^{\\circ}$",
+   "B": "$36^{\\circ}$",
+   "C": "$42^{\\circ}$",
+   "D": "$40^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Ponieważ $|BC|=|BD|$, w trójkącie $BCD$ kąty przy boku $CD$ są równe:\n$|\\angle BDC|=|\\angle BCD|=72^{\\circ}$\nKąt $ADC$ jest przyległy do kąta $BDC$:\n$|\\angle ADC|=180^{\\circ}-72^{\\circ}=108^{\\circ}$\nPonieważ $|AD|=|CD|$, w trójkącie $ACD$ kąty przy boku $AC$ są równe:\n$|\\angle ACD|=\\frac{180^{\\circ}-108^{\\circ}}{2}=36^{\\circ}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Okrąg, którego środkiem jest punkt $S=(a,5)$, jest styczny do osi $Oy$ i do prostej o równaniu $y=2$. Promień tego okręgu jest równy",
+  "options": {
+   "A": "$3$",
+   "B": "$5$",
+   "C": "$2$",
+   "D": "$4$"
+  },
+  "answer": "A",
+  "solution": "Promień okręgu jest równy odległości jego środka od stycznej.\nProsta $y=2$ jest pozioma, więc odległość punktu $S=(a,5)$ od niej to różnica drugich współrzędnych:\n$r=|5-2|=3$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste o równaniach $y=(4m+1)x-19$ oraz $y=(5m-4)x+20$ są równoległe, gdy",
+  "options": {
+   "A": "$m=5$",
+   "B": "$m=-\\frac{1}{4}$",
+   "C": "$m=\\frac{5}{4}$",
+   "D": "$m=-5$"
+  },
+  "answer": "A",
+  "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$4m+1=5m-4$\n$m=5$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W układzie współrzędnych punkt $S=(40,40)$ jest środkiem odcinka $KL$, którego jednym z końców jest punkt $K=(0,8)$. Zatem",
+  "options": {
+   "A": "$L=(20,24)$",
+   "B": "$L=(-80,-72)$",
+   "C": "$L=(-40,-24)$",
+   "D": "$L=(80,72)$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy $L=(x,y)$. Współrzędne środka odcinka są średnimi arytmetycznymi współrzędnych jego końców:\n$\\frac{0+x}{2}=40$, więc $x=80$\n$\\frac{8+y}{2}=40$, więc $y=72$\nZatem $L=(80,72)$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $P=(-6,-8)$, przekształcono najpierw w symetrii względem osi $Ox$, a potem w symetrii względem osi $Oy$. W wyniku tych przekształceń otrzymano punkt $Q$. Zatem",
+  "options": {
+   "A": "$Q=(6,8)$",
+   "B": "$Q=(-6,-8)$",
+   "C": "$Q=(8,6)$",
+   "D": "$Q=(-8,-6)$"
+  },
+  "answer": "A",
+  "solution": "W symetrii względem osi $Ox$ zmienia się znak drugiej współrzędnej:\n$(-6,-8)$ przechodzi na $(-6,8)$\nW symetrii względem osi $Oy$ zmienia się znak pierwszej współrzędnej:\n$(-6,8)$ przechodzi na $(6,8)$\nZatem $Q=(6,8)$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W układzie współrzędnych na płaszczyźnie danych jest $5$ punktów: $A=(1,4)$, $B=(-5,-1)$, $C=(-5,3)$, $D=(6,-4)$, $P=(-30,-76)$.\nPunkt $P$ należy do tej samej ćwiartki układu współrzędnych co punkt",
+  "options": {
+   "A": "$A$",
+   "B": "$B$",
+   "C": "$C$",
+   "D": "$D$"
+  },
+  "answer": "B",
+  "solution": "Ćwiartkę układu współrzędnych wyznaczają znaki obu współrzędnych punktu.\nPunkt $P=(-30,-76)$ ma obie współrzędne ujemne, więc leży w trzeciej ćwiartce.\nZ pozostałych punktów obie współrzędne ujemne ma tylko $B=(-5,-1)$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest prostopadłościan o wymiarach $30$ cm $\\times $ $40$ cm $\\times $ $120$ cm (zobacz rysunek), a ponadto dane są cztery odcinki $a$, $b$, $c$, $d$, o długościach – odpowiednio – $119$ cm, $121$ cm, $129$ cm i $131$ cm.\n[[FIG:p-2019sierpienpoprawkowapodstawowa-f21]]\nPrzekątna tego prostopadłościanu jest dłuższa",
+  "options": {
+   "A": "tylko od odcinka $a$.",
+   "B": "tylko od odcinków $a$ i $b$.",
+   "C": "tylko od odcinków $a$, $b$ i $c$.",
+   "D": "od wszystkich czterech danych odcinków."
+  },
+  "answer": "C",
+  "solution": "Kwadrat długości przekątnej prostopadłościanu jest równy sumie kwadratów długości jego krawędzi:\n$d_{p}^{2}=30^{2}+40^{2}+120^{2}$\n$d_{p}^{2}=900+1600+14400=16900$\n$d_{p}=130$ cm\nPrzekątna jest dłuższa od odcinków o długościach $119$ cm, $121$ cm i $129$ cm, a krótsza od odcinka o długości $131$ cm.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Pole powierzchni całkowitej pewnego stożka jest $3$ razy większe od pola powierzchni pewnej kuli. Promień tej kuli jest równy $2$ i jest taki sam jak promień podstawy tego stożka. Tworząca tego stożka ma długość równą",
+  "options": {
+   "A": "$12$",
+   "B": "$11$",
+   "C": "$24$",
+   "D": "$22$"
+  },
+  "answer": "D",
+  "solution": "Pole powierzchni kuli:\n$4\\pi \\cdot 2^{2}=16\\pi $\nPole powierzchni całkowitej stożka jest trzy razy większe, czyli równe $48\\pi $. Oznaczmy tworzącą stożka przez $l$:\n$\\pi \\cdot 2^{2}+\\pi \\cdot 2\\cdot l=48\\pi $\n$4+2l=48$\n$l=22$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Średnia arytmetyczna dziesięciu liczb naturalnych $3$, $10$, $5$, $x$, $x$, $x$, $x$, $12$, $19$, $7$ jest równa $12$. Mediana tych liczb jest równa",
+  "options": {
+   "A": "$14$",
+   "B": "$12$",
+   "C": "$16$",
+   "D": "$x$"
+  },
+  "answer": "A",
+  "solution": "Suma dziesięciu liczb o średniej $12$ jest równa $120$:\n$3+10+5+4x+12+19+7=120$\n$56+4x=120$\n$x=16$\nPorządkujemy liczby rosnąco:\n$3$, $5$, $7$, $10$, $12$, $16$, $16$, $16$, $16$, $19$\nMediana jest średnią arytmetyczną piątej i szóstej liczby:\n$\\frac{12+16}{2}=14$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wszystkich liczb naturalnych czterocyfrowych parzystych, w których występują wyłącznie cyfry $1$, $2$, $3$, jest",
+  "options": {
+   "A": "$54$",
+   "B": "$81$",
+   "C": "$8$",
+   "D": "$27$"
+  },
+  "answer": "D",
+  "solution": "Liczba ma być parzysta, więc cyfrą jedności musi być $2$ ($1$ sposób).\nKażdą z pozostałych trzech cyfr wybieramy na $3$ sposoby.\nZ reguły mnożenia takich liczb jest\n$3\\cdot 3\\cdot 3\\cdot 1=27$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W grupie $60$ osób (kobiet i mężczyzn) jest $35$ kobiet. Z tej grupy losujemy jedną osobę. Prawdopodobieństwo wylosowania każdej osoby jest takie samo. Prawdopodobieństwo zdarzenia polegającego na tym, że wylosujemy mężczyznę, jest równe",
+  "options": {
+   "A": "$\\frac{1}{60}$",
+   "B": "$\\frac{1}{25}$",
+   "C": "$\\frac{7}{12}$",
+   "D": "$\\frac{5}{12}$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy liczbę mężczyzn:\n$60-35=25$\nLosujemy jedną z $60$ osób, więc\n$P=\\frac{25}{60}=\\frac{5}{12}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\left(x^{2}-16\\right)\\left(x^{3}-1\\right)=0$.",
+  "options": null,
+  "answer": "$x=-4$, $x=1$, $x=4$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{2}-16=0$\n$(x-4)(x+4)=0$\n$x=4$ lub $x=-4$\nDrugi czynnik:\n$x^{3}-1=0$\n$x^{3}=1$\n$x=1$\nOdpowiedź: rozwiązaniami równania są liczby $-4$, $1$ i $4$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $2x^{2}-5x+3\\le 0$.",
+  "options": null,
+  "answer": "$x\\in \\left\\langle 1,\\frac{3}{2}\\right\\rangle $",
+  "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =(-5)^{2}-4\\cdot 2\\cdot 3=25-24=1$\n$x_{1}=\\frac{5-1}{4}=1$\n$x_{2}=\\frac{5+1}{4}=\\frac{3}{2}$\nRamiona paraboli są skierowane w górę, więc wartości ujemne są między miejscami zerowymi. Nierówność jest nieostra, więc miejsca zerowe też należą do zbioru rozwiązań.\nOdpowiedź: $x\\in \\left\\langle 1,\\frac{3}{2}\\right\\rangle $.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "łatwe",
+  "type": "proof",
+  "question": "Wykaż, że dla każdej liczby dodatniej $x$ prawdziwa jest nierówność $x+\\frac{1-x}{x}\\ge 1$.",
+  "options": null,
+  "answer": "",
+  "solution": "Liczba $x$ jest dodatnia, więc mnożymy obie strony przez $x$, nie zmieniając zwrotu nierówności:\n$x^{2}+1-x\\ge x$\n$x^{2}-2x+1\\ge 0$\n$(x-1)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc ostatnia nierówność jest prawdziwa. Przekształcenia były równoważne, zatem prawdziwa jest też nierówność dana w zadaniu. To kończy dowód.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wierzchołki $A$ i $C$ trójkąta $ABC$ leżą na okręgu o promieniu $r$, a środek $S$ tego okręgu leży na boku $AB$ trójkąta (zobacz rysunek). Prosta $BC$ jest styczna do tego okręgu w punkcie $C$, a ponadto $|AC|=r\\sqrt{3}$. Wykaż, że kąt $ACB$ ma miarę $120^{\\circ}$.\n[[FIG:p-2019sierpienpoprawkowapodstawowa-f29]]",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (wysokość trójkąta równoramiennego)\nOdcinki $SA$ i $SC$ są promieniami, więc trójkąt $ACS$ jest równoramienny. Jego wysokość $SD$ dzieli podstawę $AC$ na połowy:\n$|CD|=\\frac{r\\sqrt{3}}{2}$\nW trójkącie prostokątnym $CDS$:\n$\\cos |\\angle ACS|=\\frac{|CD|}{|SC|}=\\frac{\\frac{r\\sqrt{3}}{2}}{r}=\\frac{\\sqrt{3}}{2}$\nZatem $|\\angle ACS|=30^{\\circ}$.\nProsta $BC$ jest styczna do okręgu w punkcie $C$, więc jest prostopadła do promienia $SC$ i $|\\angle SCB|=90^{\\circ}$.\nPunkt $S$ leży na boku $AB$, więc\n$|\\angle ACB|=|\\angle ACS|+|\\angle SCB|$\n$|\\angle ACB|=30^{\\circ}+90^{\\circ}=120^{\\circ}$\nTo kończy dowód.\nSposób II (kąt oparty na średnicy)\nNiech $E$ będzie drugim końcem średnicy $AE$, która leży na prostej $AB$. Kąt $ACE$ jest oparty na średnicy, więc jest prosty. Z twierdzenia Pitagorasa:\n$|CE|^{2}=(2r)^{2}-\\left(r\\sqrt{3}\\right)^{2}=r^{2}$\n$|CE|=r$\nTrójkąt $SCE$ ma wszystkie boki długości $r$, więc jest równoboczny i $|\\angle ECS|=60^{\\circ}$. Zatem\n$|\\angle ACS|=90^{\\circ}-60^{\\circ}=30^{\\circ}$\nProsta $BC$ jest prostopadła do promienia $SC$, więc\n$|\\angle ACB|=30^{\\circ}+90^{\\circ}=120^{\\circ}$\nTo kończy dowód.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Ze zbioru wszystkich liczb naturalnych dwucyfrowych losujemy jedną liczbę. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że wylosowana liczba ma w zapisie dziesiętnym cyfrę dziesiątek, która należy do zbioru $\\{1,3,5,7,9\\}$, i jednocześnie cyfrę jedności, która należy do zbioru $\\{0,2,4,6,8\\}$.",
+  "options": null,
+  "answer": "$\\frac{5}{18}$",
+  "solution": "Liczb dwucyfrowych jest $99-9=90$, więc $|\\Omega |=90$.\nCyfrę dziesiątek wybieramy na $5$ sposobów i cyfrę jedności na $5$ sposobów:\n$|A|=5\\cdot 5=25$\nZatem\n$P(A)=\\frac{25}{90}=\\frac{5}{18}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{5}{18}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 2,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Przekątne rombu $ABCD$ przecinają się w punkcie $S=\\left(-\\frac{21}{2},-1\\right)$. Punkty $A$ i $C$ leżą na prostej o równaniu $y=\\frac{1}{3}x+\\frac{5}{2}$. Wyznacz równanie prostej $BD$.",
+  "options": null,
+  "answer": "$y=-3x-\\frac{65}{2}$",
+  "solution": "Przekątne rombu są prostopadłe, więc prosta $BD$ jest prostopadła do prostej $AC$. Jej współczynnik kierunkowy jest równy $-3$:\n$y=-3x+b$\nPunkt $S=\\left(-\\frac{21}{2},-1\\right)$ leży na prostej $BD$:\n$-1=-3\\cdot \\left(-\\frac{21}{2}\\right)+b$\n$-1=\\frac{63}{2}+b$\n$b=-\\frac{65}{2}$\nOdpowiedź: prosta $BD$ ma równanie $y=-3x-\\frac{65}{2}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W ciągu arytmetycznym $(a_{1},a_{2},\\ldots ,a_{39},a_{40})$ suma wyrazów tego ciągu o numerach parzystych jest równa $1340$, a suma wyrazów ciągu o numerach nieparzystych jest równa $1400$. Wyznacz ostatni wyraz tego ciągu arytmetycznego.",
+  "options": null,
+  "answer": "$10$",
+  "solution": "Oznaczmy różnicę ciągu przez $r$. Wyrazów o numerach parzystych jest $20$ i tyle samo jest wyrazów o numerach nieparzystych.\nKażdy wyraz o numerze parzystym jest o $r$ większy od poprzedniego wyrazu, więc obie sumy różnią się o $20r$:\n$20r=1340-1400=-60$\n$r=-3$\nSuma wszystkich $40$ wyrazów jest równa $1340+1400=2740$:\n$\\frac{a_{1}+a_{40}}{2}\\cdot 40=2740$\n$a_{1}+a_{40}=137$\nPonieważ $a_{1}=a_{40}-39r=a_{40}+117$, otrzymujemy\n$2a_{40}+117=137$\n$a_{40}=10$\nOdpowiedź: ostatni wyraz ciągu jest równy $10$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Środek okręgu leży w odległości $10$ cm od cięciwy tego okręgu. Długość tej cięciwy jest o $22$ cm większa od promienia tego okręgu. Oblicz promień tego okręgu.",
+  "options": null,
+  "answer": "$26$ cm",
+  "solution": "Oznaczmy promień okręgu przez $r$. Cięciwa ma długość $r+22$.\nOdcinek łączący środek okręgu ze środkiem cięciwy jest do niej prostopadły i ma długość $10$. Razem z promieniem i połową cięciwy tworzy trójkąt prostokątny:\n$r^{2}=10^{2}+\\left(\\frac{r+22}{2}\\right)^{2}$\nMnożymy obie strony przez $4$:\n$4r^{2}=400+(r+22)^{2}$\n$4r^{2}=400+r^{2}+44r+484$\n$3r^{2}-44r-884=0$\n$\\Delta =(-44)^{2}+4\\cdot 3\\cdot 884=12544$\n$\\sqrt{\\Delta }=112$\n$r_{1}=\\frac{44-112}{6}<0$\n$r_{2}=\\frac{44+112}{6}=26$\nPromień jest dodatni, więc $r=26$.\nOdpowiedź: promień okręgu jest równy $26$ cm.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019sierpienpoprawkowapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2019 (poprawkowy, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Długość krawędzi bocznej ostrosłupa prawidłowego czworokątnego $ABCDS$ jest równa $12$ (zobacz rysunek). Krawędź boczna tworzy z wysokością tego ostrosłupa kąt $\\alpha $ taki, że $\\operatorname{tg}\\alpha =\\frac{2}{\\sqrt{5}}$. Oblicz objętość tego ostrosłupa.\n[[FIG:p-2019sierpienpoprawkowapodstawowa-f34]]",
+  "options": null,
+  "answer": "$\\frac{512\\sqrt{5}}{3}$",
+  "solution": "Oznaczmy: $H=|SO|$ – wysokość ostrosłupa, $a$ – krawędź podstawy.\nKąt $\\alpha $ leży w trójkącie prostokątnym $AOS$:\n$\\operatorname{tg}\\alpha =\\frac{|AO|}{H}=\\frac{2}{\\sqrt{5}}$\n$|AO|=\\frac{2}{\\sqrt{5}}H$\nZ twierdzenia Pitagorasa:\n$H^{2}+|AO|^{2}=12^{2}$\n$H^{2}+\\frac{4}{5}H^{2}=144$\n$\\frac{9}{5}H^{2}=144$\n$H^{2}=80$\n$H=4\\sqrt{5}$\nZatem $|AO|=\\frac{2}{\\sqrt{5}}\\cdot 4\\sqrt{5}=8$.\nOdcinek $AO$ jest połową przekątnej podstawy, więc $|AC|=16$. Pole kwadratu obliczamy z długości przekątnej:\n$P_{p}=\\frac{16^{2}}{2}=128$\nObjętość ostrosłupa:\n$V=\\frac{1}{3}\\cdot 128\\cdot 4\\sqrt{5}=\\frac{512\\sqrt{5}}{3}$\nOdpowiedź: objętość ostrosłupa jest równa $\\frac{512\\sqrt{5}}{3}$.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2019 (MMA-P1_1P-194); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

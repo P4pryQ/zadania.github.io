@@ -19,7 +19,9 @@
       "p-2023przykladowyarkuszckepodstawowa-7",
       "p-2023sierpienpoprawkowapodstawowa-8",
       "p-2018majmaturapodstawowa-7",
-      "p-2019majmaturapodstawowa-6"
+      "p-2019majmaturapodstawowa-6",
+      "p-2019czerwiecmaturapodstawowa-1",
+      "p-2019sierpienpoprawkowapodstawowa-6"
     ],
     "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1); na podstawowym zostały same przesunięcia.": [
       "p-2023sierpienpoprawkowastarapodstawowa-13",
@@ -115,7 +117,8 @@
       "p-2016majmaturapodstawowa-20",
       "p-2017majmaturapodstawowa-19",
       "p-2017czerwiecmaturapodstawowa-18",
-      "p-2019majmaturapodstawowa-18"
+      "p-2019majmaturapodstawowa-18",
+      "p-2019sierpienpoprawkowapodstawowa-31"
     ],
     "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; zbiór wartości da się ustalić z własności wartości bezwzględnej.": [
       "r-2024majmaturastararozszerzona-3"
@@ -126,7 +129,8 @@
     ],
     "Podstawa nie wymienia zależności sin(90° − α) = cos α, ale można ją odczytać z definicji w trójkącie prostokątnym (VII.1).": [
       "p-2022majmaturapodstawowa-16",
-      "p-2022czerwiecmaturapodstawowa-16"
+      "p-2022czerwiecmaturapodstawowa-16",
+      "p-2019czerwiecmaturapodstawowa-13"
     ],
     "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, podstawiając punkty z odpowiedzi do wzorów funkcji.": ["p-2018sierpienpoprawkowapodstawowa-8"],
     "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, porównując miejsca zerowe obu parabol.": [
@@ -168,7 +172,8 @@
       "p-2016czerwiecmaturapodstawowa-8",
       "p-2016czerwiecmaturapodstawowa-26",
       "p-2018czerwiecmaturapodstawowa-6",
-      "p-2018sierpienpoprawkowapodstawowa-7"
+      "p-2018sierpienpoprawkowapodstawowa-7",
+      "p-2019czerwiecmaturapodstawowa-27"
     ]
   }
 }

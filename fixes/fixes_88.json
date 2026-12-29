@@ -1,0 +1,841 @@
+{
+ "p-2019czerwiecmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rozwiązaniem równania $\\frac{\\left(x^{2}-2x-3\\right)\\cdot \\left(x^{2}-9\\right)}{x-1}=0$ nie jest liczba",
+  "options": {
+   "A": "$-3$",
+   "B": "$-1$",
+   "C": "$1$",
+   "D": "$3$"
+  },
+  "answer": "C",
+  "solution": "Mianownik musi być różny od zera:\n$x-1\\ne 0$, czyli $x\\ne 1$\nLiczba $1$ nie należy do dziedziny równania, więc nie może być jego rozwiązaniem.\nPozostałe liczby zerują licznik:\n$x^{2}-9=0$ dla $x=-3$ i $x=3$\n$x^{2}-2x-3=0$ dla $x=-1$ i $x=3$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{\\log_{3}27}{\\log_{3}\\sqrt{27}}$ jest równa",
+  "options": {
+   "A": "$-\\frac{1}{2}$",
+   "B": "$2$",
+   "C": "$-2$",
+   "D": "$\\frac{1}{2}$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy oba logarytmy:\n$\\log_{3}27=3$, bo $3^{3}=27$\n$\\log_{3}\\sqrt{27}=\\log_{3}27^{\\frac{1}{2}}=\\frac{1}{2}\\cdot 3=\\frac{3}{2}$\nDzielimy:\n$3:\\frac{3}{2}=3\\cdot \\frac{2}{3}=2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Jedną z liczb spełniających nierówność $(x-6)\\cdot (x-2)^{2}\\cdot (x+4)\\cdot (x+10)>0$ jest",
+  "options": {
+   "A": "$-5$",
+   "B": "$0$",
+   "C": "$3$",
+   "D": "$5$"
+  },
+  "answer": "A",
+  "solution": "Czynnik $(x-2)^{2}$ jest dodatni dla każdej z podanych liczb. Wystarczy sprawdzić znak iloczynu pozostałych czynników.\nA. $(-5-6)\\cdot (-5+4)\\cdot (-5+10)$\n$=(-11)\\cdot (-1)\\cdot 5=55>0$\nDla liczb $0$, $3$ i $5$ czynnik $x-6$ jest ujemny, a czynniki $x+4$ i $x+10$ są dodatnie, więc iloczyn jest ujemny.\nNierówność spełnia tylko liczba $-5$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba dodatnia $a$ jest zapisana w postaci ułamka zwykłego. Jeżeli licznik tego ułamka zmniejszymy o $50\\%$, a jego mianownik zwiększymy o $50\\%$, to otrzymamy liczbę $b$ taką, że",
+  "options": {
+   "A": "$b=\\frac{1}{4}a$",
+   "B": "$b=\\frac{1}{3}a$",
+   "C": "$b=\\frac{1}{2}a$",
+   "D": "$b=\\frac{2}{3}a$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy $a=\\frac{l}{m}$. Po zmianie licznik jest równy $0{,}5l$, a mianownik $1{,}5m$:\n$b=\\frac{0{,}5l}{1{,}5m}=\\frac{1}{3}\\cdot \\frac{l}{m}=\\frac{1}{3}a$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja liniowa $f$ jest określona wzorem $f(x)=(a+1)x+11$, gdzie $a$ to pewna liczba rzeczywista, ma miejsce zerowe równe $x=\\frac{3}{4}$. Stąd wynika, że",
+  "options": {
+   "A": "$a=-\\frac{41}{3}$",
+   "B": "$a=\\frac{41}{3}$",
+   "C": "$a=-\\frac{47}{3}$",
+   "D": "$a=\\frac{47}{3}$"
+  },
+  "answer": "C",
+  "solution": "Liczba $\\frac{3}{4}$ jest miejscem zerowym, więc $f\\left(\\frac{3}{4}\\right)=0$:\n$\\frac{3}{4}(a+1)+11=0$\n$\\frac{3}{4}(a+1)=-11$\n$a+1=-\\frac{44}{3}$\n$a=-\\frac{44}{3}-\\frac{3}{3}=-\\frac{47}{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ jest określona dla każdej liczby rzeczywistej $x$ wzorem $f(x)=\\left(m\\sqrt{5}-1\\right)x+3$. Ta funkcja jest rosnąca dla każdej liczby $m$ spełniającej warunek",
+  "options": {
+   "A": "$m>\\frac{1}{\\sqrt{5}}$",
+   "B": "$m>1-\\sqrt{5}$",
+   "C": "$m<\\sqrt{5}-1$",
+   "D": "$m<\\frac{1}{\\sqrt{5}}$"
+  },
+  "answer": "A",
+  "solution": "Funkcja liniowa jest rosnąca, gdy jej współczynnik kierunkowy jest dodatni:\n$m\\sqrt{5}-1>0$\n$m\\sqrt{5}>1$\n$m>\\frac{1}{\\sqrt{5}}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Układ równań $\\begin{cases} 2x-y=2 \\\\ x+my=1 \\end{cases}$ ma nieskończenie wiele rozwiązań dla",
+  "options": {
+   "A": "$m=-1$",
+   "B": "$m=1$",
+   "C": "$m=\\frac{1}{2}$",
+   "D": "$m=-\\frac{1}{2}$"
+  },
+  "answer": "D",
+  "solution": "Mnożymy drugie równanie przez $2$, aby współczynniki przy $x$ były równe:\n$2x+2my=2$\nUkład ma nieskończenie wiele rozwiązań, gdy oba równania są takie same. Porównujemy z równaniem $2x-y=2$:\n$2m=-1$\n$m=-\\frac{1}{2}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Rysunek przedstawia wykres funkcji $f$ zbudowany z $6$ odcinków, przy czym punkty $B=(2,-1)$ i $C=(4,-1)$ należą do wykresu funkcji.\n[[FIG:p-2019czerwiecmaturapodstawowa-f8]]\nRównanie $f(x)=-1$ ma",
+  "options": {
+   "A": "dokładnie jedno rozwiązanie.",
+   "B": "dokładnie dwa rozwiązania.",
+   "C": "dokładnie trzy rozwiązania.",
+   "D": "nieskończenie wiele rozwiązań."
+  },
+  "answer": "D",
+  "solution": "Rozwiązaniami równania są argumenty, dla których wykres ma drugą współrzędną równą $-1$.\nOdcinek $BC$ leży cały na prostej $y=-1$, więc rozwiązaniem jest każda liczba z przedziału $\\langle 2,4\\rangle $.\nRównanie ma więc nieskończenie wiele rozwiązań.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest rosnący ciąg arytmetyczny $(a_{n})$, określony dla liczb naturalnych $n\\ge 1$, o wyrazach dodatnich. Jeśli $a_{2}+a_{9}=a_{4}+a_{k}$, to $k$ jest równe",
+  "options": {
+   "A": "$8$",
+   "B": "$7$",
+   "C": "$6$",
+   "D": "$5$"
+  },
+  "answer": "B",
+  "solution": "Zapisujemy wyrazy za pomocą $a_{1}$ i różnicy $r$:\n$a_{2}+a_{9}=(a_{1}+r)+(a_{1}+8r)=2a_{1}+9r$\n$a_{4}+a_{k}=(a_{1}+3r)+(a_{1}+(k-1)r)$\n$=2a_{1}+(k+2)r$\nPorównujemy obie sumy:\n$(k+2)r=9r$\nCiąg jest rosnący, więc $r\\ne 0$ i możemy podzielić przez $r$:\n$k+2=9$\n$k=7$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W ciągu $(a_{n})$ określonym dla każdej liczby $n\\ge 1$ jest spełniony warunek $a_{n+3}=-2\\cdot 3^{n+1}$. Wtedy",
+  "options": {
+   "A": "$a_{5}=-54$",
+   "B": "$a_{5}=-27$",
+   "C": "$a_{5}=27$",
+   "D": "$a_{5}=54$"
+  },
+  "answer": "A",
+  "solution": "Szukamy wyrazu $a_{5}$, więc $n+3=5$, czyli $n=2$. Podstawiamy:\n$a_{5}=-2\\cdot 3^{2+1}=-2\\cdot 27=-54$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla każdej liczby rzeczywistej $x$ wyrażenie $(3x-2)^{2}-(2x-3)(2x+3)$ jest po uproszczeniu równe",
+  "options": {
+   "A": "$5x^{2}-12x-5$",
+   "B": "$5x^{2}-13$",
+   "C": "$5x^{2}-12x+13$",
+   "D": "$5x^{2}+5$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzorów skróconego mnożenia:\n$(3x-2)^{2}=9x^{2}-12x+4$\n$(2x-3)(2x+3)=4x^{2}-9$\nOdejmujemy:\n$9x^{2}-12x+4-\\left(4x^{2}-9\\right)$\n$=5x^{2}-12x+13$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Kąt $\\alpha \\in (0^{\\circ},180^{\\circ})$ oraz wiadomo, że $\\sin \\alpha \\cdot \\cos \\alpha =-\\frac{3}{8}$. Wartość wyrażenia $(\\cos \\alpha -\\sin \\alpha )^{2}+2$ jest równa",
+  "options": {
+   "A": "$\\frac{15}{4}$",
+   "B": "$\\frac{9}{4}$",
+   "C": "$\\frac{27}{8}$",
+   "D": "$\\frac{21}{8}$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na kwadrat różnicy i z jedynki trygonometrycznej:\n$(\\cos \\alpha -\\sin \\alpha )^{2}$\n$=\\cos ^{2}\\alpha -2\\sin \\alpha \\cos \\alpha +\\sin ^{2}\\alpha $\n$=1-2\\sin \\alpha \\cos \\alpha $\n$=1-2\\cdot \\left(-\\frac{3}{8}\\right)=\\frac{7}{4}$\nZatem wartość całego wyrażenia to\n$\\frac{7}{4}+2=\\frac{15}{4}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $2\\sin ^{2}18^{\\circ}+\\sin ^{2}72^{\\circ}+\\cos ^{2}18^{\\circ}$ jest równa",
+  "options": {
+   "A": "$0$",
+   "B": "$1$",
+   "C": "$2$",
+   "D": "$4$"
+  },
+  "answer": "C",
+  "solution": "Ponieważ $72^{\\circ}=90^{\\circ}-18^{\\circ}$, zachodzi $\\sin 72^{\\circ}=\\cos 18^{\\circ}$. Zatem\n$2\\sin ^{2}18^{\\circ}+\\cos ^{2}18^{\\circ}+\\cos ^{2}18^{\\circ}$\n$=2\\left(\\sin ^{2}18^{\\circ}+\\cos ^{2}18^{\\circ}\\right)$\n$=2\\cdot 1=2$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Punkty $B$, $C$ i $D$ leżą na okręgu o środku $S$ i promieniu $r$. Punkt $A$ jest punktem wspólnym prostych $BC$ i $SD$, a odcinki $AB$ i $SC$ są równej długości. Miara kąta $BCS$ jest równa $34^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2019czerwiecmaturapodstawowa-f14]]\nWtedy",
+  "options": {
+   "A": "$\\alpha =12^{\\circ}$",
+   "B": "$\\alpha =17^{\\circ}$",
+   "C": "$\\alpha =22^{\\circ}$",
+   "D": "$\\alpha =34^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Odcinki $SB$ i $SC$ są promieniami, więc trójkąt $BCS$ jest równoramienny i\n$|\\angle CBS|=|\\angle BCS|=34^{\\circ}$\nPonieważ $|AB|=|SC|=r=|SB|$, trójkąt $ABS$ też jest równoramienny i\n$|\\angle BSA|=|\\angle BAS|=\\alpha $\nKąt $CBS$ jest kątem zewnętrznym trójkąta $ABS$, więc jest równy sumie tych dwóch kątów:\n$2\\alpha =34^{\\circ}$\n$\\alpha =17^{\\circ}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Pole trójkąta $ABC$ o wierzchołkach $A=(0,0)$, $B=(4,2)$, $C=(2,6)$ jest równe",
+  "options": {
+   "A": "$5$",
+   "B": "$10$",
+   "C": "$15$",
+   "D": "$20$"
+  },
+  "answer": "B",
+  "solution": "Trójkąt mieści się w prostokącie o wierzchołkach $(0,0)$, $(4,0)$, $(4,6)$, $(0,6)$, którego pole jest równe $4\\cdot 6=24$.\nOdejmujemy pola trzech trójkątów prostokątnych, które leżą poza trójkątem $ABC$:\n$\\frac{1}{2}\\cdot 4\\cdot 2=4$\n$\\frac{1}{2}\\cdot 2\\cdot 4=4$\n$\\frac{1}{2}\\cdot 2\\cdot 6=6$\nZatem $P=24-4-4-6=10$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na okręgu o środku w punkcie $O$ wybrano trzy punkty $A$, $B$, $C$ tak, że $|\\angle AOB|=70^{\\circ}$, $|\\angle OAC|=25^{\\circ}$. Cięciwa $AC$ przecina promień $OB$ (zobacz rysunek).\n[[FIG:p-2019czerwiecmaturapodstawowa-f16]]\nWtedy miara $\\angle OBC$ jest równa",
+  "options": {
+   "A": "$\\alpha =25^{\\circ}$",
+   "B": "$\\alpha =60^{\\circ}$",
+   "C": "$\\alpha =70^{\\circ}$",
+   "D": "$\\alpha =85^{\\circ}$"
+  },
+  "answer": "B",
+  "solution": "Kąt wpisany $ACB$ i kąt środkowy $AOB$ są oparte na tym samym łuku $AB$:\n$|\\angle ACB|=\\frac{1}{2}\\cdot 70^{\\circ}=35^{\\circ}$\nNiech $P$ będzie punktem przecięcia cięciwy $AC$ i promienia $OB$. W trójkącie $AOP$:\n$|\\angle APO|=180^{\\circ}-70^{\\circ}-25^{\\circ}=85^{\\circ}$\nKąty $APO$ i $CPB$ są wierzchołkowe, więc $|\\angle CPB|=85^{\\circ}$. W trójkącie $PBC$:\n$|\\angle PBC|=180^{\\circ}-85^{\\circ}-35^{\\circ}=60^{\\circ}$\nZatem szukany kąt $\\alpha =|\\angle OBC|=60^{\\circ}$.\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W układzie współrzędnych na płaszczyźnie dany jest odcinek $AB$ o końcach w punktach $A=(7,4)$, $B=(11,12)$. Punkt $S$ leży wewnątrz odcinka $AB$ oraz $|AS|=3\\cdot |BS|$. Wówczas",
+  "options": {
+   "A": "$S=(8,6)$",
+   "B": "$S=(9,8)$",
+   "C": "$S=(10,10)$",
+   "D": "$S=(13,16)$"
+  },
+  "answer": "C",
+  "solution": "Odcinek $AS$ jest trzy razy dłuższy od $BS$, więc $|AS|=\\frac{3}{4}|AB|$.\nOd punktu $A$ do punktu $B$ pierwsza współrzędna rośnie o $11-7=4$, a druga o $12-4=8$. Od $A$ do $S$ rosną one o $\\frac{3}{4}$ tych wartości:\n$x_{S}=7+\\frac{3}{4}\\cdot 4=10$\n$y_{S}=4+\\frac{3}{4}\\cdot 8=10$\nZatem $S=(10,10)$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "18",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Suma odległości punktu $A=(-4,2)$ od prostych o równaniach $x=4$ i $y=-4$ jest równa",
+  "options": {
+   "A": "$14$",
+   "B": "$12$",
+   "C": "$10$",
+   "D": "$8$"
+  },
+  "answer": "A",
+  "solution": "Prosta $x=4$ jest pionowa, więc odległość od niej to różnica pierwszych współrzędnych:\n$|4-(-4)|=8$\nProsta $y=-4$ jest pozioma, więc odległość od niej to różnica drugich współrzędnych:\n$|2-(-4)|=6$\nSuma odległości jest równa $8+6=14$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "19",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Suma długości wszystkich krawędzi sześcianu jest równa $96$ cm. Pole powierzchni całkowitej tego sześcianu jest równe",
+  "options": {
+   "A": "$48$ cm$^{2}$",
+   "B": "$64$ cm$^{2}$",
+   "C": "$384$ cm$^{2}$",
+   "D": "$512$ cm$^{2}$"
+  },
+  "answer": "C",
+  "solution": "Sześcian ma $12$ krawędzi, więc jedna krawędź ma długość\n$96:12=8$ cm\nPowierzchnia składa się z $6$ kwadratów:\n$P=6\\cdot 8^{2}=384$ cm$^{2}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "20",
+  "page": 10,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Kąt między ramionami tego trójkąta ma miarę $44^{\\circ}$. Dwusieczna kąta poprowadzona z wierzchołka $A$ przecina bok $BC$ tego trójkąta w punkcie $D$. Kąt $ADC$ ma miarę",
+  "options": {
+   "A": "$78^{\\circ}$",
+   "B": "$34^{\\circ}$",
+   "C": "$68^{\\circ}$",
+   "D": "$102^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Kąty przy podstawie $AB$ są równe:\n$|\\angle CAB|=\\frac{180^{\\circ}-44^{\\circ}}{2}=68^{\\circ}$\nDwusieczna dzieli kąt przy wierzchołku $A$ na połowy:\n$|\\angle CAD|=34^{\\circ}$\nW trójkącie $ADC$:\n$|\\angle ADC|=180^{\\circ}-44^{\\circ}-34^{\\circ}=102^{\\circ}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczb naturalnych dwucyfrowych podzielnych przez $6$ jest",
+  "options": {
+   "A": "$60$",
+   "B": "$45$",
+   "C": "$30$",
+   "D": "$15$"
+  },
+  "answer": "D",
+  "solution": "Najmniejsza taka liczba to $12=2\\cdot 6$, a największa to $96=16\\cdot 6$.\nSą to więc kolejne wielokrotności liczby $6$ od $2\\cdot 6$ do $16\\cdot 6$. Jest ich\n$16-2+1=15$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Podstawą ostrosłupa jest kwadrat $ABCD$ o boku długości $4$. Krawędź boczna $DS$ jest prostopadła do podstawy i ma długość $3$ (zobacz rysunek).\n[[FIG:p-2019czerwiecmaturapodstawowa-f22]]\nPole ściany $BCS$ tego ostrosłupa jest równe",
+  "options": {
+   "A": "$20$",
+   "B": "$10$",
+   "C": "$16$",
+   "D": "$12$"
+  },
+  "answer": "B",
+  "solution": "Trójkąt $CDS$ jest prostokątny (kąt prosty przy $D$). Z twierdzenia Pitagorasa:\n$|CS|=\\sqrt{4^{2}+3^{2}}=5$\nKrawędź $BC$ jest prostopadła do $CD$ i do $DS$, więc jest prostopadła do ściany $CDS$, a zatem także do odcinka $CS$. Trójkąt $BCS$ jest prostokątny z kątem prostym przy $C$:\n$P=\\frac{1}{2}\\cdot |BC|\\cdot |CS|=\\frac{1}{2}\\cdot 4\\cdot 5=10$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "23",
+  "page": 12,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dany jest sześcian $ABCDEFGH$. Przekątne $AC$ i $BD$ ściany $ABCD$ sześcianu przecinają się w punkcie $P$ (zobacz rysunek).\n[[FIG:p-2019czerwiecmaturapodstawowa-f23]]\nTangens kąta, jaki odcinek $PH$ tworzy z płaszczyzną $ABCD$, jest równy",
+  "options": {
+   "A": "$\\frac{\\sqrt{2}}{2}$",
+   "B": "$\\frac{1}{2}$",
+   "C": "$1$",
+   "D": "$\\sqrt{2}$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy krawędź sześcianu przez $a$. Krawędź $DH$ jest prostopadła do płaszczyzny $ABCD$, więc szukanym kątem jest kąt $HPD$ w trójkącie prostokątnym $HDP$.\nOdcinek $DP$ jest połową przekątnej kwadratu:\n$|DP|=\\frac{a\\sqrt{2}}{2}$\nZatem\n$\\operatorname{tg}|\\angle HPD|=\\frac{|DH|}{|DP|}=\\frac{a}{\\frac{a\\sqrt{2}}{2}}=\\frac{2}{\\sqrt{2}}=\\sqrt{2}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "24",
+  "page": 12,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Przekrojem osiowym walca jest kwadrat o przekątnej długości $12$. Objętość tego walca jest zatem równa",
+  "options": {
+   "A": "$36\\pi \\sqrt{2}$",
+   "B": "$108\\pi \\sqrt{2}$",
+   "C": "$54\\pi $",
+   "D": "$108\\pi $"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy bok kwadratu przez $a$. Jego przekątna ma długość $a\\sqrt{2}$:\n$a\\sqrt{2}=12$\n$a=6\\sqrt{2}$\nBok kwadratu jest równy wysokości walca i średnicy jego podstawy:\n$h=6\\sqrt{2}$, $r=3\\sqrt{2}$\nObjętość walca:\n$V=\\pi r^{2}h=\\pi \\cdot 18\\cdot 6\\sqrt{2}=108\\pi \\sqrt{2}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "25",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ze zbioru kolejnych liczb naturalnych $\\{20,21,22,\\ldots ,39,40\\}$ losujemy jedną liczbę. Prawdopodobieństwo wylosowania liczby podzielnej przez $4$ jest równe",
+  "options": {
+   "A": "$\\frac{1}{4}$",
+   "B": "$\\frac{2}{7}$",
+   "C": "$\\frac{6}{19}$",
+   "D": "$\\frac{3}{10}$"
+  },
+  "answer": "B",
+  "solution": "W zbiorze jest $40-20+1=21$ liczb.\nPodzielne przez $4$ są: $20$, $24$, $28$, $32$, $36$, $40$, czyli $6$ liczb.\n$P=\\frac{6}{21}=\\frac{2}{7}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "26",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $x(7x+2)>7x+2$.",
+  "options": null,
+  "answer": "$x\\in \\left(-\\infty ,-\\frac{2}{7}\\right)\\cup (1,+\\infty )$",
+  "solution": "Sposób I (wyłączenie czynnika przed nawias)\nPrzenosimy wszystko na lewą stronę i wyłączamy wspólny czynnik:\n$x(7x+2)-(7x+2)>0$\n$(7x+2)(x-1)>0$\nMiejscami zerowymi są $x_{1}=-\\frac{2}{7}$ i $x_{2}=1$.\nRamiona paraboli są skierowane w górę, więc wartości dodatnie są na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{2}{7}\\right)\\cup (1,+\\infty )$.\nSposób II (delta)\nZapisujemy nierówność w postaci ogólnej:\n$7x^{2}+2x>7x+2$\n$7x^{2}-5x-2>0$\n$\\Delta =(-5)^{2}-4\\cdot 7\\cdot (-2)=81$\n$x_{1}=\\frac{5-9}{14}=-\\frac{2}{7}$\n$x_{2}=\\frac{5+9}{14}=1$\nRamiona paraboli są skierowane w górę, więc wartości dodatnie są na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,-\\frac{2}{7}\\right)\\cup (1,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "27",
+  "page": 15,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Wyznacz wszystkie liczby rzeczywiste $x$, które spełniają warunek: $\\frac{3x^{2}-8x-3}{x-3}=x-3$.",
+  "options": null,
+  "answer": "$x=-2$",
+  "solution": "Mianownik musi być różny od zera, więc $x\\ne 3$. Mnożymy obie strony przez $x-3$:\n$3x^{2}-8x-3=(x-3)^{2}$\n$3x^{2}-8x-3=x^{2}-6x+9$\n$2x^{2}-2x-12=0$\n$x^{2}-x-6=0$\n$\\Delta =(-1)^{2}-4\\cdot 1\\cdot (-6)=25$\n$x_{1}=\\frac{1-5}{2}=-2$\n$x_{2}=\\frac{1+5}{2}=3$\nLiczba $3$ nie należy do dziedziny, więc jedynym rozwiązaniem jest $x=-2$.\nOdpowiedź: $x=-2$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "28",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest trójkąt $ABC$. Punkt $S$ jest środkiem boku $AB$ tego trójkąta (zobacz rysunek). Wykaż, że odległości punktów $A$ i $B$ od prostej $CS$ są równe.\n[[FIG:p-2019czerwiecmaturapodstawowa-f28]]",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (pola trójkątów)\nTrójkąty $ASC$ i $BSC$ mają równe podstawy $|AS|=|BS|$ i wspólną wysokość poprowadzoną z wierzchołka $C$ do prostej $AB$. Ich pola są więc równe.\nOznaczmy przez $d_{A}$ i $d_{B}$ odległości punktów $A$ i $B$ od prostej $CS$. Są to wysokości tych trójkątów poprowadzone do wspólnego boku $CS$:\n$\\frac{1}{2}\\cdot |CS|\\cdot d_{A}=\\frac{1}{2}\\cdot |CS|\\cdot d_{B}$\nDzielimy obie strony przez $\\frac{1}{2}|CS|$ i otrzymujemy $d_{A}=d_{B}$. To kończy dowód.\nSposób II (przystawanie trójkątów)\nNiech $A'$ i $B'$ będą rzutami prostokątnymi punktów $A$ i $B$ na prostą $CS$.\nJeżeli prosta $CS$ jest prostopadła do $AB$, to $A'=B'=S$ i odległości są równe, bo $|AS|=|BS|$.\nW przeciwnym razie rozpatrujemy trójkąty $AA'S$ i $BB'S$:\n$|AS|=|BS|$, bo $S$ jest środkiem boku $AB$,\n$|\\angle ASA'|=|\\angle BSB'|$, bo to kąty wierzchołkowe,\n$|\\angle AA'S|=|\\angle BB'S|=90^{\\circ}$.\nTrójkąty mają więc wszystkie kąty równe i są przystające na podstawie cechy kbk. Zatem $|AA'|=|BB'|$. To kończy dowód.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "29",
+  "page": 17,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla każdej liczby $a>0$ i dla każdej liczby $b>0$ prawdziwa jest nierówność $\\frac{1}{a}+\\frac{1}{b}\\ge \\frac{4}{a+b}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Liczby $a$ i $b$ są dodatnie, więc $ab(a+b)>0$. Mnożymy obie strony przez $ab(a+b)$, nie zmieniając zwrotu nierówności:\n$b(a+b)+a(a+b)\\ge 4ab$\n$ab+b^{2}+a^{2}+ab\\ge 4ab$\n$a^{2}-2ab+b^{2}\\ge 0$\n$(a-b)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc ostatnia nierówność jest prawdziwa. Przekształcenia były równoważne, zatem prawdziwa jest też nierówność dana w zadaniu. To kończy dowód.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "30",
+  "page": 18,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W ciągu geometrycznym przez $S_{n}$ oznaczamy sumę $n$ początkowych wyrazów tego ciągu, dla liczb naturalnych $n\\ge 1$. Wiadomo, że dla pewnego ciągu geometrycznego: $S_{1}=2$ i $S_{2}=12$. Wyznacz iloraz i piąty wyraz tego ciągu.",
+  "options": null,
+  "answer": "$q=5$, $a_{5}=1250$",
+  "solution": "Suma $S_{1}$ to pierwszy wyraz ciągu, a $S_{2}$ to suma dwóch pierwszych wyrazów:\n$a_{1}=S_{1}=2$\n$a_{2}=S_{2}-S_{1}=12-2=10$\nObliczamy iloraz:\n$q=\\frac{a_{2}}{a_{1}}=\\frac{10}{2}=5$\nObliczamy piąty wyraz:\n$a_{5}=a_{1}q^{4}=2\\cdot 5^{4}=2\\cdot 625=1250$\nOdpowiedź: $q=5$, $a_{5}=1250$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "31",
+  "page": 19,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Doświadczenie losowe polega na trzykrotnym rzucie symetryczną sześcienną kostką do gry. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że otrzymamy sumę oczek równą $16$.",
+  "options": null,
+  "answer": "$\\frac{1}{36}$",
+  "solution": "W każdym rzucie jest $6$ możliwych wyników, więc wszystkich wyników jest\n$|\\Omega |=6^{3}=216$\nSumę $16$ otrzymamy tylko z liczb $6$, $6$, $4$ albo $6$, $5$, $5$. Wypisujemy wyniki sprzyjające:\n$(6,6,4)$, $(6,4,6)$, $(4,6,6)$\n$(6,5,5)$, $(5,6,5)$, $(5,5,6)$\nJest ich $6$, więc\n$P=\\frac{6}{216}=\\frac{1}{36}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{1}{36}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "32",
+  "page": 20,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Podstawą ostrosłupa $ABCDS$ jest prostokąt o polu równym $432$, a stosunek długości boków tego prostokąta jest równy $3:4$. Przekątne podstawy $ABCD$ przecinają się w punkcie $O$. Odcinek $SO$ jest wysokością ostrosłupa (zobacz rysunek). Kąt $SAO$ ma miarę $60^{\\circ}$. Oblicz objętość tego ostrosłupa.\n[[FIG:p-2019czerwiecmaturapodstawowa-f32]]",
+  "options": null,
+  "answer": "$2160\\sqrt{3}$",
+  "solution": "Oznaczmy boki prostokąta przez $3x$ i $4x$. Pole podstawy jest równe $432$:\n$3x\\cdot 4x=432$\n$x^{2}=36$\n$x=6$\nBoki podstawy mają długości $18$ i $24$. Z twierdzenia Pitagorasa obliczamy przekątną:\n$|AC|=\\sqrt{18^{2}+24^{2}}=\\sqrt{900}=30$\nPunkt $O$ jest środkiem przekątnej, więc $|AO|=15$.\nTrójkąt $AOS$ jest prostokątny (kąt prosty przy $O$):\n$\\frac{|SO|}{|AO|}=\\operatorname{tg}60^{\\circ}$\n$|SO|=15\\sqrt{3}$\nObjętość ostrosłupa:\n$V=\\frac{1}{3}\\cdot 432\\cdot 15\\sqrt{3}=2160\\sqrt{3}$\nOdpowiedź: objętość ostrosłupa jest równa $2160\\sqrt{3}$.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "33",
+  "page": 22,
+  "points": 4,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Liczby rzeczywiste $x$ i $z$ spełniają warunek $2x+z=1$. Wyznacz takie wartości $x$ i $z$, dla których wyrażenie $x^{2}+z^{2}+7xz$ przyjmuje największą wartość. Podaj tę największą wartość.",
+  "options": null,
+  "answer": "$x=\\frac{1}{6}$, $z=\\frac{2}{3}$, największa wartość: $\\frac{5}{4}$",
+  "solution": "Z danego warunku wyznaczamy $z=1-2x$ i podstawiamy do wyrażenia:\n$x^{2}+(1-2x)^{2}+7x(1-2x)$\n$=x^{2}+1-4x+4x^{2}+7x-14x^{2}$\n$=-9x^{2}+3x+1$\nRozpatrujemy funkcję $f(x)=-9x^{2}+3x+1$ dla $x\\in \\mathbb{R}$. Ramiona paraboli są skierowane w dół, więc funkcja przyjmuje największą wartość w wierzchołku:\n$p=-\\frac{3}{2\\cdot (-9)}=\\frac{1}{6}$\n$f\\left(\\frac{1}{6}\\right)=-9\\cdot \\frac{1}{36}+3\\cdot \\frac{1}{6}+1$\n$=-\\frac{1}{4}+\\frac{1}{2}+1=\\frac{5}{4}$\nObliczamy $z$:\n$z=1-2\\cdot \\frac{1}{6}=\\frac{2}{3}$\nOdpowiedź: wyrażenie ma największą wartość $\\frac{5}{4}$ dla $x=\\frac{1}{6}$ i $z=\\frac{2}{3}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019czerwiecmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "34",
+  "page": 24,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dany jest trójkąt rozwartokątny $ABC$, w którym $\\angle ACB$ ma miarę $120^{\\circ}$. Ponadto wiadomo, że $|BC|=10$ i $|AB|=10\\sqrt{7}$ (zobacz rysunek). Oblicz długość trzeciego boku trójkąta $ABC$.\n[[FIG:p-2019czerwiecmaturapodstawowa-f34]]",
+  "options": null,
+  "answer": "$20$",
+  "solution": "Sposób I (twierdzenie cosinusów)\nOznaczmy $|AC|=b$. Z twierdzenia cosinusów:\n$|AB|^{2}=|BC|^{2}+b^{2}-2\\cdot |BC|\\cdot b\\cdot \\cos 120^{\\circ}$\nPodstawiamy dane i $\\cos 120^{\\circ}=-\\frac{1}{2}$:\n$700=100+b^{2}+10b$\n$b^{2}+10b-600=0$\n$\\Delta =10^{2}+4\\cdot 600=2500$\n$b_{1}=\\frac{-10-50}{2}=-30<0$\n$b_{2}=\\frac{-10+50}{2}=20$\nDługość boku jest dodatnia, więc $b=20$.\nOdpowiedź: trzeci bok ma długość $20$.\nSposób II (wysokość trójkąta)\nNiech $D$ będzie spodkiem wysokości poprowadzonej z wierzchołka $B$ na prostą $AC$. Kąt $BCD$ jest przyległy do kąta $ACB$, więc ma miarę $60^{\\circ}$. W trójkącie prostokątnym $BCD$:\n$|CD|=\\frac{1}{2}\\cdot 10=5$\n$|BD|=5\\sqrt{3}$\nOznaczmy $|AC|=b$. Z twierdzenia Pitagorasa w trójkącie $ABD$:\n$(b+5)^{2}+\\left(5\\sqrt{3}\\right)^{2}=\\left(10\\sqrt{7}\\right)^{2}$\n$(b+5)^{2}=700-75=625$\n$b+5=25$\n$b=20$\nOdpowiedź: trzeci bok ma długość $20$.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2019 (MMA-P1_1P-193); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

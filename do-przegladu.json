@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T23:51:23",
-  "tasks_total": 1962,
-  "fixes_applied": 2216,
-  "fix_files": 88,
+  "generated": "2026-12-30T00:14:24",
+  "tasks_total": 2029,
+  "fixes_applied": 2283,
+  "fix_files": 90,
   "dropped": 0,
   "merged_formulas": 312,
   "merge_metadata_diffs": [
@@ -385,12 +385,31 @@
       "2023": "Inne dowody"
     }
   ],
-  "to_review": 0,
+  "to_review": 1,
   "difficulty_closed": {
-    "łatwe": 976,
-    "średnie": 269,
+    "łatwe": 1012,
+    "średnie": 282,
     "trudne": 5
   },
-  "by_check": {},
-  "tasks": []
+  "by_check": {
+    "odpowiedz_zdaniem": {
+      "count": 1,
+      "opis": "zadanie otwarte: answer to zdanie (np. „Zatem rozwiązaniem jest …”) zamiast samego wyniku"
+    }
+  },
+  "tasks": [
+    {
+      "id": "p-2019czerwiecmaturapodstawowa-33",
+      "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+      "level": "podstawowy",
+      "number": "33",
+      "page": 22,
+      "type": "open",
+      "issues": [
+        "odpowiedz_zdaniem"
+      ],
+      "fix_file": "fixes/fixes_NN.json",
+      "question": "Liczby rzeczywiste $x$ i $z$ spełniają warunek $2x+z=1$. Wyznacz takie wartości $x$ i $z$, dla których wyrażenie $x^{2}+z^{2}+7xz$ przyjmuje największą wartość. Podaj tę największą wartość."
+    }
+  ]
 }
