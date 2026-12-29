@@ -1,0 +1,841 @@
+{
+ "p-2019majmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\log_{\\sqrt{2}}2$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$4$",
+   "C": "$\\sqrt{2}$",
+   "D": "$\\frac{1}{2}$"
+  },
+  "answer": "A",
+  "solution": "Szukamy wykładnika potęgi, do której trzeba podnieść $\\sqrt{2}$, aby otrzymać $2$:\n$\\left(\\sqrt{2}\\right)^{2}=2$\nZatem $\\log_{\\sqrt{2}}2=2$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Liczba naturalna $n=2^{14}\\cdot 5^{15}$ w zapisie dziesiętnym ma",
+  "options": {
+   "A": "$14$ cyfr",
+   "B": "$15$ cyfr",
+   "C": "$16$ cyfr",
+   "D": "$30$ cyfr"
+  },
+  "answer": "B",
+  "solution": "Łączymy potęgi o tym samym wykładniku:\n$2^{14}\\cdot 5^{15}=2^{14}\\cdot 5^{14}\\cdot 5=(2\\cdot 5)^{14}\\cdot 5=5\\cdot 10^{14}$\nJest to cyfra $5$, po której stoi $14$ zer, więc liczba ma $15$ cyfr.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W pewnym banku prowizja od udzielanych kredytów hipotecznych przez cały styczeń była równa $4\\%$. Na początku lutego ten bank obniżył wysokość prowizji od wszystkich kredytów o $1$ punkt procentowy. Oznacza to, że prowizja od kredytów hipotecznych w tym banku zmniejszyła się o",
+  "options": {
+   "A": "$1\\%$",
+   "B": "$25\\%$",
+   "C": "$33\\%$",
+   "D": "$75\\%$"
+  },
+  "answer": "B",
+  "solution": "Prowizja zmniejszyła się z $4\\%$ do $3\\%$, czyli o $1$ punkt procentowy.\nObliczamy, jaki to procent początkowej prowizji:\n$\\frac{1}{4}\\cdot 100\\%=25\\%$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równość $\\frac{1}{4}+\\frac{1}{5}+\\frac{1}{a}=1$ jest prawdziwa dla",
+  "options": {
+   "A": "$a=\\frac{11}{20}$",
+   "B": "$a=\\frac{8}{9}$",
+   "C": "$a=\\frac{9}{8}$",
+   "D": "$a=\\frac{20}{11}$"
+  },
+  "answer": "D",
+  "solution": "Obliczamy $\\frac{1}{a}$:\n$\\frac{1}{a}=1-\\frac{1}{4}-\\frac{1}{5}=\\frac{20-5-4}{20}=\\frac{11}{20}$\nLiczba $a$ jest odwrotnością liczby $\\frac{11}{20}$, więc $a=\\frac{20}{11}$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Para liczb $x=2$ i $y=2$ jest rozwiązaniem układu równań $\\begin{cases} ax+y=4 \\\\ -2x+3y=2a \\end{cases}$ dla",
+  "options": {
+   "A": "$a=-1$",
+   "B": "$a=1$",
+   "C": "$a=-2$",
+   "D": "$a=2$"
+  },
+  "answer": "B",
+  "solution": "Podstawiamy $x=2$ i $y=2$ do pierwszego równania:\n$2a+2=4$\n$a=1$\nSprawdzamy drugie równanie dla $a=1$:\n$-2\\cdot 2+3\\cdot 2=2$ oraz $2a=2$\nOba równania są spełnione dla $a=1$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $\\frac{(x-1)(x+2)}{x-3}=0$",
+  "options": {
+   "A": "ma trzy różne rozwiązania: $x=1$, $x=3$, $x=-2$.",
+   "B": "ma trzy różne rozwiązania: $x=-1$, $x=-3$, $x=2$.",
+   "C": "ma dwa różne rozwiązania: $x=1$, $x=-2$.",
+   "D": "ma dwa różne rozwiązania: $x=-1$, $x=2$."
+  },
+  "answer": "C",
+  "solution": "Mianownik musi być różny od zera, więc $x\\ne 3$.\nUłamek jest równy $0$, gdy jego licznik jest równy $0$:\n$(x-1)(x+2)=0$\n$x=1$ lub $x=-2$\nObie liczby należą do dziedziny, więc równanie ma dwa rozwiązania: $x=1$, $x=-2$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Miejscem zerowym funkcji liniowej $f$ określonej wzorem $f(x)=3(x+1)-6\\sqrt{3}$ jest liczba",
+  "options": {
+   "A": "$3-6\\sqrt{3}$",
+   "B": "$1-6\\sqrt{3}$",
+   "C": "$2\\sqrt{3}-1$",
+   "D": "$2\\sqrt{3}-\\frac{1}{3}$"
+  },
+  "answer": "C",
+  "solution": "Rozwiązujemy równanie $f(x)=0$:\n$3(x+1)-6\\sqrt{3}=0$\n$3(x+1)=6\\sqrt{3}$\n$x+1=2\\sqrt{3}$\n$x=2\\sqrt{3}-1$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(2,-4)$. Liczby $0$ i $4$ to miejsca zerowe funkcji $f$.\n[[FIG:p-2019majmaturapodstawowa-f8]]\nZbiorem wartości funkcji $f$ jest przedział",
+  "options": {
+   "A": "$(-\\infty ,0\\rangle $",
+   "B": "$\\langle 0,4\\rangle $",
+   "C": "$\\langle -4,+\\infty )$",
+   "D": "$\\langle 4,+\\infty )$"
+  },
+  "answer": "C",
+  "solution": "Ramiona paraboli są skierowane w górę, więc najmniejszą wartość funkcja przyjmuje w wierzchołku $W=(2,-4)$. Jest ona równa $-4$. Funkcja przyjmuje też wszystkie wartości większe od $-4$.\nZbiorem wartości jest przedział $\\langle -4,+\\infty )$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(2,-4)$. Liczby $0$ i $4$ to miejsca zerowe funkcji $f$.\n[[FIG:p-2019majmaturapodstawowa-f8]]\nNajwiększa wartość funkcji $f$ w przedziale $\\langle 1,4\\rangle $ jest równa",
+  "options": {
+   "A": "$-3$",
+   "B": "$-4$",
+   "C": "$4$",
+   "D": "$0$"
+  },
+  "answer": "D",
+  "solution": "Ramiona paraboli są skierowane w górę, więc największa wartość w przedziale $\\langle 1,4\\rangle $ jest na jednym z jego końców.\nOś symetrii to prosta $x=2$. Liczba $4$ leży dalej od $2$ niż liczba $1$, więc największą wartość funkcja przyjmuje dla $x=4$.\nLiczba $4$ jest miejscem zerowym, więc $f(4)=0$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment paraboli będącej wykresem funkcji kwadratowej $f$. Wierzchołkiem tej paraboli jest punkt $W=(2,-4)$. Liczby $0$ i $4$ to miejsca zerowe funkcji $f$.\n[[FIG:p-2019majmaturapodstawowa-f8]]\nOsią symetrii wykresu funkcji $f$ jest prosta o równaniu",
+  "options": {
+   "A": "$y=-4$",
+   "B": "$x=-4$",
+   "C": "$y=2$",
+   "D": "$x=2$"
+  },
+  "answer": "D",
+  "solution": "Oś symetrii paraboli jest prostą pionową przechodzącą przez wierzchołek $W=(2,-4)$. Ma więc równanie $x=2$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W ciągu arytmetycznym $(a_{n})$, określonym dla $n\\ge 1$, dane są dwa wyrazy: $a_{1}=7$ i $a_{8}=-49$. Suma ośmiu początkowych wyrazów tego ciągu jest równa",
+  "options": {
+   "A": "$-168$",
+   "B": "$-189$",
+   "C": "$-21$",
+   "D": "$-42$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na sumę początkowych wyrazów ciągu arytmetycznego:\n$S_{8}=\\frac{a_{1}+a_{8}}{2}\\cdot 8$\n$S_{8}=\\frac{7-49}{2}\\cdot 8=-21\\cdot 8=-168$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest ciąg geometryczny $(a_{n})$, określony dla $n\\ge 1$. Wszystkie wyrazy tego ciągu są dodatnie i spełniony jest warunek $\\frac{a_{5}}{a_{3}}=\\frac{1}{9}$. Iloraz tego ciągu jest równy",
+  "options": {
+   "A": "$\\frac{1}{3}$",
+   "B": "$\\frac{1}{\\sqrt{3}}$",
+   "C": "$3$",
+   "D": "$\\sqrt{3}$"
+  },
+  "answer": "A",
+  "solution": "Wyraz $a_{5}$ otrzymujemy z $a_{3}$, mnożąc dwa razy przez iloraz $q$:\n$a_{5}=a_{3}\\cdot q^{2}$\n$q^{2}=\\frac{a_{5}}{a_{3}}=\\frac{1}{9}$\nWszystkie wyrazy są dodatnie, więc $q>0$ i $q=\\frac{1}{3}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Sinus kąta ostrego $\\alpha $ jest równy $\\frac{4}{5}$. Wtedy",
+  "options": {
+   "A": "$\\cos \\alpha =\\frac{5}{4}$",
+   "B": "$\\cos \\alpha =\\frac{1}{5}$",
+   "C": "$\\cos \\alpha =\\frac{9}{25}$",
+   "D": "$\\cos \\alpha =\\frac{3}{5}$"
+  },
+  "answer": "D",
+  "solution": "Korzystamy z jedynki trygonometrycznej:\n$\\cos ^{2}\\alpha =1-\\sin ^{2}\\alpha =1-\\frac{16}{25}=\\frac{9}{25}$\nKąt $\\alpha $ jest ostry, więc $\\cos \\alpha >0$ i $\\cos \\alpha =\\frac{3}{5}$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Punkty $D$ i $E$ leżą na okręgu opisanym na trójkącie równobocznym $ABC$ (zobacz rysunek). Odcinek $CD$ jest średnicą tego okręgu. Kąt wpisany $DEB$ ma miarę $\\alpha $.\n[[FIG:p-2019majmaturapodstawowa-f14]]\nZatem",
+  "options": {
+   "A": "$\\alpha =30^{\\circ}$",
+   "B": "$\\alpha <30^{\\circ}$",
+   "C": "$\\alpha >45^{\\circ}$",
+   "D": "$\\alpha =45^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Kąty wpisane $DEB$ i $DCB$ są oparte na tym samym łuku $DB$, więc są równe.\nŚrednica $CD$ zawiera wysokość trójkąta równobocznego $ABC$, a ta dzieli kąt $ACB$ na połowy:\n$|\\angle DCB|=\\frac{1}{2}\\cdot 60^{\\circ}=30^{\\circ}$\nZatem $\\alpha =30^{\\circ}$.\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "15",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dane są dwa okręgi: okrąg o środku w punkcie $O$ i promieniu $5$ oraz okrąg o środku w punkcie $P$ i promieniu $3$. Odcinek $OP$ ma długość $16$. Prosta $AB$ jest styczna do tych okręgów w punktach $A$ i $B$. Ponadto prosta $AB$ przecina odcinek $OP$ w punkcie $K$ (zobacz rysunek).\n[[FIG:p-2019majmaturapodstawowa-f15]]\nWtedy",
+  "options": {
+   "A": "$|OK|=6$",
+   "B": "$|OK|=8$",
+   "C": "$|OK|=10$",
+   "D": "$|OK|=12$"
+  },
+  "answer": "C",
+  "solution": "Promienie poprowadzone do punktów styczności są prostopadłe do stycznej. Trójkąty $OAK$ i $PBK$ mają więc kąty proste oraz równe kąty wierzchołkowe przy $K$, czyli są podobne:\n$\\frac{|OK|}{|PK|}=\\frac{|OA|}{|PB|}=\\frac{5}{3}$\nOznaczmy $|OK|=5x$ i $|PK|=3x$. Ponieważ $|OP|=16$:\n$5x+3x=16$\n$x=2$\nZatem $|OK|=5\\cdot 2=10$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "16",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest romb o boku długości $4$ i kącie rozwartym $150^{\\circ}$. Pole tego rombu jest równe",
+  "options": {
+   "A": "$8$",
+   "B": "$12$",
+   "C": "$8\\sqrt{3}$",
+   "D": "$16$"
+  },
+  "answer": "A",
+  "solution": "Pole rombu o boku $a$ i kącie $\\alpha $ jest równe $a^{2}\\sin \\alpha $:\n$P=4^{2}\\cdot \\sin 150^{\\circ}=16\\cdot \\sin 30^{\\circ}=16\\cdot \\frac{1}{2}=8$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Proste o równaniach $y=(2m+2)x-2019$ oraz $y=(3m-3)x+2019$ są równoległe, gdy",
+  "options": {
+   "A": "$m=-1$",
+   "B": "$m=0$",
+   "C": "$m=1$",
+   "D": "$m=5$"
+  },
+  "answer": "D",
+  "solution": "Proste są równoległe, gdy mają równe współczynniki kierunkowe:\n$2m+2=3m-3$\n$m=5$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Prosta o równaniu $y=ax+b$ jest prostopadła do prostej o równaniu $y=-4x+1$ i przechodzi przez punkt $P=\\left(\\frac{1}{2},0\\right)$, gdy",
+  "options": {
+   "A": "$a=-4$ i $b=-2$",
+   "B": "$a=\\frac{1}{4}$ i $b=-\\frac{1}{8}$",
+   "C": "$a=-4$ i $b=2$",
+   "D": "$a=\\frac{1}{4}$ i $b=\\frac{1}{2}$"
+  },
+  "answer": "B",
+  "solution": "Iloczyn współczynników kierunkowych prostych prostopadłych jest równy $-1$:\n$-4a=-1$\n$a=\\frac{1}{4}$\nPunkt $P=\\left(\\frac{1}{2},0\\right)$ należy do prostej $y=\\frac{1}{4}x+b$:\n$0=\\frac{1}{4}\\cdot \\frac{1}{2}+b$\n$b=-\\frac{1}{8}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "19",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment wykresu funkcji liniowej $f$. Na wykresie tej funkcji leżą punkty $A=(0,4)$ i $B=(2,2)$.\n[[FIG:p-2019majmaturapodstawowa-f19]]\nObrazem prostej $AB$ w symetrii względem początku układu współrzędnych jest wykres funkcji $g$ określonej wzorem",
+  "options": {
+   "A": "$g(x)=x+4$",
+   "B": "$g(x)=x-4$",
+   "C": "$g(x)=-x-4$",
+   "D": "$g(x)=-x+4$"
+  },
+  "answer": "C",
+  "solution": "W symetrii względem początku układu współrzędnych obie współrzędne punktu zmieniają znak:\n$A=(0,4)$ przechodzi na $A'=(0,-4)$\n$B=(2,2)$ przechodzi na $B'=(-2,-2)$\nWspółczynnik kierunkowy prostej $A'B'$:\n$a=\\frac{-2-(-4)}{-2-0}=-1$\nProsta przecina oś $Oy$ w punkcie $(0,-4)$, więc $g(x)=-x-4$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "20",
+  "page": 10,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są punkty o współrzędnych $A=(-2,5)$ oraz $B=(4,-1)$. Średnica okręgu wpisanego w kwadrat o boku $AB$ jest równa",
+  "options": {
+   "A": "$12$",
+   "B": "$6$",
+   "C": "$6\\sqrt{2}$",
+   "D": "$2\\sqrt{6}$"
+  },
+  "answer": "C",
+  "solution": "Średnica okręgu wpisanego w kwadrat jest równa bokowi tego kwadratu, czyli $|AB|$:\n$|AB|=\\sqrt{(4+2)^{2}+(-1-5)^{2}}$\n$|AB|=\\sqrt{36+36}=\\sqrt{72}=6\\sqrt{2}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Pudełko w kształcie prostopadłościanu ma wymiary $5$ dm $\\times $ $3$ dm $\\times $ $2$ dm (zobacz rysunek).\n[[FIG:p-2019majmaturapodstawowa-f21]]\nPrzekątna $KL$ tego prostopadłościanu jest – z dokładnością do $0{,}01$ dm – równa",
+  "options": {
+   "A": "$5{,}83$ dm",
+   "B": "$6{,}16$ dm",
+   "C": "$3{,}61$ dm",
+   "D": "$5{,}39$ dm"
+  },
+  "answer": "B",
+  "solution": "Kwadrat długości przekątnej prostopadłościanu jest równy sumie kwadratów długości jego krawędzi:\n$|KL|^{2}=5^{2}+3^{2}+2^{2}=38$\n$|KL|=\\sqrt{38}\\approx 6{,}16$ dm\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "22",
+  "page": 12,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Promień kuli i promień podstawy stożka są równe $4$. Pole powierzchni kuli jest równe polu powierzchni całkowitej stożka. Długość tworzącej stożka jest równa",
+  "options": {
+   "A": "$8$",
+   "B": "$4$",
+   "C": "$16$",
+   "D": "$12$"
+  },
+  "answer": "D",
+  "solution": "Pole powierzchni kuli:\n$4\\pi \\cdot 4^{2}=64\\pi $\nOznaczmy tworzącą stożka przez $l$. Pole powierzchni całkowitej stożka:\n$\\pi \\cdot 4^{2}+\\pi \\cdot 4\\cdot l=16\\pi +4\\pi l$\nPorównujemy pola:\n$16\\pi +4\\pi l=64\\pi $\n$4l=48$\n$l=12$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "23",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Mediana zestawu sześciu danych liczb: $4$, $8$, $21$, $a$, $16$, $25$, jest równa $14$. Zatem",
+  "options": {
+   "A": "$a=7$",
+   "B": "$a=12$",
+   "C": "$a=14$",
+   "D": "$a=20$"
+  },
+  "answer": "B",
+  "solution": "Zestaw ma $6$ liczb, więc mediana jest średnią arytmetyczną trzeciej i czwartej liczby w kolejności rosnącej.\nLiczby bez $a$ to: $4$, $8$, $16$, $21$, $25$. Mediana $14$ jest mniejsza od $16$, więc trzecią liczbą musi być $a$, a czwartą $16$:\n$\\frac{a+16}{2}=14$\n$a+16=28$\n$a=12$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "24",
+  "page": 12,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wszystkich liczb pięciocyfrowych, w których występują wyłącznie cyfry $0$, $2$, $5$, jest",
+  "options": {
+   "A": "$12$",
+   "B": "$36$",
+   "C": "$162$",
+   "D": "$243$"
+  },
+  "answer": "C",
+  "solution": "Pierwszą cyfrą nie może być $0$, więc wybieramy ją na $2$ sposoby ($2$ lub $5$).\nKażdą z pozostałych czterech cyfr wybieramy na $3$ sposoby.\nZ reguły mnożenia takich liczb jest\n$2\\cdot 3\\cdot 3\\cdot 3\\cdot 3=162$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "25",
+  "page": 12,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W pudełku jest $40$ kul. Wśród nich jest $35$ kul białych, a pozostałe to kule czerwone. Prawdopodobieństwo wylosowania każdej kuli jest takie samo. Z pudełka losujemy jedną kulę. Prawdopodobieństwo zdarzenia polegającego na tym, że otrzymamy kulę czerwoną, jest równe",
+  "options": {
+   "A": "$\\frac{1}{8}$",
+   "B": "$\\frac{1}{5}$",
+   "C": "$\\frac{1}{40}$",
+   "D": "$\\frac{1}{35}$"
+  },
+  "answer": "A",
+  "solution": "Obliczamy liczbę kul czerwonych:\n$40-35=5$\nLosujemy jedną z $40$ kul, więc\n$P=\\frac{5}{40}=\\frac{1}{8}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "26",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\left(x^{3}-8\\right)\\left(x^{2}-4x-5\\right)=0$.",
+  "options": null,
+  "answer": "$x=-1$, $x=2$, $x=5$",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$.\nPierwszy czynnik:\n$x^{3}-8=0$\n$x^{3}=8$\n$x=2$\nDrugi czynnik:\n$x^{2}-4x-5=0$\n$\\Delta =(-4)^{2}-4\\cdot 1\\cdot (-5)=36$\n$x_{1}=\\frac{4-6}{2}=-1$\n$x_{2}=\\frac{4+6}{2}=5$\nOdpowiedź: rozwiązaniami równania są liczby $-1$, $2$ i $5$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "27",
+  "page": 15,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $3x^{2}-16x+16>0$.",
+  "options": null,
+  "answer": "$x\\in \\left(-\\infty ,\\frac{4}{3}\\right)\\cup (4,+\\infty )$",
+  "solution": "Obliczamy miejsca zerowe trójmianu:\n$\\Delta =(-16)^{2}-4\\cdot 3\\cdot 16=256-192=64$\n$\\sqrt{\\Delta }=8$\n$x_{1}=\\frac{16-8}{6}=\\frac{4}{3}$\n$x_{2}=\\frac{16+8}{6}=4$\nRamiona paraboli są skierowane w górę, więc wartości dodatnie są na zewnątrz miejsc zerowych.\nOdpowiedź: $x\\in \\left(-\\infty ,\\frac{4}{3}\\right)\\cup (4,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "28",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla dowolnych liczb rzeczywistych $a$ i $b$ prawdziwa jest nierówność $3a^{2}-2ab+3b^{2}\\ge 0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (suma kwadratów)\nRozdzielamy składniki tak, aby otrzymać kwadrat różnicy:\n$3a^{2}-2ab+3b^{2}$\n$=2a^{2}+\\left(a^{2}-2ab+b^{2}\\right)+2b^{2}$\n$=2a^{2}+(a-b)^{2}+2b^{2}$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc każdy z tych trzech składników jest nieujemny. Ich suma też jest nieujemna, czyli $3a^{2}-2ab+3b^{2}\\ge 0$ dla dowolnych liczb rzeczywistych $a$ i $b$. To kończy dowód.\nSposób II (wyróżnik)\nTraktujemy lewą stronę jako trójmian kwadratowy zmiennej $a$, w którym $b$ jest ustaloną liczbą:\n$\\Delta =(-2b)^{2}-4\\cdot 3\\cdot 3b^{2}$\n$\\Delta =4b^{2}-36b^{2}=-32b^{2}\\le 0$\nWspółczynnik przy $a^{2}$ jest równy $3>0$, więc ramiona paraboli są skierowane w górę. Trójmian ma co najwyżej jedno miejsce zerowe, więc nie przyjmuje wartości ujemnych. Nierówność jest prawdziwa dla dowolnych liczb rzeczywistych $a$ i $b$. To kończy dowód.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "29",
+  "page": 17,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest okrąg o środku w punkcie $S$ i promieniu $r$. Na przedłużeniu cięciwy $AB$ poza punkt $B$ odłożono odcinek $BC$ równy promieniowi danego okręgu. Przez punkty $C$ i $S$ poprowadzono prostą. Prosta $CS$ przecina dany okrąg w punktach $D$ i $E$ (zobacz rysunek). Wykaż, że jeżeli miara kąta $ACS$ jest równa $\\alpha $, to miara kąta $ASD$ jest równa $3\\alpha $.\n[[FIG:p-2019majmaturapodstawowa-f29]]",
+  "options": null,
+  "answer": "",
+  "solution": "Odcinki $BC$ i $BS$ mają długość $r$, więc trójkąt $CSB$ jest równoramienny i\n$|\\angle BSC|=|\\angle BCS|=\\alpha $\nKąt $ABS$ jest kątem zewnętrznym trójkąta $CSB$, więc jest równy sumie dwóch kątów wewnętrznych do niego nieprzyległych:\n$|\\angle ABS|=\\alpha +\\alpha =2\\alpha $\nOdcinki $AS$ i $BS$ są promieniami, więc trójkąt $ABS$ jest równoramienny i\n$|\\angle BAS|=|\\angle ABS|=2\\alpha $\nKąt $ASD$ jest kątem zewnętrznym trójkąta $ACS$, więc\n$|\\angle ASD|=|\\angle CAS|+|\\angle ACS|$\n$|\\angle ASD|=2\\alpha +\\alpha =3\\alpha $\nTo kończy dowód.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "30",
+  "page": 18,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Ze zbioru liczb $\\{1,2,3,4,5\\}$ losujemy dwa razy po jednej liczbie ze zwracaniem. Oblicz prawdopodobieństwo zdarzenia $A$ polegającego na wylosowaniu liczb, których iloczyn jest liczbą nieparzystą.",
+  "options": null,
+  "answer": "$\\frac{9}{25}$",
+  "solution": "Losujemy ze zwracaniem, więc wszystkich wyników jest\n$|\\Omega |=5\\cdot 5=25$\nIloczyn jest nieparzysty, gdy obie wylosowane liczby są nieparzyste. Liczby nieparzyste w zbiorze to $1$, $3$, $5$, więc\n$|A|=3\\cdot 3=9$\nZatem\n$P(A)=\\frac{9}{25}$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{9}{25}$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "31",
+  "page": 19,
+  "points": 2,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W trapezie prostokątnym $ABCD$ dłuższa podstawa $AB$ ma długość $8$. Przekątna $AC$ tego trapezu ma długość $4$ i tworzy z krótszą podstawą trapezu kąt o mierze $30^{\\circ}$ (zobacz rysunek). Oblicz długość przekątnej $BD$ tego trapezu.\n[[FIG:p-2019majmaturapodstawowa-f31]]",
+  "options": null,
+  "answer": "$2\\sqrt{17}$",
+  "solution": "Trójkąt $ACD$ jest prostokątny, a kąt $ACD$ ma miarę $30^{\\circ}$. Obliczamy wysokość trapezu $AD$:\n$\\frac{|AD|}{|AC|}=\\sin 30^{\\circ}$\n$|AD|=4\\cdot \\frac{1}{2}=2$\nTrójkąt $ABD$ też jest prostokątny. Z twierdzenia Pitagorasa:\n$|BD|^{2}=|AD|^{2}+|AB|^{2}$\n$|BD|^{2}=2^{2}+8^{2}=68$\n$|BD|=\\sqrt{68}=2\\sqrt{17}$\nOdpowiedź: przekątna $BD$ ma długość $2\\sqrt{17}$.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "32",
+  "page": 20,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Ciąg arytmetyczny $(a_{n})$ jest określony dla każdej liczby naturalnej $n\\ge 1$. Różnicą tego ciągu jest liczba $r=-4$, a średnia arytmetyczna początkowych sześciu wyrazów tego ciągu: $a_{1}$, $a_{2}$, $a_{3}$, $a_{4}$, $a_{5}$, $a_{6}$, jest równa $16$.\na) Oblicz pierwszy wyraz tego ciągu.\nb) Oblicz liczbę $k$, dla której $a_{k}=-78$.",
+  "options": null,
+  "answer": "a) $a_{1}=26$, b) $k=27$",
+  "solution": "a) Średnia sześciu wyrazów jest równa $16$, więc ich suma to\n$S_{6}=6\\cdot 16=96$\nKorzystamy ze wzoru na sumę początkowych wyrazów ciągu arytmetycznego:\n$S_{6}=\\frac{2a_{1}+5r}{2}\\cdot 6=3(2a_{1}+5r)$\n$3(2a_{1}-20)=96$\n$2a_{1}-20=32$\n$a_{1}=26$\nb) Korzystamy ze wzoru na $k$-ty wyraz ciągu:\n$a_{k}=a_{1}+(k-1)r$\n$-78=26-4(k-1)$\n$4(k-1)=104$\n$k-1=26$\n$k=27$\nOdpowiedź: a) $a_{1}=26$, b) $k=27$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "33",
+  "page": 22,
+  "points": 4,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dany jest punkt $A=(-18,10)$. Prosta o równaniu $y=3x$ jest symetralną odcinka $AB$. Wyznacz współrzędne punktu $B$.",
+  "options": null,
+  "answer": "$B=\\left(\\frac{102}{5},-\\frac{14}{5}\\right)$",
+  "solution": "Symetralna odcinka $AB$ jest do niego prostopadła i przechodzi przez jego środek.\nProsta $AB$ jest prostopadła do prostej $y=3x$, więc jej współczynnik kierunkowy jest równy $-\\frac{1}{3}$:\n$y=-\\frac{1}{3}x+b$\nDo tej prostej należy punkt $A=(-18,10)$:\n$10=6+b$\n$b=4$\nŚrodek $S$ odcinka $AB$ jest punktem przecięcia prostych $y=3x$ i $y=-\\frac{1}{3}x+4$:\n$3x=-\\frac{1}{3}x+4$\n$\\frac{10}{3}x=4$\n$x=\\frac{6}{5}$\n$y=3\\cdot \\frac{6}{5}=\\frac{18}{5}$\nZatem $S=\\left(\\frac{6}{5},\\frac{18}{5}\\right)$. Oznaczmy $B=(x_{B},y_{B})$:\n$\\frac{-18+x_{B}}{2}=\\frac{6}{5}$, więc $x_{B}=\\frac{12}{5}+18=\\frac{102}{5}$\n$\\frac{10+y_{B}}{2}=\\frac{18}{5}$, więc $y_{B}=\\frac{36}{5}-10=-\\frac{14}{5}$\nOdpowiedź: $B=\\left(\\frac{102}{5},-\\frac{14}{5}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "34",
+  "page": 24,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Długość krawędzi podstawy ostrosłupa prawidłowego czworokątnego jest równa $6$. Pole powierzchni całkowitej tego ostrosłupa jest cztery razy większe od pola jego podstawy. Kąt $\\alpha $ jest kątem nachylenia krawędzi bocznej tego ostrosłupa do płaszczyzny podstawy (zobacz rysunek). Oblicz cosinus kąta $\\alpha $.\n[[FIG:p-2019majmaturapodstawowa-f34]]",
+  "options": null,
+  "answer": "$\\frac{\\sqrt{5}}{5}$",
+  "solution": "Oznaczmy: $h$ – wysokość ściany bocznej, $b$ – krawędź boczna, $O$ – środek podstawy.\nPole podstawy jest równe $P_{p}=6^{2}=36$. Pole powierzchni całkowitej jest cztery razy większe, więc pole powierzchni bocznej to\n$P_{b}=4\\cdot 36-36=108$\nŚciany boczne są czterema jednakowymi trójkątami:\n$4\\cdot \\frac{1}{2}\\cdot 6\\cdot h=108$\n$12h=108$\n$h=9$\nWysokość ściany bocznej dzieli krawędź podstawy na połowy. Z twierdzenia Pitagorasa:\n$b^{2}=9^{2}+3^{2}=90$\n$b=3\\sqrt{10}$\nOdcinek $AO$ jest połową przekątnej kwadratu:\n$|AO|=\\frac{6\\sqrt{2}}{2}=3\\sqrt{2}$\nKąt $\\alpha $ leży w trójkącie prostokątnym $AOS$:\n$\\cos \\alpha =\\frac{|AO|}{b}=\\frac{3\\sqrt{2}}{3\\sqrt{10}}=\\frac{1}{\\sqrt{5}}=\\frac{\\sqrt{5}}{5}$\nOdpowiedź: $\\cos \\alpha =\\frac{\\sqrt{5}}{5}$.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019 (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

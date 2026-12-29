@@ -1,0 +1,75 @@
+{
+ "p-2019majmaturastarapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, stara matura)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Promień $AS$ podstawy walca jest równy połowie wysokości $OS$ tego walca. Sinus kąta $OAS$ (zobacz rysunek) jest równy\n[[FIG:p-2019majmaturastarapodstawowa-f21]]",
+  "options": {
+   "A": "$\\frac{\\sqrt{5}}{2}$",
+   "B": "$\\frac{2\\sqrt{5}}{5}$",
+   "C": "$\\frac{1}{2}$",
+   "D": "$1$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy promień podstawy przez $r$. Wysokość walca jest wtedy równa $2r$.\nTrójkąt $OAS$ jest prostokątny (kąt prosty przy $S$). Z twierdzenia Pitagorasa:\n$|OA|^{2}=r^{2}+(2r)^{2}=5r^{2}$\n$|OA|=r\\sqrt{5}$\nOdcinek $OS$ leży naprzeciw kąta $OAS$, więc\n$\\sin |\\angle OAS|=\\frac{2r}{r\\sqrt{5}}=\\frac{2}{\\sqrt{5}}=\\frac{2\\sqrt{5}}{5}$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019, stara matura (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturastarapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, stara matura)",
+  "number": "22",
+  "page": 12,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Podstawą ostrosłupa prawidłowego czworokątnego $ABCDS$ jest kwadrat $ABCD$. Wszystkie ściany boczne tego ostrosłupa są trójkątami równobocznymi.\n[[FIG:p-2019majmaturastarapodstawowa-f22]]\nMiara kąta $SAC$ jest równa",
+  "options": {
+   "A": "$90^{\\circ}$",
+   "B": "$75^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "$45^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Ściany boczne są trójkątami równobocznymi, więc krawędzie boczne mają taką samą długość $a$ jak krawędź podstawy.\nW trójkącie $SAC$ mamy $|SA|=|SC|=a$, a $|AC|=a\\sqrt{2}$ jest przekątną kwadratu. Ponieważ\n$a^{2}+a^{2}=\\left(a\\sqrt{2}\\right)^{2}$,\ntrójkąt $SAC$ jest prostokątny i równoramienny, z kątem prostym przy $S$. Jego kąty ostre mają po $45^{\\circ}$, więc $|\\angle SAC|=45^{\\circ}$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, maj 2019, stara matura (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2019majmaturastarapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, stara matura)",
+  "number": "26",
+  "page": 14,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $x^{3}-5x^{2}-9x+45=0$.",
+  "options": null,
+  "answer": "$x=-3$, $x=3$, $x=5$",
+  "solution": "Grupujemy wyrazy i wyłączamy wspólny czynnik przed nawias:\n$x^{2}(x-5)-9(x-5)=0$\n$(x-5)\\left(x^{2}-9\\right)=0$\n$(x-5)(x-3)(x+3)=0$\nIloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x=5$ lub $x=3$, lub $x=-3$\nOdpowiedź: rozwiązaniami równania są liczby $-3$, $3$ i $5$.",
+  "has_figure": false,
+  "_note": "CKE, maj 2019, stara matura (MMA-P1_1P-192, wersja I); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

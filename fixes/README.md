@@ -124,6 +124,8 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 `fixes_83.json` – 2 nowe zadania ze starej matury z maja 2018 (18 i 27); pozostałe 32 są w `arkusze_powtorki.json`. Różnice bez wpływu na wynik: w zadaniu 7 odpowiedź B podaje $x=0$, $x=2$ zamiast $x=0$, $x=-2$, a w zadaniu 14 kąt nazwano $LMK$ zamiast $LKM$ (na rysunku $\alpha$ jest przy $K$).
 `fixes_84.json` – 34 nowe zadania: czerwiec 2018, poziom podstawowy (termin dodatkowy, `MMA-P1_1P-183`).
 `fixes_85.json` – 33 nowe zadania: sierpień 2018, poziom podstawowy (termin poprawkowy, `MMA-P1_1P-184`). Zadanie 12 jest powtórką zadania 10 z czerwca 2018 (`arkusze_powtorki.json`), tylko odpowiedzi są w innej kolejności: w sierpniu poprawna jest D, w czerwcu B.
+`fixes_86.json` – 34 nowe zadania: maj 2019, poziom podstawowy (termin główny, formuła 2015, `MMA-P1_1P-192`).
+`fixes_87.json` – 3 nowe zadania ze starej matury z maja 2019 (21, 22 i 26); pozostałe 31 jest w `arkusze_powtorki.json`.
 
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.

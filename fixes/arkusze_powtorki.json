@@ -190,6 +190,39 @@
   ]},
   {"level": "podstawowy", "sheet": "Sierpień 2018 (poprawkowy, formuła 2015)", "points": 50, "tasks": [
    {"task": "p-2018czerwiecmaturapodstawowa-10", "number": "12", "page": 6}
+  ]},
+  {"level": "podstawowy", "sheet": "Maj 2019 (główny, stara matura)", "points": 50, "tasks": [
+   {"task": "p-2019majmaturapodstawowa-1", "number": "1", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-2", "number": "2", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-3", "number": "3", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-4", "number": "4", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-5", "number": "5", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-6", "number": "6", "page": 2},
+   {"task": "p-2019majmaturapodstawowa-7", "number": "7", "page": 4},
+   {"task": "p-2019majmaturapodstawowa-8", "number": "8", "page": 4},
+   {"task": "p-2019majmaturapodstawowa-9", "number": "9", "page": 4},
+   {"task": "p-2019majmaturapodstawowa-10", "number": "10", "page": 4},
+   {"task": "p-2019majmaturapodstawowa-11", "number": "11", "page": 6},
+   {"task": "p-2019majmaturapodstawowa-12", "number": "12", "page": 6},
+   {"task": "p-2019majmaturapodstawowa-13", "number": "13", "page": 6},
+   {"task": "p-2019majmaturapodstawowa-14", "number": "14", "page": 6},
+   {"task": "p-2019majmaturapodstawowa-15", "number": "15", "page": 8},
+   {"task": "p-2019majmaturapodstawowa-16", "number": "16", "page": 8},
+   {"task": "p-2019majmaturapodstawowa-17", "number": "17", "page": 8},
+   {"task": "p-2019majmaturapodstawowa-18", "number": "18", "page": 8},
+   {"task": "p-2019majmaturapodstawowa-19", "number": "19", "page": 10},
+   {"task": "p-2019majmaturapodstawowa-20", "number": "20", "page": 10},
+   {"task": "p-2019majmaturapodstawowa-23", "number": "23", "page": 12},
+   {"task": "p-2019majmaturapodstawowa-24", "number": "24", "page": 12},
+   {"task": "p-2019majmaturapodstawowa-25", "number": "25", "page": 12},
+   {"task": "p-2019majmaturapodstawowa-27", "number": "27", "page": 15},
+   {"task": "p-2019majmaturapodstawowa-28", "number": "28", "page": 16},
+   {"task": "p-2019majmaturapodstawowa-29", "number": "29", "page": 17},
+   {"task": "p-2019majmaturapodstawowa-30", "number": "30", "page": 18},
+   {"task": "p-2019majmaturapodstawowa-31", "number": "31", "page": 19},
+   {"task": "p-2019majmaturapodstawowa-32", "number": "32", "page": 20},
+   {"task": "p-2019majmaturapodstawowa-33", "number": "33", "page": 22},
+   {"task": "p-2019majmaturapodstawowa-34", "number": "34", "page": 24}
   ]}
  ]
 }
