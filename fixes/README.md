@@ -112,6 +112,10 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_77.json` – 5 nowych zadań (26, 27, 28, 31, 33): maj 2016, stara matura, poziom podstawowy; pozostałe 29 zadań powtarza się z arkuszem formuły 2015 (`arkusze_powtorki.json`). Mają etykietę formuły 2015.
 
+`fixes_78.json` – 33 nowe zadania: czerwiec 2016, poziom podstawowy (termin dodatkowy, `MMA-P1_1P-163`). Ten sam arkusz obowiązywał w formule 2015 i w starej maturze.
+
+`fixes_79.json` – 34 nowe zadania: sierpień 2016, poziom podstawowy (termin poprawkowy, `MMA-P1_1P-164`). Ten sam arkusz obowiązywał w formule 2015 i w starej maturze.
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.

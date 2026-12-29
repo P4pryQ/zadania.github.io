@@ -1,0 +1,820 @@
+{
+ "p-2016czerwiecmaturapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{7^{6}\\cdot 6^{7}}{42^{6}}$ jest równa",
+  "options": {
+   "A": "$42^{36}$",
+   "B": "$42^{7}$",
+   "C": "$6$",
+   "D": "$1$"
+  },
+  "answer": "C",
+  "solution": "Rozkładamy mianownik: $42^{6}=(7\\cdot 6)^{6}=7^{6}\\cdot 6^{6}$.\nSkracamy $7^{6}$ i dzielimy potęgi o tej samej podstawie:\n$\\frac{7^{6}\\cdot 6^{7}}{7^{6}\\cdot 6^{6}}=6^{7-6}=6$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Cenę pewnego towaru podwyższono o $20\\%$, a następnie nową cenę tego towaru podwyższono o $30\\%$. Takie dwie podwyżki ceny tego towaru można zastąpić równoważną im jedną podwyżką",
+  "options": {
+   "A": "o $50\\%$",
+   "B": "o $56\\%$",
+   "C": "o $60\\%$",
+   "D": "o $66\\%$"
+  },
+  "answer": "B",
+  "solution": "Oznaczmy początkową cenę przez $x$. Po pierwszej podwyżce cena jest równa $1{,}2x$, a po drugiej\n$1{,}3\\cdot 1{,}2x=1{,}56x$\nCena wzrosła o $0{,}56x$, czyli o $56\\%$ ceny początkowej.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\sqrt[3]{3\\sqrt{3}}$ jest równa",
+  "options": {
+   "A": "$\\sqrt[6]{3}$",
+   "B": "$\\sqrt[4]{3}$",
+   "C": "$\\sqrt[3]{3}$",
+   "D": "$\\sqrt{3}$"
+  },
+  "answer": "D",
+  "solution": "Zapisujemy liczbę pod pierwiastkiem jako sześcian:\n$3\\sqrt{3}=(\\sqrt{3})^{2}\\cdot \\sqrt{3}=(\\sqrt{3})^{3}$\nZatem\n$\\sqrt[3]{3\\sqrt{3}}=\\sqrt[3]{(\\sqrt{3})^{3}}=\\sqrt{3}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Różnica $50001^{2}-49999^{2}$ jest równa",
+  "options": {
+   "A": "$2\\,000\\,000$",
+   "B": "$200\\,000$",
+   "C": "$20\\,000$",
+   "D": "$4$"
+  },
+  "answer": "B",
+  "solution": "Korzystamy ze wzoru na różnicę kwadratów:\n$50001^{2}-49999^{2}$\n$=(50001-49999)(50001+49999)$\n$=2\\cdot 100\\,000=200\\,000$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Najmniejsza wartość wyrażenia $(x-y)(x+y)$ dla $x,y\\in \\{2,3,4\\}$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$-24$",
+   "C": "$0$",
+   "D": "$-12$"
+  },
+  "answer": "D",
+  "solution": "Ze wzoru na różnicę kwadratów:\n$(x-y)(x+y)=x^{2}-y^{2}$\nWartość jest najmniejsza, gdy $x^{2}$ jest najmniejsze, a $y^{2}$ największe, czyli dla $x=2$ i $y=4$:\n$2^{2}-4^{2}=4-16=-12$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $\\log_{3}\\frac{3}{2}+\\log_{3}\\frac{2}{9}$ jest równa",
+  "options": {
+   "A": "$-1$",
+   "B": "$-2$",
+   "C": "$\\log_{3}\\frac{5}{11}$",
+   "D": "$\\log_{3}\\frac{31}{18}$"
+  },
+  "answer": "A",
+  "solution": "Suma logarytmów o tej samej podstawie jest równa logarytmowi iloczynu:\n$\\log_{3}\\left(\\frac{3}{2}\\cdot \\frac{2}{9}\\right)=\\log_{3}\\frac{1}{3}$\n$\\log_{3}\\frac{1}{3}=-1$, bo $3^{-1}=\\frac{1}{3}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Spośród liczb, które są rozwiązaniami równania $(x-8)(x^{2}-4)(x^{2}+16)=0$, wybrano największą i najmniejszą. Suma tych dwóch liczb jest równa",
+  "options": {
+   "A": "$12$",
+   "B": "$10$",
+   "C": "$6$",
+   "D": "$4$"
+  },
+  "answer": "C",
+  "solution": "Iloczyn jest równy $0$, gdy co najmniej jeden z czynników jest równy $0$:\n$x-8=0$, czyli $x=8$\n$x^{2}-4=0$, czyli $x=2$ lub $x=-2$\n$x^{2}+16=0$ nie ma rozwiązań, bo $x^{2}+16>0$ dla każdej liczby $x$.\nNajwiększe rozwiązanie to $8$, a najmniejsze to $-2$. Ich suma:\n$8+(-2)=6$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rozwiązaniem równania $\\frac{x-7}{x}=5$, gdzie $x\\ne 0$, jest liczba należąca do przedziału",
+  "options": {
+   "A": "$(-\\infty ,-2)$",
+   "B": "$\\langle -2,-1)$",
+   "C": "$\\langle -1,0)$",
+   "D": "$(0,+\\infty )$"
+  },
+  "answer": "B",
+  "solution": "Mnożymy obie strony równania przez $x\\ne 0$:\n$x-7=5x$\n$-4x=7$\n$x=-\\frac{7}{4}=-1{,}75$\nTa liczba należy do przedziału $\\langle -2,-1)$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ określona jest wzorem $f(x)=\\frac{2x^{3}}{x^{4}+1}$ dla każdej liczby rzeczywistej $x$. Wtedy liczba $f(-\\sqrt{2})$ jest równa",
+  "options": {
+   "A": "$-\\frac{8}{5}$",
+   "B": "$-\\frac{4\\sqrt{2}}{3}$",
+   "C": "$-\\frac{4\\sqrt{2}}{5}$",
+   "D": "$-\\frac{4}{3}$"
+  },
+  "answer": "C",
+  "solution": "Dla $x=-\\sqrt{2}$ obliczamy potęgi:\n$x^{3}=-2\\sqrt{2}$\n$x^{4}=4$\nPodstawiamy do wzoru:\n$f(-\\sqrt{2})=\\frac{2\\cdot (-2\\sqrt{2})}{4+1}=-\\frac{4\\sqrt{2}}{5}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dana jest funkcja kwadratowa $f(x)=-2(x+5)(x-11)$. Wskaż maksymalny przedział, w którym funkcja $f$ jest rosnąca.",
+  "options": {
+   "A": "$(-\\infty ,3\\rangle$",
+   "B": "$(-\\infty ,5\\rangle$",
+   "C": "$(-\\infty ,11\\rangle$",
+   "D": "$\\langle 6,+\\infty )$"
+  },
+  "answer": "A",
+  "solution": "Miejsca zerowe funkcji to $-5$ i $11$. Pierwsza współrzędna wierzchołka leży w połowie między nimi:\n$p=\\frac{-5+11}{2}=3$\nWspółczynnik przy $x^{2}$ jest równy $-2$, więc ramiona paraboli są skierowane w dół. Funkcja rośnie na lewo od wierzchołka, czyli w przedziale $(-\\infty ,3\\rangle$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 4,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n}=6(n-16)$ dla $n\\ge 1$. Suma dziesięciu początkowych wyrazów tego ciągu jest równa",
+  "options": {
+   "A": "$-54$",
+   "B": "$-126$",
+   "C": "$-630$",
+   "D": "$-270$"
+  },
+  "answer": "C",
+  "solution": "Wzór $a_{n}=6n-96$ jest wzorem ciągu arytmetycznego o różnicy $6$. Obliczamy pierwszy i dziesiąty wyraz:\n$a_{1}=6\\cdot (1-16)=-90$\n$a_{10}=6\\cdot (10-16)=-36$\nSuma dziesięciu początkowych wyrazów:\n$S_{10}=\\frac{a_{1}+a_{10}}{2}\\cdot 10=\\frac{-90-36}{2}\\cdot 10=-630$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 4,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest ciąg geometryczny $(a_{n})$, w którym $a_{1}=72$ i $a_{4}=9$. Iloraz $q$ tego ciągu jest równy",
+  "options": {
+   "A": "$q=\\frac{1}{2}$",
+   "B": "$q=\\frac{1}{6}$",
+   "C": "$q=\\frac{1}{4}$",
+   "D": "$q=\\frac{1}{8}$"
+  },
+  "answer": "A",
+  "solution": "Czwarty wyraz otrzymujemy z pierwszego, mnożąc trzy razy przez iloraz:\n$a_{4}=a_{1}\\cdot q^{3}$\n$9=72q^{3}$\n$q^{3}=\\frac{1}{8}$\n$q=\\frac{1}{2}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 4,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dany jest trapez $ABCD$, w którym przekątna $AC$ jest prostopadła do ramienia $BC$, $|AD|=|DC|$ oraz $|\\measuredangle ABC|=50^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2016czerwiecmaturapodstawowa-f13]]\nStąd wynika, że",
+  "options": {
+   "A": "$\\beta =100^{\\circ}$",
+   "B": "$\\beta =120^{\\circ}$",
+   "C": "$\\beta =110^{\\circ}$",
+   "D": "$\\beta =130^{\\circ}$"
+  },
+  "answer": "A",
+  "solution": "Trójkąt $ABC$ jest prostokątny, a kąt prosty ma przy wierzchołku $C$, więc\n$|\\measuredangle CAB|=90^{\\circ}-50^{\\circ}=40^{\\circ}$\nPodstawy $AB$ i $DC$ są równoległe, więc kąty naprzemianległe $CAB$ i $ACD$ są równe:\n$|\\measuredangle ACD|=40^{\\circ}$\nTrójkąt $ACD$ jest równoramienny ($|AD|=|DC|$), więc $|\\measuredangle DAC|=|\\measuredangle ACD|=40^{\\circ}$. Zatem\n$\\beta =180^{\\circ}-2\\cdot 40^{\\circ}=100^{\\circ}$\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku $O$ (zobacz rysunek).\n[[FIG:p-2016czerwiecmaturapodstawowa-f14]]\nMiary zaznaczonych kątów $\\alpha$ i $\\beta$ są odpowiednio równe",
+  "options": {
+   "A": "$\\alpha =36^{\\circ},\\ \\beta =72^{\\circ}$",
+   "B": "$\\alpha =54^{\\circ},\\ \\beta =72^{\\circ}$",
+   "C": "$\\alpha =36^{\\circ},\\ \\beta =108^{\\circ}$",
+   "D": "$\\alpha =72^{\\circ},\\ \\beta =72^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Kąt środkowy $DOC$ i kąt wpisany $DAC$ są oparte na tym samym łuku, więc\n$\\alpha =2\\cdot 36^{\\circ}=72^{\\circ}$\nW trójkącie $ACD$ dwa kąty mają po $36^{\\circ}$, więc\n$|\\measuredangle ADC|=180^{\\circ}-2\\cdot 36^{\\circ}=108^{\\circ}$\nCzworokąt $ABCD$ jest wpisany w okrąg, więc suma jego przeciwległych kątów jest równa $180^{\\circ}$:\n$\\beta =180^{\\circ}-108^{\\circ}=72^{\\circ}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Słoń waży $5$ ton, a waga mrówki jest równa $0{,}5$ grama. Ile razy słoń jest cięższy od mrówki?",
+  "options": {
+   "A": "$10^{6}$",
+   "B": "$10^{7}$",
+   "C": "$10$",
+   "D": "$10^{8}$"
+  },
+  "answer": "B",
+  "solution": "Zamieniamy tony na gramy. Jedna tona to $1000$ kg, a kilogram to $1000$ g, więc\n$5\\text{ t}=5\\cdot 10^{3}\\cdot 10^{3}\\text{ g}=5\\cdot 10^{6}\\text{ g}$\nDzielimy przez wagę mrówki:\n$\\frac{5\\cdot 10^{6}}{0{,}5}=10\\cdot 10^{6}=10^{7}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 6,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Każde z ramion trójkąta równoramiennego ma długość $20$. Kąt zawarty między ramionami tego trójkąta ma miarę $150^{\\circ}$. Pole tego trójkąta jest równe",
+  "options": {
+   "A": "$100$",
+   "B": "$200$",
+   "C": "$100\\sqrt{3}$",
+   "D": "$100\\sqrt{2}$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na pole trójkąta z sinusem kąta między bokami:\n$P=\\frac{1}{2}\\cdot 20\\cdot 20\\cdot \\sin 150^{\\circ}$\n$\\sin 150^{\\circ}=\\sin 30^{\\circ}=\\frac{1}{2}$, więc\n$P=200\\cdot \\frac{1}{2}=100$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "17",
+  "page": 6,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Prosta określona wzorem $y=ax+1$ jest symetralną odcinka $AB$, gdzie $A=(-3,2)$ i $B=(1,4)$. Wynika stąd, że",
+  "options": {
+   "A": "$a=-\\frac{1}{2}$",
+   "B": "$a=\\frac{1}{2}$",
+   "C": "$a=-2$",
+   "D": "$a=2$"
+  },
+  "answer": "C",
+  "solution": "Symetralna odcinka przechodzi przez jego środek. Środek odcinka $AB$:\n$\\left(\\frac{-3+1}{2},\\frac{2+4}{2}\\right)=(-1,3)$\nPodstawiamy współrzędne środka do równania $y=ax+1$:\n$3=-a+1$\n$a=-2$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Układ równań $\\begin{cases}y=-ax+2a\\\\ y=\\frac{b}{3}x-2\\end{cases}$ nie ma rozwiązań dla",
+  "options": {
+   "A": "$a=-1$ i $b=-3$",
+   "B": "$a=1$ i $b=3$",
+   "C": "$a=1$ i $b=-3$",
+   "D": "$a=-1$ i $b=3$"
+  },
+  "answer": "C",
+  "solution": "Układ nie ma rozwiązań, gdy proste o tych równaniach są równoległe i różne, czyli mają równe współczynniki kierunkowe i różne wyrazy wolne:\n$-a=\\frac{b}{3}$, czyli $b=-3a$\n$2a\\ne -2$, czyli $a\\ne -1$\nWarunek $b=-3a$ spełniają pary z odpowiedzi C ($a=1$, $b=-3$) i D ($a=-1$, $b=3$). Dla $a=-1$ proste się pokrywają i układ ma nieskończenie wiele rozwiązań. Zostaje $a=1$ i $b=-3$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Do pewnej liczby $a$ dodano $54$. Otrzymaną sumę podzielono przez $2$. W wyniku tego działania otrzymano liczbę dwa razy większą od liczby $a$. Zatem",
+  "options": {
+   "A": "$a=27$",
+   "B": "$a=18$",
+   "C": "$a=24$",
+   "D": "$a=36$"
+  },
+  "answer": "B",
+  "solution": "Zapisujemy treść zadania równaniem:\n$\\frac{a+54}{2}=2a$\n$a+54=4a$\n$3a=54$\n$a=18$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Podstawą ostrosłupa prawidłowego czworokątnego $ABCDS$ jest kwadrat $ABCD$. Wszystkie ściany boczne tego ostrosłupa są trójkątami równobocznymi. Miara kąta $ASC$ jest równa",
+  "options": {
+   "A": "$45^{\\circ}$",
+   "B": "$30^{\\circ}$",
+   "C": "$75^{\\circ}$",
+   "D": "$90^{\\circ}$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy krawędź podstawy przez $a$. Ściany boczne są trójkątami równobocznymi, więc krawędzie boczne też mają długość $a$.\nTrójkąt $ASC$ ma boki $|AS|=|SC|=a$ i $|AC|=a\\sqrt{2}$ (przekątna kwadratu). Zachodzi równość\n$a^{2}+a^{2}=(a\\sqrt{2})^{2}$\nZ twierdzenia odwrotnego do twierdzenia Pitagorasa trójkąt $ASC$ jest prostokątny, a kąt prosty leży naprzeciw boku $AC$, czyli\n$|\\measuredangle ASC|=90^{\\circ}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "21",
+  "page": 8,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Rzucamy trzy razy symetryczną monetą. Niech $p$ oznacza prawdopodobieństwo otrzymania dokładnie jednego orła w tych trzech rzutach. Wtedy",
+  "options": {
+   "A": "$0\\le p<0{,}25$",
+   "B": "$0{,}25\\le p\\le 0{,}4$",
+   "C": "$0{,}4<p\\le 0{,}5$",
+   "D": "$p>0{,}5$"
+  },
+  "answer": "B",
+  "solution": "Każdy rzut ma $2$ możliwe wyniki, więc wszystkich wyników jest $2^{3}=8$.\nDokładnie jeden orzeł jest w wynikach: $(O,R,R)$, $(R,O,R)$, $(R,R,O)$, czyli w $3$ przypadkach. Zatem\n$p=\\frac{3}{8}=0{,}375$\nTa liczba spełnia warunek $0{,}25\\le p\\le 0{,}4$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "22",
+  "page": 8,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Średnia arytmetyczna czterech liczb: $x-1$, $3x$, $5x+1$ i $7x$ jest równa $72$. Wynika stąd, że",
+  "options": {
+   "A": "$x=9$",
+   "B": "$x=10$",
+   "C": "$x=17$",
+   "D": "$x=18$"
+  },
+  "answer": "D",
+  "solution": "Zapisujemy średnią arytmetyczną:\n$\\frac{(x-1)+3x+(5x+1)+7x}{4}=72$\n$\\frac{16x}{4}=72$\n$4x=72$\n$x=18$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawione są dwie proste równoległe $k$ i $l$ o równaniach $y=ax+b$ oraz $y=mx+n$. Początek układu współrzędnych leży między tymi prostymi.\n[[FIG:p-2016czerwiecmaturapodstawowa-f23]]\nZatem",
+  "options": {
+   "A": "$a\\cdot m>0$ i $b\\cdot n>0$",
+   "B": "$a\\cdot m>0$ i $b\\cdot n<0$",
+   "C": "$a\\cdot m<0$ i $b\\cdot n>0$",
+   "D": "$a\\cdot m<0$ i $b\\cdot n<0$"
+  },
+  "answer": "B",
+  "solution": "Proste są równoległe, więc mają równe współczynniki kierunkowe: $a=m$. Obie proste opadają, więc $a<0$ i $m<0$, a iloczyn dwóch liczb ujemnych jest dodatni:\n$a\\cdot m>0$\nProsta $k$ przecina oś $Oy$ powyżej początku układu współrzędnych, więc $b>0$. Prosta $l$ przecina ją poniżej, więc $n<0$. Zatem\n$b\\cdot n<0$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są dwie sumy algebraiczne $3x^{3}-2x$ oraz $-3x^{2}-2$. Iloczyn tych sum jest równy",
+  "options": {
+   "A": "$-9x^{5}+4x$",
+   "B": "$-9x^{6}+6x^{3}-6x^{2}+4x$",
+   "C": "$-9x^{5}+6x^{3}-6x^{2}+4x$",
+   "D": "$-9x^{6}+4x$"
+  },
+  "answer": "A",
+  "solution": "Mnożymy każdy składnik pierwszej sumy przez każdy składnik drugiej:\n$(3x^{3}-2x)(-3x^{2}-2)$\n$=-9x^{5}-6x^{3}+6x^{3}+4x$\n$=-9x^{5}+4x$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Podobieństwo i twierdzenia",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Punkty $D$ i $E$ są środkami przyprostokątnych $AC$ i $BC$ trójkąta prostokątnego $ABC$. Punkty $F$ i $G$ leżą na przeciwprostokątnej $AB$ tak, że odcinki $DF$ i $EG$ są do niej prostopadłe (zobacz rysunek). Pole trójkąta $BGE$ jest równe $1$, a pole trójkąta $AFD$ jest równe $4$.\n[[FIG:p-2016czerwiecmaturapodstawowa-f25]]\nZatem pole trójkąta $ABC$ jest równe",
+  "options": {
+   "A": "$12$",
+   "B": "$16$",
+   "C": "$18$",
+   "D": "$20$"
+  },
+  "answer": "D",
+  "solution": "Oznaczmy pole trójkąta $ABC$ przez $P$.\nTrójkąty $AFD$ i $ACB$ są prostokątne i mają wspólny kąt przy wierzchołku $A$, więc są podobne. Przeciwprostokątne to $AD$ i $AB$, więc skala podobieństwa jest równa $\\frac{|AD|}{|AB|}=\\frac{|AC|}{2|AB|}$. Stosunek pól to kwadrat skali:\n$\\frac{4}{P}=\\frac{|AC|^{2}}{4|AB|^{2}}$\nTak samo trójkąty $BGE$ i $BCA$ są podobne w skali $\\frac{|BE|}{|AB|}=\\frac{|BC|}{2|AB|}$:\n$\\frac{1}{P}=\\frac{|BC|^{2}}{4|AB|^{2}}$\nDodajemy równości stronami i korzystamy z twierdzenia Pitagorasa $|AC|^{2}+|BC|^{2}=|AB|^{2}$:\n$\\frac{5}{P}=\\frac{|AC|^{2}+|BC|^{2}}{4|AB|^{2}}=\\frac{1}{4}$\n$P=20$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\frac{2x+1}{2x}=\\frac{2x+1}{x+1}$, gdzie $x\\ne -1$ i $x\\ne 0$.",
+  "options": null,
+  "answer": "$x=-\\frac{1}{2}$, $x=1$",
+  "solution": "Mnożymy na krzyż i przenosimy wszystko na jedną stronę:\n$(2x+1)(x+1)=2x(2x+1)$\n$(2x+1)(x+1)-2x(2x+1)=0$\nWyłączamy wspólny czynnik $2x+1$ przed nawias:\n$(2x+1)(x+1-2x)=0$\n$(2x+1)(1-x)=0$\n$2x+1=0$ lub $1-x=0$\n$x=-\\frac{1}{2}$ lub $x=1$\nObie liczby są różne od $-1$ i od $0$.\nOdpowiedź: $x=-\\frac{1}{2}$ lub $x=1$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dane są proste o równaniach $y=x+2$ oraz $y=-3x+b$, które przecinają się w punkcie leżącym na osi $Oy$ układu współrzędnych. Oblicz pole trójkąta, którego dwa boki zawierają się w danych prostych, a trzeci jest zawarty w osi $Ox$.",
+  "options": null,
+  "answer": "$\\frac{8}{3}$",
+  "solution": "Prosta $y=x+2$ przecina oś $Oy$ w punkcie $(0,2)$. Druga prosta też przechodzi przez ten punkt, więc $b=2$ i ma równanie $y=-3x+2$.\nObliczamy punkty przecięcia prostych z osią $Ox$:\n$x+2=0$, czyli $x=-2$\n$-3x+2=0$, czyli $x=\\frac{2}{3}$\nWierzchołkami trójkąta są punkty $(-2,0)$, $\\left(\\frac{2}{3},0\\right)$ i $(0,2)$.\nPodstawa trójkąta ma długość $\\frac{2}{3}-(-2)=\\frac{8}{3}$, a wysokość jest równa $2$. Pole:\n$P=\\frac{1}{2}\\cdot \\frac{8}{3}\\cdot 2=\\frac{8}{3}$\nOdpowiedź: pole trójkąta jest równe $\\frac{8}{3}$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla dowolnych liczb rzeczywistych $x$, $y$ prawdziwa jest nierówność\n$x^{4}+y^{4}+x^{2}+y^{2}\\ge 2(x^{3}+y^{3})$.",
+  "options": null,
+  "answer": "",
+  "solution": "Przenosimy wszystko na lewą stronę i grupujemy wyrazy. Nierówność jest równoważna kolejno:\n$x^{4}-2x^{3}+x^{2}+y^{4}-2y^{3}+y^{2}\\ge 0$\n$x^{2}(x^{2}-2x+1)+y^{2}(y^{2}-2y+1)\\ge 0$\n$x^{2}(x-1)^{2}+y^{2}(y-1)^{2}\\ge 0$\nKwadrat każdej liczby rzeczywistej jest nieujemny, więc $x^{2}(x-1)^{2}\\ge 0$ i $y^{2}(y-1)^{2}\\ge 0$.\nSuma liczb nieujemnych jest nieujemna, więc ostatnia nierówność jest prawdziwa, a z nią także równoważna jej nierówność wyjściowa. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest trapez prostokątny $ABCD$ o podstawach $AB$ i $CD$ oraz wysokości $AD$. Dwusieczna kąta $ABC$ przecina ramię $AD$ w punkcie $E$ oraz dwusieczną kąta $BCD$ w punkcie $F$ (zobacz rysunek).\n[[FIG:p-2016czerwiecmaturapodstawowa-f29]]\nWykaż, że w czworokącie $CDEF$ sumy miar przeciwległych kątów są sobie równe.",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy $|\\measuredangle ABC|=2\\alpha$ i $|\\measuredangle BCD|=2\\beta$. Podstawy $AB$ i $CD$ są równoległe, więc suma kątów przy ramieniu $BC$ jest równa $180^{\\circ}$:\n$2\\alpha +2\\beta =180^{\\circ}$\n$\\alpha +\\beta =90^{\\circ}$\nDwusieczne dzielą te kąty na połowy, więc w trójkącie $BCF$ mamy $|\\measuredangle CBF|=\\alpha$ i $|\\measuredangle BCF|=\\beta$. Zatem\n$|\\measuredangle BFC|=180^{\\circ}-(\\alpha +\\beta )=90^{\\circ}$\nPunkty $B$, $F$, $E$ leżą na jednej prostej, więc kąt $CFE$ jest przyległy do kąta $BFC$:\n$|\\measuredangle CFE|=180^{\\circ}-90^{\\circ}=90^{\\circ}$\nOdcinek $AD$ jest wysokością trapezu, więc kąt $CDE$ też jest prosty. Suma tych dwóch przeciwległych kątów czworokąta $CDEF$:\n$|\\measuredangle CDE|+|\\measuredangle CFE|=180^{\\circ}$\nSuma wszystkich kątów czworokąta jest równa $360^{\\circ}$, więc suma dwóch pozostałych kątów przeciwległych jest równa\n$|\\measuredangle DCF|+|\\measuredangle DEF|=360^{\\circ}-180^{\\circ}=180^{\\circ}$\nObie sumy są równe $180^{\\circ}$. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W trójkącie $ABC$ dane są długości boków $|AB|=15$ i $|AC|=12$ oraz $\\cos \\alpha =\\frac{4}{5}$, gdzie $\\alpha =\\measuredangle BAC$. Na bokach $AB$ i $AC$ tego trójkąta obrano punkty odpowiednio $D$ i $E$ takie, że $|BD|=2|AD|$ i $|AE|=2|CE|$ (zobacz rysunek).\n[[FIG:p-2016czerwiecmaturapodstawowa-f30]]\nOblicz pole\na) trójkąta $ADE$.\nb) czworokąta $BCED$.",
+  "options": null,
+  "answer": "a) $12$, b) $42$",
+  "solution": "Obliczamy sinus kąta $\\alpha$. Kąt o dodatnim cosinusie jest ostry, więc $\\sin \\alpha >0$:\n$\\sin \\alpha =\\sqrt{1-\\left(\\frac{4}{5}\\right)^{2}}=\\sqrt{\\frac{9}{25}}=\\frac{3}{5}$\nZ równości $|BD|=2|AD|$ wynika, że odcinek $AD$ to $\\frac{1}{3}$ boku $AB$:\n$|AD|=\\frac{1}{3}\\cdot 15=5$\nZ równości $|AE|=2|CE|$ wynika, że odcinek $AE$ to $\\frac{2}{3}$ boku $AC$:\n$|AE|=\\frac{2}{3}\\cdot 12=8$\na) Pole trójkąta $ADE$:\n$P_{ADE}=\\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\frac{3}{5}=12$\nb) Pole trójkąta $ABC$:\n$P_{ABC}=\\frac{1}{2}\\cdot 15\\cdot 12\\cdot \\frac{3}{5}=54$\nCzworokąt $BCED$ powstaje przez odcięcie trójkąta $ADE$ od trójkąta $ABC$:\n$P_{BCED}=54-12=42$\nOdpowiedź: pole trójkąta $ADE$ jest równe $12$, a pole czworokąta $BCED$ jest równe $42$.",
+  "has_figure": true,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "31",
+  "page": 18,
+  "points": 5,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest ciąg arytmetyczny $(a_{n})$ określony dla każdej liczby naturalnej $n\\ge 1$, w którym $a_{1}+a_{2}+a_{3}+a_{4}=2016$ oraz $a_{5}+a_{6}+a_{7}+\\ldots +a_{12}=2016$. Oblicz pierwszy wyraz, różnicę oraz najmniejszy dodatni wyraz ciągu $(a_{n})$.",
+  "options": null,
+  "answer": "$a_{1}=567$, $r=-42$, $21$",
+  "solution": "Oznaczmy różnicę ciągu przez $r$. Suma czterech początkowych wyrazów:\n$a_{1}+(a_{1}+r)+(a_{1}+2r)+(a_{1}+3r)=2016$\n$4a_{1}+6r=2016$\nSuma dwunastu początkowych wyrazów jest równa $2016+2016=4032$:\n$\\frac{2a_{1}+11r}{2}\\cdot 12=4032$\n$12a_{1}+66r=4032$\nPierwsze równanie mnożymy przez $3$ i odejmujemy od drugiego:\n$12a_{1}+18r=6048$\n$48r=-2016$\n$r=-42$\nPodstawiamy do pierwszego równania:\n$4a_{1}=2016+252$\n$a_{1}=567$\nWzór na $n$-ty wyraz:\n$a_{n}=567+(n-1)\\cdot (-42)=609-42n$\nSzukamy wyrazów dodatnich:\n$609-42n>0$\n$n<14{,}5$\nCiąg jest malejący, więc najmniejszym dodatnim wyrazem jest $a_{14}$:\n$a_{14}=609-42\\cdot 14=21$\nOdpowiedź: $a_{1}=567$, $r=-42$, a najmniejszy dodatni wyraz ciągu jest równy $21$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "32",
+  "page": 19,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest stożek o objętości $8\\pi$, w którym stosunek wysokości do promienia podstawy jest równy $3:8$. Oblicz pole powierzchni bocznej tego stożka.",
+  "options": null,
+  "answer": "$2\\sqrt{73}\\pi$",
+  "solution": "Oznaczmy promień podstawy przez $r$, a wysokość przez $h$. Z treści zadania\n$h=\\frac{3}{8}r$\nPodstawiamy do wzoru na objętość:\n$\\frac{1}{3}\\pi r^{2}\\cdot \\frac{3}{8}r=8\\pi$\n$\\frac{r^{3}}{8}=8$\n$r^{3}=64$\n$r=4$\nZatem $h=\\frac{3}{8}\\cdot 4=\\frac{3}{2}$.\nTworzącą $l$ obliczamy z twierdzenia Pitagorasa:\n$l^{2}=4^{2}+\\left(\\frac{3}{2}\\right)^{2}=16+\\frac{9}{4}=\\frac{73}{4}$\n$l=\\frac{\\sqrt{73}}{2}$\nPole powierzchni bocznej:\n$P_{b}=\\pi rl=\\pi \\cdot 4\\cdot \\frac{\\sqrt{73}}{2}=2\\sqrt{73}\\pi$\nOdpowiedź: pole powierzchni bocznej jest równe $2\\sqrt{73}\\pi$.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016czerwiecmaturapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 4,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Zadania z kontekstem (układy, tekstowe)",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rejsowy samolot z Warszawy do Rzymu przelatuje nad Austrią każdorazowo tą samą trasą z taką samą zakładaną prędkością przelotową. We wtorek jego średnia prędkość była o $10\\%$ większa niż prędkość przelotowa, a w czwartek średnia prędkość była o $10\\%$ mniejsza od zakładanej prędkości przelotowej. Czas przelotu nad Austrią w czwartek różnił się od wtorkowego o $12$ minut. Jak długo trwał przelot tego samolotu nad Austrią we wtorek?",
+  "options": null,
+  "answer": "$54$ minuty",
+  "solution": "Oznaczmy:\n$v$ – zakładana prędkość przelotowa,\n$t$ – czas przelotu nad Austrią we wtorek (w minutach).\nWe wtorek prędkość była równa $1{,}1v$, a w czwartek $0{,}9v$. W czwartek samolot leciał wolniej, więc leciał dłużej: $t+12$ minut.\nTrasa nad Austrią była taka sama, a droga to prędkość razy czas:\n$1{,}1v\\cdot t=0{,}9v\\cdot (t+12)$\nDzielimy obie strony przez $v>0$ i mnożymy przez $10$:\n$11t=9(t+12)$\n$2t=108$\n$t=54$\nOdpowiedź: we wtorek przelot nad Austrią trwał $54$ minuty.",
+  "has_figure": false,
+  "_note": "CKE, czerwiec 2016, termin dodatkowy (MMA-P1_1P-163); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}

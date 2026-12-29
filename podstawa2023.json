@@ -75,14 +75,16 @@
       "p-2020czerwiecmaturapodstawowa-32",
       "p-2020kwiecienprobnapodstawowa-33",
       "p-2020wrzesienpoprawkowapodstawowa-34",
-      "p-2024czerwiecmaturapodstawowa-24"
+      "p-2024czerwiecmaturapodstawowa-24",
+      "p-2016sierpienpoprawkowapodstawowa-32"
     ],
     "Podstawa wymienia obrazy okręgów i wielokątów w symetrii (IX.5), a nie wprost obrazy prostych. Da się to zrobić, przekształcając dwa punkty prostej.": [
       "p-2023majmaturastarapodstawowa-25",
       "p-2024czerwiecmaturastarapodstawowa-22",
       "p-2025czerwiecmaturastarapodstawowa-21",
       "p-2022sierpienpoprawkowapodstawowa-24",
-      "p-2021czerwiecmaturapodstawowa-24"
+      "p-2021czerwiecmaturapodstawowa-24",
+      "p-2016sierpienpoprawkowapodstawowa-7"
     ],
     "Zakres podstawowy obejmuje wzajemne położenie prostych (IX.1), ale prosta prostopadła jest wymieniona wprost dopiero w rozszerzonym (IX.4).": [
       "p-2024majmaturapodstawowa-23",
@@ -148,7 +150,9 @@
       "p-2025sierpienpoprawkowapodstawowa-8",
       "p-2015majmaturapodstawowa-7",
       "p-2015sierpienpoprawkowapodstawowa-26",
-      "p-2016majmaturapodstawowa-9"
+      "p-2016majmaturapodstawowa-9",
+      "p-2016czerwiecmaturapodstawowa-8",
+      "p-2016czerwiecmaturapodstawowa-26"
     ]
   }
 }

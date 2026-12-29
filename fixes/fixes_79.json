@@ -1,0 +1,841 @@
+{
+ "p-2016sierpienpoprawkowapodstawowa-1": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Suma pięciu kolejnych liczb całkowitych jest równa $195$. Najmniejszą z tych liczb jest",
+  "options": {
+   "A": "$37$",
+   "B": "$38$",
+   "C": "$39$",
+   "D": "$40$"
+  },
+  "answer": "A",
+  "solution": "Oznaczmy najmniejszą z liczb przez $n$. Kolejne liczby to $n+1$, $n+2$, $n+3$, $n+4$. Suma wszystkich pięciu liczb jest równa $5n+1+2+3+4$, więc\n$5n+10=195$\n$5n=185$\n$n=37$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-2": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Procenty i zadania z kontekstem",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Buty, które kosztowały $220$ złotych, przeceniono i sprzedano za $176$ złotych. O ile procent obniżono cenę butów?",
+  "options": {
+   "A": "$80$",
+   "B": "$20$",
+   "C": "$22$",
+   "D": "$44$"
+  },
+  "answer": "B",
+  "solution": "Cenę obniżono o $220-176=44$ zł. Obliczamy, jaki to procent ceny początkowej:\n$\\frac{44}{220}\\cdot 100\\%=20\\%$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-3": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{4^{5}\\cdot 5^{4}}{20^{4}}$ jest równa",
+  "options": {
+   "A": "$4^{4}$",
+   "B": "$20^{16}$",
+   "C": "$20^{5}$",
+   "D": "$4$"
+  },
+  "answer": "D",
+  "solution": "Rozkładamy mianownik: $20^{4}=(4\\cdot 5)^{4}=4^{4}\\cdot 5^{4}$.\nSkracamy $5^{4}$ i dzielimy potęgi o tej samej podstawie:\n$\\frac{4^{5}\\cdot 5^{4}}{4^{4}\\cdot 5^{4}}=4^{5-4}=4$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-4": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{\\log_{3}729}{\\log_{6}36}$ jest równa",
+  "options": {
+   "A": "$\\log_{6}693$",
+   "B": "$3$",
+   "C": "$\\log_{\\frac{1}{2}}\\frac{81}{4}$",
+   "D": "$4$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy logarytmy z definicji:\n$\\log_{3}729=6$, bo $3^{6}=729$\n$\\log_{6}36=2$, bo $6^{2}=36$\nZatem\n$\\frac{\\log_{3}729}{\\log_{6}36}=\\frac{6}{2}=3$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-5": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Najmniejszą liczbą całkowitą spełniającą nierówność $\\frac{x}{5}+\\sqrt{7}>0$ jest",
+  "options": {
+   "A": "$-14$",
+   "B": "$-13$",
+   "C": "$13$",
+   "D": "$14$"
+  },
+  "answer": "B",
+  "solution": "Rozwiązujemy nierówność:\n$\\frac{x}{5}>-\\sqrt{7}$\n$x>-5\\sqrt{7}$\nSzacujemy: $5\\sqrt{7}=\\sqrt{175}$, a $13^{2}=169<175<196=14^{2}$, więc\n$13<5\\sqrt{7}<14$\n$-14<-5\\sqrt{7}<-13$\nNajmniejszą liczbą całkowitą większą od $-5\\sqrt{7}$ jest $-13$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-6": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "6",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja kwadratowa jest określona wzorem $f(x)=(x-1)(x-9)$. Wynika stąd, że funkcja $f$ jest rosnąca w przedziale",
+  "options": {
+   "A": "$\\langle 5,+\\infty )$",
+   "B": "$(-\\infty ,5\\rangle$",
+   "C": "$(-\\infty ,-5\\rangle$",
+   "D": "$\\langle -5,+\\infty )$"
+  },
+  "answer": "A",
+  "solution": "Miejsca zerowe funkcji to $1$ i $9$. Pierwsza współrzędna wierzchołka leży w połowie między nimi:\n$p=\\frac{1+9}{2}=5$\nWspółczynnik przy $x^{2}$ jest równy $1$, więc ramiona paraboli są skierowane w górę. Funkcja rośnie na prawo od wierzchołka, czyli w przedziale $\\langle 5,+\\infty )$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-7": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja liniowa",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest fragment wykresu funkcji liniowej $f$, przy czym $f(0)=-2$ i $f(1)=0$.\n[[FIG:p-2016sierpienpoprawkowapodstawowa-f7]]\nWykres funkcji $g$ jest symetryczny do wykresu funkcji $f$ względem początku układu współrzędnych. Funkcja $g$ jest określona wzorem",
+  "options": {
+   "A": "$g(x)=2x+2$",
+   "B": "$g(x)=2x-2$",
+   "C": "$g(x)=-2x+2$",
+   "D": "$g(x)=-2x-2$"
+  },
+  "answer": "A",
+  "solution": "Punkt symetryczny do $(x,y)$ względem początku układu współrzędnych to $(-x,-y)$.\nDo wykresu funkcji $f$ należą punkty $(0,-2)$ i $(1,0)$, więc do wykresu funkcji $g$ należą punkty $(0,2)$ i $(-1,0)$.\nZapisujemy $g(x)=ax+b$. Z punktu $(0,2)$ mamy $b=2$. Z punktu $(-1,0)$:\n$-a+2=0$\n$a=2$\nZatem $g(x)=2x+2$.\nOdpowiedź A.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-8": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "8",
+  "page": 4,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Pierwszy wyraz ciągu geometrycznego jest równy $8$, a czwarty wyraz tego ciągu jest równy $(-216)$. Iloraz tego ciągu jest równy",
+  "options": {
+   "A": "$-\\frac{224}{3}$",
+   "B": "$-3$",
+   "C": "$-9$",
+   "D": "$-27$"
+  },
+  "answer": "B",
+  "solution": "Czwarty wyraz otrzymujemy z pierwszego, mnożąc trzy razy przez iloraz:\n$a_{4}=a_{1}\\cdot q^{3}$\n$-216=8q^{3}$\n$q^{3}=-27$\n$q=-3$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-9": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "9",
+  "page": 4,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Kąt $\\alpha$ jest ostry i $\\sin \\alpha =\\frac{4}{5}$. Wtedy wartość wyrażenia $\\sin \\alpha -\\cos \\alpha$ jest równa",
+  "options": {
+   "A": "$\\frac{1}{5}$",
+   "B": "$\\frac{3}{5}$",
+   "C": "$\\frac{17}{25}$",
+   "D": "$\\frac{1}{25}$"
+  },
+  "answer": "A",
+  "solution": "Obliczamy cosinus z jedynki trygonometrycznej:\n$\\cos ^{2}\\alpha =1-\\left(\\frac{4}{5}\\right)^{2}=\\frac{9}{25}$\nKąt $\\alpha$ jest ostry, więc $\\cos \\alpha =\\frac{3}{5}$. Zatem\n$\\sin \\alpha -\\cos \\alpha =\\frac{4}{5}-\\frac{3}{5}=\\frac{1}{5}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-10": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "10",
+  "page": 4,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Jeśli funkcja kwadratowa $f(x)=x^{2}+2x+3a$ nie ma ani jednego miejsca zerowego, to liczba $a$ spełnia warunek",
+  "options": {
+   "A": "$a<-1$",
+   "B": "$-1\\le a<0$",
+   "C": "$0\\le a<\\frac{1}{3}$",
+   "D": "$a>\\frac{1}{3}$"
+  },
+  "answer": "D",
+  "solution": "Funkcja kwadratowa nie ma miejsc zerowych, gdy $\\Delta <0$:\n$\\Delta =2^{2}-4\\cdot 1\\cdot 3a=4-12a$\n$4-12a<0$\n$12a>4$\n$a>\\frac{1}{3}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-11": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "11",
+  "page": 6,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla każdej liczby całkowitej dodatniej $n$ suma $n$ początkowych wyrazów ciągu arytmetycznego $(a_{n})$ jest określona wzorem $S_{n}=2n^{2}+n$. Wtedy wyraz $a_{2}$ jest równy",
+  "options": {
+   "A": "$3$",
+   "B": "$6$",
+   "C": "$7$",
+   "D": "$10$"
+  },
+  "answer": "C",
+  "solution": "Suma dwóch początkowych wyrazów to $a_{1}+a_{2}$, a $S_{1}=a_{1}$, więc $a_{2}=S_{2}-S_{1}$.\n$S_{1}=2\\cdot 1^{2}+1=3$\n$S_{2}=2\\cdot 2^{2}+2=10$\n$a_{2}=10-3=7$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-12": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "12",
+  "page": 6,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Układy równań",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Układ równań $\\begin{cases}2x-3y=5\\\\ -4x+6y=-10\\end{cases}$",
+  "options": {
+   "A": "nie ma rozwiązań.",
+   "B": "ma dokładnie jedno rozwiązanie.",
+   "C": "ma dokładnie dwa rozwiązania.",
+   "D": "ma nieskończenie wiele rozwiązań."
+  },
+  "answer": "D",
+  "solution": "Mnożymy pierwsze równanie przez $-2$:\n$-4x+6y=-10$\nOtrzymaliśmy drugie równanie, więc oba opisują tę samą prostą. Każdy punkt tej prostej jest rozwiązaniem układu, więc układ ma nieskończenie wiele rozwiązań.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-13": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "13",
+  "page": 6,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\frac{|3-9|}{-3}$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$-2$",
+   "C": "$0$",
+   "D": "$-4$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy wartość bezwzględną:\n$|3-9|=|-6|=6$\nZatem\n$\\frac{|3-9|}{-3}=\\frac{6}{-3}=-2$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-14": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "14",
+  "page": 6,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na której z podanych prostych leżą wszystkie punkty o współrzędnych $(m-1,\\,2m+5)$, gdzie $m$ jest dowolną liczbą rzeczywistą?",
+  "options": {
+   "A": "$y=2x+5$",
+   "B": "$y=2x+6$",
+   "C": "$y=2x+7$",
+   "D": "$y=2x+8$"
+  },
+  "answer": "C",
+  "solution": "Oznaczmy współrzędne punktu przez $x=m-1$ i $y=2m+5$. Z pierwszej równości:\n$m=x+1$\nPodstawiamy do drugiej:\n$y=2(x+1)+5$\n$y=2x+7$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-15": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "15",
+  "page": 6,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Kąt rozwarcia stożka ma miarę $120^{\\circ}$, a tworząca tego stożka ma długość $6$. Promień podstawy stożka jest równy",
+  "options": {
+   "A": "$3$",
+   "B": "$6$",
+   "C": "$3\\sqrt{3}$",
+   "D": "$6\\sqrt{3}$"
+  },
+  "answer": "C",
+  "solution": "Wysokość stożka dzieli kąt rozwarcia na połowy. Tworząca, wysokość i promień podstawy są bokami trójkąta prostokątnego, w którym kąt między tworzącą i wysokością ma miarę $60^{\\circ}$, a promień leży naprzeciw tego kąta:\n$\\sin 60^{\\circ}=\\frac{r}{6}$\n$r=6\\cdot \\frac{\\sqrt{3}}{2}=3\\sqrt{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-16": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "16",
+  "page": 6,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $(\\operatorname{tg}60^{\\circ}+\\operatorname{tg}45^{\\circ})^{2}-\\sin 60^{\\circ}$ jest równa",
+  "options": {
+   "A": "$2-\\frac{3\\sqrt{3}}{2}$",
+   "B": "$2+\\frac{\\sqrt{3}}{2}$",
+   "C": "$4-\\frac{\\sqrt{3}}{2}$",
+   "D": "$4+\\frac{3\\sqrt{3}}{2}$"
+  },
+  "answer": "D",
+  "solution": "Podstawiamy $\\operatorname{tg}60^{\\circ}=\\sqrt{3}$, $\\operatorname{tg}45^{\\circ}=1$ i $\\sin 60^{\\circ}=\\frac{\\sqrt{3}}{2}$:\n$(\\sqrt{3}+1)^{2}-\\frac{\\sqrt{3}}{2}$\n$=3+2\\sqrt{3}+1-\\frac{\\sqrt{3}}{2}$\n$=4+\\frac{4\\sqrt{3}-\\sqrt{3}}{2}=4+\\frac{3\\sqrt{3}}{2}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-17": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "17",
+  "page": 8,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest walec, w którym promień podstawy jest równy $r$, a wysokość walca jest od tego promienia dwa razy większa. Objętość tego walca jest równa",
+  "options": {
+   "A": "$2\\pi r^{3}$",
+   "B": "$4\\pi r^{3}$",
+   "C": "$\\pi r^{2}(r+2)$",
+   "D": "$\\pi r^{2}(r-2)$"
+  },
+  "answer": "A",
+  "solution": "Wysokość walca jest równa $h=2r$. Podstawiamy do wzoru na objętość:\n$V=\\pi r^{2}h=\\pi r^{2}\\cdot 2r=2\\pi r^{3}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-18": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "18",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Przekątne równoległoboku mają długości $4$ i $8$, a kąt między tymi przekątnymi ma miarę $30^{\\circ}$. Pole tego równoległoboku jest równe",
+  "options": {
+   "A": "$32$",
+   "B": "$16$",
+   "C": "$12$",
+   "D": "$8$"
+  },
+  "answer": "D",
+  "solution": "Pole czworokąta wypukłego jest równe połowie iloczynu długości przekątnych i sinusa kąta między nimi:\n$P=\\frac{1}{2}\\cdot 4\\cdot 8\\cdot \\sin 30^{\\circ}$\n$P=16\\cdot \\frac{1}{2}=8$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-19": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "19",
+  "page": 8,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Punkty $A$, $B$, $C$ i $D$ leżą na okręgu o środku $S$. Cięciwa $CD$ przecina średnicę $AB$ tego okręgu w punkcie $E$ tak, że $|\\measuredangle BEC|=100^{\\circ}$. Kąt środkowy $ASC$ ma miarę $110^{\\circ}$ (zobacz rysunek).\n[[FIG:p-2016sierpienpoprawkowapodstawowa-f19]]\nKąt wpisany $BAD$ ma miarę",
+  "options": {
+   "A": "$15^{\\circ}$",
+   "B": "$20^{\\circ}$",
+   "C": "$25^{\\circ}$",
+   "D": "$30^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Kąt wpisany $ADC$ jest oparty na tym samym łuku co kąt środkowy $ASC$, więc\n$|\\measuredangle ADC|=\\frac{110^{\\circ}}{2}=55^{\\circ}$\nKąty $AED$ i $BEC$ są wierzchołkowe, więc\n$|\\measuredangle AED|=100^{\\circ}$\nW trójkącie $AED$ suma kątów jest równa $180^{\\circ}$:\n$|\\measuredangle EAD|=180^{\\circ}-100^{\\circ}-55^{\\circ}=25^{\\circ}$\nKąt $EAD$ to kąt $BAD$, więc $|\\measuredangle BAD|=25^{\\circ}$.\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-20": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "20",
+  "page": 8,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Okręgi o środkach $S_{1}=(3,4)$ oraz $S_{2}=(9,-4)$ i równych promieniach są styczne zewnętrznie. Promień każdego z tych okręgów jest równy",
+  "options": {
+   "A": "$8$",
+   "B": "$6$",
+   "C": "$5$",
+   "D": "$\\frac{5}{2}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy odległość środków okręgów:\n$|S_{1}S_{2}|=\\sqrt{(9-3)^{2}+(-4-4)^{2}}$\n$|S_{1}S_{2}|=\\sqrt{36+64}=10$\nOkręgi są styczne zewnętrznie, więc odległość środków jest równa sumie promieni:\n$2r=10$\n$r=5$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-21": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "21",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Graniastosłupy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Podstawą graniastosłupa prawidłowego czworokątnego jest kwadrat o boku długości $2$, a przekątna ściany bocznej ma długość $3$ (zobacz rysunek). Kąt, jaki tworzą przekątne ścian bocznych tego graniastosłupa wychodzące z jednego wierzchołka, ma miarę $\\alpha$.\n[[FIG:p-2016sierpienpoprawkowapodstawowa-f21]]\nWtedy wartość $\\sin \\frac{\\alpha }{2}$ jest równa",
+  "options": {
+   "A": "$\\frac{2}{3}$",
+   "B": "$\\frac{\\sqrt{7}}{3}$",
+   "C": "$\\frac{\\sqrt{7}}{7}$",
+   "D": "$\\frac{\\sqrt{2}}{3}$"
+  },
+  "answer": "D",
+  "solution": "Końce obu przekątnych ścian bocznych łączy przekątna górnej podstawy. Jest to przekątna kwadratu o boku $2$, więc ma długość $2\\sqrt{2}$.\nPowstaje trójkąt równoramienny o ramionach $3$, $3$, podstawie $2\\sqrt{2}$ i kącie $\\alpha$ między ramionami.\nWysokość poprowadzona na podstawę dzieli ten trójkąt na dwa przystające trójkąty prostokątne o przeciwprostokątnej $3$. Naprzeciw kąta $\\frac{\\alpha }{2}$ leży połowa podstawy, czyli $\\sqrt{2}$:\n$\\sin \\frac{\\alpha }{2}=\\frac{\\sqrt{2}}{3}$\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-22": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "22",
+  "page": 10,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Różnica liczby krawędzi i liczby wierzchołków ostrosłupa jest równa $11$. Podstawą tego ostrosłupa jest",
+  "options": {
+   "A": "dziesięciokąt.",
+   "B": "jedenastokąt.",
+   "C": "dwunastokąt.",
+   "D": "trzynastokąt."
+  },
+  "answer": "C",
+  "solution": "Niech podstawą ostrosłupa będzie $n$-kąt.\nKrawędzi jest $2n$: $n$ krawędzi podstawy i $n$ krawędzi bocznych.\nWierzchołków jest $n+1$: $n$ w podstawie i wierzchołek ostrosłupa.\nZ treści zadania:\n$2n-(n+1)=11$\n$n-1=11$\n$n=12$\nPodstawą jest dwunastokąt.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-23": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "23",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Statystyka (średnia, mediana, dominanta)",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Jeżeli do zestawu czterech danych: $4, 7, 8, x$ dołączymy liczbę $2$, to średnia arytmetyczna wzrośnie o $2$. Zatem",
+  "options": {
+   "A": "$x=-51$",
+   "B": "$x=-6$",
+   "C": "$x=10$",
+   "D": "$x=29$"
+  },
+  "answer": "A",
+  "solution": "Średnia czterech danych jest równa $\\frac{19+x}{4}$, a po dołączeniu liczby $2$ jest równa $\\frac{21+x}{5}$. Druga jest o $2$ większa:\n$\\frac{21+x}{5}=\\frac{19+x}{4}+2$\nMnożymy obie strony przez $20$:\n$4(21+x)=5(19+x)+40$\n$84+4x=135+5x$\n$x=-51$\nSprawdzenie: $\\frac{19-51}{4}=-8$ i $\\frac{21-51}{5}=-6$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-24": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "24",
+  "page": 10,
+  "points": 1,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ile jest wszystkich dwucyfrowych liczb naturalnych podzielnych przez $3$?",
+  "options": {
+   "A": "$12$",
+   "B": "$24$",
+   "C": "$29$",
+   "D": "$30$"
+  },
+  "answer": "D",
+  "solution": "Dwucyfrowe liczby podzielne przez $3$ to $12, 15, 18, \\ldots , 99$. Tworzą ciąg arytmetyczny o różnicy $3$, więc jest ich\n$\\frac{99-12}{3}+1=29+1=30$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-25": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "25",
+  "page": 10,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Doświadczenie losowe polega na rzucie dwiema symetrycznymi monetami i sześcienną kostką do gry. Prawdopodobieństwo zdarzenia polegającego na tym, że wynikiem rzutu są dwa orły i sześć oczek na kostce, jest równe",
+  "options": {
+   "A": "$\\frac{1}{48}$",
+   "B": "$\\frac{1}{24}$",
+   "C": "$\\frac{1}{12}$",
+   "D": "$\\frac{1}{3}$"
+  },
+  "answer": "B",
+  "solution": "Każda moneta daje $2$ możliwe wyniki, a kostka $6$. Z reguły mnożenia wszystkich wyników jest\n$2\\cdot 2\\cdot 6=24$\nZdarzeniu sprzyja tylko jeden wynik: orzeł, orzeł i sześć oczek. Prawdopodobieństwo jest więc równe $\\frac{1}{24}$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-26": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "26",
+  "page": 12,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Rozwiąż nierówność $3x^{2}-6x\\ge (x-2)(x-8)$.",
+  "options": null,
+  "answer": "$(-\\infty ,-4\\rangle \\cup \\langle 2,+\\infty )$",
+  "solution": "Wymnażamy nawiasy i przenosimy wszystko na lewą stronę:\n$3x^{2}-6x\\ge x^{2}-10x+16$\n$2x^{2}+4x-16\\ge 0$\n$x^{2}+2x-8\\ge 0$\nObliczamy miejsca zerowe trójmianu:\n$\\Delta =2^{2}-4\\cdot 1\\cdot (-8)=36$, $\\sqrt{\\Delta }=6$\n$x_{1}=\\frac{-2-6}{2}=-4$, $x_{2}=\\frac{-2+6}{2}=2$\nRamiona paraboli są skierowane w górę, więc trójmian jest nieujemny na zewnątrz miejsc zerowych, razem z nimi.\nOdpowiedź: $x\\in (-\\infty ,-4\\rangle \\cup \\langle 2,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-27": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "27",
+  "page": 13,
+  "points": 2,
+  "section": "Procenty i zadania tekstowe",
+  "topic": "Zadania z kontekstem (układy, tekstowe)",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Jeżeli do licznika pewnego nieskracalnego ułamka dodamy $32$, a mianownik pozostawimy niezmieniony, to otrzymamy liczbę $2$. Jeżeli natomiast od licznika i od mianownika tego ułamka odejmiemy $6$, to otrzymamy liczbę $\\frac{8}{17}$. Wyznacz ten ułamek.",
+  "options": null,
+  "answer": "$\\frac{14}{23}$",
+  "solution": "Oznaczmy licznik ułamka przez $x$, a mianownik przez $y$. Z treści zadania:\n$\\frac{x+32}{y}=2$, czyli $x=2y-32$\n$\\frac{x-6}{y-6}=\\frac{8}{17}$, czyli $17(x-6)=8(y-6)$\nPodstawiamy $x=2y-32$ do drugiego równania:\n$17(2y-38)=8y-48$\n$34y-646=8y-48$\n$26y=598$\n$y=23$\n$x=2\\cdot 23-32=14$\nUłamek $\\frac{14}{23}$ jest nieskracalny. Sprawdzenie: $\\frac{14+32}{23}=\\frac{46}{23}=2$ i $\\frac{14-6}{23-6}=\\frac{8}{17}$.\nOdpowiedź: szukany ułamek to $\\frac{14}{23}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-28": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "28",
+  "page": 14,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że jeżeli liczby rzeczywiste $a$, $b$, $c$ spełniają warunek $abc=1$, to\n$a^{-1}+b^{-1}+c^{-1}=ab+ac+bc$.",
+  "options": null,
+  "answer": "",
+  "solution": "Iloczyn $abc$ jest równy $1$, więc żadna z liczb $a$, $b$, $c$ nie jest równa $0$ i można przez nie dzielić.\nDzielimy obie strony równości $abc=1$ kolejno przez $a$, $b$ i $c$:\n$bc=\\frac{1}{a}=a^{-1}$\n$ac=\\frac{1}{b}=b^{-1}$\n$ab=\\frac{1}{c}=c^{-1}$\nDodajemy te równości stronami:\n$bc+ac+ab=a^{-1}+b^{-1}+c^{-1}$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-29": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "29",
+  "page": 15,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Funkcja kwadratowa jest określona wzorem $f(x)=x^{2}-11x$. Oblicz najmniejszą wartość funkcji $f$ w przedziale $\\langle -6,6\\rangle$.",
+  "options": null,
+  "answer": "$-\\frac{121}{4}$",
+  "solution": "Obliczamy pierwszą współrzędną wierzchołka paraboli:\n$p=\\frac{11}{2}=5{,}5$\nLiczba $5{,}5$ należy do przedziału $\\langle -6,6\\rangle$, a ramiona paraboli są skierowane w górę. Najmniejszą wartość w tym przedziale funkcja przyjmuje więc w wierzchołku:\n$f\\left(\\frac{11}{2}\\right)=\\left(\\frac{11}{2}\\right)^{2}-11\\cdot \\frac{11}{2}$\n$=\\frac{121}{4}-\\frac{242}{4}=-\\frac{121}{4}$\nOdpowiedź: najmniejsza wartość funkcji jest równa $-\\frac{121}{4}$, czyli $-30{,}25$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-30": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "30",
+  "page": 16,
+  "points": 2,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "W trapezie $ABCD$ o podstawach $AB$ i $CD$ przekątne $AC$ oraz $BD$ przecinają się w punkcie $S$. Wykaż, że jeżeli $|AS|=\\frac{5}{6}|AC|$, to pole trójkąta $ABS$ jest $25$ razy większe od pola trójkąta $DCS$.",
+  "options": null,
+  "answer": "",
+  "solution": "Kąty $ASB$ i $CSD$ są wierzchołkowe, więc są równe.\nPodstawy $AB$ i $CD$ są równoległe, więc kąty naprzemianległe $BAS$ i $DCS$ też są równe.\nTrójkąty $ABS$ i $CDS$ mają dwie pary równych kątów, więc są podobne.\nPunkt $S$ leży na odcinku $AC$, więc\n$|CS|=|AC|-\\frac{5}{6}|AC|=\\frac{1}{6}|AC|$\nSkala podobieństwa trójkąta $ABS$ do trójkąta $CDS$ jest równa\n$k=\\frac{|AS|}{|CS|}=\\frac{\\frac{5}{6}|AC|}{\\frac{1}{6}|AC|}=5$\nStosunek pól trójkątów podobnych jest równy kwadratowi skali:\n$\\frac{P_{ABS}}{P_{DCS}}=5^{2}=25$\nPole trójkąta $ABS$ jest więc $25$ razy większe od pola trójkąta $DCS$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-31": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "31",
+  "page": 17,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg arytmetyczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Ciąg arytmetyczny $(a_{n})$ określony jest wzorem $a_{n}=2016-3n$, dla $n\\ge 1$. Oblicz sumę wszystkich dodatnich wyrazów tego ciągu.",
+  "options": null,
+  "answer": "$676\\,368$",
+  "solution": "Sprawdzamy, które wyrazy są dodatnie:\n$2016-3n>0$\n$n<672$\nDodatnie są wyrazy od $a_{1}$ do $a_{671}$. Obliczamy pierwszy i ostatni z nich:\n$a_{1}=2016-3=2013$\n$a_{671}=2016-3\\cdot 671=3$\nKorzystamy ze wzoru na sumę wyrazów ciągu arytmetycznego:\n$S_{671}=\\frac{2013+3}{2}\\cdot 671=1008\\cdot 671=676\\,368$\nOdpowiedź: suma wszystkich dodatnich wyrazów jest równa $676\\,368$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-32": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "32",
+  "page": 18,
+  "points": 4,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Na rysunku przedstawione są dwa wierzchołki trójkąta prostokątnego $ABC$: $A=(-3,-3)$ i $C=(2,7)$ oraz prosta o równaniu $y=\\frac{3}{4}x-\\frac{3}{4}$, zawierająca przeciwprostokątną $AB$ tego trójkąta.\n[[FIG:p-2016sierpienpoprawkowapodstawowa-f32]]\nOblicz współrzędne wierzchołka $B$ tego trójkąta i długość odcinka $AB$.",
+  "options": null,
+  "answer": "$B=\\left(7,\\frac{9}{2}\\right)$, $|AB|=\\frac{25}{2}$",
+  "solution": "Punkt $B$ leży na prostej $y=\\frac{3}{4}x-\\frac{3}{4}$, więc $B=\\left(x,\\frac{3}{4}x-\\frac{3}{4}\\right)$.\nPrzeciwprostokątną jest $AB$, więc z twierdzenia Pitagorasa $|AC|^{2}+|BC|^{2}=|AB|^{2}$. Obliczamy kwadraty długości boków:\n$|AC|^{2}=(2+3)^{2}+(7+3)^{2}=25+100=125$\n$|BC|^{2}=(x-2)^{2}+\\left(\\frac{3}{4}x-\\frac{31}{4}\\right)^{2}$\n$|AB|^{2}=(x+3)^{2}+\\left(\\frac{3}{4}x+\\frac{9}{4}\\right)^{2}$\nWymnażamy nawiasy:\n$|BC|^{2}=\\frac{25}{16}x^{2}-\\frac{125}{8}x+\\frac{1025}{16}$\n$|AB|^{2}=\\frac{25}{16}x^{2}+\\frac{75}{8}x+\\frac{225}{16}$\nPodstawiamy do twierdzenia Pitagorasa. Wyrazy z $x^{2}$ się skracają:\n$125-\\frac{125}{8}x+\\frac{1025}{16}=\\frac{75}{8}x+\\frac{225}{16}$\n$25x=125+50$\n$x=7$\nDruga współrzędna punktu $B$:\n$\\frac{3}{4}\\cdot 7-\\frac{3}{4}=\\frac{18}{4}=\\frac{9}{2}$\nZatem $B=\\left(7,\\frac{9}{2}\\right)$. Obliczamy długość odcinka $AB$:\n$|AB|=\\sqrt{(7+3)^{2}+\\left(\\frac{9}{2}+3\\right)^{2}}$\n$|AB|=\\sqrt{100+\\frac{225}{4}}=\\sqrt{\\frac{625}{4}}=\\frac{25}{2}$\nOdpowiedź: $B=\\left(7,\\frac{9}{2}\\right)$ i $|AB|=\\frac{25}{2}$.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-33": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "33",
+  "page": 20,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Trójkąt równoboczny $ABC$ jest podstawą ostrosłupa prawidłowego $ABCS$, w którym ściana boczna jest nachylona do płaszczyzny podstawy pod kątem $60^{\\circ}$, a krawędź boczna ma długość $7$ (zobacz rysunek). Oblicz objętość tego ostrosłupa.\n[[FIG:p-2016sierpienpoprawkowapodstawowa-f33]]",
+  "options": null,
+  "answer": "$21\\sqrt{7}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $H$ – wysokość ostrosłupa, $O$ – spodek wysokości, $M$ – środek krawędzi $BC$.\nPunkt $O$ dzieli wysokość podstawy $\\frac{a\\sqrt{3}}{2}$ w stosunku $2:1$, więc\n$|OM|=\\frac{a\\sqrt{3}}{6}$ i $|AO|=\\frac{a\\sqrt{3}}{3}$\nKąt nachylenia ściany bocznej do podstawy to kąt $SMO$ o mierze $60^{\\circ}$. W trójkącie prostokątnym $SOM$:\n$H=|OM|\\cdot \\operatorname{tg}60^{\\circ}=\\frac{a\\sqrt{3}}{6}\\cdot \\sqrt{3}=\\frac{a}{2}$\nW trójkącie prostokątnym $AOS$ korzystamy z twierdzenia Pitagorasa:\n$|AO|^{2}+H^{2}=7^{2}$\n$\\frac{a^{2}}{3}+\\frac{a^{2}}{4}=49$\n$\\frac{7a^{2}}{12}=49$\n$a^{2}=84$\n$a=2\\sqrt{21}$\nZatem $H=\\sqrt{21}$. Pole podstawy:\n$P_{p}=\\frac{a^{2}\\sqrt{3}}{4}=\\frac{84\\sqrt{3}}{4}=21\\sqrt{3}$\nObjętość:\n$V=\\frac{1}{3}\\cdot 21\\sqrt{3}\\cdot \\sqrt{21}=7\\sqrt{63}=21\\sqrt{7}$\nOdpowiedź: objętość ostrosłupa jest równa $21\\sqrt{7}$.",
+  "has_figure": true,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ },
+ "p-2016sierpienpoprawkowapodstawowa-34": {
+  "_new": true,
+  "level": "podstawowy",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Sierpień 2016 (poprawkowy, formuła 2015)",
+  "number": "34",
+  "page": 22,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Ze zbioru siedmiu liczb naturalnych $\\{1,2,3,4,5,6,7\\}$ losujemy dwie różne liczby. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że większą z wylosowanych liczb będzie liczba $5$.",
+  "options": null,
+  "answer": "$\\frac{4}{21}$",
+  "solution": "Losujemy dwie różne liczby i uwzględniamy kolejność, więc\n$|\\Omega |=7\\cdot 6=42$\nWiększą liczbą ma być $5$, więc druga liczba jest równa $1$, $2$, $3$ lub $4$. Są $4$ takie pary, a każdą można wylosować w dwóch kolejnościach:\n$|A|=2\\cdot 4=8$\nPrawdopodobieństwo:\n$P(A)=\\frac{8}{42}=\\frac{4}{21}$\nOdpowiedź: szukane prawdopodobieństwo jest równe $\\frac{4}{21}$.",
+  "has_figure": false,
+  "_note": "CKE, sierpień 2016, termin poprawkowy (MMA-P1_1P-164); wyniki zgodne z zasadami oceniania CKE, rozwiązania zadań zamkniętych własne, sprawdzone"
+ }
+}
