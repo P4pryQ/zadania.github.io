@@ -1,0 +1,337 @@
+{
+ "r-2018majmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są liczby: $a=\\frac{\\sqrt[4]{8}}{2}$, $b=\\frac{1}{2\\sqrt[4]{8}}$, $c=\\sqrt[4]{8}$, $d=\\frac{2}{\\sqrt[4]{8}}$ oraz $k=2^{-\\frac{1}{4}}$. Prawdziwa jest równość",
+  "options": {
+   "A": "$k=a$",
+   "B": "$k=b$",
+   "C": "$k=c$",
+   "D": "$k=d$"
+  },
+  "answer": "A",
+  "solution": "Zapisujemy liczby jako potęgi dwójki. Najpierw\n$\\sqrt[4]{8}=(2^{3})^{\\frac{1}{4}}=2^{\\frac{3}{4}}$\nZatem:\n$a=2^{\\frac{3}{4}}:2=2^{\\frac{3}{4}-1}=2^{-\\frac{1}{4}}$\n$b=2^{-1}\\cdot 2^{-\\frac{3}{4}}=2^{-\\frac{7}{4}}$\n$c=2^{\\frac{3}{4}}$\n$d=2:2^{\\frac{3}{4}}=2^{\\frac{1}{4}}$\nLiczba $k=2^{-\\frac{1}{4}}$ jest równa $a$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Równanie $||x|-2|=|x|+2$",
+  "options": {
+   "A": "nie ma rozwiązań.",
+   "B": "ma dokładnie jedno rozwiązanie.",
+   "C": "ma dokładnie dwa rozwiązania.",
+   "D": "ma dokładnie cztery rozwiązania."
+  },
+  "answer": "B",
+  "solution": "Podstawiamy $t=|x|$, gdzie $t\\ge 0$:\n$|t-2|=t+2$\nRozpatrujemy dwa przypadki.\nDla $t\\ge 2$:\n$t-2=t+2$\n$-2=2$ – sprzeczność, brak rozwiązań.\nDla $0\\le t<2$:\n$-t+2=t+2$\n$t=0$\nStąd $|x|=0$, czyli $x=0$. Równanie ma dokładnie jedno rozwiązanie.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $2\\log _{5}10-\\frac{1}{\\log _{20}5}$ jest równa",
+  "options": {
+   "A": "$-1$",
+   "B": "$0$",
+   "C": "$1$",
+   "D": "$2$"
+  },
+  "answer": "C",
+  "solution": "Ze wzoru na zamianę podstawy logarytmu:\n$\\frac{1}{\\log _{20}5}=\\log _{5}20$\nZe wzoru na logarytm potęgi:\n$2\\log _{5}10=\\log _{5}10^{2}=\\log _{5}100$\nOdejmujemy logarytmy o tej samej podstawie:\n$\\log _{5}100-\\log _{5}20=\\log _{5}5=1$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i monotoniczność",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Granica $\\lim _{x\\to 3^{-}}\\frac{-x+2}{x^{2}-5x+6}$ jest równa",
+  "options": {
+   "A": "$-\\infty$",
+   "B": "$-1$",
+   "C": "$0$",
+   "D": "$+\\infty$"
+  },
+  "answer": "D",
+  "solution": "Rozkładamy mianownik na czynniki:\n$x^{2}-5x+6=(x-2)(x-3)$\nDla $x$ bliskich $3$ (czyli $x\\ne 2$) skracamy ułamek:\n$\\frac{-(x-2)}{(x-2)(x-3)}=\\frac{-1}{x-3}$\nGdy $x$ dąży do $3$ z lewej strony, to $x-3$ dąży do zera i jest ujemne. Iloraz liczby $-1$ i liczby ujemnej bliskiej zeru jest dodatni i dowolnie duży, więc\n$\\lim _{x\\to 3^{-}}\\frac{-1}{x-3}=+\\infty$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Punkt $A=(-5,3)$ jest środkiem symetrii wykresu funkcji homograficznej określonej wzorem $f(x)=\\frac{ax+7}{x+d}$, gdy $x\\ne -d$. Oblicz iloraz $\\frac{d}{a}$. Zakoduj kolejno cyfrę jedności i pierwsze dwie cyfry po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$166$",
+  "solution": "Środek symetrii wykresu funkcji homograficznej to punkt przecięcia jego asymptot.\nKrok 1. Asymptota pionowa ma równanie $x=-d$ (miejsce zerowe mianownika). Przechodzi przez punkt $A=(-5,3)$, więc\n$-d=-5$\n$d=5$\nKrok 2. Przekształcamy wzór funkcji:\n$\\frac{ax+7}{x+d}=\\frac{a(x+d)+7-ad}{x+d}$\n$f(x)=a+\\frac{7-ad}{x+d}$\nWykres powstaje przez przesunięcie hiperboli, a asymptota pozioma ma równanie $y=a$. Przechodzi przez punkt $A$, więc\n$a=3$\nKrok 3. Obliczamy iloraz:\n$\\frac{d}{a}=\\frac{5}{3}=1{,}666\\ldots$\nOdpowiedź: $\\frac{d}{a}=\\frac{5}{3}$; cyfry do zakodowania: $1$, $6$, $6$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 3,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Styczna do paraboli o równaniu $y=\\sqrt{3}x^{2}-1$ w punkcie $P=(x_{0},y_{0})$ jest nachylona do osi $Ox$ pod kątem $30^{\\circ}$. Oblicz współrzędne punktu $P$.",
+  "options": null,
+  "answer": "$P=\\left(\\frac{1}{6},\\frac{\\sqrt{3}}{36}-1\\right)$",
+  "solution": "Niech $f(x)=\\sqrt{3}x^{2}-1$.\nKrok 1. Współczynnik kierunkowy stycznej jest równy tangensowi kąta jej nachylenia do osi $Ox$:\n$a=\\operatorname{tg}30^{\\circ}=\\frac{\\sqrt{3}}{3}$\nKrok 2. Współczynnik kierunkowy stycznej jest też równy pochodnej w punkcie $x_{0}$:\n$f'(x)=2\\sqrt{3}x$\n$2\\sqrt{3}x_{0}=\\frac{\\sqrt{3}}{3}$\n$x_{0}=\\frac{1}{6}$\nKrok 3. Obliczamy drugą współrzędną:\n$y_{0}=\\sqrt{3}\\cdot \\left(\\frac{1}{6}\\right)^{2}-1$\n$y_{0}=\\frac{\\sqrt{3}}{36}-1$\nOdpowiedź: $P=\\left(\\frac{1}{6},\\frac{\\sqrt{3}}{36}-1\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Trójkąt $ABC$ jest ostrokątny oraz $|AC|>|BC|$. Dwusieczna $d_{C}$ kąta $ACB$ przecina bok $AB$ w punkcie $K$. Punkt $L$ jest obrazem punktu $K$ w symetrii osiowej względem dwusiecznej $d_{A}$ kąta $BAC$, punkt $M$ jest obrazem punktu $L$ w symetrii osiowej względem dwusiecznej $d_{C}$ kąta $ACB$, a punkt $N$ jest obrazem punktu $M$ w symetrii osiowej względem dwusiecznej $d_{B}$ kąta $ABC$ (zobacz rysunek).\n[[FIG:r-2018majmaturarozszerzona-f7]]\nUdowodnij, że na czworokącie $KNML$ można opisać okrąg.",
+  "options": null,
+  "answer": "",
+  "solution": "Wystarczy wskazać punkt równo odległy od wszystkich wierzchołków czworokąta $KNML$.\nKrok 1. Dwusieczne kątów trójkąta przecinają się w jednym punkcie. Oznaczmy go $O$. Leży on na każdej z prostych $d_{A}$, $d_{B}$ i $d_{C}$.\nKrok 2. Punkt leżący na osi symetrii jest swoim własnym obrazem, a symetria osiowa zachowuje odległości. Dlatego odległość od $O$ nie zmienia się w żadnej z trzech symetrii.\nPunkt $L$ jest obrazem punktu $K$ względem prostej $d_{A}$, a $O$ leży na $d_{A}$:\n$|OL|=|OK|$\nPunkt $M$ jest obrazem punktu $L$ względem prostej $d_{C}$, a $O$ leży na $d_{C}$:\n$|OM|=|OL|$\nPunkt $N$ jest obrazem punktu $M$ względem prostej $d_{B}$, a $O$ leży na $d_{B}$:\n$|ON|=|OM|$\nKrok 3. Łączymy równości:\n$|OK|=|OL|=|OM|=|ON|$\nPunkty $K$, $N$, $M$, $L$ leżą więc na okręgu o środku $O$ i promieniu $|OK|$. Jest to okrąg opisany na czworokącie $KNML$. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla każdej liczby całkowitej $k$ i dla każdej liczby całkowitej $m$ liczba $k^{3}m-km^{3}$ jest podzielna przez $6$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Rozkładamy wyrażenie na czynniki:\n$k^{3}m-km^{3}=km(k^{2}-m^{2})$\n$k^{3}m-km^{3}=km(k-m)(k+m)$\nLiczba jest podzielna przez $6$, gdy jest podzielna przez $2$ i przez $3$.\nKrok 2. Podzielność przez $2$.\nJeżeli $k$ lub $m$ jest parzyste, to iloczyn $km$ jest parzysty.\nJeżeli $k$ i $m$ są nieparzyste, to różnica $k-m$ jest parzysta.\nW obu przypadkach cały iloczyn dzieli się przez $2$.\nKrok 3. Podzielność przez $3$.\nJeżeli $k$ lub $m$ dzieli się przez $3$, to iloczyn $km$ dzieli się przez $3$.\nJeżeli żadna z tych liczb nie dzieli się przez $3$, to każda daje przy dzieleniu przez $3$ resztę $1$ lub $2$:\n– gdy reszty są równe, przez $3$ dzieli się $k-m$,\n– gdy reszty są różne, ich suma to $3$, więc przez $3$ dzieli się $k+m$.\nW każdym przypadku cały iloczyn dzieli się przez $3$.\nKrok 4. Liczba $k^{3}m-km^{3}$ dzieli się przez $2$ i przez $3$, a liczby $2$ i $3$ nie mają wspólnego dzielnika większego od $1$. Dzieli się więc przez $6$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "9",
+  "page": 7,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Z liczb ośmioelementowego zbioru $Z=\\{1,2,3,4,5,6,7,9\\}$ tworzymy ośmiowyrazowy ciąg, którego wyrazy się nie powtarzają. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że żadne dwie liczby parzyste nie są sąsiednimi wyrazami utworzonego ciągu. Wynik przedstaw w postaci ułamka zwykłego nieskracalnego.",
+  "options": null,
+  "answer": "$\\frac{5}{14}$",
+  "solution": "W zbiorze $Z$ są trzy liczby parzyste ($2$, $4$, $6$) i pięć nieparzystych ($1$, $3$, $5$, $7$, $9$).\nKrok 1. Wszystkich ciągów jest tyle, ile ustawień ośmiu liczb:\n$|\\Omega |=8!$\nKrok 2. Niech $A$ oznacza zdarzenie z treści zadania. Najpierw ustawiamy liczby nieparzyste:\n$5!$ sposobów.\nTworzą one $6$ miejsc na liczby parzyste: przed pierwszą, cztery między sąsiednimi i jedno za ostatnią. W każdym miejscu może stanąć co najwyżej jedna liczba parzysta.\nKrok 3. Wybieramy $3$ z $6$ miejsc:\n$\\binom{6}{3}=\\frac{6\\cdot 5\\cdot 4}{3\\cdot 2\\cdot 1}=20$\nNa wybranych miejscach ustawiamy trzy liczby parzyste na $3!=6$ sposobów. Zatem\n$|A|=5!\\cdot 20\\cdot 6$\nKrok 4. Obliczamy prawdopodobieństwo. Korzystamy z tego, że $8!=5!\\cdot 6\\cdot 7\\cdot 8$:\n$P(A)=\\frac{5!\\cdot 20\\cdot 6}{5!\\cdot 6\\cdot 7\\cdot 8}$\n$P(A)=\\frac{20}{56}=\\frac{5}{14}$\nOdpowiedź: $\\frac{5}{14}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "10",
+  "page": 8,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Bryły obrotowe",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Objętość stożka ściętego (przedstawionego na rysunku) można obliczyć ze wzoru $V=\\frac{1}{3}\\pi H(r^{2}+rR+R^{2})$, gdzie $r$ i $R$ są promieniami podstaw ($r<R$), a $H$ jest wysokością bryły. Dany jest stożek ścięty, którego wysokość jest równa $10$, objętość $840\\pi$, a $r=6$. Oblicz cosinus kąta nachylenia przekątnej przekroju osiowego tej bryły do jednej z jej podstaw.\n[[FIG:r-2018majmaturarozszerzona-f10]]",
+  "options": null,
+  "answer": "$\\frac{9\\sqrt{106}}{106}$",
+  "solution": "Krok 1. Obliczamy promień $R$ ze wzoru na objętość:\n$\\frac{1}{3}\\pi \\cdot 10\\cdot (36+6R+R^{2})=840\\pi$\n$36+6R+R^{2}=252$\n$R^{2}+6R-216=0$\n$\\Delta =36+864=900$\n$R=\\frac{-6+30}{2}=12$\nDrugie rozwiązanie ($-18$) odrzucamy, bo promień jest dodatni.\nKrok 2. Przekrój osiowy jest trapezem równoramiennym $ABCD$ o podstawach\n$|AB|=2R=24$, $|CD|=2r=12$\ni wysokości $10$. Niech $E$ będzie spodkiem wysokości opuszczonej z wierzchołka $D$ na podstawę $AB$. Trapez jest równoramienny, więc\n$|AE|=\\frac{24-12}{2}=6$\n$|EB|=24-6=18$\nKrok 3. Z twierdzenia Pitagorasa w trójkącie $DEB$ obliczamy przekątną:\n$|BD|=\\sqrt{10^{2}+18^{2}}$\n$|BD|=\\sqrt{424}=2\\sqrt{106}$\nKrok 4. Kąt nachylenia przekątnej do podstawy to kąt $DBE$:\n$\\cos |\\measuredangle DBE|=\\frac{|EB|}{|BD|}=\\frac{18}{2\\sqrt{106}}$\n$\\cos |\\measuredangle DBE|=\\frac{9}{\\sqrt{106}}=\\frac{9\\sqrt{106}}{106}$\nOdpowiedź: $\\frac{9\\sqrt{106}}{106}$.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "11",
+  "page": 9,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\sin 6x+\\cos 3x=2\\sin 3x+1$ w przedziale $\\langle 0,\\pi \\rangle$.",
+  "options": null,
+  "answer": "$x\\in \\left\\{0,\\frac{7\\pi }{18},\\frac{11\\pi }{18},\\frac{2\\pi }{3}\\right\\}$",
+  "solution": "Krok 1. Ze wzoru na sinus podwojonego kąta $\\sin 6x=2\\sin 3x\\cos 3x$. Przenosimy wszystko na lewą stronę:\n$2\\sin 3x\\cos 3x+\\cos 3x$ $-2\\sin 3x-1=0$\nKrok 2. Grupujemy wyrazy:\n$\\cos 3x(2\\sin 3x+1)$ $-(2\\sin 3x+1)=0$\n$(2\\sin 3x+1)(\\cos 3x-1)=0$\n$\\sin 3x=-\\frac{1}{2}$ lub $\\cos 3x=1$\nKrok 3. Skoro $x\\in \\langle 0,\\pi \\rangle$, to $3x\\in \\langle 0,3\\pi \\rangle$.\nRównanie $\\sin 3x=-\\frac{1}{2}$ daje w tym przedziale\n$3x=\\frac{7\\pi }{6}$ lub $3x=\\frac{11\\pi }{6}$\n$x=\\frac{7\\pi }{18}$ lub $x=\\frac{11\\pi }{18}$\nRównanie $\\cos 3x=1$ daje\n$3x=0$ lub $3x=2\\pi$\n$x=0$ lub $x=\\frac{2\\pi }{3}$\nOdpowiedź: $x=0$ lub $x=\\frac{7\\pi }{18}$ lub $x=\\frac{11\\pi }{18}$ lub $x=\\frac{2\\pi }{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "12",
+  "page": 10,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie $x^{2}+(m+1)x-m^{2}+1=0$ ma dwa rozwiązania rzeczywiste $x_{1}$ i $x_{2}$ ($x_{1}\\ne x_{2}$), spełniające warunek $x_{1}^{3}+x_{2}^{3}>-7x_{1}x_{2}$.",
+  "options": null,
+  "answer": "$m\\in (-\\infty ,-3)$ $\\cup \\left(\\frac{3}{5},\\frac{3}{4}\\right)$",
+  "solution": "Krok 1. Równanie ma dwa różne rozwiązania, gdy $\\Delta >0$:\n$\\Delta =(m+1)^{2}-4(1-m^{2})$\n$\\Delta =5m^{2}+2m-3$\n$\\Delta =(m+1)(5m-3)$\n$(m+1)(5m-3)>0$\n$m\\in (-\\infty ,-1)\\cup \\left(\\frac{3}{5},+\\infty \\right)$\nKrok 2. Ze wzorów Viète’a:\n$x_{1}+x_{2}=-(m+1)$\n$x_{1}x_{2}=1-m^{2}$\nSumę sześcianów zapisujemy przez sumę i iloczyn:\n$x_{1}^{3}+x_{2}^{3}$ $=(x_{1}+x_{2})^{3}-3x_{1}x_{2}(x_{1}+x_{2})$\nKrok 3. Podstawiamy do warunku $x_{1}^{3}+x_{2}^{3}+7x_{1}x_{2}>0$:\n$-(m+1)^{3}+3(1-m^{2})(m+1)$ $+7(1-m^{2})>0$\nWyłączamy wspólny czynnik $m+1$, bo $1-m^{2}=(1-m)(1+m)$:\n$(m+1)[-(m+1)^{2}+3(1-m^{2})$ $+7(1-m)]>0$\n$(m+1)(-4m^{2}-9m+9)>0$\nMnożymy przez $-1$ i rozkładamy trójmian ($\\Delta _{m}=81+144=225$, pierwiastki $-3$ i $\\frac{3}{4}$):\n$(m+1)(4m^{2}+9m-9)<0$\n$(m+1)(m+3)(4m-3)<0$\nPierwiastki to $-3$, $-1$ i $\\frac{3}{4}$, więc\n$m\\in (-\\infty ,-3)\\cup \\left(-1,\\frac{3}{4}\\right)$\nKrok 4. Część wspólna obu warunków:\n$m\\in (-\\infty ,-3)\\cup \\left(\\frac{3}{5},\\frac{3}{4}\\right)$\nOdpowiedź: $m\\in (-\\infty ,-3)$ $\\cup \\left(\\frac{3}{5},\\frac{3}{4}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "13",
+  "page": 12,
+  "points": 4,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Wyrazy ciągu geometrycznego $(a_{n})$, określonego dla $n\\ge 1$, spełniają układ równań\n$\\begin{cases}a_{3}+a_{6}=-84\\\\ a_{4}+a_{7}=168\\end{cases}$\nWyznacz liczbę $n$ początkowych wyrazów tego ciągu, których suma $S_{n}$ jest równa $32769$.",
+  "options": null,
+  "answer": "$n=15$",
+  "solution": "Krok 1. Każdy wyraz ciągu geometrycznego to poprzedni pomnożony przez iloraz $q$, więc\n$a_{4}+a_{7}=q(a_{3}+a_{6})$\n$168=-84q$\n$q=-2$\nKrok 2. Obliczamy pierwszy wyraz. Mamy $a_{3}=a_{1}q^{2}=4a_{1}$ oraz $a_{6}=a_{1}q^{5}=-32a_{1}$:\n$4a_{1}-32a_{1}=-84$\n$-28a_{1}=-84$\n$a_{1}=3$\nKrok 3. Zapisujemy sumę $n$ początkowych wyrazów:\n$S_{n}=3\\cdot \\frac{1-(-2)^{n}}{1-(-2)}=1-(-2)^{n}$\nKrok 4. Rozwiązujemy równanie:\n$1-(-2)^{n}=32769$\n$(-2)^{n}=-32768$\n$(-2)^{n}=(-2)^{15}$\n$n=15$\nOdpowiedź: $n=15$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "14",
+  "page": 14,
+  "points": 6,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Punkt $A=(7,-1)$ jest wierzchołkiem trójkąta równoramiennego $ABC$, w którym $|AC|=|BC|$. Obie współrzędne wierzchołka $C$ są liczbami ujemnymi. Okrąg wpisany w trójkąt $ABC$ ma równanie $x^{2}+y^{2}=10$. Oblicz współrzędne wierzchołków $B$ i $C$ tego trójkąta.",
+  "options": null,
+  "answer": "$B=\\left(-\\frac{17}{5},\\frac{31}{5}\\right)$, $C=\\left(-3,-\\frac{13}{3}\\right)$",
+  "solution": "Okrąg wpisany ma środek $O=(0,0)$ i promień $\\sqrt{10}$. Proste $AB$ i $AC$ są do niego styczne.\nKrok 1. Szukamy stycznych przechodzących przez $A=(7,-1)$. Prosta pionowa $x=7$ nie jest styczna, bo $7\\ne \\sqrt{10}$. Pozostałe proste mają równanie\n$y=k(x-7)-1$\n$kx-y-7k-1=0$\nOdległość punktu $O$ od stycznej jest równa promieniowi:\n$\\frac{|-7k-1|}{\\sqrt{k^{2}+1}}=\\sqrt{10}$\n$(7k+1)^{2}=10(k^{2}+1)$\n$39k^{2}+14k-9=0$\n$\\Delta =196+1404=1600$\n$k_{1}=\\frac{-14+40}{78}=\\frac{1}{3}$\n$k_{2}=\\frac{-14-40}{78}=-\\frac{9}{13}$\nKrok 2. Otrzymujemy dwie styczne:\n$x-3y-10=0$\n$9x+13y-50=0$\nKrok 3. Ustalamy, która styczna zawiera bok $AC$. Gdy obie współrzędne są ujemne, to $9x+13y<0$, więc punkt $C$ nie leży na drugiej prostej. Zatem\n$AC$: $x-3y-10=0$\n$AB$: $9x+13y-50=0$\nKrok 4. Trójkąt jest równoramienny i $|AC|=|BC|$, więc jego oś symetrii przechodzi przez $C$ i środek $O$ okręgu wpisanego oraz jest prostopadła do $AB$. Prosta $AB$ ma współczynnik kierunkowy $-\\frac{9}{13}$, więc oś ma równanie\n$y=\\frac{13}{9}x$\nKrok 5. Punkt $C$ to przecięcie osi z prostą $AC$:\n$x-3\\cdot \\frac{13}{9}x-10=0$\n$-\\frac{10}{3}x=10$\n$x=-3$\n$y=\\frac{13}{9}\\cdot (-3)=-\\frac{13}{3}$\n$C=\\left(-3,-\\frac{13}{3}\\right)$\nKrok 6. Oś symetrii przecina bok $AB$ w jego środku $D$:\n$9x+13\\cdot \\frac{13}{9}x-50=0$\n$\\frac{250}{9}x=50$\n$x=\\frac{9}{5}$\n$y=\\frac{13}{9}\\cdot \\frac{9}{5}=\\frac{13}{5}$\n$D=\\left(\\frac{9}{5},\\frac{13}{5}\\right)$\nKrok 7. Punkt $D$ jest środkiem odcinka $AB$:\n$x_{B}=2\\cdot \\frac{9}{5}-7=-\\frac{17}{5}$\n$y_{B}=2\\cdot \\frac{13}{5}+1=\\frac{31}{5}$\nOdpowiedź: $B=\\left(-\\frac{17}{5},\\frac{31}{5}\\right)$, $C=\\left(-3,-\\frac{13}{3}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2018majmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2018 (główny, formuła 2015)",
+  "number": "15",
+  "page": 16,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie trapezy równoramienne, w które można wpisać okrąg, spełniające warunek: suma długości dłuższej podstawy $a$ i wysokości trapezu jest równa $2$.\na) Wyznacz wszystkie wartości $a$, dla których istnieje trapez o podanych własnościach.\nb) Wykaż, że obwód $L$ takiego trapezu, jako funkcja długości $a$ dłuższej podstawy trapezu, wyraża się wzorem $L(a)=\\frac{4a^{2}-8a+8}{a}$.\nc) Oblicz tangens kąta ostrego tego spośród rozpatrywanych trapezów, którego obwód jest najmniejszy.",
+  "options": null,
+  "answer": "a) $a\\in (1,2)$\nc) $1$",
+  "solution": "Oznaczmy: $a$ – dłuższa podstawa, $b$ – krótsza podstawa, $c$ – ramię, $h$ – wysokość. Z treści zadania $h=2-a$.\nKrok 1. Trapez jest opisany na okręgu, więc sumy długości przeciwległych boków są równe:\n$a+b=2c$\n$b=2c-a$\nKrok 2. Wysokość opuszczona z wierzchołka krótszej podstawy odcina na dłuższej podstawie odcinek\n$\\frac{a-b}{2}=\\frac{a-(2c-a)}{2}=a-c$\nZ twierdzenia Pitagorasa:\n$c^{2}=h^{2}+(a-c)^{2}$\n$c^{2}=(2-a)^{2}+a^{2}-2ac+c^{2}$\n$2ac=2a^{2}-4a+4$\n$c=\\frac{a^{2}-2a+2}{a}$\nKrok 3 (część b). Obwód:\n$L=a+b+2c=4c$\n$L(a)=\\frac{4a^{2}-8a+8}{a}$\nTo należało wykazać.\nKrok 4 (część a). Długości muszą spełniać warunki $h>0$ oraz $0<b<a$.\n$h=2-a>0$, więc $a<2$.\nWarunek $b<a$ oznacza $c<a$:\n$\\frac{a^{2}-2a+2}{a}<a$\n$a^{2}-2a+2<a^{2}$\n$a>1$\nWarunek $b>0$ oznacza $2c>a$:\n$\\frac{2a^{2}-4a+4}{a}>a$\n$a^{2}-4a+4>0$\n$(a-2)^{2}>0$\nJest to prawda dla $a<2$. Trapez istnieje więc dla\n$a\\in (1,2)$\nKrok 5 (część c). Szukamy najmniejszej wartości funkcji\n$L(a)=4a-8+\\frac{8}{a}$ dla $a\\in (1,2)$.\n$L'(a)=4-\\frac{8}{a^{2}}=\\frac{4(a^{2}-2)}{a^{2}}$\nW przedziale $(1,2)$ pochodna zeruje się tylko dla $a=\\sqrt{2}$:\n$L'(a)<0$ dla $a\\in (1,\\sqrt{2})$ – obwód maleje,\n$L'(a)>0$ dla $a\\in (\\sqrt{2},2)$ – obwód rośnie.\nObwód jest najmniejszy dla $a=\\sqrt{2}$.\nKrok 6. Obliczamy długości dla $a=\\sqrt{2}$:\n$h=2-\\sqrt{2}$\n$c=\\frac{2-2\\sqrt{2}+2}{\\sqrt{2}}=2\\sqrt{2}-2$\n$a-c=\\sqrt{2}-(2\\sqrt{2}-2)$\n$a-c=2-\\sqrt{2}$\nTangens kąta ostrego trapezu:\n$\\operatorname{tg}\\alpha =\\frac{h}{a-c}=\\frac{2-\\sqrt{2}}{2-\\sqrt{2}}=1$\nOdpowiedź: a) $a\\in (1,2)$; c) tangens jest równy $1$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2018 (główny, formuła 2015) (MMA-R1_1P-182); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}

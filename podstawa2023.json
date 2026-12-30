@@ -128,7 +128,8 @@
       "r-2024majmaturastararozszerzona-1",
       "r-2024czerwiecmaturarozszerzona-11",
       "r-2015majmaturarozszerzona-5",
-      "r-2015czerwiecmaturarozszerzona-7"
+      "r-2015czerwiecmaturarozszerzona-7",
+      "r-2018majmaturarozszerzona-14"
     ],
     "Podstawa nie wymienia zależności sin(90° − α) = cos α, ale można ją odczytać z definicji w trójkącie prostokątnym (VII.1).": [
       "p-2022majmaturapodstawowa-16",
@@ -182,6 +183,9 @@
     ],
     "Przekształcenia wykresu y = |f(x)| nie ma wprost w podstawie; rozwiązania da się odczytać z przecięć wykresu f z prostymi y = p i y = −p.": [
       "r-2016majmaturarozszerzona-3"
+    ],
+    "Funkcji homograficznej nie ma w podstawie z nazwy. Wykres da się otrzymać, przesuwając wykres funkcji y = a/x, która w podstawie jest.": [
+      "r-2018majmaturarozszerzona-5"
     ]
   }
 }
