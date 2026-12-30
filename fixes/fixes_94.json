@@ -264,7 +264,7 @@
   "topic": "Równania",
   "difficulty": "trudne",
   "type": "open",
-  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$4x^{2}-6mx+(2m+3)(m-3)=0$\nma dwa różne rozwiązania rzeczywiste $x_{1}$ i $x_{2}$, przy czym $x_{1}<x_{2}$, spełniające warunek\n$(4x_{1}-4x_{2}-1)(4x_{1}-4x_{2}+1)<0$.",
+  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$4x^{2}-6mx$ $+(2m+3)(m-3)=0$\nma dwa różne rozwiązania rzeczywiste $x_{1}$ i $x_{2}$, przy czym $x_{1}<x_{2}$, spełniające warunek\n$(4x_{1}-4x_{2}-1)(4x_{1}-4x_{2}+1)<0$.",
   "options": null,
   "answer": "$m\\in \\left(-\\frac{13}{2},-6\\right)$ $\\cup \\left(-6,-\\frac{11}{2}\\right)$",
   "solution": "Krok 1. Równanie ma dwa różne rozwiązania, gdy $\\Delta >0$:\n$\\Delta =36m^{2}-16(2m+3)(m-3)$\n$\\Delta =36m^{2}-16(2m^{2}-3m-9)$\n$\\Delta =4m^{2}+48m+144$\n$\\Delta =4(m+6)^{2}$\nZatem $\\Delta >0$ dla $m\\ne -6$.\nKrok 2. Obliczamy różnicę rozwiązań. Skoro $x_{1}<x_{2}$, to\n$x_{2}-x_{1}=\\frac{\\sqrt{\\Delta }}{4}=\\frac{2|m+6|}{4}$\n$4x_{1}-4x_{2}=-2|m+6|$\nKrok 3. Przekształcamy podany warunek wzorem $(a-b)(a+b)=a^{2}-b^{2}$:\n$(4x_{1}-4x_{2})^{2}-1<0$\n$4(m+6)^{2}<1$\n$|m+6|<\\frac{1}{2}$\n$-\\frac{13}{2}<m<-\\frac{11}{2}$\nKrok 4. Uwzględniamy warunek $m\\ne -6$:\n$m\\in \\left(-\\frac{13}{2},-6\\right)$ $\\cup \\left(-6,-\\frac{11}{2}\\right)$\nOdpowiedź: $m\\in \\left(-\\frac{13}{2},-6\\right)\\cup \\left(-6,-\\frac{11}{2}\\right)$.",
