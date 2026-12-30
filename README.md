@@ -120,6 +120,8 @@ Po każdej przebudowie `sw.js` dostaje nową wersję. Wypchnij `sw.js` razem z `
 - **Start z pamięci telefonu.** Strona nie jest pobierana przy każdym otwarciu. Przeglądarka sprawdza tylko `sw.js` (kilkanaście kB), a po powrocie do aplikacji najwyżej raz na godzinę.
 - **Aktualizacja pobiera tylko stronę, manifest i `sw.js`.** Rysunki (nazwa to skrót treści), karta wzorów i MathJax są kopiowane z poprzedniej wersji. Gdy nowa wersja jest gotowa, pojawia się pasek „Są nowe zadania · Odśwież”. Zmiana treści PDF bez zmiany jego nazwy nie dotrze do telefonów, więc nową kartę wzorów zapisz pod nową nazwą.
 - **MathJax przelicza wzory tylko w kartach blisko ekranu** i po kolei (kolejka, nigdy kilka przebiegów naraz). Przed podmianą treści zwalnia zapamiętane wzory (`typesetClear`). Wcześniej po 10 zmianach filtra w pamięci było ~4500 wzorów, teraz tylko widoczne.
+- **Mniej mierzenia.** Czcionkę MathJax mierzy raz, a nie przy każdej karcie (`cacheMetrics`). Czy wzór mieści się w karcie, strona sprawdza tylko przy wzorach, które mogą być za szerokie (`mayOverflow`: szacunek z szerokości SVG).
+- **Rysunki do ok. 800 px szerokości.** Telefon pokazuje je na ok. 340 px, a pamięć zajmuje cały rozmiar pliku. Nowe rysunki do `fixes/img/` zapisuj w tej szerokości.
 - Karty poza ekranem nie są rysowane (`content-visibility:auto`). Zegar arkusza nie tyka, gdy aplikacja jest w tle: czas i tak liczy się od startu.
 - Lokalnie (`http://localhost`) service worker działa tylko z `?sw=1`, żeby podczas pracy nad stroną nie pokazywać starej kopii z pamięci.
 

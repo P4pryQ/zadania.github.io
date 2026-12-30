@@ -179,8 +179,17 @@ const TALL_MATH=/\\(d?frac|lim|binom|sum|int|prod)\b/;
    - przed podmianą treści zwalniamy zapamiętane wzory (typesetClear) – inaczej pamięć rośnie z każdym filtrem i zadaniem,
    - karty na liście są przeliczane dopiero, gdy zbliżają się do ekranu (lazyTypeset). */
 let mjQueue=Promise.resolve();
+/* MathJax przed każdym przebiegiem wstawia próbki tekstu i mierzy czcionkę, czyli wymusza dodatkowe przeliczenie układu.
+   Wynik zależy tylko od czcionki, więc mierzymy raz dla każdej (110 = STATE.METRICS). Pomiar ukrytego elementu nie jest zapamiętywany. */
+let mjMetrics=null;
+function cacheMetrics(){if(mjMetrics)return;mjMetrics=new Map();
+  try{const o=MathJax.startup.document.outputJax,full=o.getMetrics.bind(o);
+    o.getMetrics=html=>{const l=[];for(const m of html.math){const e=m.start.node&&m.start.node.parentNode;if(m.state()>=110||!e)continue;
+        const s=getComputedStyle(e);l.push([m,e,s.fontSize+"|"+s.fontFamily+"|"+m.display])}
+      if(l.some(x=>!mjMetrics.has(x[2]))){full(html);l.forEach(([m,e,k])=>{if(!mjMetrics.has(k)&&e.getClientRects().length)mjMetrics.set(k,{...m.metrics})});return}
+      o.setDocument(html);l.forEach(([m,e,k])=>{const x=mjMetrics.get(k);m.setMetrics(x.em,x.ex,x.containerWidth,x.lineWidth,x.scale);m.state(110)})}}catch(e){}}
 function typeset(el,n){n=n||0;const els=Array.isArray(el)?el:[el];if(!els.length)return;
-  if(window.MathJax&&MathJax.typesetPromise){mjQueue=mjQueue.then(()=>MathJax.typesetPromise(els.filter(e=>e.isConnected))).then(()=>fitMath(els)).catch(()=>{})}
+  if(window.MathJax&&MathJax.typesetPromise){cacheMetrics();mjQueue=mjQueue.then(()=>MathJax.typesetPromise(els.filter(e=>e.isConnected))).then(()=>fitMath(els)).catch(()=>{})}
   else if(n<40){setTimeout(()=>typeset(els,n+1),500)}}
 /* wzór w osobnej linii szerszy niż karta (telefon):
    - trochę za szeroki – mniejsza czcionka,
@@ -188,7 +197,11 @@ function typeset(el,n){n=n||0;const els=Array.isArray(el)?el:[el];if(!els.length
    - kawałek, którego nie da się podzielić (długi pierwiastek, ułamek) – mniejsza czcionka; dopiero poniżej FIT_MIN zostaje przewijanie. */
 const FIT_ONE=.8,FIT_MIN=.5;
 const eqRatio=e=>e.clientWidth?(e.clientWidth-1)/e.scrollWidth:1;
-function wideEqs(els){return els.filter(e=>e.isConnected).flatMap(e=>[...(e.matches(".eq")?[e]:[]),...e.querySelectorAll(".eq")]).map(e=>[e,eqRatio(e)]).filter(x=>x[0].scrollWidth>x[0].clientWidth+1&&x[0].clientWidth)}
+/* Mierzenie wzoru zmusza telefon do przeliczenia układu, więc mierzymy tylko te, które mogą się nie zmieścić.
+   Szerokość z atrybutu SVG (w ex) razy 11 px (we wzorze w osobnej linii 14 px) to szacunek z zapasem; w tabelach i odpowiedziach miejsca jest mniej. */
+const mayOverflow=(m,k)=>parseFloat((m.querySelector("svg")||m).getAttribute("width"))*k<=(m.closest("td,.opts")?innerWidth*.2:innerWidth-150)?false:true;
+const eqMay=e=>{const l=e.querySelectorAll('mjx-container[jax="SVG"]');return l.length!==1||e.childNodes.length!==1||!!e.dataset.fit||mayOverflow(l[0],14)};
+function wideEqs(els){return els.filter(e=>e.isConnected).flatMap(e=>[...(e.matches(".eq")?[e]:[]),...e.querySelectorAll(".eq")]).filter(eqMay).map(e=>[e,eqRatio(e)]).filter(x=>x[0].scrollWidth>x[0].clientWidth+1&&x[0].clientWidth)}
 function shrinkEqs(l){l.forEach(([e,r])=>{const k=Math.max(FIT_MIN,r*(+e.dataset.fit||1));e.dataset.fit=k.toFixed(3);e.style.fontSize=(125*k).toFixed(1)+"%"})}
 const EQ_CUTS=[/^\\(?:land|lor|wedge|vee|Rightarrow|Leftrightarrow|implies|iff|quad)$/,/^(?:[=<>]|\\(?:approx|ne|neq|le|ge|leq|geq|cup))$/,/^[+\-]$/,/^\\cdot$/,/^[+\-]$/];
 /* kawałki wzoru przy podziale stopnia n: 1 – „∧”, „∨”, strzałki, 2 – także relacje, 3 – także „+” i „−”, 4 – także „·”, 5 – także „+” i „−” w zwykłych nawiasach */
@@ -199,7 +212,7 @@ function eqPieces(s,n){const big=/^\s*\\displaystyle/.test(s);let p=[s.replace(/
 const eqSrc=new WeakMap();
 /* wzór w zdaniu lub w odpowiedzi szerszy niż cała linia (najmniejsze telefony) – mniejsza czcionka */
 function fitInline(els){if(innerWidth>640)return;
-  els.filter(e=>e.isConnected).flatMap(e=>[...e.querySelectorAll('mjx-container[jax="SVG"]')]).filter(c=>!c.closest(".eq")&&c.parentElement.clientWidth)
+  els.filter(e=>e.isConnected).flatMap(e=>[...e.querySelectorAll('mjx-container[jax="SVG"]')]).filter(c=>!c.closest(".eq")&&mayOverflow(c,11)&&c.parentElement.clientWidth)
     .map(c=>{const p=c.parentElement,b=p.getBoundingClientRect(),q=getComputedStyle(p),g=c.firstElementChild.getBoundingClientRect();return[c,g.width,g.right-(b.right-parseFloat(q.paddingRight)-parseFloat(q.borderRightWidth))]})
     .filter(x=>x[2]>1).forEach(([c,w,o])=>{c.style.fontSize=(118*Math.max(FIT_MIN,(w-o-1)/w)).toFixed(1)+"%";c.dataset.fit=1})}
 async function fitMath(els){
