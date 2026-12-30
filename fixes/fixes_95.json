@@ -1,0 +1,342 @@
+{
+ "r-2017czerwiecmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $||x-4|-2|=2$ ma dokładnie",
+  "options": {
+   "A": "dwa rozwiązania rzeczywiste.",
+   "B": "jedno rozwiązanie rzeczywiste.",
+   "C": "cztery rozwiązania rzeczywiste.",
+   "D": "trzy rozwiązania rzeczywiste."
+  },
+  "answer": "D",
+  "solution": "Wartość bezwzględna wyrażenia $|x-4|-2$ jest równa $2$, więc\n$|x-4|-2=2$ lub $|x-4|-2=-2$\n$|x-4|=4$ lub $|x-4|=0$\nPierwsze równanie ma dwa rozwiązania: $x=8$ i $x=0$.\nDrugie równanie ma jedno rozwiązanie: $x=4$.\nRazem są trzy rozwiązania.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\log _{4}25+\\log _{2}10$ jest równa",
+  "options": {
+   "A": "$\\log _{2}15$",
+   "B": "$\\log _{2}50$",
+   "C": "$\\log _{2}210$",
+   "D": "$\\log _{2}635$"
+  },
+  "answer": "B",
+  "solution": "Zamieniamy podstawę pierwszego logarytmu na $2$:\n$\\log _{4}25=\\frac{\\log _{2}25}{\\log _{2}4}=\\frac{2\\log _{2}5}{2}=\\log _{2}5$\nDodajemy logarytmy o tej samej podstawie:\n$\\log _{2}5+\\log _{2}10=\\log _{2}50$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Punkt $P'=(3,-3)$ jest obrazem punktu $P=(1,3)$ w jednokładności o środku w punkcie $S=(-2,12)$. Skala tej jednokładności jest równa",
+  "options": {
+   "A": "$\\frac{3}{5}$",
+   "B": "$\\frac{5}{3}$",
+   "C": "$2$",
+   "D": "$3$"
+  },
+  "answer": "B",
+  "solution": "W jednokładności o środku $S$ i skali $k$ zachodzi równość\n$\\overrightarrow{SP'}=k\\cdot \\overrightarrow{SP}$\nObliczamy współrzędne wektorów:\n$\\overrightarrow{SP}=[1-(-2),\\ 3-12]=[3,-9]$\n$\\overrightarrow{SP'}=[3-(-2),\\ -3-12]=[5,-15]$\nPorównujemy współrzędne:\n$5=3k$, więc $k=\\frac{5}{3}$\n$-15=-9k$, więc $k=\\frac{5}{3}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x}{2x-8}$ dla każdej liczby rzeczywistej $x\\ne 4$. Wówczas pochodna tej funkcji dla argumentu $x=\\sqrt{2}+4$ jest równa",
+  "options": {
+   "A": "$-\\frac{1}{6}$",
+   "B": "$\\frac{\\sqrt{2}+2}{\\sqrt{2}}$",
+   "C": "$-1$",
+   "D": "$2\\sqrt{2}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy pochodną ilorazu:\n$f'(x)=\\frac{1\\cdot (2x-8)-x\\cdot 2}{(2x-8)^{2}}$\n$f'(x)=\\frac{-8}{(2x-8)^{2}}$\nDla $x=\\sqrt{2}+4$ mamy\n$2x-8=2\\sqrt{2}+8-8=2\\sqrt{2}$\n$f'(\\sqrt{2}+4)=\\frac{-8}{(2\\sqrt{2})^{2}}=\\frac{-8}{8}=-1$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dany jest nieskończony ciąg geometryczny, w którym iloraz jest trzy razy większy od pierwszego wyrazu, a suma wszystkich wyrazów tego ciągu jest równa $\\frac{1}{4}$. Pierwszy wyraz tego ciągu jest równy",
+  "options": {
+   "A": "$\\frac{3}{7}$",
+   "B": "$\\frac{1}{7}$",
+   "C": "$\\frac{7}{3}$",
+   "D": "$7$"
+  },
+  "answer": "B",
+  "solution": "Suma wszystkich wyrazów nieskończonego ciągu geometrycznego (dla $|q|<1$) jest równa\n$S=\\frac{a_{1}}{1-q}$\nZ treści zadania $q=3a_{1}$ i $S=\\frac{1}{4}$:\n$\\frac{a_{1}}{1-3a_{1}}=\\frac{1}{4}$\n$4a_{1}=1-3a_{1}$\n$7a_{1}=1$\n$a_{1}=\\frac{1}{7}$\nIloraz $q=\\frac{3}{7}$ spełnia warunek $|q|<1$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Funkcja kwadratowa $f(x)=-x^{2}+bx+c$ ma dwa miejsca zerowe: $x_{1}=-1$ i $x_{2}=12$. Oblicz największą wartość tej funkcji. Zakoduj kolejno, od lewej do prawej, cyfrę jedności i pierwsze dwie cyfry po przecinku rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$225$",
+  "solution": "Znamy miejsca zerowe i współczynnik $a=-1$, więc zapisujemy postać iloczynową:\n$f(x)=-(x+1)(x-12)$\nRamiona paraboli są skierowane w dół, więc największa wartość jest w wierzchołku. Jego pierwsza współrzędna to średnia miejsc zerowych:\n$p=\\frac{-1+12}{2}=5{,}5$\n$f(5{,}5)=-(5{,}5+1)(5{,}5-12)$\n$f(5{,}5)=6{,}5\\cdot 6{,}5=42{,}25$\nOdpowiedź: największa wartość to $42{,}25$; cyfry do zakodowania: $2$, $2$, $5$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla każdej liczby rzeczywistej $x$ i dla każdej liczby rzeczywistej $y$ prawdziwa jest nierówność\n$5x^{2}+y^{2}-4xy+6x+9\\ge 0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Zapisujemy $5x^{2}$ jako $4x^{2}+x^{2}$ i grupujemy wyrazy:\n$(4x^{2}-4xy+y^{2})$ $+(x^{2}+6x+9)\\ge 0$\nKrok 2. Korzystamy ze wzorów skróconego mnożenia:\n$4x^{2}-4xy+y^{2}=(2x-y)^{2}$\n$x^{2}+6x+9=(x+3)^{2}$\nNierówność przyjmuje równoważną postać\n$(2x-y)^{2}+(x+3)^{2}\\ge 0$\nKrok 3. Kwadrat liczby rzeczywistej jest nieujemny, więc suma dwóch kwadratów też jest nieujemna. Nierówność jest prawdziwa dla wszystkich liczb rzeczywistych $x$ i $y$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Miary kątów trójkąta $ABC$ są równe $\\alpha =|\\measuredangle BAC|$, $\\beta =|\\measuredangle ABC|$ i $\\gamma =|\\measuredangle ACB|$. Punkt $S$ jest środkiem okręgu wpisanego w ten trójkąt, a proste zawierające odcinki $AS$ i $BS$ przecinają boki $BC$ i $AC$ tego trójkąta w punktach odpowiednio $D$ i $E$ (zobacz rysunek).\n[[FIG:r-2017czerwiecmaturarozszerzona-f8]]\nWykaż, że jeżeli $\\alpha +\\beta =2\\gamma$, to na czworokącie $DCES$ można opisać okrąg.",
+  "options": null,
+  "answer": "",
+  "solution": "Na czworokącie wypukłym można opisać okrąg, gdy suma miar przeciwległych kątów jest równa $180^{\\circ}$. Sprawdzimy kąty przy wierzchołkach $C$ i $S$.\nKrok 1. Suma kątów trójkąta $ABC$ to $180^{\\circ}$, a z założenia $\\alpha +\\beta =2\\gamma$:\n$2\\gamma +\\gamma =180^{\\circ}$\n$\\gamma =60^{\\circ}$\n$\\alpha +\\beta =120^{\\circ}$\nKrok 2. Środek okręgu wpisanego leży na dwusiecznych kątów trójkąta, więc\n$|\\measuredangle SAB|=\\frac{\\alpha }{2}$, $|\\measuredangle SBA|=\\frac{\\beta }{2}$\nZ sumy kątów trójkąta $ABS$:\n$|\\measuredangle ASB|=180^{\\circ}-\\frac{\\alpha +\\beta }{2}$\n$|\\measuredangle ASB|=180^{\\circ}-60^{\\circ}=120^{\\circ}$\nKrok 3. Kąty $DSE$ i $ASB$ są wierzchołkowe, więc\n$|\\measuredangle DSE|=120^{\\circ}$\nKrok 4. Dodajemy przeciwległe kąty czworokąta $DCES$:\n$|\\measuredangle DCE|+|\\measuredangle DSE|$ $=60^{\\circ}+120^{\\circ}=180^{\\circ}$\nSuma kątów czworokąta jest równa $360^{\\circ}$, więc druga para przeciwległych kątów też ma sumę $180^{\\circ}$. Na czworokącie $DCES$ można opisać okrąg. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 7,
+  "points": 4,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Z cyfr $0$, $1$, $2$ tworzymy pięciocyfrowe liczby całkowite dodatnie podzielne przez $15$. Oblicz, ile możemy utworzyć takich liczb.",
+  "options": null,
+  "answer": "$18$",
+  "solution": "Liczba jest podzielna przez $15$, gdy jest podzielna przez $5$ i przez $3$.\nKrok 1. Podzielność przez $5$: ostatnią cyfrą jest $0$ lub $5$. Cyfry $5$ nie ma do wyboru, więc ostatnią cyfrą jest $0$.\nKrok 2. Pierwsza cyfra nie może być zerem, więc jest to $1$ lub $2$ – mamy $2$ możliwości.\nKrok 3. Drugą i trzecią cyfrę wybieramy dowolnie spośród $0$, $1$, $2$ – po $3$ możliwości.\nKrok 4. Podzielność przez $3$: suma cyfr musi dzielić się przez $3$. Suma trzech pierwszych cyfr daje przy dzieleniu przez $3$ resztę $0$, $1$ lub $2$. Czwarta cyfra musi ją uzupełnić do wielokrotności $3$:\n– reszta $0$: czwartą cyfrą jest $0$,\n– reszta $1$: czwartą cyfrą jest $2$,\n– reszta $2$: czwartą cyfrą jest $1$.\nZawsze jest więc dokładnie $1$ możliwość.\nKrok 5. Z reguły mnożenia:\n$2\\cdot 3\\cdot 3\\cdot 1\\cdot 1=18$\nOdpowiedź: $18$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 8,
+  "points": 5,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Ciąg $(a_{n})$ jest arytmetyczny, a ciąg $(b_{n})$ jest geometryczny. Pierwszy wyraz $a_{1}$ ciągu arytmetycznego jest ilorazem ciągu geometrycznego $(b_{n})$. Wyrazy ciągu $(a_{n})$ są liczbami całkowitymi, a suma ośmiu początkowych wyrazów tego ciągu jest równa $124$. Natomiast pierwszy wyraz $b_{1}$ ciągu geometrycznego jest różnicą ciągu arytmetycznego $(a_{n})$. Suma dwóch pierwszych wyrazów ciągu geometrycznego $(b_{n})$ jest równa $18$. Wyznacz te ciągi.",
+  "options": null,
+  "answer": "$a_{n}=3n+2$, $b_{n}=3\\cdot 5^{n-1}$",
+  "solution": "Oznaczmy: $r$ – różnica ciągu $(a_{n})$, $q$ – iloraz ciągu $(b_{n})$. Z treści zadania $a_{1}=q$ i $b_{1}=r$.\nKrok 1. Suma ośmiu początkowych wyrazów ciągu arytmetycznego:\n$\\frac{2a_{1}+7r}{2}\\cdot 8=124$\n$2q+7r=31$\nKrok 2. Suma dwóch pierwszych wyrazów ciągu geometrycznego:\n$r+rq=18$\n$r(1+q)=18$\nStąd $q\\ne -1$ i\n$r=\\frac{18}{1+q}$\nKrok 3. Podstawiamy do pierwszego równania:\n$2q+\\frac{126}{1+q}=31$\n$2q(1+q)+126=31(1+q)$\n$2q^{2}-29q+95=0$\n$\\Delta =841-760=81$\n$q_{1}=\\frac{29-9}{4}=5$\n$q_{2}=\\frac{29+9}{4}=\\frac{19}{2}$\nKrok 4. Wyrazy ciągu $(a_{n})$ są całkowite, a $a_{1}=q$, więc odrzucamy $q=\\frac{19}{2}$. Zostaje\n$q=5$, $r=\\frac{18}{6}=3$\nKrok 5. Zapisujemy wzory ciągów.\nCiąg arytmetyczny: $a_{1}=5$, $r=3$\n$a_{n}=5+3(n-1)=3n+2$\nCiąg geometryczny: $b_{1}=3$, $q=5$\n$b_{n}=3\\cdot 5^{n-1}$\nOdpowiedź: $a_{n}=3n+2$, $b_{n}=3\\cdot 5^{n-1}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 9,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $3\\sin \\left(x-\\frac{\\pi }{4}\\right)+\\cos \\left(x+\\frac{\\pi }{4}\\right)=1$ w przedziale $\\langle 0,2\\pi \\rangle$.",
+  "options": null,
+  "answer": "$x\\in \\left\\{\\frac{5\\pi }{12},\\frac{13\\pi }{12}\\right\\}$",
+  "solution": "Krok 1. Zamieniamy cosinus na sinus wzorem $\\cos \\alpha =\\sin \\left(\\frac{\\pi }{2}-\\alpha \\right)$:\n$\\cos \\left(x+\\frac{\\pi }{4}\\right)=\\sin \\left(\\frac{\\pi }{4}-x\\right)$\n$\\cos \\left(x+\\frac{\\pi }{4}\\right)=-\\sin \\left(x-\\frac{\\pi }{4}\\right)$\nKrok 2. Podstawiamy do równania:\n$3\\sin \\left(x-\\frac{\\pi }{4}\\right)-\\sin \\left(x-\\frac{\\pi }{4}\\right)=1$\n$2\\sin \\left(x-\\frac{\\pi }{4}\\right)=1$\n$\\sin \\left(x-\\frac{\\pi }{4}\\right)=\\frac{1}{2}$\nKrok 3. Rozwiązujemy równanie ($k$ jest liczbą całkowitą):\n$x-\\frac{\\pi }{4}=\\frac{\\pi }{6}+2k\\pi$ lub $x-\\frac{\\pi }{4}=\\frac{5\\pi }{6}+2k\\pi$\n$x=\\frac{5\\pi }{12}+2k\\pi$ lub $x=\\frac{13\\pi }{12}+2k\\pi$\nKrok 4. W przedziale $\\langle 0,2\\pi \\rangle$ leżą rozwiązania dla $k=0$.\nOdpowiedź: $x=\\frac{5\\pi }{12}$ lub $x=\\frac{13\\pi }{12}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 10,
+  "points": 5,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Prosta $l$, na której leży punkt $P=(8,2)$, tworzy z dodatnimi półosiami układu współrzędnych trójkąt prostokątny o polu równym $36$. Wyznacz równanie prostej $l$.",
+  "options": null,
+  "answer": "$y=-\\frac{1}{8}x+3$ lub $y=-\\frac{1}{2}x+6$",
+  "solution": "Krok 1. Prosta ma równanie $y=ax+b$ i przecina dodatnie półosie, więc $a<0$ i $b>0$. Przecina oś $Oy$ w punkcie $(0,b)$, a oś $Ox$ w punkcie $\\left(-\\frac{b}{a},0\\right)$.\nKrok 2. Pole trójkąta jest równe $36$:\n$\\frac{1}{2}\\cdot b\\cdot \\left(-\\frac{b}{a}\\right)=36$\n$b^{2}=-72a$\nKrok 3. Punkt $P=(8,2)$ leży na prostej:\n$2=8a+b$\n$a=\\frac{2-b}{8}$\nKrok 4. Podstawiamy do równania z kroku 2:\n$b^{2}=-72\\cdot \\frac{2-b}{8}$\n$b^{2}=9b-18$\n$b^{2}-9b+18=0$\n$\\Delta =81-72=9$\n$b_{1}=\\frac{9-3}{2}=3$\n$b_{2}=\\frac{9+3}{2}=6$\nKrok 5. Obliczamy współczynnik $a$:\ndla $b=3$: $a=\\frac{2-3}{8}=-\\frac{1}{8}$,\ndla $b=6$: $a=\\frac{2-6}{8}=-\\frac{1}{2}$.\nW obu przypadkach $a<0$ i $b>0$.\nOdpowiedź: $y=-\\frac{1}{8}x+3$ lub $y=-\\frac{1}{2}x+6$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 12,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie $x^{2}-3mx+2m^{2}+1=0$ ma dwa różne rozwiązania takie, że każde należy do przedziału $(-\\infty ,3)$.",
+  "options": null,
+  "answer": "$m\\in (-\\infty ,-2)$",
+  "solution": "Niech $f(x)=x^{2}-3mx+2m^{2}+1$. Ramiona paraboli są skierowane w górę. Oba miejsca zerowe są mniejsze od $3$, gdy spełnione są trzy warunki:\n1) $\\Delta >0$ (dwa różne rozwiązania),\n2) $x_{w}<3$ (wierzchołek leży na lewo od $3$),\n3) $f(3)>0$.\nKrok 1. Obliczamy wyróżnik:\n$\\Delta =9m^{2}-4(2m^{2}+1)=m^{2}-4$\n$m^{2}-4>0$\n$m\\in (-\\infty ,-2)\\cup (2,+\\infty )$\nKrok 2. Pierwsza współrzędna wierzchołka:\n$\\frac{3m}{2}<3$\n$m<2$\nKrok 3. Wartość funkcji dla $x=3$:\n$f(3)=9-9m+2m^{2}+1$\n$2m^{2}-9m+10>0$\n$\\Delta _{m}=81-80=1$\n$m_{1}=\\frac{9-1}{4}=2$\n$m_{2}=\\frac{9+1}{4}=\\frac{5}{2}$\n$m\\in (-\\infty ,2)\\cup \\left(\\frac{5}{2},+\\infty \\right)$\nKrok 4. Część wspólna trzech warunków:\n$m\\in (-\\infty ,-2)$\nOdpowiedź: $m\\in (-\\infty ,-2)$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 14,
+  "points": 6,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Trapez równoramienny $ABCD$ o ramieniu długości $6$ wpisany jest w okrąg, przy czym dłuższa podstawa $AB$ trapezu, o długości $12$, jest średnicą tego okręgu. Przekątne $AC$ i $BD$ trapezu przecinają się w punkcie $P$. Oblicz pole koła wpisanego w trójkąt $ABP$.",
+  "options": null,
+  "answer": "$(252-144\\sqrt{3})\\pi$",
+  "solution": "Krok 1. Kąt $ADB$ jest oparty na średnicy $AB$, więc jest prosty. W trójkącie prostokątnym $ABD$:\n$\\sin |\\measuredangle ABD|=\\frac{|AD|}{|AB|}=\\frac{6}{12}=\\frac{1}{2}$\n$|\\measuredangle ABD|=30^{\\circ}$\nTrapez jest równoramienny, więc tak samo $|\\measuredangle BAC|=30^{\\circ}$. Trójkąt $ABP$ jest równoramienny: $|AP|=|BP|$.\nKrok 2. Niech $M$ będzie środkiem odcinka $AB$. Wtedy $PM\\perp AB$ i $|AM|=6$:\n$|PM|=6\\cdot \\operatorname{tg}30^{\\circ}=2\\sqrt{3}$\n$|AP|=2\\cdot |PM|=4\\sqrt{3}$\nKrok 3. Pole i połowa obwodu trójkąta $ABP$:\n$P_{ABP}=\\frac{1}{2}\\cdot 12\\cdot 2\\sqrt{3}=12\\sqrt{3}$\n$p=\\frac{12+2\\cdot 4\\sqrt{3}}{2}=6+4\\sqrt{3}$\nKrok 4. Promień okręgu wpisanego obliczamy ze wzoru $P_{ABP}=p\\cdot r$:\n$r=\\frac{12\\sqrt{3}}{6+4\\sqrt{3}}=\\frac{6\\sqrt{3}}{2\\sqrt{3}+3}$\n$r=\\frac{6\\sqrt{3}(2\\sqrt{3}-3)}{12-9}$\n$r=\\frac{36-18\\sqrt{3}}{3}=12-6\\sqrt{3}$\nKrok 5. Pole koła:\n$\\pi r^{2}=\\pi (12-6\\sqrt{3})^{2}$\n$=\\pi (144-144\\sqrt{3}+108)$\n$=(252-144\\sqrt{3})\\pi$\nOdpowiedź: $(252-144\\sqrt{3})\\pi$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017czerwiecmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2017 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 16,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie prostopadłościany o objętości $8$, których stosunek długości dwóch krawędzi wychodzących z tego samego wierzchołka jest równy $1:2$ oraz suma długości wszystkich dwunastu krawędzi jest mniejsza od $28$. Wyznacz pole powierzchni całkowitej prostopadłościanu jako funkcję długości jednej z jego krawędzi. Wyznacz dziedzinę tej funkcji. Oblicz wymiary tego spośród rozpatrywanych prostopadłościanów, którego pole powierzchni całkowitej jest najmniejsze.",
+  "options": null,
+  "answer": "$P(x)=4x^{2}+\\frac{24}{x}$ dla $x\\in (1,2)$\nwymiary: $\\sqrt[3]{3}$, $2\\sqrt[3]{3}$, $\\frac{4\\sqrt[3]{3}}{3}$",
+  "solution": "Krok 1. Oznaczmy krawędzie w stosunku $1:2$ przez $x$ i $2x$, a trzecią krawędź przez $h$. Z objętości:\n$x\\cdot 2x\\cdot h=8$\n$h=\\frac{4}{x^{2}}$\nKrok 2. Pole powierzchni całkowitej:\n$P=2(2x^{2}+xh+2xh)$\n$P=4x^{2}+6xh$\n$P(x)=4x^{2}+\\frac{24}{x}$\nKrok 3. Wyznaczamy dziedzinę. Długości są dodatnie, więc $x>0$. Suma wszystkich krawędzi jest mniejsza od $28$:\n$4(x+2x+h)<28$\n$3x+\\frac{4}{x^{2}}<7$\nMnożymy przez $x^{2}>0$:\n$3x^{3}-7x^{2}+4<0$\nLiczba $1$ jest pierwiastkiem lewej strony, bo $3-7+4=0$. Rozkładamy wielomian na czynniki:\n$(x-1)(3x^{2}-4x-4)<0$\n$(x-1)(x-2)(3x+2)<0$\nDla $x>0$ czynnik $3x+2$ jest dodatni, zatem $(x-1)(x-2)<0$ i\n$x\\in (1,2)$\nKrok 4. Obliczamy pochodną i jej miejsce zerowe:\n$P'(x)=8x-\\frac{24}{x^{2}}=\\frac{8(x^{3}-3)}{x^{2}}$\n$x^{3}=3$\n$x=\\sqrt[3]{3}$\nMamy $1<3<8$, więc $\\sqrt[3]{3}\\in (1,2)$. Badamy znak pochodnej:\n$P'(x)<0$ dla $x\\in (1,\\sqrt[3]{3})$ – pole maleje,\n$P'(x)>0$ dla $x\\in (\\sqrt[3]{3},2)$ – pole rośnie.\nDla $x=\\sqrt[3]{3}$ pole jest najmniejsze.\nKrok 5. Obliczamy pozostałe wymiary:\n$2x=2\\sqrt[3]{3}$\n$h=\\frac{4}{x^{2}}=\\frac{4x}{x^{3}}=\\frac{4\\sqrt[3]{3}}{3}$\nOdpowiedź: $P(x)=4x^{2}+\\frac{24}{x}$ dla $x\\in (1,2)$; wymiary $\\sqrt[3]{3}$, $2\\sqrt[3]{3}$, $\\frac{4\\sqrt[3]{3}}{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2017 (dodatkowy, formuła 2015) (MMA-R1_1P-173); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}

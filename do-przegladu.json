@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T10:39:01",
-  "tasks_total": 2094,
-  "fixes_applied": 2348,
-  "fix_files": 94,
+  "generated": "2026-12-30T11:09:12",
+  "tasks_total": 2124,
+  "fixes_applied": 2378,
+  "fix_files": 96,
   "dropped": 0,
   "merged_formulas": 312,
   "merge_metadata_diffs": [
@@ -387,8 +387,8 @@
   ],
   "to_review": 1,
   "difficulty_closed": {
-    "łatwe": 1027,
-    "średnie": 287,
+    "łatwe": 1035,
+    "średnie": 288,
     "trudne": 5
   },
   "by_check": {

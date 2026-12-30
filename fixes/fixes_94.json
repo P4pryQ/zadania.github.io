@@ -1,0 +1,337 @@
+{
+ "r-2017majmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\left(\\sqrt{2-\\sqrt{3}}-\\sqrt{2+\\sqrt{3}}\\right)^{2}$ jest równa",
+  "options": {
+   "A": "$2$",
+   "B": "$4$",
+   "C": "$\\sqrt{3}$",
+   "D": "$2\\sqrt{3}$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru $(a-b)^{2}=a^{2}-2ab+b^{2}$, gdzie $a=\\sqrt{2-\\sqrt{3}}$ i $b=\\sqrt{2+\\sqrt{3}}$.\nSuma kwadratów:\n$a^{2}+b^{2}=2-\\sqrt{3}+2+\\sqrt{3}=4$\nPodwojony iloczyn:\n$2ab=2\\sqrt{(2-\\sqrt{3})(2+\\sqrt{3})}$\n$2ab=2\\sqrt{4-3}=2$\nZatem\n$(a-b)^{2}=4-2=2$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Nieskończony ciąg liczbowy jest określony wzorem $a_{n}=\\frac{(n^{2}-10n)(2-3n)}{2n^{3}+n^{2}+3}$ dla $n\\ge 1$. Wtedy",
+  "options": {
+   "A": "$\\lim _{n\\to \\infty }a_{n}=\\frac{1}{2}$",
+   "B": "$\\lim _{n\\to \\infty }a_{n}=0$",
+   "C": "$\\lim _{n\\to \\infty }a_{n}=-\\infty$",
+   "D": "$\\lim _{n\\to \\infty }a_{n}=-\\frac{3}{2}$"
+  },
+  "answer": "D",
+  "solution": "Dzielimy licznik i mianownik przez $n^{3}$. W liczniku pierwszy czynnik dzielimy przez $n^{2}$, a drugi przez $n$:\n$a_{n}=\\frac{\\left(1-\\frac{10}{n}\\right)\\left(\\frac{2}{n}-3\\right)}{2+\\frac{1}{n}+\\frac{3}{n^{3}}}$\nUłamki z $n$ w mianowniku dążą do zera, więc\n$\\lim _{n\\to \\infty }a_{n}=\\frac{1\\cdot (-3)}{2}=-\\frac{3}{2}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Okręgi i koła",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Odcinek $CD$ jest wysokością trójkąta $ABC$, w którym $|AD|=|CD|=\\frac{1}{2}|BC|$ (zobacz rysunek). Okrąg o środku $C$ i promieniu $CD$ jest styczny do prostej $AB$. Okrąg ten przecina boki $AC$ i $BC$ trójkąta odpowiednio w punktach $K$ i $L$.\n[[FIG:r-2017majmaturarozszerzona-f3]]\nZaznaczony na rysunku kąt $\\alpha$ wpisany w okrąg jest równy",
+  "options": {
+   "A": "$37{,}5^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$52{,}5^{\\circ}$",
+   "D": "$60^{\\circ}$"
+  },
+  "answer": "C",
+  "solution": "Kąt $\\alpha$ jest oparty na łuku $KL$. Na tym samym łuku jest oparty kąt środkowy $KCL$, czyli kąt $ACB$.\nTrójkąt $ADC$ jest prostokątny i $|AD|=|CD|$, więc\n$|\\measuredangle ACD|=45^{\\circ}$\nW trójkącie prostokątnym $BDC$ mamy $|CD|=\\frac{1}{2}|BC|$, więc\n$\\cos |\\measuredangle DCB|=\\frac{|CD|}{|BC|}=\\frac{1}{2}$\n$|\\measuredangle DCB|=60^{\\circ}$\nKąt środkowy:\n$|\\measuredangle ACB|=45^{\\circ}+60^{\\circ}=105^{\\circ}$\nKąt wpisany jest dwa razy mniejszy od środkowego:\n$\\alpha =\\frac{105^{\\circ}}{2}=52{,}5^{\\circ}$\nOdpowiedź C.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dane są punkt $B=(-4,7)$ i wektor $\\vec{u}=[-3,5]$. Punkt $A$, taki, że $\\overrightarrow{AB}=-3\\vec{u}$, ma współrzędne",
+  "options": {
+   "A": "$A=(5,-8)$",
+   "B": "$A=(-13,22)$",
+   "C": "$A=(9,-15)$",
+   "D": "$A=(12,24)$"
+  },
+  "answer": "B",
+  "solution": "Obliczamy współrzędne wektora:\n$\\overrightarrow{AB}=-3\\cdot [-3,5]=[9,-15]$\nNiech $A=(x,y)$. Wtedy\n$\\overrightarrow{AB}=[-4-x,\\ 7-y]$\nPorównujemy współrzędne:\n$-4-x=9$, więc $x=-13$\n$7-y=-15$, więc $y=22$\n$A=(-13,22)$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Wielomiany",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Reszta z dzielenia wielomianu $W(x)=x^{3}-2x^{2}+ax+\\frac{3}{4}$ przez dwumian $x-2$ jest równa $1$. Oblicz wartość współczynnika $a$. Zakoduj kolejno trzy pierwsze cyfry po przecinku rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$125$",
+  "solution": "Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x-2$ jest równa $W(2)$, więc $W(2)=1$.\n$W(2)=8-8+2a+\\frac{3}{4}=2a+\\frac{3}{4}$\n$2a+\\frac{3}{4}=1$\n$2a=\\frac{1}{4}$\n$a=\\frac{1}{8}=0{,}125$\nOdpowiedź: $a=\\frac{1}{8}$; cyfry do zakodowania: $1$, $2$, $5$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 3,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{x-1}{x^{2}+1}$ dla każdej liczby rzeczywistej $x$. Wyznacz równanie stycznej do wykresu tej funkcji w punkcie $P=(1,0)$.",
+  "options": null,
+  "answer": "$y=\\frac{1}{2}x-\\frac{1}{2}$",
+  "solution": "Krok 1. Obliczamy pochodną ze wzoru na pochodną ilorazu:\n$f'(x)=\\frac{1\\cdot (x^{2}+1)-(x-1)\\cdot 2x}{(x^{2}+1)^{2}}$\n$f'(x)=\\frac{-x^{2}+2x+1}{(x^{2}+1)^{2}}$\nKrok 2. Współczynnik kierunkowy stycznej to wartość pochodnej dla $x=1$:\n$f'(1)=\\frac{-1+2+1}{2^{2}}=\\frac{1}{2}$\nKrok 3. Styczna przechodzi przez punkt $P=(1,0)$:\n$y=\\frac{1}{2}(x-1)+0$\n$y=\\frac{1}{2}x-\\frac{1}{2}$\nOdpowiedź: $y=\\frac{1}{2}x-\\frac{1}{2}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla dowolnych różnych liczb rzeczywistych $x$, $y$ prawdziwa jest nierówność\n$x^{2}y^{2}+2x^{2}+2y^{2}-8xy+4>0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Rozdzielamy składnik $-8xy$ na dwie równe części:\n$x^{2}y^{2}-4xy+4$ $+2x^{2}-4xy+2y^{2}>0$\nKrok 2. Korzystamy dwa razy ze wzoru na kwadrat różnicy:\n$x^{2}y^{2}-4xy+4=(xy-2)^{2}$\n$2x^{2}-4xy+2y^{2}=2(x-y)^{2}$\nNierówność przyjmuje równoważną postać\n$(xy-2)^{2}+2(x-y)^{2}>0$\nKrok 3. Kwadrat liczby rzeczywistej jest nieujemny, więc\n$(xy-2)^{2}\\ge 0$\nLiczby $x$ i $y$ są różne, więc $x-y\\ne 0$ i\n$2(x-y)^{2}>0$\nSuma liczby nieujemnej i liczby dodatniej jest dodatnia, zatem nierówność jest prawdziwa. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "W trójkącie ostrokątnym $ABC$ bok $AB$ ma długość $c$, długość boku $BC$ jest równa $a$ oraz $|\\measuredangle ABC|=\\beta$. Dwusieczna kąta $ABC$ przecina bok $AC$ trójkąta w punkcie $E$.\nWykaż, że długość odcinka $BE$ jest równa $\\frac{2ac\\cdot \\cos \\frac{\\beta }{2}}{a+c}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy $d=|BE|$. Zapiszemy pole trójkąta $ABC$ na dwa sposoby.\nKrok 1. Dwusieczna dzieli kąt $ABC$ na dwa kąty o mierze $\\frac{\\beta }{2}$. Pola trójkątów $ABE$ i $EBC$:\n$P_{ABE}=\\frac{1}{2}cd\\sin \\frac{\\beta }{2}$\n$P_{EBC}=\\frac{1}{2}ad\\sin \\frac{\\beta }{2}$\nKrok 2. Pole całego trójkąta:\n$P_{ABC}=\\frac{1}{2}ac\\sin \\beta$\nKrok 3. Pole trójkąta $ABC$ jest sumą pól obu części:\n$\\frac{1}{2}(a+c)d\\sin \\frac{\\beta }{2}=\\frac{1}{2}ac\\sin \\beta$\n$(a+c)d\\sin \\frac{\\beta }{2}=ac\\sin \\beta$\nKrok 4. Ze wzoru na sinus podwojonego kąta\n$\\sin \\beta =2\\sin \\frac{\\beta }{2}\\cos \\frac{\\beta }{2}$\nwięc\n$(a+c)d\\sin \\frac{\\beta }{2}$ $=2ac\\sin \\frac{\\beta }{2}\\cos \\frac{\\beta }{2}$\nKąt $\\frac{\\beta }{2}$ jest ostry, więc $\\sin \\frac{\\beta }{2}\\ne 0$. Dzielimy obie strony przez $(a+c)\\sin \\frac{\\beta }{2}$:\n$d=\\frac{2ac\\cos \\frac{\\beta }{2}}{a+c}$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "9",
+  "page": 7,
+  "points": 4,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W czworościanie, którego wszystkie krawędzie mają taką samą długość $6$, umieszczono kulę tak, że ma ona dokładnie jeden punkt wspólny z każdą ścianą czworościanu. Płaszczyzna $\\pi$, równoległa do podstawy tego czworościanu, dzieli go na dwie bryły: ostrosłup o objętości równej $\\frac{8}{27}$ objętości dzielonego czworościanu i ostrosłup ścięty. Oblicz odległość środka $S$ kuli od płaszczyzny $\\pi$, tj. długość najkrótszego spośród odcinków $SP$, gdzie $P$ jest punktem płaszczyzny $\\pi$.",
+  "options": null,
+  "answer": "$\\frac{\\sqrt{6}}{6}$",
+  "solution": "Krok 1. Obliczamy wysokość $H$ czworościanu. Podstawa jest trójkątem równobocznym o boku $6$. Spodek wysokości leży w środku podstawy, w odległości od wierzchołka równej\n$\\frac{2}{3}\\cdot \\frac{6\\sqrt{3}}{2}=2\\sqrt{3}$\nZ twierdzenia Pitagorasa:\n$H=\\sqrt{6^{2}-(2\\sqrt{3})^{2}}$\n$H=\\sqrt{24}=2\\sqrt{6}$\nKrok 2. Obliczamy promień $r$ kuli wpisanej. Niech $P_{p}$ oznacza pole jednej ściany. Środek $S$ jest odległy o $r$ od każdej z czterech przystających ścian, więc czworościan dzieli się na cztery ostrosłupy o wysokości $r$:\n$\\frac{1}{3}P_{p}H=4\\cdot \\frac{1}{3}P_{p}r$\n$r=\\frac{H}{4}=\\frac{\\sqrt{6}}{2}$\nPunkt $S$ leży więc na wysokości czworościanu, w odległości $\\frac{\\sqrt{6}}{2}$ od podstawy.\nKrok 3. Płaszczyzna $\\pi$ odcina ostrosłup podobny do całego czworościanu. Stosunek objętości jest sześcianem skali podobieństwa $k$:\n$k^{3}=\\frac{8}{27}$\n$k=\\frac{2}{3}$\nWysokość odciętego ostrosłupa to $\\frac{2}{3}H$, więc płaszczyzna $\\pi$ jest odległa od podstawy o\n$\\frac{1}{3}H=\\frac{2\\sqrt{6}}{3}$\nKrok 4. Punkt $S$ i płaszczyzna $\\pi$ leżą po tej samej stronie podstawy, więc szukana odległość to różnica:\n$\\frac{2\\sqrt{6}}{3}-\\frac{\\sqrt{6}}{2}$ $=\\frac{4\\sqrt{6}-3\\sqrt{6}}{6}=\\frac{\\sqrt{6}}{6}$\nOdpowiedź: $\\frac{\\sqrt{6}}{6}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "10",
+  "page": 8,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\cos 2x+3\\cos x=-2$ w przedziale $\\langle 0,2\\pi \\rangle$.",
+  "options": null,
+  "answer": "$x\\in \\left\\{\\frac{2\\pi }{3},\\pi ,\\frac{4\\pi }{3}\\right\\}$",
+  "solution": "Krok 1. Podstawiamy $\\cos 2x=2\\cos ^{2}x-1$:\n$2\\cos ^{2}x-1+3\\cos x=-2$\n$2\\cos ^{2}x+3\\cos x+1=0$\nKrok 2. Podstawiamy $t=\\cos x$, gdzie $t\\in \\langle -1,1\\rangle$:\n$2t^{2}+3t+1=0$\n$\\Delta =9-8=1$\n$t_{1}=\\frac{-3-1}{4}=-1$\n$t_{2}=\\frac{-3+1}{4}=-\\frac{1}{2}$\nObie liczby należą do przedziału $\\langle -1,1\\rangle$.\nKrok 3. Rozwiązujemy równania w przedziale $\\langle 0,2\\pi \\rangle$:\n$\\cos x=-1$ dla $x=\\pi$,\n$\\cos x=-\\frac{1}{2}$ dla $x=\\frac{2\\pi }{3}$ lub $x=\\frac{4\\pi }{3}$.\nOdpowiedź: $x=\\frac{2\\pi }{3}$ lub $x=\\pi$ lub $x=\\frac{4\\pi }{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "11",
+  "page": 9,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W pudełku znajduje się $8$ piłeczek oznaczonych kolejnymi liczbami naturalnymi od $1$ do $8$. Losujemy jedną piłeczkę, zapisujemy liczbę na niej występującą, a następnie zwracamy piłeczkę do urny. Tę procedurę wykonujemy jeszcze dwa razy i tym samym otrzymujemy zapisane trzy liczby. Oblicz prawdopodobieństwo wylosowania takich piłeczek, że iloczyn trzech zapisanych liczb jest podzielny przez $4$. Wynik podaj w postaci ułamka zwykłego.",
+  "options": null,
+  "answer": "$\\frac{11}{16}$",
+  "solution": "Krok 1. Każde z trzech losowań ma $8$ możliwych wyników:\n$|\\Omega |=8^{3}=512$\nKrok 2. Niech $A$ oznacza zdarzenie z treści zadania. Łatwiej policzyć zdarzenie przeciwne $A'$: iloczyn nie jest podzielny przez $4$. Są dwa rozłączne przypadki.\nPrzypadek 1. Wszystkie trzy liczby są nieparzyste ($1$, $3$, $5$, $7$):\n$4\\cdot 4\\cdot 4=64$\nPrzypadek 2. Dokładnie jedna liczba jest parzysta i nie dzieli się przez $4$ (czyli jest to $2$ lub $6$), a dwie pozostałe są nieparzyste. Miejsce liczby parzystej wybieramy na $3$ sposoby:\n$3\\cdot 2\\cdot 4\\cdot 4=96$\nGdy parzyste są co najmniej dwie liczby, iloczyn jest podzielny przez $4$.\nKrok 3. Obliczamy prawdopodobieństwo:\n$|A'|=64+96=160$\n$P(A')=\\frac{160}{512}=\\frac{5}{16}$\n$P(A)=1-\\frac{5}{16}=\\frac{11}{16}$\nOdpowiedź: $\\frac{11}{16}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "12",
+  "page": 10,
+  "points": 5,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$4x^{2}-6mx+(2m+3)(m-3)=0$\nma dwa różne rozwiązania rzeczywiste $x_{1}$ i $x_{2}$, przy czym $x_{1}<x_{2}$, spełniające warunek\n$(4x_{1}-4x_{2}-1)(4x_{1}-4x_{2}+1)<0$.",
+  "options": null,
+  "answer": "$m\\in \\left(-\\frac{13}{2},-6\\right)$ $\\cup \\left(-6,-\\frac{11}{2}\\right)$",
+  "solution": "Krok 1. Równanie ma dwa różne rozwiązania, gdy $\\Delta >0$:\n$\\Delta =36m^{2}-16(2m+3)(m-3)$\n$\\Delta =36m^{2}-16(2m^{2}-3m-9)$\n$\\Delta =4m^{2}+48m+144$\n$\\Delta =4(m+6)^{2}$\nZatem $\\Delta >0$ dla $m\\ne -6$.\nKrok 2. Obliczamy różnicę rozwiązań. Skoro $x_{1}<x_{2}$, to\n$x_{2}-x_{1}=\\frac{\\sqrt{\\Delta }}{4}=\\frac{2|m+6|}{4}$\n$4x_{1}-4x_{2}=-2|m+6|$\nKrok 3. Przekształcamy podany warunek wzorem $(a-b)(a+b)=a^{2}-b^{2}$:\n$(4x_{1}-4x_{2})^{2}-1<0$\n$4(m+6)^{2}<1$\n$|m+6|<\\frac{1}{2}$\n$-\\frac{13}{2}<m<-\\frac{11}{2}$\nKrok 4. Uwzględniamy warunek $m\\ne -6$:\n$m\\in \\left(-\\frac{13}{2},-6\\right)$ $\\cup \\left(-6,-\\frac{11}{2}\\right)$\nOdpowiedź: $m\\in \\left(-\\frac{13}{2},-6\\right)\\cup \\left(-6,-\\frac{11}{2}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "13",
+  "page": 12,
+  "points": 5,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz równanie okręgu przechodzącego przez punkty $A=(-5,3)$ i $B=(0,6)$, którego środek leży na prostej o równaniu $x-3y+1=0$.",
+  "options": null,
+  "answer": "$x^{2}+\\left(y-\\frac{1}{3}\\right)^{2}=\\frac{289}{9}$",
+  "solution": "Krok 1. Środek $S$ leży na prostej $x-3y+1=0$, więc $x=3y-1$ i\n$S=(3y-1,\\ y)$\nKrok 2. Punkty $A$ i $B$ leżą na okręgu, więc $|AS|^{2}=|BS|^{2}$:\n$(3y-1+5)^{2}+(y-3)^{2}$ $=(3y-1)^{2}+(y-6)^{2}$\n$(3y+4)^{2}+(y-3)^{2}$ $=(3y-1)^{2}+(y-6)^{2}$\nPo podniesieniu do kwadratu:\n$10y^{2}+18y+25=10y^{2}-18y+37$\n$36y=12$\n$y=\\frac{1}{3}$\n$x=3\\cdot \\frac{1}{3}-1=0$\n$S=\\left(0,\\frac{1}{3}\\right)$\nKrok 3. Obliczamy kwadrat promienia:\n$r^{2}=|BS|^{2}=0^{2}+\\left(6-\\frac{1}{3}\\right)^{2}$\n$r^{2}=\\left(\\frac{17}{3}\\right)^{2}=\\frac{289}{9}$\nOdpowiedź: $x^{2}+\\left(y-\\frac{1}{3}\\right)^{2}=\\frac{289}{9}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "14",
+  "page": 14,
+  "points": 6,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Liczby $a$, $b$, $c$ są – odpowiednio – pierwszym, drugim i trzecim wyrazem ciągu arytmetycznego. Suma tych liczb jest równa $27$. Ciąg $(a-2,\\ b,\\ 2c+1)$ jest geometryczny. Wyznacz liczby $a$, $b$, $c$.",
+  "options": null,
+  "answer": "$a=5$, $b=9$, $c=13$ lub $a=\\frac{31}{2}$, $b=9$, $c=\\frac{5}{2}$",
+  "solution": "Krok 1. Niech $r$ będzie różnicą ciągu arytmetycznego. Wtedy $a=b-r$ i $c=b+r$. Z sumy:\n$(b-r)+b+(b+r)=27$\n$3b=27$\n$b=9$\nZatem $a=9-r$ i $c=9+r$.\nKrok 2. Wyrazy ciągu geometrycznego:\n$a-2=7-r$\n$2c+1=19+2r$\nKwadrat środkowego wyrazu jest równy iloczynowi sąsiednich:\n$9^{2}=(7-r)(19+2r)$\n$81=133-5r-2r^{2}$\n$2r^{2}+5r-52=0$\nKrok 3. Rozwiązujemy równanie:\n$\\Delta =25+416=441$, $\\sqrt{\\Delta }=21$\n$r_{1}=\\frac{-5+21}{4}=4$\n$r_{2}=\\frac{-5-21}{4}=-\\frac{13}{2}$\nKrok 4. Obliczamy szukane liczby.\nDla $r=4$: $a=5$, $b=9$, $c=13$.\nDla $r=-\\frac{13}{2}$: $a=\\frac{31}{2}$, $b=9$, $c=\\frac{5}{2}$.\nKrok 5. Sprawdzamy ciągi geometryczne:\n$(3,\\ 9,\\ 27)$ – iloraz $3$,\n$\\left(\\frac{27}{2},\\ 9,\\ 6\\right)$ – iloraz $\\frac{2}{3}$.\nOdpowiedź: $a=5$, $b=9$, $c=13$ lub $a=\\frac{31}{2}$, $b=9$, $c=\\frac{5}{2}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2017majmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2017 (główny, formuła 2015)",
+  "number": "15",
+  "page": 16,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie walce o danym polu powierzchni całkowitej $P$. Oblicz wysokość i promień podstawy tego walca, którego objętość jest największa. Oblicz tę największą objętość.",
+  "options": null,
+  "answer": "$r=\\sqrt{\\frac{P}{6\\pi }}$, $h=\\sqrt{\\frac{2P}{3\\pi }}$, $V=\\frac{P}{3}\\sqrt{\\frac{P}{6\\pi }}$",
+  "solution": "Oznaczmy: $r$ – promień podstawy, $h$ – wysokość walca. Liczba $P$ jest dana.\nKrok 1. Z pola powierzchni całkowitej wyznaczamy wysokość:\n$2\\pi r^{2}+2\\pi rh=P$\n$h=\\frac{P-2\\pi r^{2}}{2\\pi r}$\nKrok 2. Dziedzina. Promień i wysokość są dodatnie, więc $P-2\\pi r^{2}>0$. Stąd\n$r\\in \\left(0,\\sqrt{\\frac{P}{2\\pi }}\\right)$\nKrok 3. Objętość jako funkcja promienia:\n$V(r)=\\pi r^{2}\\cdot \\frac{P-2\\pi r^{2}}{2\\pi r}$\n$V(r)=\\frac{1}{2}Pr-\\pi r^{3}$\nKrok 4. Obliczamy pochodną i jej miejsce zerowe:\n$V'(r)=\\frac{1}{2}P-3\\pi r^{2}$\n$3\\pi r^{2}=\\frac{1}{2}P$\n$r^{2}=\\frac{P}{6\\pi }$\nW dziedzinie leży tylko $r_{0}=\\sqrt{\\frac{P}{6\\pi }}$. Badamy znak pochodnej:\n$V'(r)>0$ dla $r\\in (0,r_{0})$ – objętość rośnie,\n$V'(r)<0$ dla $r\\in \\left(r_{0},\\sqrt{\\frac{P}{2\\pi }}\\right)$ – objętość maleje.\nDla $r=r_{0}$ objętość jest największa.\nKrok 5. Obliczamy wysokość. Skoro $P=6\\pi r_{0}^{2}$, to\n$h=\\frac{6\\pi r_{0}^{2}-2\\pi r_{0}^{2}}{2\\pi r_{0}}=2r_{0}$\n$h=2\\sqrt{\\frac{P}{6\\pi }}=\\sqrt{\\frac{2P}{3\\pi }}$\nKrok 6. Obliczamy objętość:\n$V=\\frac{1}{2}Pr_{0}-\\pi r_{0}\\cdot r_{0}^{2}$\n$V=\\frac{1}{2}Pr_{0}-\\pi r_{0}\\cdot \\frac{P}{6\\pi }$\n$V=\\frac{1}{3}Pr_{0}=\\frac{P}{3}\\sqrt{\\frac{P}{6\\pi }}$\nOdpowiedź: $r=\\sqrt{\\frac{P}{6\\pi }}$, $h=\\sqrt{\\frac{2P}{3\\pi }}$, $V=\\frac{P}{3}\\sqrt{\\frac{P}{6\\pi }}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2017 (główny, formuła 2015) (MMA-R1_1P-172); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}
