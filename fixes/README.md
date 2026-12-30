@@ -145,6 +145,10 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_96.json` – 15 nowych zadań: maj 2018, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-182`). Czerwiec 2018 (`MMA-R1_1P-183`) to w całości arkusz z kwietnia 2020, więc jest tylko w `arkusze_powtorki.json`.
 
+`fixes_97.json` – 15 nowych zadań: maj 2019, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-192`).
+
+`fixes_98.json` – 14 nowych zadań: czerwiec 2019, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-193`). Zadanie 6 jest w `arkusze_powtorki.json` (lipiec 2020, zadanie 13).
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.

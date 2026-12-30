@@ -243,6 +243,9 @@
    {"task": "r-2020kwiecienprobnarozszerzona-13", "number": "13", "page": 12},
    {"task": "r-2020kwiecienprobnarozszerzona-14", "number": "14", "page": 14},
    {"task": "r-2020kwiecienprobnarozszerzona-15", "number": "15", "page": 16}
+  ]},
+  {"level": "rozszerzony", "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)", "points": 50, "tasks": [
+   {"task": "r-2020lipiecmaturarozszerzona-13", "number": "6", "page": 5}
   ]}
  ]
 }

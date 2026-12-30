@@ -1,0 +1,316 @@
+{
+ "r-2019czerwiecmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Parametr $m$ dobrano tak, że każda liczba rzeczywista jest rozwiązaniem równania\n$(4-m^{2})\\cdot x=m^{2}-3m+2$\nz niewiadomą $x$. Wynika stąd, że",
+  "options": {
+   "A": "$m=-2$",
+   "B": "$m=1$",
+   "C": "$m=2$",
+   "D": "$m=4$"
+  },
+  "answer": "C",
+  "solution": "Każda liczba rzeczywista spełnia równanie $ax=b$ tylko wtedy, gdy $a=0$ i $b=0$.\nPierwszy warunek:\n$4-m^{2}=0$\n$m=2$ lub $m=-2$\nDrugi warunek:\n$m^{2}-3m+2=0$\n$(m-1)(m-2)=0$\n$m=1$ lub $m=2$\nOba warunki spełnia tylko $m=2$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dane są trzy niewspółliniowe punkty: $A=(1,1)$, $B=(6,3)$, $C=(4,5)$. Ile jest wszystkich punktów $D$ takich, że czworokąt o wierzchołkach w punktach $A$, $B$, $C$, $D$ jest równoległobokiem?",
+  "options": {
+   "A": "$1$",
+   "B": "$2$",
+   "C": "$3$",
+   "D": "$4$"
+  },
+  "answer": "C",
+  "solution": "Przekątne równoległoboku mają wspólny środek. Jedną z przekątnych musi być odcinek łączący dwa z danych punktów, a drugą – odcinek łączący trzeci punkt z punktem $D$. Są trzy możliwości.\nPrzekątna $AC$: $D=A+C-B$\n$D=(1+4-6,\\ 1+5-3)=(-1,3)$\nPrzekątna $AB$: $D=A+B-C$\n$D=(1+6-4,\\ 1+3-5)=(3,-1)$\nPrzekątna $BC$: $D=B+C-A$\n$D=(6+4-1,\\ 3+5-1)=(9,7)$\nSą trzy różne punkty $D$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wielomiany",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Wiadomo, że wielomian $15x^{5}-133x^{4}+383x^{3}$ $-499x^{2}+146x+120$ ma w zbiorze $\\left\\{\\frac{7}{6},\\frac{6}{5},\\frac{8}{7},\\frac{9}{5}\\right\\}$ dokładnie jeden pierwiastek wymierny. Jest nim liczba",
+  "options": {
+   "A": "$\\frac{6}{5}$",
+   "B": "$\\frac{7}{6}$",
+   "C": "$\\frac{8}{7}$",
+   "D": "$\\frac{9}{5}$"
+  },
+  "answer": "A",
+  "solution": "Wielomian ma współczynniki całkowite. Jeżeli jego pierwiastkiem jest ułamek nieskracalny $\\frac{p}{q}$, to $p$ jest dzielnikiem wyrazu wolnego $120$, a $q$ jest dzielnikiem współczynnika $15$ przy najwyższej potędze.\nSprawdzamy ułamki:\n– $\\frac{7}{6}$: $7$ nie dzieli $120$,\n– $\\frac{8}{7}$: $7$ nie dzieli $15$,\n– $\\frac{9}{5}$: $9$ nie dzieli $120$,\n– $\\frac{6}{5}$: $6$ dzieli $120$ i $5$ dzieli $15$.\nWiemy, że jedna z tych liczb jest pierwiastkiem, więc jest nią $\\frac{6}{5}$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Nieskończony ciąg geometryczny $(a_{n})$ jest określony w następujący sposób: $a_{1}=\\frac{3}{5}$ oraz $a_{n+1}=\\frac{2}{3}\\cdot a_{n}$ dla $n\\ge 1$. Suma wszystkich wyrazów tego ciągu jest równa",
+  "options": {
+   "A": "$\\frac{5}{3}$",
+   "B": "$\\frac{10}{9}$",
+   "C": "$\\frac{9}{10}$",
+   "D": "$\\frac{9}{5}$"
+  },
+  "answer": "D",
+  "solution": "Każdy następny wyraz powstaje z poprzedniego przez pomnożenie przez $\\frac{2}{3}$, więc iloraz to $q=\\frac{2}{3}$. Mamy $|q|<1$, więc suma wszystkich wyrazów istnieje:\n$S=\\frac{a_{1}}{1-q}=\\frac{\\frac{3}{5}}{1-\\frac{2}{3}}$\n$S=\\frac{3}{5}:\\frac{1}{3}=\\frac{3}{5}\\cdot 3=\\frac{9}{5}$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "W urnie znajduje się $16$ kul, które mogą się różnić wyłącznie kolorem. Wśród nich jest $10$ kul białych i $6$ kul czarnych. Z tej urny losujemy dwukrotnie jedną kulę bez zwracania. Oblicz prawdopodobieństwo wylosowania dwóch kul białych. Zakoduj – od lewej do prawej – trzy kolejne cyfry po przecinku skończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$375$",
+  "solution": "Za pierwszym razem losujemy jedną z $16$ kul, w tym $10$ białych. Prawdopodobieństwo wylosowania białej to $\\frac{10}{16}$.\nJeżeli wylosowano białą, to w urnie zostaje $15$ kul, w tym $9$ białych. Prawdopodobieństwo wylosowania drugiej białej to $\\frac{9}{15}$.\nMnożymy prawdopodobieństwa wzdłuż gałęzi drzewa:\n$P=\\frac{10}{16}\\cdot \\frac{9}{15}=\\frac{90}{240}$\n$P=\\frac{3}{8}=0{,}375$\nOdpowiedź: $\\frac{3}{8}$; cyfry do zakodowania: $3$, $7$, $5$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 6,
+  "points": 2,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dana jest funkcja $f$ określona wzorem $f(x)=\\frac{25x^{2}-9}{x^{2}+2}$ dla każdej liczby rzeczywistej $x$. Oblicz wartość $f'(10)$ pochodnej tej funkcji dla argumentu $10$.",
+  "options": null,
+  "answer": "$\\frac{295}{2601}$",
+  "solution": "Krok 1. Obliczamy pochodną ze wzoru na pochodną ilorazu:\n$f'(x)=\\frac{50x(x^{2}+2)-(25x^{2}-9)\\cdot 2x}{(x^{2}+2)^{2}}$\nUpraszczamy licznik:\n$50x^{3}+100x-50x^{3}+18x=118x$\n$f'(x)=\\frac{118x}{(x^{2}+2)^{2}}$\nKrok 2. Podstawiamy $x=10$:\n$f'(10)=\\frac{1180}{102^{2}}=\\frac{1180}{10404}$\n$f'(10)=\\frac{295}{2601}$\nOdpowiedź: $f'(10)=\\frac{295}{2601}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 7,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dwusieczne kątów $BAD$ i $BCD$ czworokąta wypukłego $ABCD$ przecinają się w punkcie $E$, przy czym punkty $B$ i $E$ leżą po przeciwnych stronach prostej $AC$ (zobacz rysunek).\n[[FIG:r-2019czerwiecmaturarozszerzona-f8]]\nWykaż, że $|\\measuredangle ABC|-|\\measuredangle ADC|$ $+2\\cdot |\\measuredangle AEC|=360^{\\circ}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Oznaczmy: $\\beta =|\\measuredangle ABC|$, $\\delta =|\\measuredangle ADC|$, $\\varepsilon =|\\measuredangle AEC|$ oraz $2\\alpha =|\\measuredangle BAD|$, $2\\gamma =|\\measuredangle BCD|$.\nKrok 1. Suma kątów czworokąta $ABCD$ jest równa $360^{\\circ}$:\n$2\\alpha +\\beta +2\\gamma +\\delta =360^{\\circ}$\n$2\\alpha +2\\gamma =360^{\\circ}-\\beta -\\delta$\nKrok 2. Proste $AE$ i $CE$ są dwusiecznymi, więc\n$|\\measuredangle BAE|=\\alpha$, $|\\measuredangle BCE|=\\gamma$\nPunkty $B$ i $E$ leżą po przeciwnych stronach prostej $AC$, więc $ABCE$ jest czworokątem o kątach $\\alpha$, $\\beta$, $\\gamma$, $\\varepsilon$. Ich suma to $360^{\\circ}$:\n$\\alpha +\\beta +\\gamma +\\varepsilon =360^{\\circ}$\nKrok 3. Mnożymy ostatnią równość przez $2$:\n$(2\\alpha +2\\gamma )+2\\beta +2\\varepsilon =720^{\\circ}$\nPodstawiamy wynik z kroku 1:\n$360^{\\circ}-\\beta -\\delta +2\\beta +2\\varepsilon =720^{\\circ}$\n$\\beta -\\delta +2\\varepsilon =360^{\\circ}$\nZatem $|\\measuredangle ABC|-|\\measuredangle ADC|$ $+2\\cdot |\\measuredangle AEC|=360^{\\circ}$. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 8,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla każdej liczby nieparzystej $n$ wyrażenie $n^{5}-3n^{4}-n+19$ jest podzielne przez $16$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Zapisujemy $19=3+16$ i rozkładamy wyrażenie na czynniki:\n$n^{5}-3n^{4}-n+3+16$\n$=n^{4}(n-3)-(n-3)+16$\n$=(n-3)(n^{4}-1)+16$\n$=(n-3)(n-1)(n+1)(n^{2}+1)+16$\nKrok 2. Liczba $n$ jest nieparzysta, więc każda z liczb $n-3$, $n-1$, $n+1$, $n^{2}+1$ jest parzysta.\nIloczyn czterech liczb parzystych jest podzielny przez $2^{4}=16$.\nKrok 3. Wyrażenie jest sumą iloczynu podzielnego przez $16$ i liczby $16$, więc jest podzielne przez $16$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 9,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Miara kąta wewnętrznego $n$-kąta foremnego jest o $2^{\\circ}$ mniejsza od miary kąta wewnętrznego $(n+2)$-kąta foremnego. Oblicz $n$.",
+  "options": null,
+  "answer": "$n=18$",
+  "solution": "Krok 1. Suma kątów wewnętrznych $n$-kąta to $(n-2)\\cdot 180^{\\circ}$, więc kąt wewnętrzny $n$-kąta foremnego ma miarę\n$\\frac{(n-2)\\cdot 180^{\\circ}}{n}=180^{\\circ}-\\frac{360^{\\circ}}{n}$\nDla $(n+2)$-kąta foremnego jest to\n$180^{\\circ}-\\frac{360^{\\circ}}{n+2}$\nKrok 2. Drugi kąt jest o $2^{\\circ}$ większy od pierwszego:\n$180-\\frac{360}{n+2}-\\left(180-\\frac{360}{n}\\right)=2$\n$\\frac{360}{n}-\\frac{360}{n+2}=2$\nKrok 3. Mnożymy obie strony przez $\\frac{n(n+2)}{2}$:\n$180(n+2)-180n=n(n+2)$\n$360=n^{2}+2n$\n$n^{2}+2n-360=0$\n$\\Delta =4+1440=1444$, $\\sqrt{\\Delta }=38$\n$n_{1}=\\frac{-2+38}{2}=18$\n$n_{2}=\\frac{-2-38}{2}=-20$\nLiczba boków jest dodatnia, więc $n=18$.\nSprawdzenie: $180^{\\circ}-20^{\\circ}=160^{\\circ}$ i $180^{\\circ}-18^{\\circ}=162^{\\circ}$.\nOdpowiedź: $n=18$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 10,
+  "points": 6,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Podstawą ostrosłupa prawidłowego $ABCS$ jest trójkąt równoboczny $ABC$ o boku długości $6$. Na krawędziach bocznych $BS$ i $CS$ wybrano punkty, odpowiednio $D$ i $E$, takie że $|BD|=|CE|$ oraz $|DE|=4$ (zobacz rysunek). Płaszczyzna $ADE$ jest prostopadła do płaszczyzny ściany bocznej $BCS$ ostrosłupa.\n[[FIG:r-2019czerwiecmaturarozszerzona-f11]]\nOblicz objętość tego ostrosłupa.",
+  "options": null,
+  "answer": "$18\\sqrt{2}$",
+  "solution": "Oznaczmy: $M$ – środek krawędzi $BC$, $K$ – punkt przecięcia odcinków $SM$ i $DE$, $O$ – środek podstawy (spodek wysokości ostrosłupa).\nKrok 1. Ostrosłup jest prawidłowy, więc $|SB|=|SC|$. Skoro $|BD|=|CE|$, to $DE\\parallel BC$. Trójkąty $SDE$ i $SBC$ są podobne:\n$\\frac{|SK|}{|SM|}=\\frac{|DE|}{|BC|}=\\frac{4}{6}=\\frac{2}{3}$\nZatem $|KM|=\\frac{1}{3}|SM|$, a punkt $K$ jest środkiem odcinka $DE$.\nKrok 2. Z symetrii ostrosłupa $|AD|=|AE|$, więc $AK\\perp DE$. Płaszczyzny $ADE$ i $BCS$ są prostopadłe i przecinają się wzdłuż prostej $DE$. Prosta $AK$ leży w pierwszej z nich i jest prostopadła do $DE$, więc jest prostopadła do całej płaszczyzny $BCS$. W szczególności\n$AK\\perp SM$\nKrok 3. W trójkącie równobocznym $ABC$ o boku $6$:\n$|AM|=\\frac{6\\sqrt{3}}{2}=3\\sqrt{3}$\n$|OM|=\\frac{1}{3}|AM|=\\sqrt{3}$\nKrok 4. Trójkąty prostokątne $AKM$ i $SOM$ mają wspólny kąt ostry przy wierzchołku $M$, więc są podobne:\n$\\frac{|KM|}{|AM|}=\\frac{|OM|}{|SM|}$\n$|KM|\\cdot |SM|=|AM|\\cdot |OM|$\n$\\frac{1}{3}|SM|^{2}=3\\sqrt{3}\\cdot \\sqrt{3}=9$\n$|SM|^{2}=27$\nKrok 5. Z twierdzenia Pitagorasa w trójkącie $SOM$ obliczamy wysokość ostrosłupa:\n$|SO|=\\sqrt{27-3}=\\sqrt{24}=2\\sqrt{6}$\nKrok 6. Obliczamy objętość:\n$P_{ABC}=\\frac{6^{2}\\sqrt{3}}{4}=9\\sqrt{3}$\n$V=\\frac{1}{3}\\cdot 9\\sqrt{3}\\cdot 2\\sqrt{6}$\n$V=6\\sqrt{18}=18\\sqrt{2}$\nOdpowiedź: $18\\sqrt{2}$.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 12,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wyznacz wszystkie wartości parametru $m$, dla których równanie\n$4x^{2}+(2-4m)x$ $+m^{2}-m-2=0$\nma dwa różne dodatnie rozwiązania $x_{1}$, $x_{2}$ spełniające nierówność $x_{1}^{2}+x_{2}^{2}\\le \\frac{17}{4}$.",
+  "options": null,
+  "answer": "$m\\in (2,3\\rangle$",
+  "solution": "Krok 1. Obliczamy wyróżnik:\n$\\Delta =(2-4m)^{2}-16(m^{2}-m-2)$\n$\\Delta =4-16m+16m^{2}$ $-16m^{2}+16m+32$\n$\\Delta =36$\nWyróżnik jest dodatni dla każdego $m$, więc równanie zawsze ma dwa różne rozwiązania.\nKrok 2. Obliczamy rozwiązania:\n$x_{1}=\\frac{4m-2-6}{8}=\\frac{m-2}{2}$\n$x_{2}=\\frac{4m-2+6}{8}=\\frac{m+1}{2}$\nKrok 3. Oba rozwiązania mają być dodatnie:\n$m-2>0$ i $m+1>0$\n$m>2$\nKrok 4. Zapisujemy nierówność z treści zadania:\n$\\frac{(m-2)^{2}}{4}+\\frac{(m+1)^{2}}{4}\\le \\frac{17}{4}$\n$(m-2)^{2}+(m+1)^{2}\\le 17$\n$2m^{2}-2m+5\\le 17$\n$m^{2}-m-6\\le 0$\n$(m-3)(m+2)\\le 0$\n$m\\in \\langle -2,3\\rangle$\nKrok 5. Część wspólna warunków z kroków 3 i 4:\n$m\\in (2,3\\rangle$\nOdpowiedź: $m\\in (2,3\\rangle$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 14,
+  "points": 6,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Punkt $A=(-2,6)$ jest wierzchołkiem rombu $ABCD$ o polu $90$. Przekątna $BD$ zawiera się w prostej $l$ o równaniu $2x-y-5=0$. Wyznacz długość boku tego rombu.",
+  "options": null,
+  "answer": "$3\\sqrt{10}$",
+  "solution": "Przekątne rombu są prostopadłe i dzielą się na połowy. Niech $S$ będzie punktem ich przecięcia.\nKrok 1. Prosta $AC$ jest prostopadła do prostej $l$, na której leży $BD$. Odcinek $AS$ to więc odległość punktu $A$ od prostej $l$:\n$|AS|=\\frac{|2\\cdot (-2)-6-5|}{\\sqrt{2^{2}+(-1)^{2}}}$\n$|AS|=\\frac{15}{\\sqrt{5}}=3\\sqrt{5}$\n$|AC|=2|AS|=6\\sqrt{5}$\nKrok 2. Pole rombu jest połową iloczynu długości przekątnych:\n$\\frac{1}{2}\\cdot |AC|\\cdot |BD|=90$\n$3\\sqrt{5}\\cdot |BD|=90$\n$|BD|=\\frac{30}{\\sqrt{5}}=6\\sqrt{5}$\n$|BS|=\\frac{1}{2}|BD|=3\\sqrt{5}$\nKrok 3. Z twierdzenia Pitagorasa w trójkącie prostokątnym $ASB$:\n$|AB|=\\sqrt{(3\\sqrt{5})^{2}+(3\\sqrt{5})^{2}}$\n$|AB|=\\sqrt{90}=3\\sqrt{10}$\nOdpowiedź: $3\\sqrt{10}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 16,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $4\\sin 7x\\cos 2x=2\\sin 9x-1$ w przedziale $\\langle 0,\\pi \\rangle$.",
+  "options": null,
+  "answer": "$x\\in \\left\\{\\frac{7\\pi }{30},\\frac{11\\pi }{30},\\frac{19\\pi }{30},\\frac{23\\pi }{30}\\right\\}$",
+  "solution": "Krok 1. Dodajemy wzory na sinus sumy i sinus różnicy kątów $7x$ i $2x$:\n$\\sin 9x+\\sin 5x$ $=2\\sin 7x\\cos 2x$\nZatem lewa strona równania to\n$4\\sin 7x\\cos 2x$ $=2\\sin 9x+2\\sin 5x$\nKrok 2. Podstawiamy do równania:\n$2\\sin 9x+2\\sin 5x=2\\sin 9x-1$\n$\\sin 5x=-\\frac{1}{2}$\nKrok 3. Rozwiązujemy równanie ($k$ jest liczbą całkowitą):\n$5x=\\frac{7\\pi }{6}+2k\\pi$ lub $5x=\\frac{11\\pi }{6}+2k\\pi$\n$x=\\frac{7\\pi }{30}+\\frac{2k\\pi }{5}$ lub $x=\\frac{11\\pi }{30}+\\frac{2k\\pi }{5}$\nKrok 4. Wybieramy rozwiązania z przedziału $\\langle 0,\\pi \\rangle$. Mamy $\\frac{2\\pi }{5}=\\frac{12\\pi }{30}$.\nDla $k=0$: $x=\\frac{7\\pi }{30}$ lub $x=\\frac{11\\pi }{30}$.\nDla $k=1$: $x=\\frac{19\\pi }{30}$ lub $x=\\frac{23\\pi }{30}$.\nDla $k=2$ otrzymujemy $\\frac{31\\pi }{30}$ i $\\frac{35\\pi }{30}$, czyli liczby większe od $\\pi$. Dla $k<0$ liczby są ujemne.\nOdpowiedź: $x\\in \\left\\{\\frac{7\\pi }{30},\\frac{11\\pi }{30},\\frac{19\\pi }{30},\\frac{23\\pi }{30}\\right\\}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019czerwiecmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2019 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 18,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest okrąg o środku $S$ i promieniu $18$. Rozpatrujemy pary okręgów: jeden o środku $S_{1}$ i promieniu $x$ oraz drugi o środku $S_{2}$ i promieniu $2x$, o których wiadomo, że spełniają jednocześnie następujące warunki:\n– rozważane dwa okręgi są styczne zewnętrznie;\n– obydwa rozważane okręgi są styczne wewnętrznie do okręgu o środku $S$ i promieniu $18$;\n– punkty: $S$, $S_{1}$, $S_{2}$ nie leżą na jednej prostej.\nPole trójkąta o bokach $a$, $b$, $c$ można obliczyć ze wzoru Herona $P=\\sqrt{p(p-a)(p-b)(p-c)}$, gdzie $p$ – jest połową obwodu trójkąta.\nZapisz pole trójkąta $SS_{1}S_{2}$ jako funkcję zmiennej $x$. Wyznacz dziedzinę tej funkcji i oblicz długości boków tego z rozważanych trójkątów, którego pole jest największe. Oblicz to największe pole.",
+  "options": null,
+  "answer": "$P(x)=6\\sqrt{18x^{2}-3x^{3}}$ dla $x\\in (0,6)$\nboki: $14$, $10$, $12$; pole $24\\sqrt{6}$",
+  "solution": "Krok 1. Obliczamy boki trójkąta. Przy styczności wewnętrznej odległość środków jest różnicą promieni, a przy zewnętrznej – ich sumą:\n$|SS_{1}|=18-x$\n$|SS_{2}|=18-2x$\n$|S_{1}S_{2}|=x+2x=3x$\nKrok 2. Połowa obwodu:\n$p=\\frac{(18-x)+(18-2x)+3x}{2}=18$\n$p-|SS_{1}|=x$\n$p-|SS_{2}|=2x$\n$p-|S_{1}S_{2}|=18-3x$\nZe wzoru Herona:\n$P(x)=\\sqrt{18\\cdot x\\cdot 2x\\cdot (18-3x)}$\n$P(x)=\\sqrt{36x^{2}(18-3x)}$\n$P(x)=6\\sqrt{18x^{2}-3x^{3}}$\nKrok 3. Wyznaczamy dziedzinę. Promienie są dodatnie, więc $x>0$. Punkty nie leżą na jednej prostej, więc musi zachodzić nierówność trójkąta, czyli każda z liczb $x$, $2x$, $18-3x$ jest dodatnia:\n$18-3x>0$\n$x<6$\nDziedziną jest przedział $(0,6)$.\nKrok 4. Pole jest największe wtedy, gdy największa jest wartość funkcji\n$g(x)=18x^{2}-3x^{3}$ dla $x\\in (0,6)$,\nbo pierwiastek kwadratowy jest funkcją rosnącą.\n$g'(x)=36x-9x^{2}=9x(4-x)$\nW przedziale $(0,6)$ pochodna zeruje się tylko dla $x=4$:\n$g'(x)>0$ dla $x\\in (0,4)$ – funkcja rośnie,\n$g'(x)<0$ dla $x\\in (4,6)$ – funkcja maleje.\nPole jest największe dla $x=4$.\nKrok 5. Obliczamy boki i pole:\n$|SS_{1}|=18-4=14$\n$|SS_{2}|=18-8=10$\n$|S_{1}S_{2}|=12$\n$g(4)=18\\cdot 16-3\\cdot 64=96$\n$P(4)=6\\sqrt{96}=6\\cdot 4\\sqrt{6}=24\\sqrt{6}$\nOdpowiedź: $P(x)=6\\sqrt{18x^{2}-3x^{3}}$ dla $x\\in (0,6)$; boki $14$, $10$, $12$; największe pole $24\\sqrt{6}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2019 (dodatkowy, formuła 2015) (MMA-R1_1P-193); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}

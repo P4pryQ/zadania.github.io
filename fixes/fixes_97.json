@@ -1,0 +1,343 @@
+{
+ "r-2019majmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Logarytmy",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dla dowolnych liczb $x>0$, $x\\ne 1$, $y>0$, $y\\ne 1$ wartość wyrażenia $\\left(\\log _{\\frac{1}{x}}y\\right)\\cdot \\left(\\log _{\\frac{1}{y}}x\\right)$ jest równa",
+  "options": {
+   "A": "$x\\cdot y$",
+   "B": "$\\frac{1}{x\\cdot y}$",
+   "C": "$-1$",
+   "D": "$1$"
+  },
+  "answer": "D",
+  "solution": "Zamieniamy podstawę pierwszego logarytmu na $x$:\n$\\log _{\\frac{1}{x}}y=\\frac{\\log _{x}y}{\\log _{x}\\frac{1}{x}}=\\frac{\\log _{x}y}{-1}=-\\log _{x}y$\nTak samo dla drugiego logarytmu:\n$\\log _{\\frac{1}{y}}x=-\\log _{y}x$\nIloczyn jest równy\n$(-\\log _{x}y)\\cdot (-\\log _{y}x)$ $=\\log _{x}y\\cdot \\log _{y}x$\nZe wzoru na zamianę podstawy $\\log _{y}x=\\frac{1}{\\log _{x}y}$, więc\n$\\log _{x}y\\cdot \\frac{1}{\\log _{x}y}=1$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\cos ^{2}105^{\\circ}-\\sin ^{2}105^{\\circ}$ jest równa",
+  "options": {
+   "A": "$-\\frac{\\sqrt{3}}{2}$",
+   "B": "$-\\frac{1}{2}$",
+   "C": "$\\frac{1}{2}$",
+   "D": "$\\frac{\\sqrt{3}}{2}$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na cosinus podwojonego kąta:\n$\\cos 2\\alpha =\\cos ^{2}\\alpha -\\sin ^{2}\\alpha$\nDla $\\alpha =105^{\\circ}$ wyrażenie jest równe\n$\\cos 210^{\\circ}=\\cos (180^{\\circ}+30^{\\circ})$\n$\\cos 210^{\\circ}=-\\cos 30^{\\circ}=-\\frac{\\sqrt{3}}{2}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Własności funkcji i wykresy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono fragment wykresu funkcji $y=f(x)$, który jest złożony z dwóch półprostych $AD$ i $CE$ oraz dwóch odcinków $AB$ i $BC$, gdzie $A=(-1,0)$, $B=(1,2)$, $C=(3,0)$, $D=(-4,3)$, $E=(6,3)$.\n[[FIG:r-2019majmaturarozszerzona-f3]]\nWzór funkcji $f$ to",
+  "options": {
+   "A": "$f(x)=|x+1|+|x-1|$",
+   "B": "$f(x)=||x-1|-2|$",
+   "C": "$f(x)=||x-1|+2|$",
+   "D": "$f(x)=|x-1|+2$"
+  },
+  "answer": "B",
+  "solution": "Z wykresu odczytujemy, że $f(-1)=0$. Sprawdzamy, który wzór daje tę wartość:\nA. $|-1+1|+|-1-1|=0+2=2$\nB. $||-1-1|-2|=|2-2|=0$\nC. $||-1-1|+2|=|2+2|=4$\nD. $|-1-1|+2=2+2=4$\nPasuje tylko wzór B. Sprawdzamy go dla punktów $B$ i $C$:\n$f(1)=|0-2|=2$\n$f(3)=|2-2|=0$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo warunkowe",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Zdarzenia losowe $A$ i $B$ zawarte w $\\Omega$ są takie, że prawdopodobieństwo $P(B')$ zdarzenia $B'$, przeciwnego do zdarzenia $B$, jest równe $\\frac{1}{4}$. Ponadto prawdopodobieństwo warunkowe $P(A|B)=\\frac{1}{5}$. Wynika stąd, że",
+  "options": {
+   "A": "$P(A\\cap B)=\\frac{1}{20}$",
+   "B": "$P(A\\cap B)=\\frac{4}{15}$",
+   "C": "$P(A\\cap B)=\\frac{3}{20}$",
+   "D": "$P(A\\cap B)=\\frac{4}{5}$"
+  },
+  "answer": "C",
+  "solution": "Obliczamy prawdopodobieństwo zdarzenia $B$:\n$P(B)=1-P(B')=1-\\frac{1}{4}=\\frac{3}{4}$\nZe wzoru na prawdopodobieństwo warunkowe:\n$P(A|B)=\\frac{P(A\\cap B)}{P(B)}$\n$P(A\\cap B)=P(A|B)\\cdot P(B)$\n$P(A\\cap B)=\\frac{1}{5}\\cdot \\frac{3}{4}=\\frac{3}{20}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Oblicz granicę\n$\\lim _{n\\to \\infty }\\left(\\frac{9n^{3}+11n^{2}}{7n^{3}+5n^{2}+3n+1}-\\frac{n^{2}}{3n^{2}+1}\\right)$.\nZakoduj – od lewej do prawej – trzy kolejne cyfry po przecinku rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$952$",
+  "solution": "Granica różnicy jest różnicą granic, gdy obie istnieją.\nKrok 1. W pierwszym ułamku dzielimy licznik i mianownik przez $n^{3}$:\n$\\lim _{n\\to \\infty }\\frac{9+\\frac{11}{n}}{7+\\frac{5}{n}+\\frac{3}{n^{2}}+\\frac{1}{n^{3}}}=\\frac{9}{7}$\nKrok 2. W drugim ułamku dzielimy przez $n^{2}$:\n$\\lim _{n\\to \\infty }\\frac{1}{3+\\frac{1}{n^{2}}}=\\frac{1}{3}$\nKrok 3. Odejmujemy granice:\n$\\frac{9}{7}-\\frac{1}{3}=\\frac{27-7}{21}=\\frac{20}{21}$\n$\\frac{20}{21}=0{,}95238\\ldots$\nOdpowiedź: granica jest równa $\\frac{20}{21}$; cyfry do zakodowania: $9$, $5$, $2$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "6",
+  "page": 5,
+  "points": 3,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozważamy wszystkie liczby naturalne pięciocyfrowe zapisane przy użyciu cyfr $1$, $3$, $5$, $7$, $9$, bez powtarzania jakiejkolwiek cyfry. Oblicz sumę wszystkich takich liczb.",
+  "options": null,
+  "answer": "$6\\,666\\,600$",
+  "solution": "Krok 1. Każda taka liczba to ustawienie pięciu różnych cyfr. Gdy ustalimy cyfrę na jednym miejscu, pozostałe cztery cyfry można ustawić na\n$4!=24$\nsposoby. Każda z pięciu cyfr stoi więc na każdym miejscu dokładnie w $24$ liczbach.\nKrok 2. Obliczamy sumę cyfr stojących na jednym ustalonym miejscu we wszystkich liczbach:\n$24\\cdot (1+3+5+7+9)$ $=24\\cdot 25=600$\nKrok 3. Suma jest taka sama dla rzędu jedności, dziesiątek, setek, tysięcy i dziesiątek tysięcy. Suma wszystkich liczb to\n$600\\cdot (1+10+100+1000+10\\,000)$\n$=600\\cdot 11\\,111=6\\,666\\,600$\nOdpowiedź: $6\\,666\\,600$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "7",
+  "page": 6,
+  "points": 2,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Punkt $P=(10,2429)$ leży na paraboli o równaniu $y=2x^{2}+x+2219$. Prosta o równaniu kierunkowym $y=ax+b$ jest styczna do tej paraboli w punkcie $P$. Oblicz współczynnik $b$.",
+  "options": null,
+  "answer": "$b=2019$",
+  "solution": "Krok 1. Niech $f(x)=2x^{2}+x+2219$. Współczynnik kierunkowy stycznej to wartość pochodnej dla $x=10$:\n$f'(x)=4x+1$\n$a=f'(10)=41$\nKrok 2. Punkt $P=(10,2429)$ leży na stycznej $y=41x+b$:\n$2429=41\\cdot 10+b$\n$b=2429-410=2019$\nOdpowiedź: $b=2019$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "8",
+  "page": 7,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla dowolnych dodatnich liczb rzeczywistych $x$ i $y$, takich że $x<y$, i dowolnej dodatniej liczby rzeczywistej $a$, prawdziwa jest nierówność $\\frac{x+a}{y+a}+\\frac{y}{x}>2$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Pokażemy, że $\\frac{x+a}{y+a}>\\frac{x}{y}$. Liczby $y$ oraz $y+a$ są dodatnie, więc mnożymy obie strony przez $y(y+a)$ i otrzymujemy nierówność równoważną:\n$y(x+a)>x(y+a)$\n$xy+ay>xy+ax$\n$a(y-x)>0$\nJest ona prawdziwa, bo $a>0$ i $y>x$.\nKrok 2. Do obu stron nierówności z kroku 1 dodajemy $\\frac{y}{x}$:\n$\\frac{x+a}{y+a}+\\frac{y}{x}>\\frac{x}{y}+\\frac{y}{x}$\nKrok 3. Pokażemy, że $\\frac{x}{y}+\\frac{y}{x}>2$. Mnożymy obie strony przez dodatnią liczbę $xy$:\n$x^{2}+y^{2}>2xy$\n$(x-y)^{2}>0$\nJest to prawda, bo $x\\ne y$.\nKrok 4. Łączymy obie nierówności:\n$\\frac{x+a}{y+a}+\\frac{y}{x}>\\frac{x}{y}+\\frac{y}{x}>2$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "9",
+  "page": 8,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest trójkąt równoramienny $ABC$, w którym $|AC|=|BC|$. Na ramieniu $AC$ tego trójkąta wybrano punkt $M$ ($M\\ne A$ i $M\\ne C$), a na ramieniu $BC$ wybrano punkt $N$, w taki sposób, że $|AM|=|CN|$. Przez punkty $M$ i $N$ poprowadzono proste prostopadłe do podstawy $AB$ tego trójkąta, które wyznaczają na niej punkty $S$ i $T$. Udowodnij, że $|ST|=\\frac{1}{2}|AB|$.",
+  "options": null,
+  "answer": "",
+  "solution": "Niech $S$ leży na prostej przechodzącej przez $M$, a $T$ na prostej przechodzącej przez $N$. Oznaczmy przez $\\alpha$ kąt przy podstawie trójkąta: $\\alpha =|\\measuredangle CAB|=|\\measuredangle CBA|$. Kąt $\\alpha$ jest ostry.\nKrok 1. Z trójkątów prostokątnych $ASM$ i $BTN$:\n$|AS|=|AM|\\cos \\alpha$\n$|TB|=|BN|\\cos \\alpha$\nKrok 2. Dodajemy te odcinki i korzystamy z równości $|AM|=|CN|$:\n$|AS|+|TB|$ $=(|CN|+|BN|)\\cos \\alpha$\n$|AS|+|TB|=|BC|\\cos \\alpha$\nKrok 3. Niech $D$ będzie spodkiem wysokości opuszczonej z wierzchołka $C$. Trójkąt jest równoramienny, więc $D$ jest środkiem podstawy. Z trójkąta prostokątnego $BDC$:\n$|BC|\\cos \\alpha =|BD|=\\frac{1}{2}|AB|$\nZatem\n$|AS|+|TB|=\\frac{1}{2}|AB|$\nKrok 4. Suma $|AS|+|TB|$ jest mniejsza od $|AB|$, więc punkty leżą na podstawie w kolejności $A$, $S$, $T$, $B$ i\n$|ST|=|AB|-(|AS|+|TB|)$\n$|ST|=|AB|-\\frac{1}{2}|AB|=\\frac{1}{2}|AB|$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "10",
+  "page": 10,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Punkt $D$ leży na boku $AB$ trójkąta $ABC$ oraz $|AC|=16$, $|AD|=6$, $|CD|=14$ i $|BC|=|BD|$. Oblicz obwód trójkąta $ABC$.",
+  "options": null,
+  "answer": "$120$",
+  "solution": "Krok 1. Z twierdzenia cosinusów w trójkącie $ADC$ obliczamy cosinus kąta $ADC$:\n$16^{2}=6^{2}+14^{2}$ $-2\\cdot 6\\cdot 14\\cdot \\cos |\\measuredangle ADC|$\n$256=232-168\\cos |\\measuredangle ADC|$\n$\\cos |\\measuredangle ADC|=-\\frac{24}{168}=-\\frac{1}{7}$\nKrok 2. Kąty $ADC$ i $CDB$ są przyległe, więc\n$\\cos |\\measuredangle CDB|=\\frac{1}{7}$\nKrok 3. Trójkąt $BCD$ jest równoramienny, $|BC|=|BD|$, a jego podstawą jest $CD$. Niech $E$ będzie środkiem odcinka $CD$. Wtedy $BE\\perp CD$ i $|DE|=7$. Z trójkąta prostokątnego $BED$:\n$\\frac{|DE|}{|BD|}=\\cos |\\measuredangle CDB|$\n$\\frac{7}{|BD|}=\\frac{1}{7}$\n$|BD|=49$\nZatem $|BC|=49$.\nKrok 4. Obliczamy obwód:\n$|AC|+|AD|+|DB|+|BC|$\n$=16+6+49+49=120$\nOdpowiedź: $120$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "11",
+  "page": 12,
+  "points": 6,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dane są okręgi o równaniach $x^{2}+y^{2}-12x-8y+43=0$ i $x^{2}+y^{2}-2ax+4y+a^{2}-77=0$. Wyznacz wszystkie wartości parametru $a$, dla których te okręgi mają dokładnie jeden punkt wspólny. Rozważ wszystkie przypadki.",
+  "options": null,
+  "answer": "$a\\in \\{6-6\\sqrt{3},\\ 6,\\ 6+6\\sqrt{3}\\}$",
+  "solution": "Krok 1. Zapisujemy równanie pierwszego okręgu w postaci kanonicznej:\n$(x-6)^{2}-36+(y-4)^{2}-16+43=0$\n$(x-6)^{2}+(y-4)^{2}=9$\nŚrodek $S_{1}=(6,4)$, promień $r_{1}=3$.\nKrok 2. To samo dla drugiego okręgu:\n$(x-a)^{2}+(y+2)^{2}-4-77=0$\n$(x-a)^{2}+(y+2)^{2}=81$\nŚrodek $S_{2}=(a,-2)$, promień $r_{2}=9$.\nKrok 3. Kwadrat odległości środków:\n$|S_{1}S_{2}|^{2}=(a-6)^{2}+(-2-4)^{2}$\n$|S_{1}S_{2}|^{2}=(a-6)^{2}+36$\nOkręgi mają dokładnie jeden punkt wspólny, gdy są styczne zewnętrznie albo wewnętrznie.\nKrok 4. Styczność zewnętrzna: $|S_{1}S_{2}|=r_{1}+r_{2}=12$.\n$(a-6)^{2}+36=144$\n$(a-6)^{2}=108$\n$a-6=6\\sqrt{3}$ lub $a-6=-6\\sqrt{3}$\n$a=6+6\\sqrt{3}$ lub $a=6-6\\sqrt{3}$\nKrok 5. Styczność wewnętrzna: $|S_{1}S_{2}|=|r_{1}-r_{2}|=6$.\n$(a-6)^{2}+36=36$\n$(a-6)^{2}=0$\n$a=6$\nOdpowiedź: $a=6-6\\sqrt{3}$ lub $a=6$ lub $a=6+6\\sqrt{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "12",
+  "page": 14,
+  "points": 6,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Trzywyrazowy ciąg $(a,b,c)$ o wyrazach dodatnich jest arytmetyczny, natomiast ciąg $\\left(\\frac{1}{a},\\ \\frac{2}{3b},\\ \\frac{1}{2a+2b+c}\\right)$ jest geometryczny. Oblicz iloraz ciągu geometrycznego.",
+  "options": null,
+  "answer": "$\\frac{1}{3}$",
+  "solution": "Krok 1. Ciąg $(a,b,c)$ jest arytmetyczny, więc\n$2b=a+c$\n$c=2b-a$\nKrok 2. Przekształcamy mianownik trzeciego wyrazu ciągu geometrycznego:\n$2a+2b+c=2a+2b+2b-a$\n$2a+2b+c=a+4b$\nKrok 3. Kwadrat środkowego wyrazu ciągu geometrycznego jest równy iloczynowi wyrazów skrajnych:\n$\\left(\\frac{2}{3b}\\right)^{2}=\\frac{1}{a}\\cdot \\frac{1}{a+4b}$\n$\\frac{4}{9b^{2}}=\\frac{1}{a(a+4b)}$\n$4a(a+4b)=9b^{2}$\n$4a^{2}+16ab-9b^{2}=0$\nKrok 4. Dzielimy przez $b^{2}>0$ i podstawiamy $t=\\frac{a}{b}$, gdzie $t>0$:\n$4t^{2}+16t-9=0$\n$\\Delta =256+144=400$\n$t_{1}=\\frac{-16+20}{8}=\\frac{1}{2}$\n$t_{2}=\\frac{-16-20}{8}=-\\frac{9}{2}$\nWyrazy są dodatnie, więc $t=\\frac{1}{2}$, czyli $b=2a$. Wtedy $c=2b-a=3a$, więc wszystkie wyrazy są dodatnie.\nKrok 5. Iloraz to drugi wyraz podzielony przez pierwszy:\n$q=\\frac{2}{3b}:\\frac{1}{a}=\\frac{2a}{3b}$\n$q=\\frac{2a}{3\\cdot 2a}=\\frac{1}{3}$\nOdpowiedź: iloraz jest równy $\\frac{1}{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "13",
+  "page": 16,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Wielomiany",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Wielomian określony wzorem $W(x)=2x^{3}+(m^{3}+2)x^{2}$ $-11x-2(2m+1)$ jest podzielny przez dwumian $(x-2)$ oraz przy dzieleniu przez dwumian $(x+1)$ daje resztę $6$. Oblicz $m$ i dla wyznaczonej wartości $m$ rozwiąż nierówność $W(x)\\le 0$.",
+  "options": null,
+  "answer": "$m=1$\n$x\\in (-\\infty ,-3\\rangle$ $\\cup \\left\\langle -\\frac{1}{2},2\\right\\rangle$",
+  "solution": "Krok 1. Wielomian jest podzielny przez $x-2$, więc $W(2)=0$:\n$16+4(m^{3}+2)-22-2(2m+1)=0$\n$4m^{3}-4m=0$\n$4m(m-1)(m+1)=0$\n$m\\in \\{-1,0,1\\}$\nKrok 2. Reszta z dzielenia przez $x+1$ jest równa $W(-1)$, więc $W(-1)=6$:\n$-2+(m^{3}+2)+11-2(2m+1)=6$\n$m^{3}-4m+3=0$\nSprawdzamy liczby z kroku 1:\n$m=-1$: $-1+4+3=6\\ne 0$\n$m=0$: $3\\ne 0$\n$m=1$: $1-4+3=0$\nZatem $m=1$.\nKrok 3. Dla $m=1$:\n$W(x)=2x^{3}+3x^{2}-11x-6$\nDzielimy przez $x-2$:\n$W(x)=(x-2)(2x^{2}+7x+3)$\nDla trójmianu $2x^{2}+7x+3$:\n$\\Delta =49-24=25$\n$x_{1}=\\frac{-7-5}{4}=-3$\n$x_{2}=\\frac{-7+5}{4}=-\\frac{1}{2}$\n$W(x)=2(x-2)(x+3)\\left(x+\\frac{1}{2}\\right)$\nKrok 4. Rozwiązujemy nierówność $W(x)\\le 0$. Miejsca zerowe to $-3$, $-\\frac{1}{2}$ i $2$, wszystkie jednokrotne, a współczynnik przy $x^{3}$ jest dodatni. Wykres zaczyna się pod osią $Ox$ i w każdym miejscu zerowym zmienia stronę osi, więc\n$x\\in (-\\infty ,-3\\rangle$ $\\cup \\left\\langle -\\frac{1}{2},2\\right\\rangle$\nOdpowiedź: $m=1$; $x\\in (-\\infty ,-3\\rangle$ $\\cup \\left\\langle -\\frac{1}{2},2\\right\\rangle$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2019majmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "14",
+  "page": 18,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $(\\cos x)\\left[\\sin \\left(x-\\frac{\\pi }{3}\\right)+\\sin \\left(x+\\frac{\\pi }{3}\\right)\\right]$ $=\\frac{1}{2}\\sin x$.",
+  "options": null,
+  "answer": "$x=k\\pi$ lub $x=\\frac{\\pi }{3}+2k\\pi$\nlub $x=-\\frac{\\pi }{3}+2k\\pi$, gdzie $k$ jest liczbą całkowitą",
+  "solution": "Krok 1. Korzystamy ze wzorów na sinus różnicy i sinus sumy. Składniki z $\\cos x\\sin \\frac{\\pi }{3}$ się redukują:\n$\\sin \\left(x-\\frac{\\pi }{3}\\right)+\\sin \\left(x+\\frac{\\pi }{3}\\right)$ $=2\\sin x\\cos \\frac{\\pi }{3}$\n$2\\sin x\\cdot \\frac{1}{2}=\\sin x$\nKrok 2. Podstawiamy do równania:\n$\\cos x\\sin x=\\frac{1}{2}\\sin x$\n$\\sin x\\left(\\cos x-\\frac{1}{2}\\right)=0$\n$\\sin x=0$ lub $\\cos x=\\frac{1}{2}$\nKrok 3. Rozwiązujemy oba równania ($k$ jest liczbą całkowitą):\n$\\sin x=0$ dla $x=k\\pi$,\n$\\cos x=\\frac{1}{2}$ dla $x=\\frac{\\pi }{3}+2k\\pi$ lub $x=-\\frac{\\pi }{3}+2k\\pi$.\nOdpowiedź: $x=k\\pi$ lub $x=\\frac{\\pi }{3}+2k\\pi$ lub $x=-\\frac{\\pi }{3}+2k\\pi$, gdzie $k$ jest liczbą całkowitą.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem",
+  "_ignore": [
+   "odpowiedz_zdaniem"
+  ]
+ },
+ "r-2019majmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2019 (główny, formuła 2015)",
+  "number": "15",
+  "page": 20,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozważmy wszystkie graniastosłupy prawidłowe trójkątne o objętości $V=2$. Wyznacz długości krawędzi tego z rozważanych graniastosłupów, którego pole powierzchni całkowitej jest najmniejsze. Oblicz to najmniejsze pole.",
+  "options": null,
+  "answer": "krawędź podstawy $2$, krawędź boczna $\\frac{2\\sqrt{3}}{3}$\npole $6\\sqrt{3}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $h$ – wysokość graniastosłupa, $a>0$, $h>0$.\nKrok 1. Z objętości wyznaczamy wysokość:\n$\\frac{a^{2}\\sqrt{3}}{4}\\cdot h=2$\n$h=\\frac{8}{a^{2}\\sqrt{3}}=\\frac{8\\sqrt{3}}{3a^{2}}$\nDla każdego $a>0$ otrzymujemy $h>0$, więc dziedziną jest $(0,+\\infty )$.\nKrok 2. Pole powierzchni całkowitej to dwie podstawy i trzy prostokąty:\n$P=2\\cdot \\frac{a^{2}\\sqrt{3}}{4}+3ah$\n$P(a)=\\frac{a^{2}\\sqrt{3}}{2}+\\frac{8\\sqrt{3}}{a}$\nKrok 3. Obliczamy pochodną i jej miejsce zerowe:\n$P'(a)=a\\sqrt{3}-\\frac{8\\sqrt{3}}{a^{2}}$\n$P'(a)=\\frac{\\sqrt{3}(a^{3}-8)}{a^{2}}$\n$a^{3}=8$\n$a=2$\nKrok 4. Badamy znak pochodnej:\n$P'(a)<0$ dla $a\\in (0,2)$ – pole maleje,\n$P'(a)>0$ dla $a\\in (2,+\\infty )$ – pole rośnie.\nDla $a=2$ pole jest najmniejsze.\nKrok 5. Obliczamy wysokość i pole:\n$h=\\frac{8\\sqrt{3}}{3\\cdot 4}=\\frac{2\\sqrt{3}}{3}$\n$P(2)=\\frac{4\\sqrt{3}}{2}+\\frac{8\\sqrt{3}}{2}$\n$P(2)=2\\sqrt{3}+4\\sqrt{3}=6\\sqrt{3}$\nOdpowiedź: krawędź podstawy $2$, krawędź boczna $\\frac{2\\sqrt{3}}{3}$, najmniejsze pole $6\\sqrt{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2019 (główny, formuła 2015) (MMA-R1_1P-192); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem",
+  "_ignore": [
+   "odpowiedz_zdaniem"
+  ]
+ }
+}
