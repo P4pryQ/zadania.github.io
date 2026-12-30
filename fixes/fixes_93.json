@@ -1,0 +1,387 @@
+{
+ "r-2016czerwiecmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Funkcja $f$ określona jest wzorem $f(x)=\\left|3+5^{3-x}\\right|-1$ dla każdej liczby rzeczywistej. Zbiorem wartości funkcji $f$ jest",
+  "options": {
+   "A": "$(2,+\\infty )$",
+   "B": "$\\langle 1,3\\rangle$",
+   "C": "$\\langle -1,+\\infty )$",
+   "D": "$(0,+\\infty )$"
+  },
+  "answer": "A",
+  "solution": "Potęga $5^{3-x}$ przyjmuje wszystkie wartości dodatnie i tylko takie. Liczba $3+5^{3-x}$ jest więc zawsze większa od $3$, dlatego można opuścić wartość bezwzględną:\n$f(x)=3+5^{3-x}-1$\n$f(x)=5^{3-x}+2$\nSkoro $5^{3-x}$ przyjmuje wszystkie wartości z przedziału $(0,+\\infty )$, to $f(x)$ przyjmuje wszystkie wartości z przedziału $(2,+\\infty )$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wartość wyrażenia $\\sin ^{2}75^{\\circ}-\\cos ^{2}75^{\\circ}$ jest równa",
+  "options": {
+   "A": "$-\\frac{1}{2}$",
+   "B": "$\\frac{1}{2}$",
+   "C": "$-\\frac{\\sqrt{3}}{2}$",
+   "D": "$\\frac{\\sqrt{3}}{2}$"
+  },
+  "answer": "D",
+  "solution": "Korzystamy ze wzoru na cosinus podwojonego kąta:\n$\\cos 2\\alpha =\\cos ^{2}\\alpha -\\sin ^{2}\\alpha$\nDla $\\alpha =75^{\\circ}$:\n$\\sin ^{2}75^{\\circ}-\\cos ^{2}75^{\\circ}=-\\cos 150^{\\circ}$\n$\\cos 150^{\\circ}=-\\cos 30^{\\circ}=-\\frac{\\sqrt{3}}{2}$\nZatem wartość wyrażenia to $\\frac{\\sqrt{3}}{2}$.\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Planimetria",
+  "topic": "Podobieństwo i twierdzenia",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "W trapezie $ABCD$ o podstawach $AB$ i $CD$ dane są: $|AD|=6$, $|BC|=12$, $|AC|=10$ oraz $|\\measuredangle ABC|=|\\measuredangle CAD|$ (zobacz rysunek).\n[[FIG:r-2016czerwiecmaturarozszerzona-f3]]\nWówczas długość podstawy $AB$ tego trapezu jest równa",
+  "options": {
+   "A": "$|AB|=18$",
+   "B": "$|AB|=20$",
+   "C": "$|AB|=22$",
+   "D": "$|AB|=24$"
+  },
+  "answer": "B",
+  "solution": "Trójkąty $ABC$ i $CAD$ są podobne (cecha kąt–kąt):\n– $|\\measuredangle ABC|=|\\measuredangle CAD|$ z treści zadania,\n– $|\\measuredangle BAC|=|\\measuredangle ACD|$, bo to kąty naprzemianległe przy równoległych podstawach.\nNaprzeciw równych kątów leżą odpowiednie boki: bokowi $BC$ odpowiada bok $AD$, a bokowi $AB$ odpowiada bok $AC$. Zatem\n$\\frac{|AB|}{|AC|}=\\frac{|BC|}{|AD|}$\n$\\frac{|AB|}{10}=\\frac{12}{6}=2$\n$|AB|=20$\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W ostrosłupie prawidłowym czworokątnym wszystkie krawędzie mają jednakową długość. Wynika stąd, że cosinus kąta nachylenia ściany bocznej do płaszczyzny podstawy tego ostrosłupa jest równy",
+  "options": {
+   "A": "$\\frac{\\sqrt{3}}{3}$",
+   "B": "$\\frac{\\sqrt{3}}{2}$",
+   "C": "$\\frac{1}{2}$",
+   "D": "$\\frac{1}{3}$"
+  },
+  "answer": "A",
+  "solution": "Niech każda krawędź ma długość $a$.\nKąt nachylenia ściany bocznej do podstawy leży w trójkącie prostokątnym utworzonym przez wysokość ostrosłupa, wysokość ściany bocznej i odcinek łączący środek podstawy ze środkiem jej krawędzi. Ten odcinek ma długość $\\frac{a}{2}$.\nŚciana boczna jest trójkątem równobocznym, więc jej wysokość to $\\frac{a\\sqrt{3}}{2}$.\n$\\cos \\alpha =\\frac{\\frac{a}{2}}{\\frac{a\\sqrt{3}}{2}}=\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Granica $\\lim _{n\\to \\infty }\\frac{-7n^{3}+3n}{1+2n+3n^{2}+4n^{5}}$ jest równa",
+  "options": {
+   "A": "$-\\infty$",
+   "B": "$-\\frac{7}{4}$",
+   "C": "$0$",
+   "D": "$+\\infty$"
+  },
+  "answer": "C",
+  "solution": "Dzielimy licznik i mianownik przez najwyższą potęgę $n$ z mianownika, czyli $n^{5}$:\n$\\lim _{n\\to \\infty }\\frac{-\\frac{7}{n^{2}}+\\frac{3}{n^{4}}}{\\frac{1}{n^{5}}+\\frac{2}{n^{4}}+\\frac{3}{n^{3}}+4}$\nUłamki z $n$ w mianowniku dążą do zera, więc granica jest równa\n$\\frac{0}{4}=0$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dany jest nieskończony ciąg geometryczny $(a_{n})$ określony dla $n\\ge 1$, w którym iloraz jest równy pierwszemu wyrazowi, a suma wszystkich wyrazów tego ciągu jest równa $12$. Oblicz pierwszy wyraz tego ciągu. Zakoduj kolejno pierwsze trzy cyfry po przecinku otrzymanego wyniku.",
+  "options": null,
+  "answer": "$923$",
+  "solution": "Suma wszystkich wyrazów nieskończonego ciągu geometrycznego (dla $|q|<1$) jest równa\n$S=\\frac{a_{1}}{1-q}$\nZ treści zadania $q=a_{1}$ i $S=12$:\n$\\frac{a_{1}}{1-a_{1}}=12$\n$a_{1}=12-12a_{1}$\n$13a_{1}=12$\n$a_{1}=\\frac{12}{13}$\nWarunek $|q|<1$ jest spełniony.\n$\\frac{12}{13}=0{,}92307\\ldots$\nOdpowiedź: $a_{1}=\\frac{12}{13}$; cyfry do zakodowania: $9$, $2$, $3$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 4,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo klasyczne",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dane są zdarzenia losowe $A,B\\subset \\Omega$ takie, że $P(A)=\\frac{2}{7}$ i $P(A\\cup B)=\\frac{3}{5}$. Oblicz $P(B\\setminus A)$, gdzie zdarzenie $B\\setminus A$ oznacza różnicę zdarzeń $B$ i $A$. Zakoduj kolejno pierwsze trzy cyfry po przecinku rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$314$",
+  "solution": "Suma $A\\cup B$ składa się z dwóch rozłącznych części: zdarzenia $A$ oraz tej części $B$, która nie należy do $A$, czyli $B\\setminus A$. Zatem\n$P(A\\cup B)=P(A)+P(B\\setminus A)$\n$P(B\\setminus A)=\\frac{3}{5}-\\frac{2}{7}$\n$P(B\\setminus A)=\\frac{21-10}{35}=\\frac{11}{35}$\n$\\frac{11}{35}=0{,}31428\\ldots$\nOdpowiedź: $P(B\\setminus A)=\\frac{11}{35}$; cyfry do zakodowania: $3$, $1$, $4$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 5,
+  "points": 4,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla $a,b,c,d>0$ prawdziwa jest nierówność $\\sqrt{a+b}\\cdot \\sqrt{c+d}\\ge \\sqrt{ac}+\\sqrt{bd}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Liczby $a$, $b$, $c$, $d$ są dodatnie, więc obie strony nierówności są dodatnie. Możemy je podnieść do kwadratu i otrzymamy nierówność równoważną:\n$(a+b)(c+d)\\ge \\left(\\sqrt{ac}+\\sqrt{bd}\\right)^{2}$\n$ac+ad+bc+bd\\ge ac+2\\sqrt{abcd}+bd$\nOdejmujemy od obu stron $ac+bd$:\n$ad+bc\\ge 2\\sqrt{abcd}$\nPonieważ $\\sqrt{abcd}=\\sqrt{ad}\\cdot \\sqrt{bc}$, przenosimy wszystko na lewą stronę i korzystamy ze wzoru na kwadrat różnicy:\n$ad-2\\sqrt{ad}\\cdot \\sqrt{bc}+bc\\ge 0$\n$\\left(\\sqrt{ad}-\\sqrt{bc}\\right)^{2}\\ge 0$\nKwadrat liczby rzeczywistej jest nieujemny, więc ostatnia nierówność jest prawdziwa. Wszystkie przejścia były równoważne, zatem prawdziwa jest też nierówność wyjściowa. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 6,
+  "points": 4,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż nierówność $|x^{2}-3x+2|\\ge |x-1|$.",
+  "options": null,
+  "answer": "$x\\in (-\\infty ,1\\rangle \\cup \\langle 3,+\\infty )$",
+  "solution": "Krok 1. Rozkładamy trójmian na czynniki:\n$x^{2}-3x+2=(x-1)(x-2)$\nWartość bezwzględna iloczynu to iloczyn wartości bezwzględnych:\n$|x-1|\\cdot |x-2|\\ge |x-1|$\n$|x-1|\\cdot (|x-2|-1)\\ge 0$\nKrok 2. Dla $x=1$ lewa strona jest równa $0$, więc nierówność jest spełniona.\nKrok 3. Dla $x\\ne 1$ mamy $|x-1|>0$. Dzielimy przez tę dodatnią liczbę:\n$|x-2|\\ge 1$\n$x-2\\ge 1$ lub $x-2\\le -1$\n$x\\ge 3$ lub $x\\le 1$\nKrok 4. Łączymy oba przypadki:\n$x\\in (-\\infty ,1\\rangle \\cup \\langle 3,+\\infty )$\nOdpowiedź: $x\\in (-\\infty ,1\\rangle \\cup \\langle 3,+\\infty )$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 8,
+  "points": 3,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Dany jest ciąg $(a_{n})$ określony dla każdej liczby całkowitej $n\\ge 1$, w którym $a_{4}=4$ oraz dla każdej liczby $n\\ge 1$ prawdziwa jest równość $a_{n+1}=a_{n}+n-4$. Oblicz pierwszy wyraz ciągu $(a_{n})$ i ustal, czy ciąg ten jest malejący.",
+  "options": null,
+  "answer": "$a_{1}=10$; ciąg nie jest malejący",
+  "solution": "Krok 1. Cofamy się od $a_{4}$ do $a_{1}$, przekształcając wzór do postaci $a_{n}=a_{n+1}-n+4$:\n$a_{3}=a_{4}-3+4=4+1=5$\n$a_{2}=a_{3}-2+4=5+2=7$\n$a_{1}=a_{2}-1+4=7+3=10$\nKrok 2. W ciągu malejącym każdy wyraz jest mniejszy od poprzedniego. Obliczamy $a_{5}$:\n$a_{5}=a_{4}+4-4=a_{4}=4$\nWyrazy $a_{4}$ i $a_{5}$ są równe, więc ciąg nie jest malejący.\nOdpowiedź: $a_{1}=10$; ciąg nie jest malejący.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem",
+  "_ignore": [
+   "odpowiedz_zdaniem"
+  ]
+ },
+ "r-2016czerwiecmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 10,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest sześcian $ABCDEFGH$. Przez wierzchołki $A$ i $C$ oraz środek $K$ krawędzi $BF$ poprowadzono płaszczyznę, która przecina przekątną $BH$ w punkcie $P$ (zobacz rysunek).\n[[FIG:r-2016czerwiecmaturarozszerzona-f11]]\nWykaż, że $|BP|:|HP|=1:3$.",
+  "options": null,
+  "answer": "",
+  "solution": "Rozpatrujemy prostokąt $BDHF$. Zawiera on przekątną $BH$ sześcianu.\nKrok 1. Niech $L$ będzie punktem przecięcia przekątnych $AC$ i $BD$ podstawy. Punkt $L$ jest środkiem odcinka $BD$.\nPunkty $K$ i $L$ należą i do płaszczyzny $ACK$, i do płaszczyzny $BDHF$, więc płaszczyzny te przecinają się wzdłuż prostej $KL$. Punkt $P$ leży w obu płaszczyznach, zatem leży na prostej $KL$.\nKrok 2. W trójkącie $BDF$ punkt $L$ jest środkiem boku $BD$, a punkt $K$ jest środkiem boku $BF$. Odcinek $KL$ łączy środki dwóch boków, więc jest równoległy do $DF$.\nKrok 3. Niech $S$ będzie punktem przecięcia przekątnych $BH$ i $DF$ prostokąta $BDHF$. Przekątne prostokąta dzielą się na połowy:\n$|BS|=\\frac{1}{2}|BH|$\nW trójkącie $BDS$ prosta $LP$ jest równoległa do boku $DS$ i przechodzi przez środek $L$ boku $BD$. Z twierdzenia Talesa punkt $P$ jest środkiem odcinka $BS$:\n$|BP|=\\frac{1}{2}|BS|=\\frac{1}{4}|BH|$\nKrok 4. Zatem\n$|HP|=|BH|-|BP|=\\frac{3}{4}|BH|$\n$\\frac{|BP|}{|HP|}=\\frac{\\frac{1}{4}|BH|}{\\frac{3}{4}|BH|}=\\frac{1}{3}$\nTo należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 11,
+  "points": 4,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Liczba $m$ jest sumą odwrotności dwóch różnych pierwiastków równania $k^{2}x^{2}+(k-1)x+1=0$, gdzie $k\\ne 0$. Wyznacz zbiór wartości funkcji określonej wzorem $f(x)=2^{m}$.",
+  "options": null,
+  "answer": "$\\left(\\sqrt[3]{4},2\\right)\\cup (2,4)$",
+  "solution": "Krok 1. Równanie ma dwa różne pierwiastki, gdy $\\Delta >0$:\n$\\Delta =(k-1)^{2}-4k^{2}$\n$(k-1-2k)(k-1+2k)>0$\n$(-k-1)(3k-1)>0$\n$(k+1)(3k-1)<0$\n$k\\in \\left(-1,\\frac{1}{3}\\right)$\nZ warunkiem $k\\ne 0$:\n$k\\in (-1,0)\\cup \\left(0,\\frac{1}{3}\\right)$\nKrok 2. Ze wzorów Viète’a:\n$x_{1}+x_{2}=\\frac{1-k}{k^{2}}$, $x_{1}x_{2}=\\frac{1}{k^{2}}$\nIloczyn jest różny od zera, więc odwrotności pierwiastków istnieją. Ich suma:\n$m=\\frac{1}{x_{1}}+\\frac{1}{x_{2}}=\\frac{x_{1}+x_{2}}{x_{1}x_{2}}$\n$m=\\frac{1-k}{k^{2}}\\cdot k^{2}=1-k$\nKrok 3. Wyznaczamy możliwe wartości $m$:\ndla $k\\in (-1,0)$ mamy $m\\in (1,2)$,\ndla $k\\in \\left(0,\\frac{1}{3}\\right)$ mamy $m\\in \\left(\\frac{2}{3},1\\right)$.\nKrok 4. Funkcja wykładnicza o podstawie $2$ jest rosnąca:\ndla $m\\in \\left(\\frac{2}{3},1\\right)$ mamy $2^{m}\\in \\left(2^{\\frac{2}{3}},2\\right)$,\ndla $m\\in (1,2)$ mamy $2^{m}\\in (2,4)$.\nPonadto $2^{\\frac{2}{3}}=\\sqrt[3]{4}$.\nOdpowiedź: zbiorem wartości jest $\\left(\\sqrt[3]{4},2\\right)\\cup (2,4)$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 12,
+  "points": 3,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż nierówność $(2\\sin x-3)(2\\sin x+1)>0$ w przedziale $x\\in (0,2\\pi )$.",
+  "options": null,
+  "answer": "$x\\in \\left(\\frac{7\\pi }{6},\\frac{11\\pi }{6}\\right)$",
+  "solution": "Krok 1. Sinus nie przekracza $1$, więc\n$2\\sin x-3\\le 2-3=-1<0$\nPierwszy czynnik jest zawsze ujemny.\nKrok 2. Iloczyn jest dodatni tylko wtedy, gdy drugi czynnik też jest ujemny:\n$2\\sin x+1<0$\n$\\sin x<-\\frac{1}{2}$\nKrok 3. W przedziale $(0,2\\pi )$ równość $\\sin x=-\\frac{1}{2}$ zachodzi dla $x=\\frac{7\\pi }{6}$ i $x=\\frac{11\\pi }{6}$. Między tymi liczbami sinus jest mniejszy od $-\\frac{1}{2}$.\nOdpowiedź: $x\\in \\left(\\frac{7\\pi }{6},\\frac{11\\pi }{6}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 14,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W trójkącie prostokątnym stosunek różnicy długości przyprostokątnych do długości przeciwprostokątnej jest równy $\\frac{1}{2}$. Oblicz cosinusy kątów ostrych tego trójkąta.",
+  "options": null,
+  "answer": "$\\frac{\\sqrt{7}+1}{4}$ i $\\frac{\\sqrt{7}-1}{4}$",
+  "solution": "Oznaczmy przyprostokątne przez $a>b$, przeciwprostokątną przez $c$, a przez $\\alpha$ kąt ostry leżący naprzeciw boku $a$.\nKrok 1. Zapisujemy warunek z treści zadania:\n$\\frac{a-b}{c}=\\frac{1}{2}$\n$\\frac{a}{c}-\\frac{b}{c}=\\frac{1}{2}$\n$\\sin \\alpha -\\cos \\alpha =\\frac{1}{2}$\n$\\sin \\alpha =\\cos \\alpha +\\frac{1}{2}$\nKrok 2. Podstawiamy do jedynki trygonometrycznej:\n$\\left(\\cos \\alpha +\\frac{1}{2}\\right)^{2}+\\cos ^{2}\\alpha =1$\n$2\\cos ^{2}\\alpha +\\cos \\alpha -\\frac{3}{4}=0$\n$8\\cos ^{2}\\alpha +4\\cos \\alpha -3=0$\n$\\Delta =16+96=112$, $\\sqrt{\\Delta }=4\\sqrt{7}$\n$\\cos \\alpha =\\frac{-4+4\\sqrt{7}}{16}=\\frac{\\sqrt{7}-1}{4}$\nDrugie rozwiązanie jest ujemne, a cosinus kąta ostrego jest dodatni, więc je odrzucamy.\nKrok 3. Drugi kąt ostry to $90^{\\circ}-\\alpha$, a jego cosinus jest równy\n$\\cos (90^{\\circ}-\\alpha )=\\sin \\alpha$\n$\\sin \\alpha =\\frac{\\sqrt{7}-1}{4}+\\frac{1}{2}=\\frac{\\sqrt{7}+1}{4}$\nOdpowiedź: $\\frac{\\sqrt{7}+1}{4}$ i $\\frac{\\sqrt{7}-1}{4}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 16,
+  "points": 4,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Oblicz, ile jest wszystkich liczb naturalnych pięciocyfrowych, w których zapisie występują dokładnie trzy cyfry nieparzyste.",
+  "options": null,
+  "answer": "$28750$",
+  "solution": "Jest $5$ cyfr nieparzystych ($1$, $3$, $5$, $7$, $9$) i $5$ parzystych ($0$, $2$, $4$, $6$, $8$). Pierwszą cyfrą nie może być $0$, więc rozpatrujemy dwa przypadki.\nPrzypadek 1. Pierwsza cyfra jest nieparzysta: $5$ możliwości.\nWśród czterech pozostałych miejsc wybieramy dwa na cyfry nieparzyste:\n$\\binom{4}{2}=6$\nNa te miejsca wpisujemy cyfry nieparzyste na $5^{2}$ sposobów, a na dwa ostatnie wolne miejsca cyfry parzyste na $5^{2}$ sposobów:\n$5\\cdot 6\\cdot 5^{2}\\cdot 5^{2}=18750$\nPrzypadek 2. Pierwsza cyfra jest parzysta: $4$ możliwości (bez $0$).\nWśród czterech pozostałych miejsc wybieramy trzy na cyfry nieparzyste:\n$\\binom{4}{3}=4$\nCyfry nieparzyste wpisujemy na $5^{3}$ sposobów, a na jedno wolne miejsce cyfrę parzystą na $5$ sposobów:\n$4\\cdot 4\\cdot 5^{3}\\cdot 5=10000$\nDodajemy oba przypadki:\n$18750+10000=28750$\nOdpowiedź: $28750$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-16": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 18,
+  "points": 5,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Punkty $A=(-7,-2)$ i $B=(4,-7)$ są wierzchołkami podstawy trójkąta równoramiennego $ABC$, a wysokość opuszczona z wierzchołka $A$ tego trójkąta zawiera się w prostej o równaniu $2x+19y+52=0$. Oblicz współrzędne wierzchołka $C$.",
+  "options": null,
+  "answer": "$C=(6,12)$",
+  "solution": "Punkt $C$ leży na prostej $BC$ oraz na symetralnej podstawy $AB$ (bo $|AC|=|BC|$).\nKrok 1. Prosta $BC$ jest prostopadła do wysokości opuszczonej z wierzchołka $A$. Równanie wysokości w postaci kierunkowej:\n$y=-\\frac{2}{19}x-\\frac{52}{19}$\nProsta prostopadła ma współczynnik kierunkowy $\\frac{19}{2}$ i przechodzi przez $B=(4,-7)$:\n$y=\\frac{19}{2}(x-4)-7$\n$y=\\frac{19}{2}x-45$\nKrok 2. Wyznaczamy symetralną odcinka $AB$. Środek odcinka:\n$\\left(\\frac{-7+4}{2},\\frac{-2-7}{2}\\right)=\\left(-\\frac{3}{2},-\\frac{9}{2}\\right)$\nWspółczynnik kierunkowy prostej $AB$:\n$\\frac{-7-(-2)}{4-(-7)}=-\\frac{5}{11}$\nSymetralna ma współczynnik $\\frac{11}{5}$:\n$y=\\frac{11}{5}\\left(x+\\frac{3}{2}\\right)-\\frac{9}{2}$\n$y=\\frac{11}{5}x-\\frac{6}{5}$\nKrok 3. Szukamy punktu wspólnego obu prostych:\n$\\frac{19}{2}x-45=\\frac{11}{5}x-\\frac{6}{5}$\nMnożymy przez $10$:\n$95x-450=22x-12$\n$73x=438$\n$x=6$\n$y=\\frac{19}{2}\\cdot 6-45=57-45=12$\nOdpowiedź: $C=(6,12)$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016czerwiecmaturarozszerzona-17": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2016 (dodatkowy, formuła 2015)",
+  "number": "17",
+  "page": 20,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie walce, których pole powierzchni całkowitej jest równe $2\\pi$. Oblicz promień podstawy tego walca, który ma największą objętość. Podaj tę największą objętość.",
+  "options": null,
+  "answer": "$r=\\frac{\\sqrt{3}}{3}$, $V=\\frac{2\\sqrt{3}\\pi }{9}$",
+  "solution": "Oznaczmy: $r$ – promień podstawy, $h$ – wysokość walca.\nKrok 1. Z pola powierzchni całkowitej wyznaczamy wysokość:\n$2\\pi r^{2}+2\\pi rh=2\\pi$\n$r^{2}+rh=1$\n$h=\\frac{1-r^{2}}{r}$\nKrok 2. Dziedzina. Promień i wysokość są dodatnie, więc $1-r^{2}>0$. Stąd $r\\in (0,1)$.\nKrok 3. Objętość jako funkcja promienia:\n$V(r)=\\pi r^{2}\\cdot \\frac{1-r^{2}}{r}$\n$V(r)=\\pi (r-r^{3})$\nKrok 4. Obliczamy pochodną:\n$V'(r)=\\pi (1-3r^{2})$\n$1-3r^{2}=0$\n$r^{2}=\\frac{1}{3}$\nW przedziale $(0,1)$ jedynym miejscem zerowym jest $r=\\frac{\\sqrt{3}}{3}$. Badamy znak pochodnej:\n$V'(r)>0$ dla $r\\in \\left(0,\\frac{\\sqrt{3}}{3}\\right)$ – objętość rośnie,\n$V'(r)<0$ dla $r\\in \\left(\\frac{\\sqrt{3}}{3},1\\right)$ – objętość maleje.\nDla $r=\\frac{\\sqrt{3}}{3}$ objętość jest największa.\nKrok 5. Obliczamy tę objętość:\n$V=\\pi r(1-r^{2})$\n$V=\\pi \\cdot \\frac{\\sqrt{3}}{3}\\cdot \\frac{2}{3}=\\frac{2\\sqrt{3}\\pi }{9}$\nOdpowiedź: promień podstawy $\\frac{\\sqrt{3}}{3}$, największa objętość $\\frac{2\\sqrt{3}\\pi }{9}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2016 (dodatkowy, formuła 2015) (MMA-R1_1P-163); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}

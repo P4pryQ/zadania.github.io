@@ -135,6 +135,10 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_91.json` – 16 nowych zadań: czerwiec 2015, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-153`), tak samo jak wyżej. Klucz CKE ma do zadań zamkniętych same litery, więc te rozwiązania są własne.
 
+`fixes_92.json` – 16 nowych zadań: maj 2016, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-162`).
+
+`fixes_93.json` – 17 nowych zadań: czerwiec 2016, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-163`).
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.

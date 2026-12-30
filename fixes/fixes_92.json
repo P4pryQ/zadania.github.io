@@ -1,0 +1,363 @@
+{
+ "r-2016majmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Wyrażenia algebraiczne",
+  "topic": "Przekształcanie wyrażeń",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "W rozwinięciu wyrażenia $\\left(2\\sqrt{3}x+4y\\right)^{3}$ współczynnik przy iloczynie $xy^{2}$ jest równy",
+  "options": {
+   "A": "$32\\sqrt{3}$",
+   "B": "$48$",
+   "C": "$96\\sqrt{3}$",
+   "D": "$144$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzoru $(a+b)^{3}=a^{3}+3a^{2}b+3ab^{2}+b^{3}$ dla $a=2\\sqrt{3}x$ i $b=4y$.\nIloczyn $xy^{2}$ pojawia się tylko w składniku $3ab^{2}$:\n$3ab^{2}=3\\cdot 2\\sqrt{3}x\\cdot (4y)^{2}$\n$=6\\sqrt{3}x\\cdot 16y^{2}=96\\sqrt{3}\\,xy^{2}$\nWspółczynnik jest równy $96\\sqrt{3}$.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wielomiany",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Wielomian $W(x)=6x^{3}+3x^{2}-5x+p$ jest podzielny przez dwumian $x-1$ dla $p$ równego",
+  "options": {
+   "A": "$4$",
+   "B": "$-2$",
+   "C": "$2$",
+   "D": "$-4$"
+  },
+  "answer": "D",
+  "solution": "Z twierdzenia Bézouta wielomian jest podzielny przez $x-1$ wtedy i tylko wtedy, gdy $W(1)=0$.\n$W(1)=6+3-5+p=4+p$\n$4+p=0$\n$p=-4$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiono fragment wykresu funkcji homograficznej $y=f(x)$, której dziedziną jest zbiór $D=(-\\infty ,3)\\cup (3,+\\infty )$.\n[[FIG:r-2016majmaturarozszerzona-f3]]\nRównanie $|f(x)|=p$ z niewiadomą $x$ ma dokładnie jedno rozwiązanie",
+  "options": {
+   "A": "w dwóch przypadkach: $p=0$ lub $p=3$.",
+   "B": "w dwóch przypadkach: $p=0$ lub $p=2$.",
+   "C": "tylko wtedy, gdy $p=3$.",
+   "D": "tylko wtedy, gdy $p=2$."
+  },
+  "answer": "B",
+  "solution": "Z wykresu odczytujemy, że funkcja $f$ przyjmuje każdą wartość oprócz $2$ (prosta $y=2$ jest asymptotą), i to dokładnie raz.\nRozwiązania równania $|f(x)|=p$ zależą od $p$:\n– dla $p<0$ nie ma rozwiązań,\n– dla $p=0$ mamy $f(x)=0$, czyli jedno rozwiązanie,\n– dla $p>0$ mamy $f(x)=p$ lub $f(x)=-p$. Są dwa rozwiązania, chyba że jedna z tych liczb jest równa $2$.\nDla $p=2$ równanie $f(x)=2$ nie ma rozwiązania, a równanie $f(x)=-2$ ma jedno.\nDokładnie jedno rozwiązanie jest więc dla $p=0$ lub $p=2$.\nOdpowiedź B.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Funkcja $f(x)=\\frac{3x-1}{x^{2}+4}$ jest określona dla każdej liczby rzeczywistej $x$. Pochodna tej funkcji jest określona wzorem",
+  "options": {
+   "A": "$f'(x)=\\frac{-3x^{2}+2x+12}{\\left(x^{2}+4\\right)^{2}}$",
+   "B": "$f'(x)=\\frac{-9x^{2}+2x-12}{\\left(x^{2}+4\\right)^{2}}$",
+   "C": "$f'(x)=\\frac{3x^{2}-2x-12}{\\left(x^{2}+4\\right)^{2}}$",
+   "D": "$f'(x)=\\frac{9x^{2}-2x+12}{\\left(x^{2}+4\\right)^{2}}$"
+  },
+  "answer": "A",
+  "solution": "Korzystamy ze wzoru na pochodną ilorazu:\n$\\left(\\frac{g}{h}\\right)'=\\frac{g'h-gh'}{h^{2}}$\nU nas $g(x)=3x-1$, $h(x)=x^{2}+4$, więc $g'(x)=3$, $h'(x)=2x$.\nObliczamy licznik pochodnej:\n$3(x^{2}+4)-(3x-1)\\cdot 2x$\n$=3x^{2}+12-6x^{2}+2x$\n$=-3x^{2}+2x+12$\nZatem\n$f'(x)=\\frac{-3x^{2}+2x+12}{\\left(x^{2}+4\\right)^{2}}$\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "5",
+  "page": 4,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Granica $\\lim _{n\\to \\infty }\\frac{\\left(pn^{2}+4n\\right)^{3}}{5n^{6}-4}=-\\frac{8}{5}$. Wynika stąd, że",
+  "options": {
+   "A": "$p=-8$",
+   "B": "$p=4$",
+   "C": "$p=2$",
+   "D": "$p=-2$"
+  },
+  "answer": "D",
+  "solution": "Dzielimy licznik i mianownik przez $n^{6}$. W liczniku $n^{6}=(n^{2})^{3}$, więc\n$\\frac{(pn^{2}+4n)^{3}}{n^{6}}=\\left(p+\\frac{4}{n}\\right)^{3}$\nObliczamy granicę:\n$\\lim _{n\\to \\infty }\\frac{\\left(p+\\frac{4}{n}\\right)^{3}}{5-\\frac{4}{n^{6}}}=\\frac{p^{3}}{5}$\nPorównujemy z podaną wartością:\n$\\frac{p^{3}}{5}=-\\frac{8}{5}$\n$p^{3}=-8$\n$p=-2$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 2,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo warunkowe",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Wśród $10$ tysięcy mieszkańców pewnego miasta przeprowadzono sondaż dotyczący budowy przedszkola publicznego. Wyniki sondażu przedstawiono w tabeli.\n$\\begin{array}{l|c|c} & \\text{popiera} & \\text{nie popiera} \\\\ \\hline \\text{Kobiety} & 5140 & 1860 \\\\ \\hline \\text{Mężczyźni} & 2260 & 740 \\end{array}$\nOblicz prawdopodobieństwo zdarzenia polegającego na tym, że losowo wybrana osoba, spośród ankietowanych, popiera budowę przedszkola, jeśli wiadomo, że jest mężczyzną. Zakoduj trzy pierwsze cyfry po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$753$",
+  "solution": "Wiemy, że wybrana osoba jest mężczyzną, więc bierzemy pod uwagę tylko ankietowanych mężczyzn. Jest ich\n$2260+740=3000$\nBudowę popiera $2260$ z nich. Prawdopodobieństwo warunkowe jest równe\n$P(A|B)=\\frac{2260}{3000}=\\frac{113}{150}$\n$\\frac{113}{150}=0{,}75333\\ldots$\nOdpowiedź: prawdopodobieństwo jest równe $\\frac{113}{150}$; cyfry do zakodowania: $7$, $5$, $3$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciąg geometryczny",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Dany jest ciąg geometryczny $(a_{n})$ określony wzorem $a_{n}=\\left(\\frac{1}{2x-371}\\right)^{n}$ dla $n\\ge 1$. Wszystkie wyrazy tego ciągu są dodatnie. Wyznacz najmniejszą liczbę całkowitą $x$, dla której nieskończony szereg $a_{1}+a_{2}+a_{3}+\\ldots$ jest zbieżny.",
+  "options": null,
+  "answer": "$187$",
+  "solution": "Iloraz ciągu jest równy\n$q=\\frac{1}{2x-371}$\nWszystkie wyrazy są dodatnie, więc $q>0$, czyli $2x-371>0$.\nSzereg geometryczny o niezerowych wyrazach jest zbieżny, gdy $|q|<1$. Tutaj oznacza to\n$\\frac{1}{2x-371}<1$\nMianownik jest dodatni, więc możemy przez niego pomnożyć:\n$1<2x-371$\n$2x>372$\n$x>186$\nNajmniejszą liczbą całkowitą większą od $186$ jest $187$.\nOdpowiedź: $187$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Wykaż, że dla dowolnych dodatnich liczb rzeczywistych $x$ i $y$ takich, że $x^{2}+y^{2}=2$, prawdziwa jest nierówność $x+y\\le 2$.",
+  "options": null,
+  "answer": "",
+  "solution": "Krok 1. Kwadrat liczby rzeczywistej jest nieujemny:\n$(x-y)^{2}\\ge 0$\n$x^{2}-2xy+y^{2}\\ge 0$\n$2xy\\le x^{2}+y^{2}$\nZ założenia $x^{2}+y^{2}=2$, więc $2xy\\le 2$.\nKrok 2. Obliczamy kwadrat sumy:\n$(x+y)^{2}=x^{2}+y^{2}+2xy$\n$=2+2xy\\le 2+2=4$\nKrok 3. Liczby $x$ i $y$ są dodatnie, więc suma $x+y$ też jest dodatnia. Z nierówności $(x+y)^{2}\\le 4$ wynika zatem\n$x+y\\le 2$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "9",
+  "page": 8,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest prostokąt $ABCD$. Okrąg wpisany w trójkąt $BCD$ jest styczny do przekątnej $BD$ w punkcie $N$. Okrąg wpisany w trójkąt $ABD$ jest styczny do boku $AD$ w punkcie $M$, a środek $S$ tego okręgu leży na odcinku $MN$, jak na rysunku.\n[[FIG:r-2016majmaturarozszerzona-f9]]\nWykaż, że $|MN|=|AD|$.",
+  "options": null,
+  "answer": "",
+  "solution": "Niech $r$ oznacza promień okręgu wpisanego w trójkąt $ABD$, a $E$ – punkt styczności tego okręgu z przekątną $BD$.\nMamy $|MN|=|MS|+|SN|=r+|SN|$ oraz $|AD|=|AM|+|DM|$. Pokażemy, że odpowiednie części są równe.\nKrok 1. $|AM|=r$. Promienie poprowadzone do punktów styczności na bokach $AB$ i $AD$ są prostopadłe do tych boków, a kąt przy wierzchołku $A$ jest prosty. Promienie te tworzą więc z bokami kwadrat o boku $r$, dlatego $|AM|=r$.\nKrok 2. $|DM|=|DE|$, bo są to odcinki stycznych poprowadzonych z punktu $D$ do jednego okręgu.\nKrok 3. $|DE|=|BN|$. Trójkąty $ABD$ i $CDB$ są przystające, a wierzchołkowi $D$ pierwszego trójkąta odpowiada wierzchołek $B$ drugiego. Okręgi wpisane dzielą więc wspólny bok $BD$ tak samo: $|DE|=|BN|$.\nKrok 4. $|BN|=|SN|$. Środek okręgu wpisanego leży na dwusiecznej kąta, więc\n$|\\measuredangle NBS|=|\\measuredangle ABS|$\nPromień $SM$ jest prostopadły do $AD$, więc prosta $MN$ jest równoległa do $AB$. Kąty $NSB$ i $ABS$ są naprzemianległe, zatem\n$|\\measuredangle NSB|=|\\measuredangle ABS|=|\\measuredangle NBS|$\nTrójkąt $BNS$ ma dwa równe kąty przy boku $BS$, więc jest równoramienny i $|BN|=|SN|$.\nKrok 5. Łączymy równości z kroków 2–4:\n$|DM|=|DE|=|BN|=|SN|$\nStąd\n$|AD|=|AM|+|DM|$\n$=r+|SN|=|MN|$\nTo należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "10",
+  "page": 10,
+  "points": 4,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Wyznacz wszystkie wartości parametru $a$, dla których wykresy funkcji $f$ i $g$, określonych wzorami $f(x)=x-2$ oraz $g(x)=5-ax$, przecinają się w punkcie o obu współrzędnych dodatnich.",
+  "options": null,
+  "answer": "$a\\in \\left(-1,\\frac{5}{2}\\right)$",
+  "solution": "Krok 1. Szukamy punktu wspólnego wykresów:\n$x-2=5-ax$\n$x(1+a)=7$\nDla $a=-1$ otrzymujemy sprzeczność $0=7$, więc $a\\ne -1$. Wtedy\n$x=\\frac{7}{a+1}$\nKrok 2. Druga współrzędna punktu to $y=x-2$. Jest dodatnia, gdy $x>2$. Wtedy również $x>0$, więc wystarczy jeden warunek:\n$\\frac{7}{a+1}>2$\nKrok 3. Rozwiązujemy nierówność. Lewa strona musi być dodatnia, więc $a+1>0$, czyli $a>-1$. Mnożymy obie strony przez dodatnią liczbę $a+1$:\n$7>2a+2$\n$a<\\frac{5}{2}$\nKrok 4. Łączymy oba warunki:\n$-1<a<\\frac{5}{2}$\nOdpowiedź: $a\\in \\left(-1,\\frac{5}{2}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "11",
+  "page": 11,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż nierówność $\\frac{2\\cos x-\\sqrt{3}}{\\cos ^{2}x}<0$ w przedziale $\\langle 0,2\\pi \\rangle$.",
+  "options": null,
+  "answer": "$x\\in \\left(\\frac{\\pi }{6},\\frac{\\pi }{2}\\right)\\cup \\left(\\frac{\\pi }{2},\\frac{3\\pi }{2}\\right)\\cup \\left(\\frac{3\\pi }{2},\\frac{11\\pi }{6}\\right)$",
+  "solution": "Krok 1. Mianownik nie może być zerem:\n$\\cos x\\ne 0$\nW przedziale $\\langle 0,2\\pi \\rangle$ oznacza to $x\\ne \\frac{\\pi }{2}$ i $x\\ne \\frac{3\\pi }{2}$.\nKrok 2. Dla pozostałych $x$ mianownik $\\cos ^{2}x$ jest dodatni, więc znak ułamka zależy tylko od licznika:\n$2\\cos x-\\sqrt{3}<0$\n$\\cos x<\\frac{\\sqrt{3}}{2}$\nKrok 3. W przedziale $\\langle 0,2\\pi \\rangle$ równość $\\cos x=\\frac{\\sqrt{3}}{2}$ zachodzi dla $x=\\frac{\\pi }{6}$ i $x=\\frac{11\\pi }{6}$. Między tymi liczbami cosinus jest mniejszy od $\\frac{\\sqrt{3}}{2}$:\n$x\\in \\left(\\frac{\\pi }{6},\\frac{11\\pi }{6}\\right)$\nKrok 4. Usuwamy liczby spoza dziedziny, czyli $\\frac{\\pi }{2}$ i $\\frac{3\\pi }{2}$.\nOdpowiedź:\n$x\\in \\left(\\frac{\\pi }{6},\\frac{\\pi }{2}\\right)\\cup \\left(\\frac{\\pi }{2},\\frac{3\\pi }{2}\\right)$\n$\\cup \\left(\\frac{3\\pi }{2},\\frac{11\\pi }{6}\\right)$",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "12",
+  "page": 12,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest trójmian kwadratowy $f(x)=x^{2}+2(m+1)x+6m+1$. Wyznacz wszystkie rzeczywiste wartości parametru $m$, dla których ten trójmian ma dwa różne pierwiastki $x_{1}$, $x_{2}$ tego samego znaku, spełniające warunek $|x_{1}-x_{2}|<3$.",
+  "options": null,
+  "answer": "$m\\in \\left(-\\frac{1}{6},0\\right)\\cup \\left(4,\\frac{9}{2}\\right)$",
+  "solution": "Muszą być spełnione trzy warunki:\n1) $\\Delta >0$ (dwa różne pierwiastki),\n2) $x_{1}x_{2}>0$ (ten sam znak),\n3) $|x_{1}-x_{2}|<3$.\nKrok 1. Obliczamy wyróżnik:\n$\\Delta =4(m+1)^{2}-4(6m+1)$\n$\\Delta =4m^{2}-16m=4m(m-4)$\n$\\Delta >0$ dla $m\\in (-\\infty ,0)\\cup (4,+\\infty )$.\nKrok 2. Ze wzoru Viète’a $x_{1}x_{2}=6m+1$:\n$6m+1>0$\n$m>-\\frac{1}{6}$\nKrok 3. Obie strony nierówności $|x_{1}-x_{2}|<3$ są nieujemne, więc podnosimy je do kwadratu:\n$(x_{1}-x_{2})^{2}<9$\n$(x_{1}+x_{2})^{2}-4x_{1}x_{2}<9$\nPodstawiamy $x_{1}+x_{2}=-2(m+1)$ i $x_{1}x_{2}=6m+1$:\n$4(m+1)^{2}-4(6m+1)<9$\n$4m^{2}-16m-9<0$\n$\\Delta _{m}=256+144=400$\n$m_{1}=\\frac{16-20}{8}=-\\frac{1}{2}$, $m_{2}=\\frac{16+20}{8}=\\frac{9}{2}$\n$m\\in \\left(-\\frac{1}{2},\\frac{9}{2}\\right)$\nKrok 4. Część wspólna trzech warunków:\n$m\\in \\left(-\\frac{1}{6},0\\right)\\cup \\left(4,\\frac{9}{2}\\right)$\nOdpowiedź: $m\\in \\left(-\\frac{1}{6},0\\right)\\cup \\left(4,\\frac{9}{2}\\right)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "13",
+  "page": 14,
+  "points": 5,
+  "section": "Geometria analityczna",
+  "topic": "Punkty i figury na płaszczyźnie",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Punkty $A=(30,32)$ i $B=(0,8)$ są sąsiednimi wierzchołkami czworokąta $ABCD$ wpisanego w okrąg. Prosta o równaniu $x-y+2=0$ jest jedyną osią symetrii tego czworokąta i zawiera przekątną $AC$. Oblicz współrzędne wierzchołków $C$ i $D$ tego czworokąta.",
+  "options": null,
+  "answer": "$C=\\left(\\frac{8}{3},\\frac{14}{3}\\right)$, $D=(6,2)$",
+  "solution": "Krok 1. Oś symetrii zawiera przekątną $AC$, więc punkt $D$ jest obrazem punktu $B$ w symetrii względem prostej $y=x+2$.\nProsta $BD$ jest prostopadła do osi i przechodzi przez $B=(0,8)$:\n$y=-x+8$\nPunkt przecięcia prostej $BD$ z osią symetrii:\n$x+2=-x+8$\n$x=3$, $y=5$\nPunkt $(3,5)$ jest środkiem odcinka $BD$, więc\n$D=(2\\cdot 3-0,\\ 2\\cdot 5-8)=(6,2)$\nKrok 2. Czworokąt jest symetryczny względem prostej $AC$, więc kąty $ABC$ i $ADC$ są równe. Jest też wpisany w okrąg, więc suma tych kątów to $180^{\\circ}$. Zatem\n$|\\measuredangle ABC|=90^{\\circ}$\nKrok 3. Współczynnik kierunkowy prostej $AB$:\n$a_{AB}=\\frac{32-8}{30-0}=\\frac{4}{5}$\nProsta $BC$ jest do niej prostopadła i przechodzi przez $B=(0,8)$:\n$y=-\\frac{5}{4}x+8$\nKrok 4. Punkt $C$ leży na prostej $BC$ i na osi symetrii:\n$x+2=-\\frac{5}{4}x+8$\n$\\frac{9}{4}x=6$\n$x=\\frac{8}{3}$, $y=\\frac{8}{3}+2=\\frac{14}{3}$\nOdpowiedź: $C=\\left(\\frac{8}{3},\\frac{14}{3}\\right)$, $D=(6,2)$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "14",
+  "page": 16,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Inne dowody",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Rozpatrujemy wszystkie liczby naturalne dziesięciocyfrowe, w zapisie których mogą występować wyłącznie cyfry $1$, $2$, $3$, przy czym cyfra $1$ występuje dokładnie trzy razy. Uzasadnij, że takich liczb jest $15\\,360$.",
+  "options": null,
+  "answer": "",
+  "solution": "Każdą taką liczbę można utworzyć w dwóch krokach.\nKrok 1. Wybieramy trzy z dziesięciu miejsc, na których stoją jedynki. Kolejność wyboru nie ma znaczenia, więc liczba sposobów to\n$\\binom{10}{3}=\\frac{10\\cdot 9\\cdot 8}{3\\cdot 2\\cdot 1}=120$\nKrok 2. Na każdym z pozostałych $7$ miejsc stoi cyfra $2$ albo $3$, czyli mamy po $2$ możliwości:\n$2^{7}=128$\nCyfra $0$ nie występuje, więc pierwsza cyfra nie wymaga dodatkowych warunków. Różne wybory dają różne liczby i każda szukana liczba powstaje dokładnie raz.\nKrok 3. Z reguły mnożenia liczb jest\n$120\\cdot 128=15\\,360$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "15",
+  "page": 18,
+  "points": 6,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "W ostrosłupie prawidłowym czworokątnym $ABCDS$ o podstawie $ABCD$ wysokość jest równa $5$, a kąt między sąsiednimi ścianami bocznymi ostrosłupa ma miarę $120^{\\circ}$. Oblicz objętość tego ostrosłupa.",
+  "options": null,
+  "answer": "$\\frac{500}{3}$",
+  "solution": "Oznaczmy: $a$ – krawędź podstawy, $O$ – środek podstawy, $|SO|=5$.\nKrok 1. Rozpatrujemy ściany $BCS$ i $CDS$ o wspólnej krawędzi $CS$. Niech $E$ będzie punktem krawędzi $CS$ takim, że $BE\\perp CS$. Ściany są przystające, więc także $DE\\perp CS$ i $|BE|=|DE|$. Zatem\n$|\\measuredangle BED|=120^{\\circ}$\nKrok 2. W trójkącie równoramiennym $BED$ punkt $O$ jest środkiem podstawy $BD$, więc $EO$ jest wysokością i dzieli kąt przy $E$ na połowy:\n$|\\measuredangle BEO|=60^{\\circ}$, $|OB|=\\frac{a\\sqrt{2}}{2}$\n$\\operatorname{tg}60^{\\circ}=\\frac{|OB|}{|OE|}$\n$|OE|=\\frac{a\\sqrt{2}}{2\\sqrt{3}}=\\frac{a\\sqrt{6}}{6}$\nKrok 3. Krawędź $CS$ jest prostopadła do $BE$ i $DE$, a więc do całej płaszczyzny $BED$. Stąd $OE\\perp CS$, czyli $OE$ jest wysokością trójkąta prostokątnego $SOC$ opuszczoną na przeciwprostokątną. W tym trójkącie\n$|SO|=5$, $|OC|=\\frac{a\\sqrt{2}}{2}$\n$|CS|=\\sqrt{25+\\frac{a^{2}}{2}}$\nKrok 4. Zapisujemy pole trójkąta $SOC$ na dwa sposoby:\n$|SO|\\cdot |OC|=|CS|\\cdot |OE|$\n$5\\cdot \\frac{a\\sqrt{2}}{2}=\\sqrt{25+\\frac{a^{2}}{2}}\\cdot \\frac{a\\sqrt{2}}{2\\sqrt{3}}$\nDzielimy obie strony przez $\\frac{a\\sqrt{2}}{2}$ i mnożymy przez $\\sqrt{3}$:\n$5\\sqrt{3}=\\sqrt{25+\\frac{a^{2}}{2}}$\n$75=25+\\frac{a^{2}}{2}$\n$a^{2}=100$\nKrok 5. Obliczamy objętość:\n$V=\\frac{1}{3}\\cdot a^{2}\\cdot |SO|=\\frac{1}{3}\\cdot 100\\cdot 5=\\frac{500}{3}$\nOdpowiedź: $\\frac{500}{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2016majmaturarozszerzona-16": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2016 (główny, formuła 2015)",
+  "number": "16",
+  "page": 20,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Parabola o równaniu $y=2-\\frac{1}{2}x^{2}$ przecina oś $Ox$ układu współrzędnych w punktach $A=(-2,0)$ i $B=(2,0)$. Rozpatrujemy wszystkie trapezy równoramienne $ABCD$, których dłuższą podstawą jest odcinek $AB$, a końce $C$ i $D$ krótszej podstawy leżą na paraboli (zobacz rysunek).\n[[FIG:r-2016majmaturarozszerzona-f16]]\nWyznacz pole trapezu $ABCD$ w zależności od pierwszej współrzędnej wierzchołka $C$. Oblicz współrzędne wierzchołka $C$ tego z rozpatrywanych trapezów, którego pole jest największe.",
+  "options": null,
+  "answer": "$P(x)=(2+x)\\left(2-\\frac{1}{2}x^{2}\\right)$ dla $x\\in (0,2)$; $C=\\left(\\frac{2}{3},\\frac{16}{9}\\right)$",
+  "solution": "Krok 1. Niech $x$ będzie pierwszą współrzędną punktu $C$. Punkt $C$ leży na paraboli, więc\n$C=\\left(x,2-\\frac{1}{2}x^{2}\\right)$\nParabola jest symetryczna względem osi $Oy$, zatem $D=\\left(-x,2-\\frac{1}{2}x^{2}\\right)$. Odcinek $CD$ jest krótszą podstawą, więc $x\\in (0,2)$.\nKrok 2. Wymiary trapezu:\n$|AB|=4$, $|CD|=2x$\n$h=2-\\frac{1}{2}x^{2}$\nPole:\n$P(x)=\\frac{4+2x}{2}\\cdot \\left(2-\\frac{1}{2}x^{2}\\right)$\n$P(x)=(2+x)\\left(2-\\frac{1}{2}x^{2}\\right)$\n$P(x)=-\\frac{1}{2}x^{3}-x^{2}+2x+4$\nKrok 3. Obliczamy pochodną i jej miejsca zerowe:\n$P'(x)=-\\frac{3}{2}x^{2}-2x+2$\n$-\\frac{3}{2}x^{2}-2x+2=0$\n$3x^{2}+4x-4=0$\n$\\Delta =16+48=64$\n$x=\\frac{-4+8}{6}=\\frac{2}{3}$ lub $x=\\frac{-4-8}{6}=-2$\nDo przedziału $(0,2)$ należy tylko $x=\\frac{2}{3}$.\nKrok 4. Badamy znak pochodnej:\n$P'(x)>0$ dla $x\\in \\left(0,\\frac{2}{3}\\right)$ – pole rośnie,\n$P'(x)<0$ dla $x\\in \\left(\\frac{2}{3},2\\right)$ – pole maleje.\nDla $x=\\frac{2}{3}$ pole jest największe.\nKrok 5. Druga współrzędna punktu $C$:\n$y=2-\\frac{1}{2}\\cdot \\frac{4}{9}=2-\\frac{2}{9}=\\frac{16}{9}$\nOdpowiedź: $P(x)=(2+x)\\left(2-\\frac{1}{2}x^{2}\\right)$ dla $x\\in (0,2)$; pole jest największe, gdy $C=\\left(\\frac{2}{3},\\frac{16}{9}\\right)$.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2016 (główny, formuła 2015) (MMA-R1_1P-162); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}
