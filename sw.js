@@ -5,14 +5,14 @@
      a przy instalacji pobierana jest tylko strona i pliki, których jeszcze nie ma w telefonie –
      rysunki (nazwa = skrót treści), karta wzorów i MathJax są kopiowane ze starej wersji, bez pobierania,
    - postęp ucznia (localStorage) nie jest tu ruszany – zostaje przy aktualizacjach. */
-const VERSION = "b01ff2c82cf9";
+const VERSION = "1b43e8aec021";
 const CACHE = "matura-" + VERSION;
 const PRECACHE = [
 "./",
 "manifest.webmanifest",
 "wybrane_wzory_matematyczne.pdf",
 "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js",
-"rozwiazania-8afd55a6ae27.js",
+"rozwiazania-2793892f59b3.js",
 "icons/apple-touch-icon.png",
 "icons/favicon-48.png",
 "icons/icon-192.png",

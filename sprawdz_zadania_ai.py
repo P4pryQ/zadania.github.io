@@ -208,6 +208,63 @@ W43 = lambda x: (x**3 - 2) - x * (x * x + x)
 
 # id: (fragmenty treści, które muszą się zgadzać z obliczeniem, obliczenie)
 # wynik: lista liczb | funkcja(opcja_tex)->bool dla opcji nieliczbowych | True/False dla dowodów | napis dla P/F
+def zmiany(p, a=-20, b=20, n=8001):
+    """Miejsca, w których funkcja wielomianowa (współczynniki od x^0) zmienia kierunek – z samych wartości, bez pochodnej."""
+    x = [a + (b - a) * i / (n - 1) for i in range(n)]; y = [wart(p, v) for v in x]
+    return [x[i] for i in range(1, n - 1) if (y[i] - y[i - 1]) * (y[i + 1] - y[i]) < 0]
+def bez_ekstremum(o):
+    return {"$f(x)=x^{3}-12x$": [0, -12, 0, 1], "$f(x)=x^{3}+x^{2}+x$": [0, 1, 1, 1], "$f(x)=x^{4}+2x^{2}$": [0, 0, 2, 0, 1], "$f(x)=x^{3}+x^{2}-x$": [0, -1, 1, 1]}[o]
+def m_bez_ekstremum():
+    m = [i / 2 for i in range(-30, 31) if not zmiany([-5, 12, i / 2, 1], -15.003, 15.004, 6001)]
+    return f"$m\\in [{m[0]:.0f},{m[-1]:.0f}]$" if len(m) == 2 * (m[-1] - m[0]) + 1 else "?"
+def szczyt(podst, k):
+    """Wierzchołek S jednakowo odległy (o k) od wierzchołków podstawy: środek okręgu z układu równań, potem wysokość."""
+    (x1, y1), (x2, y2), (x3, y3) = podst[:3]
+    a, b, e = 2 * (x2 - x1), 2 * (y2 - y1), x2**2 + y2**2 - x1**2 - y1**2
+    c, d, f = 2 * (x3 - x1), 2 * (y3 - y1), x3**2 + y3**2 - x1**2 - y1**2
+    w = a * d - b * c; x, y = (e * d - b * f) / w, (a * f - e * c) / w
+    return x, y, bis(lambda h: odl((x, y, h), (x1, y1, 0)) - k, 0, k)
+def obj_rownych(podst, k): return pole3(*[(*p, 0) for p in podst]) * szczyt(podst, k)[2] / 3
+def spodek_od_krawedzi():
+    x, y, h = szczyt([(0, 0), (12, 0), (12, 16)], 26)
+    return min(odl((x, y, 0), (x * t / 50000, y * t / 50000, h * t / 50000)) for t in range(50001))
+def cos_scian(a, h):
+    """cosinus kąta między ścianami BCS i CDS ostrosłupa prawidłowego: rzuty B i D prostopadle do krawędzi CS"""
+    C, S, B, D = (0, 0, 0), (-a / 2, -a / 2, h), (0, -a, 0), (-a, 0, 0)
+    def rz(p):
+        t = sum(p[i] * S[i] for i in range(3)) / sum(v * v for v in S); return [p[i] - t * S[i] for i in range(3)]
+    u, v = rz(B), rz(D); return sum(p * q for p, q in zip(u, v)) / (math.hypot(*u) * math.hypot(*v))
+def zdarzenia(war_, n=120):
+    """Wszystkie rozkłady (A bez B, B bez A, A i B) w ułamkach o mianowniku n spełniające warunek."""
+    return [(F(i, n), F(j, n), F(k, n)) for i in range(n + 1) for j in range(n + 1 - i) for k in range(n + 1 - i - j) if war_(i, j, k)]
+def warunkowe_min():
+    w = zdarzenia(lambda i, j, k: i + k == 84 and j + k == 96); return len(w) > 1 and min(k / (j + k) for i, j, k in w) == F(5, 8)
+def dwusieczna(a, b, kat_):
+    """Długość dwusiecznej: przecięcie półprostej pod kątem kat_/2 z bokiem łączącym końce ramion a i b."""
+    X, Y = (a, 0), (b * math.cos(kat_), b * math.sin(kat_)); u = (math.cos(kat_ / 2), math.sin(kat_ / 2))
+    return bis(lambda t: (Y[0] - X[0]) * (t * u[1] - X[1]) - (Y[1] - X[1]) * (t * u[0] - X[0]), 0, a + b)
+def proste_pole(p, pole):
+    """Punkty przecięcia z osią Ox (przegląd), dla których trójkąt z osiami ma dane pole -> równania „y=ax+b”."""
+    f = lambda s: s * p[1] * s / (s - p[0]) / 2 - pole
+    x = [p[0] + i / 1000 + 0.0005 for i in range(60000)]; r = [bis(f, a, b) for a, b in zip(x, x[1:]) if f(a) * f(b) < 0]
+    m = maks(lambda s: -f(s), p[0] + .1, 60)
+    if not r and abs(f(m)) < 1e-6: r = [m]
+    return sorted(((-(s * p[1] / (s - p[0])) / s, s * p[1] / (s - p[0])) for s in r), reverse=True)
+def pasuje_proste(tex, p, pole):
+    w = [[liczba(v) for v in re.fullmatch(r"y=(.+)x\+(\d+)", r).groups()] for r in re.findall(r"\$([^$]+)\$", tex)]
+    o = proste_pole(p, pole); return len(o) == len(w) and all(abs(a - b) < 1e-3 for x, y in zip(o, w) for a, b in zip(x, y))
+def r_wpisany(A, B, C):
+    """Odległość od boku AB punktu równo odległego od wszystkich boków (przecięcie dwusiecznych z kątów)."""
+    a, b = kat(B, A, C) / 2, kat(A, B, C) / 2; c = odl(A, B); x = bis(lambda x: x * math.tan(a) - (c - x) * math.tan(b), 0, c); return x * math.tan(a)
+def rozw_lin(m, a, b): return "R" if a(m) == b(m) == 0 else None if a(m) == 0 else F(b(m), a(m))
+def m_dodatnie():
+    m = [F(i, 10) for i in range(-200, 201)]; g = [x for x in m if isinstance(r := rozw_lin(x, lambda m: m * m - 4, lambda m: 2 * m + 4), F) and r > 0]
+    return "$m\\in (2,+\\infty )$" if g == [x for x in m if x > 2] else "?"
+def pierw_wym(p, n=40): return sorted({F(a, b) for b in range(1, n) for a in range(-n * 3, n * 3) if wart(p, F(a, b)) == 0})
+def zera(p): return [bis(lambda x: wart(p, x), i / 100 + .003, i / 100 + .013) for i in range(-1000, 1000) if wart(p, i / 100 + .003) * wart(p, i / 100 + .013) < 0]
+def kat_foremny(n):
+    p = [(math.cos(2 * pi * i / n), math.sin(2 * pi * i / n)) for i in range(3)]; return math.degrees(kat(*p))
+
 SPRAWDZENIA = {
  "ai-p-01": (["|AP|=6", "|PB|=4", "|CP|=3"], lambda: [cieciwy()]),
  "ai-p-02": (["|AP|=2", "|PB|=8"], lambda: [2 * bis(lambda y: odl((2, y), (5, 0)) - 5, 0, 9)]),
@@ -304,6 +361,35 @@ SPRAWDZENIA = {
  "ai-r-17": (["$3$ kule białe i $2$ czarne", "$1$ biała i $4$ czarne", "z pierwszej urny."], lambda: [bayes([(F(2, 6), F(3, 5)), (F(4, 6), F(1, 5))])]),
  "ai-r-18": (["$6$", "środkiem krawędzi $BF$", "$A$, $C$ i $M$"], lambda: [pole3((0, 0, 0), (6, 6, 0), (6, 0, 3))]),
  "ai-r-19": (["$6$", "$12$", "środek krawędzi bocznej $SC$"], lambda: [przekroj_ostroslupa()]),
+ "ai-p-77": (["156^"], lambda: [n for n in range(3, 200) if rowne(kat_foremny(n), 156)]),
+ "ai-p-78": (["cztery razy większy"], lambda: [n for n in range(3, 200) if rowne(kat_foremny(n), 4 * (180 - kat_foremny(n)))]),
+ "ai-p-79": (["$2n$", "6^"], lambda: [n for n in range(3, 200) if rowne(kat_foremny(2 * n) - kat_foremny(n), 6)]),
+ "ai-r-20": (["nie ma funkcja"], lambda: (lambda o: not zmiany(bez_ekstremum(o)))),
+ "ai-r-21": (["x^{3}+mx^{2}+12x-5"], m_bez_ekstremum),
+ "ai-r-22": (["3x^{4}-8x^{3}+6x^{2}+2"], lambda: (lambda z: [wart([2, 0, 6, -8, 3], round(z[0], 2)), round(z[0], 2)] if len(z) == 1 else [])(zmiany([2, 0, 6, -8, 3], -5.001, 5.002))),
+ "ai-r-23": (["$6$ i $8$", "$13$"], lambda: [obj_rownych([(0, 0), (6, 0), (0, 8)], 13)]),
+ "ai-r-24": (["$12$ i $16$", "$26$", "krawędzi bocznej $SA$"], lambda: [spodek_od_krawedzi()]),
+ "ai-r-25": ([r"6\sqrt{3}", "120^", "$10$"], lambda: [obj_rownych([(-3 * sq(3), 0), (3 * sq(3), 0), (0, bis(lambda h: kat((-3 * sq(3), 0), (0, h), (3 * sq(3), 0)) - 2 * pi / 3, .1, 20))], 10)]),
+ "ai-r-26": (["Każda krawędź", "$6$"], lambda: [cos_scian(6, bis(lambda h: odl((3, 3, 0), (0, 0, h)) - 6, 0, 9))]),
+ "ai-r-27": (["$6$", r"-\frac{1}{9}"], lambda: [12 * bis(lambda h: cos_scian(6, h) + 1 / 9, .1, 99)]),
+ "ai-r-28": ([r"P(A)=\frac{1}{2}", r"P(B)=\frac{2}{5}", r"\frac{7}{10}"], lambda: next([i, k / (j + k)] for i, j, k in zdarzenia(lambda i, j, k: i + k == 60 and j + k == 48 and i + j + k == 84))),
+ "ai-r-29": ([r"\frac{5}{6}", r"P(A\setminus B)=\frac{1}{4}", r"P(B\setminus A)=\frac{1}{3}"], lambda: next([i + k, j + k] for i, j, k in zdarzenia(lambda i, j, k: i + j + k == 100 and i == 30 and j == 40))),
+ "ai-r-30": ([r"\frac{7}{10}", r"\frac{4}{5}", r"\ge \frac{5}{8}"], warunkowe_min),
+ "ai-r-31": (["kąta prostego", r"\frac{ab\sqrt{2}}{a+b}"], lambda: all(rowne(dwusieczna(a, b, pi / 2), a * b * sq(2) / (a + b)) for a in range(1, 9) for b in range(1, 9))),
+ "ai-r-32": (["|AB|=12", "|BC|=4", r"\frac{1}{8}"], lambda: [dwusieczna(12, 4, math.acos(1 / 8))]),
+ "ai-r-33": (["120^", r"\frac{1}{d}=\frac{1}{a}+\frac{1}{b}"], lambda: all(rowne(1 / dwusieczna(a, b, 2 * pi / 3), 1 / a + 1 / b) for a in range(1, 9) for b in range(1, 9))),
+ "ai-r-34": (["(3,4)", "$24$"], lambda: r"$y=-\frac{4}{3}x+8$" if pasuje_proste(r"$y=-\frac{4}{3}x+8$", (3, 4), 24) else "?"),
+ "ai-r-35": (["(2,3)", "$16$"], lambda: (lambda o: o if pasuje_proste(o, (2, 3), 16) else "?")(r"$y=-\frac{1}{2}x+4$ lub $y=-\frac{9}{2}x+12$")),
+ "ai-r-36": (["$16$", "$10$", "Oblicz pole koła"], lambda: [pi * r_wpisany((0, 0), (16, 0), (8, bis(lambda h: odl((0, 0), (8, h)) - 10, 0, 10))) ** 2]),
+ "ai-r-37": (["|AB|=8", "|AC|=5", "60^"], lambda: [r_wpisany((0, 0), (8, 0), (5 * math.cos(pi / 3), 5 * math.sin(pi / 3)))]),
+ "ai-r-38": (["$x=2$", "$y=-3$", "(3,1)"], lambda: next([a, b, d] for a in range(-20, 21) for b in range(-20, 21) for d in range(-20, 21) if a * 2 + b and 2 + d == 0 and 3 + d and F(3 * a + b, 3 + d) == 1 and abs((a * 1e9 + b) / (1e9 + d) + 3) < 1e-6)),
+ "ai-r-39": ([r"\frac{2}{x}", r"\frac{3x+5}{x+1}"], lambda: next([p, q] for p in range(-9, 10) for q in range(-9, 10) if all(F(3 * x + 5, x + 1) == F(2, x - p) + q for x in range(20, 40)))),
+ "ai-r-40": (["(m^{2}-9)", "m^{2}-4m+3", "nie ma rozwiązań"], lambda: [m for m in range(-50, 51) if rozw_lin(m, lambda m: m * m - 9, lambda m: m * m - 4 * m + 3) is None]),
+ "ai-r-41": (["(m^{2}-4)", "2m+4", "dodatnią"], m_dodatnie),
+ "ai-r-42": (["a(x-1)+b=3x+4"], lambda: next([a, b] for a in range(-20, 21) for b in range(-20, 21) if all(a * (x - 1) + b == 3 * x + 4 for x in range(5)))),
+ "ai-r-43": (["6x^{3}-x^{2}-17x+10"], lambda: pierw_wym([10, -17, -1, 6])),
+ "ai-r-44": (["2x^{3}-5x^{2}-6x+4"], lambda: (lambda z: [z[1], z[0], z[2]] if len(z) == 3 else z)(zera([4, -6, -5, 2]))),
+ "ai-r-45": (["x^{3}+2x^{2}-5x+1"], lambda: pierw_wym([1, -5, 2, 1]) == []),
 }
 
 def rownosci(t):

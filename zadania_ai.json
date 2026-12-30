@@ -1755,6 +1755,506 @@
    },
    "answer": "B",
    "solution": "Odcinek $BD$ jest przekątną prostokąta $ABCD$. Z twierdzenia Pitagorasa:\n$|BD|=\\sqrt{4^{2}+3^{2}}=\\sqrt{25}=5$\nKrawędź $DS$ jest prostopadła do podstawy, więc trójkąt $BDS$ ma kąt prosty przy wierzchołku $D$. Jego przyprostokątne są równe: $|BD|=|DS|=5$.\nTrójkąt $BDS$ jest więc prostokątny i równoramienny, a każdy z jego kątów ostrych ma miarę $45^{\\circ}$. Zatem $|\\angle BSD|=45^{\\circ}$."
+  },
+  {
+   "id": "ai-r-20",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "istnienie ekstremum lokalnego funkcji"
+   ],
+   "question": "Każda z poniższych funkcji jest określona dla każdej liczby rzeczywistej $x$. Ekstremum lokalnego nie ma funkcja określona wzorem",
+   "options": {
+    "A": "$f(x)=x^{3}-12x$",
+    "B": "$f(x)=x^{3}+x^{2}+x$",
+    "C": "$f(x)=x^{4}+2x^{2}$",
+    "D": "$f(x)=x^{3}+x^{2}-x$"
+   },
+   "answer": "B",
+   "solution": "Funkcja wielomianowa może mieć ekstremum tylko tam, gdzie jej pochodna zmienia znak.\nA. $f'(x)=3x^{2}-12$ zmienia znak dla $x=-2$ i $x=2$.\nB. $f'(x)=3x^{2}+2x+1$, $\\Delta =4-12=-8<0$. Pochodna jest zawsze dodatnia, więc funkcja jest rosnąca i nie ma ekstremum.\nC. $f'(x)=4x^{3}+4x=4x(x^{2}+1)$ zmienia znak dla $x=0$.\nD. $f'(x)=3x^{2}+2x-1$, $\\Delta =4+12=16>0$. Pochodna zmienia znak w dwóch punktach.\nEkstremum nie ma funkcja z odpowiedzi B."
+  },
+  {
+   "id": "ai-r-21",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "istnienie ekstremum lokalnego funkcji"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=x^{3}+mx^{2}+12x-5$ dla każdej liczby rzeczywistej $x$.\nWyznacz wszystkie wartości parametru $m$, dla których funkcja $f$ nie ma ekstremum lokalnego.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$m\\in [-6,6]$",
+   "solution": "Obliczamy pochodną: $f'(x)=3x^{2}+2mx+12$.\nFunkcja $f$ nie ma ekstremum wtedy i tylko wtedy, gdy pochodna nie zmienia znaku. Pochodna jest funkcją kwadratową o dodatnim współczynniku przy $x^{2}$, więc musi być $\\Delta \\le 0$.\n$\\Delta =(2m)^{2}-4\\cdot 3\\cdot 12$ $=4m^{2}-144$\n$4m^{2}-144\\le 0$, czyli $m^{2}\\le 36$.\nDla $m=-6$ i $m=6$ pochodna ma jedno miejsce zerowe, ale nie zmienia w nim znaku, więc ekstremum też nie ma.\nZatem $m\\in [-6,6]$."
+  },
+  {
+   "id": "ai-r-22",
+   "level": "rozszerzony",
+   "section": "Rachunek różniczkowy",
+   "topic": "Pochodna i monotoniczność",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "istnienie ekstremum lokalnego funkcji"
+   ],
+   "question": "Funkcja $f$ jest określona wzorem $f(x)=3x^{4}-8x^{3}+6x^{2}+2$ dla każdej liczby rzeczywistej $x$.\nWyznacz wszystkie ekstrema lokalne funkcji $f$ i argumenty, dla których funkcja je osiąga.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "jedyne ekstremum to minimum lokalne równe $2$, dla $x=0$",
+   "solution": "Obliczamy pochodną:\n$f'(x)=12x^{3}-24x^{2}+12x$ $=12x(x^{2}-2x+1)$ $=12x(x-1)^{2}$\nPochodna jest równa zero dla $x=0$ i $x=1$.\nCzynnik $(x-1)^{2}$ nie jest ujemny, więc o znaku pochodnej decyduje $x$: pochodna jest ujemna dla $x<0$, a dodatnia dla $x\\in (0,1)$ i dla $x>1$.\nDla $x=0$ pochodna zmienia znak z ujemnego na dodatni, więc jest tam minimum lokalne: $f(0)=2$.\nDla $x=1$ pochodna nie zmienia znaku, więc ekstremum tam nie ma."
+  },
+  {
+   "id": "ai-r-23",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "ostrosłup o równych krawędziach bocznych"
+   ],
+   "question": "Podstawą ostrosłupa $ABCS$ jest trójkąt prostokątny o przyprostokątnych długości $6$ i $8$. Każda krawędź boczna tego ostrosłupa ma długość $13$.\nOblicz objętość tego ostrosłupa.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$96$",
+   "solution": "Krawędzie boczne są równe, więc spodek wysokości jest jednakowo oddalony od wierzchołków podstawy. Jest to środek okręgu opisanego na podstawie.\nW trójkącie prostokątnym jest nim środek przeciwprostokątnej. Przeciwprostokątna ma długość $\\sqrt{6^{2}+8^{2}}=10$, więc promień okręgu jest równy $R=5$.\nWysokość ostrosłupa z twierdzenia Pitagorasa: $H=\\sqrt{13^{2}-5^{2}}=\\sqrt{144}=12$.\nPole podstawy: $\\frac{1}{2}\\cdot 6\\cdot 8=24$.\nObjętość: $V=\\frac{1}{3}\\cdot 24\\cdot 12=96$."
+  },
+  {
+   "id": "ai-r-24",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "ostrosłup o równych krawędziach bocznych",
+    "wysokość opuszczona na przeciwprostokątną"
+   ],
+   "question": "Podstawą ostrosłupa $ABCDS$ jest prostokąt $ABCD$ o bokach długości $12$ i $16$. Każda krawędź boczna tego ostrosłupa ma długość $26$.\nOblicz odległość spodka wysokości tego ostrosłupa od krawędzi bocznej $SA$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{120}{13}$",
+   "solution": "Krawędzie boczne są równe, więc spodek wysokości $O$ jest środkiem okręgu opisanego na prostokącie, czyli punktem przecięcia przekątnych.\n$|AC|=\\sqrt{12^{2}+16^{2}}=20$, więc $|AO|=10$.\nTrójkąt $AOS$ ma kąt prosty przy wierzchołku $O$, więc $|SO|=\\sqrt{26^{2}-10^{2}}=\\sqrt{576}=24$.\nSzukana odległość $d$ jest wysokością trójkąta $AOS$ opuszczoną na przeciwprostokątną $SA$. Porównujemy pola:\n$\\frac{1}{2}\\cdot 10\\cdot 24=\\frac{1}{2}\\cdot 26\\cdot d$\n$d=\\frac{240}{26}=\\frac{120}{13}$"
+  },
+  {
+   "id": "ai-r-25",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 5,
+   "skills": [
+    "ostrosłup o równych krawędziach bocznych",
+    "twierdzenie sinusów i okrąg opisany"
+   ],
+   "question": "Podstawą ostrosłupa $ABCS$ jest trójkąt równoramienny $ABC$, w którym $|AB|=|AC|$, $|BC|=6\\sqrt{3}$ i $|\\angle BAC|=120^{\\circ}$. Każda krawędź boczna tego ostrosłupa ma długość $10$.\nOblicz objętość tego ostrosłupa.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$24\\sqrt{3}$",
+   "solution": "Krawędzie boczne są równe, więc spodek wysokości jest środkiem okręgu opisanego na trójkącie $ABC$ (tutaj leży on poza trójkątem).\nZ twierdzenia sinusów: $2R=\\frac{6\\sqrt{3}}{\\sin 120^{\\circ}}=12$, więc $R=6$.\nWysokość ostrosłupa: $H=\\sqrt{10^{2}-6^{2}}=8$.\nKąty przy podstawie $BC$ mają po $30^{\\circ}$, więc wysokość trójkąta poprowadzona z wierzchołka $A$ jest równa $3\\sqrt{3}\\cdot \\frac{\\sqrt{3}}{3}=3$.\nPole podstawy: $\\frac{1}{2}\\cdot 6\\sqrt{3}\\cdot 3=9\\sqrt{3}$.\nObjętość: $V=\\frac{1}{3}\\cdot 9\\sqrt{3}\\cdot 8=24\\sqrt{3}$."
+  },
+  {
+   "id": "ai-r-26",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "kąt między sąsiednimi ścianami bocznymi ostrosłupa",
+    "twierdzenie cosinusów"
+   ],
+   "question": "Każda krawędź ostrosłupa prawidłowego czworokątnego $ABCDS$ o podstawie $ABCD$ ma długość $6$.\nOblicz cosinus kąta między sąsiednimi ścianami bocznymi tego ostrosłupa.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$-\\frac{1}{3}$",
+   "solution": "Ściany $BCS$ i $CDS$ mają wspólną krawędź $CS$ i są trójkątami równobocznymi o boku $6$.\nNiech $E$ będzie środkiem krawędzi $CS$. Odcinki $BE$ i $DE$ są wysokościami tych ścian, więc są prostopadłe do $CS$, a szukanym kątem jest kąt $BED$.\n$|BE|=|DE|=3\\sqrt{3}$, $|BD|=6\\sqrt{2}$\nZ twierdzenia cosinusów w trójkącie $BED$:\n$72=27+27-2\\cdot 27\\cdot \\cos \\alpha$\n$54\\cos \\alpha =-18$\n$\\cos \\alpha =-\\frac{1}{3}$"
+  },
+  {
+   "id": "ai-r-27",
+   "level": "rozszerzony",
+   "section": "Stereometria",
+   "topic": "Ostrosłupy",
+   "difficulty": "trudne",
+   "type": "open",
+   "points": 6,
+   "skills": [
+    "kąt między sąsiednimi ścianami bocznymi ostrosłupa",
+    "objętość ostrosłupa"
+   ],
+   "question": "W ostrosłupie prawidłowym czworokątnym $ABCDS$ o podstawie $ABCD$ krawędź podstawy ma długość $6$, a cosinus kąta między sąsiednimi ścianami bocznymi jest równy $-\\frac{1}{9}$.\nOblicz objętość tego ostrosłupa.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$72\\sqrt{2}$",
+   "solution": "Niech $O$ będzie środkiem podstawy, a $E$ – spodkiem wysokości ściany $BCS$ opuszczonej z wierzchołka $B$ na krawędź $CS$. Z symetrii odcinek $DE$ też jest prostopadły do $CS$ i $|BE|=|DE|=x$. Kąt $BED$ jest kątem między ścianami.\n$|BD|=6\\sqrt{2}$, więc z twierdzenia cosinusów:\n$72=2x^{2}-2x^{2}\\cdot \\left(-\\frac{1}{9}\\right)$ $=\\frac{20}{9}x^{2}$, stąd $x^{2}=\\frac{162}{5}$.\nTrójkąt $BED$ jest równoramienny, a $O$ jest środkiem $BD$, więc $|OE|^{2}=x^{2}-(3\\sqrt{2})^{2}$ $=\\frac{162}{5}-18$ $=\\frac{72}{5}$.\nKrawędź $CS$ jest prostopadła do płaszczyzny $BED$, więc $OE$ jest wysokością trójkąta prostokątnego $SOC$ opuszczoną na przeciwprostokątną. W tym trójkącie $|OC|=3\\sqrt{2}$ i $|SO|=H$, a z porównania pól $|OE|\\cdot |CS|=|OC|\\cdot H$:\n$\\frac{72}{5}\\cdot (H^{2}+18)=18H^{2}$\n$72H^{2}+1296=90H^{2}$\n$H^{2}=72$, więc $H=6\\sqrt{2}$.\nObjętość: $V=\\frac{1}{3}\\cdot 36\\cdot 6\\sqrt{2}=72\\sqrt{2}$."
+  },
+  {
+   "id": "ai-r-28",
+   "level": "rozszerzony",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo warunkowe",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "działania na prawdopodobieństwach zdarzeń",
+    "prawdopodobieństwo warunkowe"
+   ],
+   "question": "Zdarzenia losowe $A,B\\subset \\Omega$ są takie, że $P(A)=\\frac{1}{2}$, $P(B)=\\frac{2}{5}$ i $P(A\\cup B)=\\frac{7}{10}$.\nOblicz $P(A\\setminus B)$ oraz $P(A|B)$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$P(A\\setminus B)=\\frac{3}{10}$, $P(A|B)=\\frac{1}{2}$",
+   "solution": "Najpierw obliczamy prawdopodobieństwo iloczynu zdarzeń:\n$P(A\\cap B)=P(A)+P(B)-P(A\\cup B)$ $=\\frac{1}{2}+\\frac{2}{5}-\\frac{7}{10}=\\frac{1}{5}$\nRóżnica zdarzeń: $P(A\\setminus B)=P(A)-P(A\\cap B)$ $=\\frac{1}{2}-\\frac{1}{5}=\\frac{3}{10}$.\nPrawdopodobieństwo warunkowe: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$ $=\\frac{1}{5}\\cdot \\frac{5}{2}=\\frac{1}{2}$."
+  },
+  {
+   "id": "ai-r-29",
+   "level": "rozszerzony",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo warunkowe",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "działania na prawdopodobieństwach zdarzeń"
+   ],
+   "question": "Zdarzenia losowe $A,B\\subset \\Omega$ są takie, że $P(A\\cup B)=\\frac{5}{6}$, $P(A\\setminus B)=\\frac{1}{4}$ i $P(B\\setminus A)=\\frac{1}{3}$.\nOblicz $P(A)$ oraz $P(B)$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$P(A)=\\frac{1}{2}$, $P(B)=\\frac{7}{12}$",
+   "solution": "Zdarzenie $A\\cup B$ składa się z trzech rozłącznych części: $A\\setminus B$, $B\\setminus A$ i $A\\cap B$. Zatem:\n$P(A\\cap B)=\\frac{5}{6}-\\frac{1}{4}-\\frac{1}{3}=\\frac{1}{4}$\n$P(A)=P(A\\setminus B)+P(A\\cap B)$ $=\\frac{1}{4}+\\frac{1}{4}=\\frac{1}{2}$\n$P(B)=P(B\\setminus A)+P(A\\cap B)$ $=\\frac{1}{3}+\\frac{1}{4}=\\frac{7}{12}$"
+  },
+  {
+   "id": "ai-r-30",
+   "level": "rozszerzony",
+   "section": "Prawdopodobieństwo i statystyka",
+   "topic": "Prawdopodobieństwo warunkowe",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 3,
+   "skills": [
+    "działania na prawdopodobieństwach zdarzeń",
+    "prawdopodobieństwo warunkowe"
+   ],
+   "question": "Zdarzenia losowe $A,B\\subset \\Omega$ są takie, że $P(A)=\\frac{7}{10}$ i $P(B)=\\frac{4}{5}$.\nWykaż, że $P(A|B)\\ge \\frac{5}{8}$.",
+   "options": null,
+   "answer": "",
+   "solution": "Prawdopodobieństwo sumy zdarzeń nie przekracza $1$, więc:\n$P(A)+P(B)-P(A\\cap B)\\le 1$\n$P(A\\cap B)\\ge \\frac{7}{10}+\\frac{4}{5}-1$, czyli $P(A\\cap B)\\ge \\frac{1}{2}$.\nDzielimy obie strony przez $P(B)=\\frac{4}{5}$:\n$P(A|B)=\\frac{P(A\\cap B)}{P(B)}\\ge \\frac{1}{2}\\cdot \\frac{5}{4}$, czyli $P(A|B)\\ge \\frac{5}{8}$.\nTo kończy dowód."
+  },
+  {
+   "id": "ai-r-31",
+   "level": "rozszerzony",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 3,
+   "skills": [
+    "dwusieczna kąta i pola trójkątów",
+    "dowód geometryczny"
+   ],
+   "question": "W trójkącie prostokątnym $ABC$ przyprostokątne mają długości $|BC|=a$ i $|AC|=b$. Dwusieczna kąta prostego $ACB$ przecina przeciwprostokątną w punkcie $D$.\nWykaż, że $|CD|=\\frac{ab\\sqrt{2}}{a+b}$.",
+   "options": null,
+   "answer": "",
+   "solution": "Oznaczmy $|CD|=d$. Dwusieczna dzieli kąt prosty na dwa kąty po $45^{\\circ}$ i dzieli trójkąt $ABC$ na trójkąty $BCD$ i $ACD$. Porównujemy pola:\n$P_{ABC}=P_{BCD}+P_{ACD}$\n$\\frac{1}{2}ab=\\frac{1}{2}ad\\sin 45^{\\circ}$ $+\\frac{1}{2}bd\\sin 45^{\\circ}$\n$ab=d(a+b)\\cdot \\frac{\\sqrt{2}}{2}$\n$d=\\frac{2ab}{\\sqrt{2}(a+b)}$ $=\\frac{ab\\sqrt{2}}{a+b}$\nTo kończy dowód."
+  },
+  {
+   "id": "ai-r-32",
+   "level": "rozszerzony",
+   "section": "Planimetria",
+   "topic": "Trójkąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "dwusieczna kąta i pola trójkątów",
+    "pole trójkąta z sinusem kąta",
+    "wzory na podwojony kąt"
+   ],
+   "question": "W trójkącie $ABC$ dane są $|AB|=12$, $|BC|=4$ i $\\cos |\\angle ABC|=\\frac{1}{8}$. Dwusieczna kąta $ABC$ przecina bok $AC$ w punkcie $E$.\nOblicz długość odcinka $BE$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{9}{2}$",
+   "solution": "Oznaczmy $|\\angle ABC|=2\\alpha$ i $|BE|=d$. Ze wzoru $\\cos 2\\alpha =2\\cos ^{2}\\alpha -1$:\n$2\\cos ^{2}\\alpha =\\frac{9}{8}$, więc $\\cos ^{2}\\alpha =\\frac{9}{16}$. Kąt $\\alpha$ jest ostry, więc $\\cos \\alpha =\\frac{3}{4}$.\nPole trójkąta $ABC$ jest sumą pól trójkątów $ABE$ i $BCE$:\n$\\frac{1}{2}\\cdot 12\\cdot 4\\cdot \\sin 2\\alpha$ $=\\frac{1}{2}\\cdot 12\\cdot d\\cdot \\sin \\alpha$ $+\\frac{1}{2}\\cdot 4\\cdot d\\cdot \\sin \\alpha$\nPodstawiamy $\\sin 2\\alpha =2\\sin \\alpha \\cos \\alpha$ i dzielimy przez $\\sin \\alpha$ (różny od zera):\n$48\\cos \\alpha =8d$\n$d=6\\cdot \\frac{3}{4}=\\frac{9}{2}$"
+  },
+  {
+   "id": "ai-r-33",
+   "level": "rozszerzony",
+   "section": "Dowody",
+   "topic": "Geometria",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 3,
+   "skills": [
+    "dwusieczna kąta i pola trójkątów",
+    "dowód geometryczny",
+    "pole trójkąta z sinusem kąta"
+   ],
+   "question": "W trójkącie $ABC$ kąt $ACB$ ma miarę $120^{\\circ}$ oraz $|BC|=a$ i $|AC|=b$. Dwusieczna kąta $ACB$ przecina bok $AB$ w punkcie $D$, a odcinek $CD$ ma długość $d$.\nWykaż, że $\\frac{1}{d}=\\frac{1}{a}+\\frac{1}{b}$.",
+   "options": null,
+   "answer": "",
+   "solution": "Dwusieczna dzieli kąt $ACB$ na dwa kąty po $60^{\\circ}$. Pole trójkąta $ABC$ jest sumą pól trójkątów $BCD$ i $ACD$:\n$\\frac{1}{2}ab\\sin 120^{\\circ}$ $=\\frac{1}{2}ad\\sin 60^{\\circ}$ $+\\frac{1}{2}bd\\sin 60^{\\circ}$\nPonieważ $\\sin 120^{\\circ}=\\sin 60^{\\circ}$, dzielimy obie strony przez $\\frac{1}{2}\\sin 60^{\\circ}$:\n$ab=ad+bd$\nDzielimy obie strony przez $abd$ (liczbę dodatnią):\n$\\frac{1}{d}=\\frac{1}{b}+\\frac{1}{a}$\nTo kończy dowód."
+  },
+  {
+   "id": "ai-r-34",
+   "level": "rozszerzony",
+   "section": "Geometria analityczna",
+   "topic": "Proste i odcinki",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "trójkąt odcięty przez prostą od osi układu",
+    "równanie prostej przez dany punkt"
+   ],
+   "question": "Prosta $l$ przechodzi przez punkt $P=(3,4)$ i tworzy z dodatnimi półosiami układu współrzędnych trójkąt o polu równym $24$.\nWyznacz równanie prostej $l$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$y=-\\frac{4}{3}x+8$",
+   "solution": "Prosta ma równanie $y=ax+b$, gdzie $a<0$ i $b>0$. Punkt $P$ leży na prostej, więc $4=3a+b$, czyli $b=4-3a$.\nProsta przecina osie w punktach $(0,b)$ i $\\left(-\\frac{b}{a},0\\right)$, więc pole trójkąta jest równe $\\frac{1}{2}\\cdot b\\cdot \\left(-\\frac{b}{a}\\right)$. Stąd:\n$-\\frac{b^{2}}{2a}=24$, czyli $(4-3a)^{2}=-48a$\n$9a^{2}-24a+16+48a=0$\n$9a^{2}+24a+16=0$\n$(3a+4)^{2}=0$\n$a=-\\frac{4}{3}$, a wtedy $b=4+4=8$.\nRównanie prostej: $y=-\\frac{4}{3}x+8$."
+  },
+  {
+   "id": "ai-r-35",
+   "level": "rozszerzony",
+   "section": "Geometria analityczna",
+   "topic": "Proste i odcinki",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "trójkąt odcięty przez prostą od osi układu",
+    "równanie prostej przez dany punkt"
+   ],
+   "question": "Prosta $k$, na której leży punkt $P=(2,3)$, ogranicza wraz z dodatnimi półosiami układu współrzędnych trójkąt o polu równym $16$.\nWyznacz równanie prostej $k$. Rozważ wszystkie możliwości.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$y=-\\frac{1}{2}x+4$ lub $y=-\\frac{9}{2}x+12$",
+   "solution": "Prosta ma równanie $y=ax+b$, gdzie $a<0$ i $b>0$. Punkt $P$ leży na prostej, więc $b=3-2a$.\nProsta przecina osie w punktach $(0,b)$ i $\\left(-\\frac{b}{a},0\\right)$. Z pola trójkąta:\n$-\\frac{b^{2}}{2a}=16$, czyli $(3-2a)^{2}=-32a$\n$4a^{2}-12a+9+32a=0$\n$4a^{2}+20a+9=0$\n$\\Delta =400-144=256$, $\\sqrt{\\Delta }=16$\n$a=\\frac{-20-16}{8}=-\\frac{9}{2}$ lub $a=\\frac{-20+16}{8}=-\\frac{1}{2}$\nDla $a=-\\frac{9}{2}$ mamy $b=3+9=12$, a dla $a=-\\frac{1}{2}$ mamy $b=3+1=4$.\nRównania prostych: $y=-\\frac{9}{2}x+12$ oraz $y=-\\frac{1}{2}x+4$."
+  },
+  {
+   "id": "ai-r-36",
+   "level": "rozszerzony",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "promień okręgu wpisanego w trójkąt"
+   ],
+   "question": "Podstawa trójkąta równoramiennego ma długość $16$, a każde z jego ramion ma długość $10$.\nOblicz pole koła wpisanego w ten trójkąt.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\frac{64}{9}\\pi$",
+   "solution": "Wysokość opuszczona na podstawę: $h=\\sqrt{10^{2}-8^{2}}=6$.\nPole trójkąta: $P=\\frac{1}{2}\\cdot 16\\cdot 6=48$.\nPołowa obwodu: $p=\\frac{16+10+10}{2}=18$.\nZe wzoru $P=p\\cdot r$ promień okręgu wpisanego: $r=\\frac{48}{18}=\\frac{8}{3}$.\nPole koła: $\\pi \\cdot \\left(\\frac{8}{3}\\right)^{2}=\\frac{64}{9}\\pi$."
+  },
+  {
+   "id": "ai-r-37",
+   "level": "rozszerzony",
+   "section": "Planimetria",
+   "topic": "Okręgi i koła",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "promień okręgu wpisanego w trójkąt",
+    "twierdzenie cosinusów"
+   ],
+   "question": "W trójkącie $ABC$ dane są $|AB|=8$, $|AC|=5$ i $|\\angle BAC|=60^{\\circ}$.\nOblicz promień okręgu wpisanego w ten trójkąt.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$\\sqrt{3}$",
+   "solution": "Z twierdzenia cosinusów:\n$|BC|^{2}=8^{2}+5^{2}-2\\cdot 8\\cdot 5\\cdot \\frac{1}{2}$ $=64+25-40=49$, więc $|BC|=7$.\nPole trójkąta: $P=\\frac{1}{2}\\cdot 8\\cdot 5\\cdot \\sin 60^{\\circ}=10\\sqrt{3}$.\nPołowa obwodu: $p=\\frac{8+5+7}{2}=10$.\nZe wzoru $P=p\\cdot r$: $r=\\frac{10\\sqrt{3}}{10}=\\sqrt{3}$."
+  },
+  {
+   "id": "ai-r-38",
+   "level": "rozszerzony",
+   "section": "Funkcje",
+   "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "funkcja homograficzna – asymptoty i przesunięcie hiperboli"
+   ],
+   "question": "Funkcja homograficzna $f$ jest określona wzorem $f(x)=\\frac{ax+b}{x+d}$ dla $x\\ne -d$. Asymptotami jej wykresu są proste o równaniach $x=2$ i $y=-3$, a punkt $P=(3,1)$ należy do tego wykresu.\nWyznacz wartości współczynników $a$, $b$ i $d$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$a=-3$, $b=10$, $d=-2$",
+   "solution": "Wykres funkcji $f$ jest hiperbolą o asymptotach $x=2$ i $y=-3$, więc wzór można zapisać w postaci $f(x)=\\frac{r}{x-2}-3$.\nPunkt $P=(3,1)$ należy do wykresu, więc $\\frac{r}{3-2}-3=1$, stąd $r=4$.\n$f(x)=\\frac{4}{x-2}-3$ $=\\frac{4-3(x-2)}{x-2}$ $=\\frac{-3x+10}{x-2}$\nZatem $a=-3$, $b=10$, $d=-2$."
+  },
+  {
+   "id": "ai-r-39",
+   "level": "rozszerzony",
+   "section": "Funkcje",
+   "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "funkcja homograficzna – asymptoty i przesunięcie hiperboli"
+   ],
+   "question": "Wykres funkcji $f(x)=\\frac{2}{x}$, określonej dla $x\\ne 0$, przesunięto równolegle o wektor $[p,q]$ i otrzymano wykres funkcji $g(x)=\\frac{3x+5}{x+1}$, określonej dla $x\\ne -1$.\nWyznacz $p$ i $q$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$p=-1$, $q=3$",
+   "solution": "Po przesunięciu o wektor $[p,q]$ otrzymujemy funkcję $y=\\frac{2}{x-p}+q$. Do takiej postaci przekształcamy wzór funkcji $g$:\n$g(x)=\\frac{3x+5}{x+1}$ $=\\frac{3(x+1)+2}{x+1}$ $=\\frac{2}{x+1}+3$\nPorównujemy: $x-p=x+1$, więc $p=-1$, oraz $q=3$."
+  },
+  {
+   "id": "ai-r-40",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "równanie liniowe z parametrem"
+   ],
+   "question": "Równanie $(m^{2}-9)\\cdot x=m^{2}-4m+3$ z niewiadomą $x$ nie ma rozwiązań tylko wtedy, gdy parametr $m$ jest równy",
+   "options": {
+    "A": "$-3$",
+    "B": "$1$",
+    "C": "$3$",
+    "D": "$9$"
+   },
+   "answer": "A",
+   "solution": "Równanie nie ma rozwiązań, gdy współczynnik przy $x$ jest równy zero, a prawa strona jest różna od zera.\n$m^{2}-9=0$ dla $m=-3$ lub $m=3$.\nDla $m=3$ prawa strona jest równa $9-12+3=0$. Otrzymujemy $0\\cdot x=0$, więc rozwiązaniem jest każda liczba.\nDla $m=-3$ prawa strona jest równa $9+12+3=24$. Otrzymujemy $0\\cdot x=24$, więc równanie nie ma rozwiązań."
+  },
+  {
+   "id": "ai-r-41",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "równanie liniowe z parametrem"
+   ],
+   "question": "Dane jest równanie $(m^{2}-4)\\cdot x=2m+4$ z niewiadomą $x$ i parametrem $m$.\nWyznacz wszystkie wartości $m$, dla których to równanie ma dokładnie jedno rozwiązanie i to rozwiązanie jest liczbą dodatnią.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$m\\in (2,+\\infty )$",
+   "solution": "Równanie ma dokładnie jedno rozwiązanie, gdy $m^{2}-4\\ne 0$, czyli $m\\ne -2$ i $m\\ne 2$. Wtedy:\n$x=\\frac{2m+4}{m^{2}-4}$ $=\\frac{2(m+2)}{(m-2)(m+2)}$ $=\\frac{2}{m-2}$\nRozwiązanie jest dodatnie, gdy $m-2>0$, czyli $m>2$.\nZatem $m\\in (2,+\\infty )$."
+  },
+  {
+   "id": "ai-r-42",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Równania",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "równanie liniowe z parametrem"
+   ],
+   "question": "Każda liczba rzeczywista jest rozwiązaniem równania $a(x-1)+b=3x+4$ z niewiadomą $x$.\nWyznacz liczby $a$ i $b$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$a=3$, $b=7$",
+   "solution": "Przekształcamy równanie:\n$ax-a+b=3x+4$\n$(a-3)x=a-b+4$\nKażda liczba jest rozwiązaniem tylko wtedy, gdy obie strony są równe zero dla każdego $x$: $a-3=0$ i $a-b+4=0$.\nStąd $a=3$ i $b=a+4=7$."
+  },
+  {
+   "id": "ai-r-43",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "pierwiastki wymierne wielomianu",
+    "pierwiastek wielomianu i twierdzenie Bézouta"
+   ],
+   "question": "Wielomian $W(x)=6x^{3}-x^{2}-17x+10$ ma dokładnie jeden pierwiastek wymierny. Jest nim liczba",
+   "options": {
+    "A": "$\\frac{3}{4}$",
+    "B": "$\\frac{5}{2}$",
+    "C": "$\\frac{7}{3}$",
+    "D": "$\\frac{2}{3}$"
+   },
+   "answer": "D",
+   "solution": "Jeśli ułamek nieskracalny $\\frac{p}{q}$ jest pierwiastkiem wielomianu o współczynnikach całkowitych, to $p$ jest dzielnikiem wyrazu wolnego (tutaj $10$), a $q$ – dzielnikiem współczynnika przy najwyższej potędze (tutaj $6$).\nLiczba $\\frac{3}{4}$ odpada, bo $3$ nie dzieli $10$. Liczba $\\frac{7}{3}$ odpada, bo $7$ nie dzieli $10$.\nSprawdzamy pozostałe liczby:\n$W\\left(\\frac{5}{2}\\right)=\\frac{375}{4}-\\frac{25}{4}-\\frac{85}{2}+10$ $=55\\ne 0$\n$W\\left(\\frac{2}{3}\\right)=\\frac{16}{9}-\\frac{4}{9}-\\frac{34}{3}+10$ $=0$\nPierwiastkiem jest $\\frac{2}{3}$."
+  },
+  {
+   "id": "ai-r-44",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 4,
+   "skills": [
+    "pierwiastki wymierne wielomianu",
+    "pierwiastek wielomianu i twierdzenie Bézouta"
+   ],
+   "question": "Wielomian $W(x)=2x^{3}-5x^{2}-6x+4$ ma pierwiastek wymierny, który nie jest liczbą całkowitą.\nRozwiąż równanie $W(x)=0$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$x=\\frac{1}{2}$ lub $x=1-\\sqrt{5}$, lub $x=1+\\sqrt{5}$",
+   "solution": "Mianownik pierwiastka wymiernego (po skróceniu) jest dzielnikiem liczby $2$, a licznik – dzielnikiem liczby $4$. Pierwiastek nie jest całkowity, więc może nim być tylko $\\frac{1}{2}$ albo $-\\frac{1}{2}$.\n$W\\left(\\frac{1}{2}\\right)=\\frac{1}{4}-\\frac{5}{4}-3+4=0$, więc $\\frac{1}{2}$ jest pierwiastkiem.\nDzielimy wielomian przez $(2x-1)$:\n$W(x)=(2x-1)(x^{2}-2x-4)$\nRozwiązujemy $x^{2}-2x-4=0$:\n$\\Delta =4+16=20$, $\\sqrt{\\Delta }=2\\sqrt{5}$\n$x=\\frac{2-2\\sqrt{5}}{2}=1-\\sqrt{5}$ lub $x=\\frac{2+2\\sqrt{5}}{2}=1+\\sqrt{5}$\nRozwiązaniami są $\\frac{1}{2}$, $1-\\sqrt{5}$ i $1+\\sqrt{5}$."
+  },
+  {
+   "id": "ai-r-45",
+   "level": "rozszerzony",
+   "section": "Równania i nierówności",
+   "topic": "Wielomiany",
+   "difficulty": "średnie",
+   "type": "proof",
+   "points": 2,
+   "skills": [
+    "pierwiastki wymierne wielomianu"
+   ],
+   "question": "Wykaż, że wielomian $W(x)=x^{3}+2x^{2}-5x+1$ nie ma pierwiastków wymiernych.",
+   "options": null,
+   "answer": "",
+   "solution": "Współczynniki wielomianu są całkowite. Jeśli ułamek nieskracalny $\\frac{p}{q}$ jest jego pierwiastkiem, to $p$ jest dzielnikiem wyrazu wolnego $1$, a $q$ – dzielnikiem współczynnika $1$ przy $x^{3}$.\nPierwiastkiem wymiernym może być więc tylko $1$ albo $-1$. Sprawdzamy:\n$W(1)=1+2-5+1=-1\\ne 0$\n$W(-1)=-1+2+5+1=7\\ne 0$\nŻadna z tych liczb nie jest pierwiastkiem, więc wielomian nie ma pierwiastków wymiernych. To kończy dowód."
+  },
+  {
+   "id": "ai-p-77",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "łatwe",
+   "type": "abcd",
+   "points": 1,
+   "skills": [
+    "kąt wewnętrzny wielokąta foremnego"
+   ],
+   "question": "Kąt wewnętrzny wielokąta foremnego ma miarę $156^{\\circ}$. Liczba boków tego wielokąta jest równa",
+   "options": {
+    "A": "$12$",
+    "B": "$13$",
+    "C": "$15$",
+    "D": "$24$"
+   },
+   "answer": "C",
+   "solution": "Kąt przyległy do kąta wewnętrznego (kąt zewnętrzny) ma miarę $180^{\\circ}-156^{\\circ}=24^{\\circ}$.\nSuma kątów zewnętrznych wielokąta wypukłego, po jednym przy każdym wierzchołku, jest równa $360^{\\circ}$, więc liczba boków jest równa:\n$n=\\frac{360^{\\circ}}{24^{\\circ}}=15$"
+  },
+  {
+   "id": "ai-p-78",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "łatwe",
+   "type": "open",
+   "points": 2,
+   "skills": [
+    "kąt wewnętrzny wielokąta foremnego"
+   ],
+   "question": "Kąt wewnętrzny wielokąta foremnego jest cztery razy większy od kąta do niego przyległego.\nOblicz, ile boków ma ten wielokąt.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$10$",
+   "solution": "Niech $\\alpha$ będzie miarą kąta przyległego. Kąty przyległe mają w sumie $180^{\\circ}$, więc $4\\alpha +\\alpha =180^{\\circ}$, stąd $\\alpha =36^{\\circ}$.\nKąt wewnętrzny ma miarę $4\\cdot 36^{\\circ}=144^{\\circ}$.\nSuma kątów zewnętrznych wielokąta foremnego jest równa $360^{\\circ}$, więc liczba boków: $n=\\frac{360^{\\circ}}{36^{\\circ}}=10$."
+  },
+  {
+   "id": "ai-p-79",
+   "level": "podstawowy",
+   "section": "Planimetria",
+   "topic": "Czworokąty",
+   "difficulty": "średnie",
+   "type": "open",
+   "points": 3,
+   "skills": [
+    "kąt wewnętrzny wielokąta foremnego"
+   ],
+   "question": "Kąt wewnętrzny $2n$-kąta foremnego jest o $6^{\\circ}$ większy od kąta wewnętrznego $n$-kąta foremnego.\nOblicz $n$.\nZapisz obliczenia.",
+   "options": null,
+   "answer": "$n=30$",
+   "solution": "Kąt wewnętrzny $n$-kąta foremnego ma miarę $180^{\\circ}-\\frac{360^{\\circ}}{n}$, a $2n$-kąta foremnego: $180^{\\circ}-\\frac{360^{\\circ}}{2n}$.\nRóżnica tych miar jest równa $6^{\\circ}$:\n$\\frac{360^{\\circ}}{n}-\\frac{180^{\\circ}}{n}=6^{\\circ}$\n$\\frac{180^{\\circ}}{n}=6^{\\circ}$\n$n=30$"
   }
  ]
 }
