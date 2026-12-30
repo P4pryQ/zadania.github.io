@@ -1,0 +1,363 @@
+{
+ "r-2015majmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Na rysunku przedstawiony jest zbiór wszystkich liczb rzeczywistych spełniających nierówność $|2x-8|\\le 10$.\n[[FIG:r-2015majmaturarozszerzona-f1]]\nStąd wynika, że",
+  "options": {
+   "A": "$k=2$",
+   "B": "$k=4$",
+   "C": "$k=5$",
+   "D": "$k=9$"
+  },
+  "answer": "D",
+  "solution": "Opuszczamy wartość bezwzględną:\n$-10\\le 2x-8\\le 10$\nDodajemy $8$ do każdej strony:\n$-2\\le 2x\\le 18$\nDzielimy przez $2$:\n$-1\\le x\\le 9$\nLewy koniec przedziału to $-1$ (zgodnie z rysunkiem), a prawy to $k=9$.\nOdpowiedź D.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Dana jest funkcja $f$ określona wzorem\n$f(x)=\\begin{cases}x-2 & \\text{dla } x\\le 0\\\\ ||x+3|-4| & \\text{dla } x>0\\end{cases}$\nRównanie $f(x)=1$ ma dokładnie",
+  "options": {
+   "A": "jedno rozwiązanie.",
+   "B": "dwa rozwiązania.",
+   "C": "cztery rozwiązania.",
+   "D": "pięć rozwiązań."
+  },
+  "answer": "A",
+  "solution": "Rozwiązujemy równanie osobno w każdej części dziedziny.\n1) Dla $x\\le 0$:\n$x-2=1$\n$x=3$\nLiczba $3$ nie spełnia warunku $x\\le 0$, więc tutaj nie ma rozwiązań.\n2) Dla $x>0$ wyrażenie $x+3$ jest dodatnie, więc $|x+3|=x+3$ i\n$||x+3|-4|=|x-1|$\nRozwiązujemy równanie $|x-1|=1$:\n$x-1=1$ lub $x-1=-1$\n$x=2$ lub $x=0$\nWarunek $x>0$ spełnia tylko $x=2$.\nRównanie ma więc jedno rozwiązanie: $x=2$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Liczby i potęgi",
+  "topic": "Działania na liczbach",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba $\\left(3-2\\sqrt{3}\\right)^{3}$ jest równa",
+  "options": {
+   "A": "$27-24\\sqrt{3}$",
+   "B": "$27-30\\sqrt{3}$",
+   "C": "$135-78\\sqrt{3}$",
+   "D": "$135-30\\sqrt{3}$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzoru $(a-b)^{3}=a^{3}-3a^{2}b+3ab^{2}-b^{3}$ dla $a=3$ i $b=2\\sqrt{3}$.\nObliczamy kolejne składniki:\n$a^{3}=27$\n$3a^{2}b=3\\cdot 9\\cdot 2\\sqrt{3}=54\\sqrt{3}$\n$3ab^{2}=3\\cdot 3\\cdot 12=108$\n$b^{3}=8\\cdot 3\\sqrt{3}=24\\sqrt{3}$\nPodstawiamy:\n$27-54\\sqrt{3}+108-24\\sqrt{3}$\n$=135-78\\sqrt{3}$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Równanie $2\\sin x+3\\cos x=6$ w przedziale $(0,2\\pi)$",
+  "options": {
+   "A": "nie ma rozwiązań rzeczywistych.",
+   "B": "ma dokładnie jedno rozwiązanie rzeczywiste.",
+   "C": "ma dokładnie dwa rozwiązania rzeczywiste.",
+   "D": "ma więcej niż dwa rozwiązania rzeczywiste."
+  },
+  "answer": "A",
+  "solution": "Sinus i cosinus przyjmują wartości nie większe od $1$, więc\n$2\\sin x\\le 2$ oraz $3\\cos x\\le 3$\nDodajemy stronami:\n$2\\sin x+3\\cos x\\le 5$\nLewa strona równania nigdy nie osiągnie wartości $6$, dlatego równanie nie ma rozwiązań.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Geometria analityczna",
+  "topic": "Proste i odcinki",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Odległość początku układu współrzędnych od prostej o równaniu $y=2x+4$ jest równa",
+  "options": {
+   "A": "$\\frac{\\sqrt{5}}{5}$",
+   "B": "$\\frac{4\\sqrt{5}}{5}$",
+   "C": "$\\frac{4}{5}$",
+   "D": "$4$"
+  },
+  "answer": "B",
+  "solution": "Zapisujemy równanie prostej w postaci ogólnej:\n$2x-y+4=0$\nKorzystamy ze wzoru na odległość punktu $(0,0)$ od prostej:\n$d=\\frac{|2\\cdot 0-0+4|}{\\sqrt{2^{2}+(-1)^{2}}}$\n$d=\\frac{4}{\\sqrt{5}}=\\frac{4\\sqrt{5}}{5}$\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 2,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Oblicz granicę\n$\\lim _{n\\to \\infty }\\left(\\frac{11n^{3}+6n+5}{6n^{3}+1}-\\frac{2n^{2}+2n+1}{5n^{2}-4}\\right)$\nWpisz kolejno cyfrę jedności i pierwsze dwie cyfry po przecinku rozwinięcia dziesiętnego otrzymanego wyniku.",
+  "options": null,
+  "answer": "$143$",
+  "solution": "Obliczamy granicę każdego ułamka osobno.\nW pierwszym dzielimy licznik i mianownik przez $n^{3}$:\n$\\lim _{n\\to \\infty }\\frac{11+\\frac{6}{n^{2}}+\\frac{5}{n^{3}}}{6+\\frac{1}{n^{3}}}=\\frac{11}{6}$\nW drugim dzielimy licznik i mianownik przez $n^{2}$:\n$\\lim _{n\\to \\infty }\\frac{2+\\frac{2}{n}+\\frac{1}{n^{2}}}{5-\\frac{4}{n^{2}}}=\\frac{2}{5}$\nObie granice są skończone, więc granica różnicy jest różnicą granic:\n$\\frac{11}{6}-\\frac{2}{5}=\\frac{55-12}{30}=\\frac{43}{30}$\n$\\frac{43}{30}=1{,}4333\\ldots$\nOdpowiedź: granica jest równa $\\frac{43}{30}$; cyfry do wpisania: $1$, $4$, $3$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 2,
+  "section": "Funkcje",
+  "topic": "Funkcja kwadratowa",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Liczby $(-1)$ i $3$ są miejscami zerowymi funkcji kwadratowej $f$. Oblicz $\\frac{f(6)}{f(12)}$.",
+  "options": null,
+  "answer": "$\\frac{7}{39}$",
+  "solution": "Znamy miejsca zerowe, więc zapisujemy wzór funkcji w postaci iloczynowej ($a\\ne 0$):\n$f(x)=a(x+1)(x-3)$\nObliczamy potrzebne wartości:\n$f(6)=a\\cdot 7\\cdot 3=21a$\n$f(12)=a\\cdot 13\\cdot 9=117a$\nWspółczynnik $a$ się skraca:\n$\\frac{f(6)}{f(12)}=\\frac{21a}{117a}=\\frac{7}{39}$\nOdpowiedź: $\\frac{7}{39}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Udowodnij, że dla każdej liczby rzeczywistej $x$ prawdziwa jest nierówność\n$x^{4}-x^{2}-2x+3>0$.",
+  "options": null,
+  "answer": "",
+  "solution": "Sposób I (suma kwadratów)\nZapisujemy $-x^{2}$ jako $-2x^{2}+x^{2}$ oraz $3$ jako $1+1+1$ i grupujemy wyrazy:\n$x^{4}-x^{2}-2x+3$\n$=(x^{4}-2x^{2}+1)+(x^{2}-2x+1)+1$\n$=(x^{2}-1)^{2}+(x-1)^{2}+1$\nKwadraty liczb rzeczywistych są nieujemne:\n$(x^{2}-1)^{2}\\ge 0$ oraz $(x-1)^{2}\\ge 0$\nZatem\n$(x^{2}-1)^{2}+(x-1)^{2}+1\\ge 1>0$\nNierówność jest więc prawdziwa dla każdej liczby rzeczywistej $x$. To należało wykazać.\nSposób II (pochodna)\nNiech $f(x)=x^{4}-x^{2}-2x+3$. Wtedy\n$f'(x)=4x^{3}-2x-2$\n$=(x-1)(4x^{2}+4x+2)$\nTrójmian $4x^{2}+4x+2$ ma wyróżnik $\\Delta =16-32<0$ i dodatni współczynnik przy $x^{2}$, więc jest zawsze dodatni. Znak pochodnej zależy tylko od czynnika $x-1$:\n$f'(x)<0$ dla $x<1$ oraz $f'(x)>0$ dla $x>1$\nFunkcja $f$ maleje w przedziale $(-\\infty ,1\\rangle$ i rośnie w przedziale $\\langle 1,+\\infty )$, więc jej najmniejsza wartość to\n$f(1)=1-1-2+3=1$\nStąd $f(x)\\ge 1>0$ dla każdej liczby rzeczywistej $x$. To należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "9",
+  "page": 8,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dwusieczne czworokąta $ABCD$ wpisanego w okrąg przecinają się w czterech różnych punktach: $P$, $Q$, $R$, $S$ (zobacz rysunek).\n[[FIG:r-2015majmaturarozszerzona-f9]]\nWykaż, że na czworokącie $PQRS$ można opisać okrąg.",
+  "options": null,
+  "answer": "",
+  "solution": "Wystarczy pokazać, że suma dwóch przeciwległych kątów czworokąta $PQRS$ jest równa $180^{\\circ}$.\nKrok 1. Oznaczamy połowy kątów czworokąta $ABCD$ przy wierzchołkach $A$, $B$, $C$, $D$ odpowiednio przez $\\alpha$, $\\beta$, $\\gamma$, $\\delta$. Suma kątów czworokąta jest równa $360^{\\circ}$:\n$2\\alpha +2\\beta +2\\gamma +2\\delta =360^{\\circ}$\n$\\alpha +\\beta +\\gamma +\\delta =180^{\\circ}$\nKrok 2. Punkt $P$ leży na dwusiecznych kątów $A$ i $B$, więc w trójkącie $ABP$:\n$|\\measuredangle APB|=180^{\\circ}-(\\alpha +\\beta )$\nPunkt $R$ leży na dwusiecznych kątów $C$ i $D$, więc w trójkącie $CDR$:\n$|\\measuredangle CRD|=180^{\\circ}-(\\gamma +\\delta )$\nKrok 3. Kąty $SPQ$ i $APB$ są wierzchołkowe. Tak samo wierzchołkowe są kąty $SRQ$ i $CRD$. Zatem\n$|\\measuredangle SPQ|+|\\measuredangle SRQ|$\n$=360^{\\circ}-(\\alpha +\\beta +\\gamma +\\delta )$\n$=360^{\\circ}-180^{\\circ}=180^{\\circ}$\nKrok 4. Suma wszystkich kątów czworokąta $PQRS$ jest równa $360^{\\circ}$, więc suma drugiej pary przeciwległych kątów też wynosi $180^{\\circ}$. Na czworokącie $PQRS$ można więc opisać okrąg. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "10",
+  "page": 10,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Czworokąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Długości boków czworokąta $ABCD$ są równe: $|AB|=2$, $|BC|=3$, $|CD|=4$, $|DA|=5$. Na czworokącie $ABCD$ opisano okrąg. Oblicz długość przekątnej $AC$ tego czworokąta.",
+  "options": null,
+  "answer": "$\\sqrt{\\frac{253}{13}}$",
+  "solution": "Czworokąt jest wpisany w okrąg, więc suma jego przeciwległych kątów jest równa $180^{\\circ}$. Jeśli $|\\measuredangle ABC|=\\alpha$, to $|\\measuredangle CDA|=180^{\\circ}-\\alpha$, a\n$\\cos (180^{\\circ}-\\alpha )=-\\cos \\alpha$\nZ twierdzenia cosinusów w trójkącie $ABC$:\n$|AC|^{2}=2^{2}+3^{2}-2\\cdot 2\\cdot 3\\cos \\alpha$\n$|AC|^{2}=13-12\\cos \\alpha$\nZ twierdzenia cosinusów w trójkącie $ACD$:\n$|AC|^{2}=4^{2}+5^{2}+2\\cdot 4\\cdot 5\\cos \\alpha$\n$|AC|^{2}=41+40\\cos \\alpha$\nPorównujemy prawe strony:\n$13-12\\cos \\alpha =41+40\\cos \\alpha$\n$-28=52\\cos \\alpha$\n$\\cos \\alpha =-\\frac{7}{13}$\nPodstawiamy do pierwszego równania:\n$|AC|^{2}=13+\\frac{84}{13}=\\frac{253}{13}$\n$|AC|=\\sqrt{\\frac{253}{13}}$\nOdpowiedź: $|AC|=\\sqrt{\\frac{253}{13}}$ (około $4{,}41$).",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "11",
+  "page": 11,
+  "points": 4,
+  "section": "Prawdopodobieństwo i statystyka",
+  "topic": "Prawdopodobieństwo warunkowe",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W pierwszej urnie umieszczono $3$ kule białe i $5$ kul czarnych, a w drugiej urnie $7$ kul białych i $2$ kule czarne. Losujemy jedną kulę z pierwszej urny, przekładamy ją do urny drugiej i dodatkowo dokładamy do urny drugiej jeszcze dwie kule tego samego koloru, co wylosowana kula. Następnie losujemy dwie kule z urny drugiej. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że obie kule wylosowane z drugiej urny będą białe.",
+  "options": null,
+  "answer": "$\\frac{5}{11}$",
+  "solution": "Oznaczmy zdarzenia:\n$B_{1}$ – z pierwszej urny wylosowano kulę białą,\n$B_{2}$ – z pierwszej urny wylosowano kulę czarną,\n$A$ – obie kule wylosowane z drugiej urny są białe.\nPrawdopodobieństwa pierwszego losowania:\n$P(B_{1})=\\frac{3}{8}$, $P(B_{2})=\\frac{5}{8}$\nDo drugiej urny trafiają łącznie $3$ kule jednego koloru, więc jest w niej potem $12$ kul.\nJeśli zaszło $B_{1}$, w drugiej urnie jest $10$ kul białych i $2$ czarne:\n$P(A|B_{1})=\\frac{10}{12}\\cdot \\frac{9}{11}=\\frac{15}{22}$\nJeśli zaszło $B_{2}$, w drugiej urnie jest $7$ kul białych i $5$ czarnych:\n$P(A|B_{2})=\\frac{7}{12}\\cdot \\frac{6}{11}=\\frac{7}{22}$\nKorzystamy z twierdzenia o prawdopodobieństwie całkowitym:\n$P(A)=\\frac{3}{8}\\cdot \\frac{15}{22}+\\frac{5}{8}\\cdot \\frac{7}{22}$\n$P(A)=\\frac{45+35}{176}=\\frac{80}{176}=\\frac{5}{11}$\nOdpowiedź: $\\frac{5}{11}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "12",
+  "page": 12,
+  "points": 4,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i styczna",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Funkcja $f$ określona jest wzorem $f(x)=x^{3}-2x^{2}+1$ dla każdej liczby rzeczywistej $x$. Wyznacz równania tych stycznych do wykresu funkcji $f$, które są równoległe do prostej o równaniu $y=4x$.",
+  "options": null,
+  "answer": "$y=4x-7$, $y=4x+\\frac{67}{27}$",
+  "solution": "Styczna równoległa do prostej $y=4x$ ma współczynnik kierunkowy $4$. Współczynnik kierunkowy stycznej to wartość pochodnej w punkcie styczności $x_{0}$, więc $f'(x_{0})=4$.\nObliczamy pochodną:\n$f'(x)=3x^{2}-4x$\nRozwiązujemy równanie:\n$3x_{0}^{2}-4x_{0}=4$\n$3x_{0}^{2}-4x_{0}-4=0$\n$\\Delta =16+48=64$\n$x_{0}=\\frac{4+8}{6}=2$ lub $x_{0}=\\frac{4-8}{6}=-\\frac{2}{3}$\nDla $x_{0}=2$:\n$f(2)=8-8+1=1$\n$y=4(x-2)+1$\n$y=4x-7$\nDla $x_{0}=-\\frac{2}{3}$:\n$f\\left(-\\frac{2}{3}\\right)=-\\frac{8}{27}-\\frac{8}{9}+1=-\\frac{5}{27}$\n$y=4\\left(x+\\frac{2}{3}\\right)-\\frac{5}{27}$\n$y=4x+\\frac{67}{27}$\nOdpowiedź: $y=4x-7$ oraz $y=4x+\\frac{67}{27}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "13",
+  "page": 14,
+  "points": 5,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Dany jest trójmian kwadratowy $f(x)=(m+1)x^{2}+2(m-2)x-m+4$. Wyznacz wszystkie wartości parametru $m$, dla których trójmian $f$ ma dwa różne pierwiastki rzeczywiste $x_{1}$, $x_{2}$, spełniające warunek $x_{1}^{2}-x_{2}^{2}=x_{1}^{4}-x_{2}^{4}$.",
+  "options": null,
+  "answer": "$m=\\frac{12+\\sqrt{109}}{5}$",
+  "solution": "Krok 1. Funkcja $f$ jest trójmianem kwadratowym, gdy $m\\ne -1$.\nKrok 2. Dwa różne pierwiastki istnieją, gdy $\\Delta >0$:\n$\\Delta =4(m-2)^{2}-4(m+1)(4-m)$\n$\\Delta =8m^{2}-28m$\n$4m(2m-7)>0$\n$m\\in (-\\infty ,0)\\cup \\left(\\frac{7}{2},+\\infty \\right)$\nRazem z warunkiem $m\\ne -1$:\n$m\\in (-\\infty ,-1)\\cup (-1,0)$\n$\\cup \\left(\\frac{7}{2},+\\infty \\right)$\nKrok 3. Przekształcamy podany warunek:\n$x_{1}^{2}-x_{2}^{2}=(x_{1}^{2}-x_{2}^{2})(x_{1}^{2}+x_{2}^{2})$\n$(x_{1}-x_{2})(x_{1}+x_{2})\\left(1-x_{1}^{2}-x_{2}^{2}\\right)=0$\nPierwiastki są różne, więc $x_{1}-x_{2}\\ne 0$. Zostają dwa przypadki.\nKrok 4. Przypadek $x_{1}+x_{2}=0$. Ze wzorów Viète’a:\n$\\frac{-2(m-2)}{m+1}=0$\n$m=2$\nTa liczba nie spełnia warunku $\\Delta >0$.\nKrok 5. Przypadek $x_{1}^{2}+x_{2}^{2}=1$, czyli\n$(x_{1}+x_{2})^{2}-2x_{1}x_{2}=1$\n$\\frac{4(m-2)^{2}}{(m+1)^{2}}-\\frac{2(4-m)}{m+1}=1$\nMnożymy przez $(m+1)^{2}$:\n$4(m-2)^{2}-2(4-m)(m+1)=(m+1)^{2}$\n$6m^{2}-22m+8=m^{2}+2m+1$\n$5m^{2}-24m+7=0$\n$\\Delta _{m}=576-140=436$\n$\\sqrt{\\Delta _{m}}=2\\sqrt{109}$\n$m=\\frac{12-\\sqrt{109}}{5}$ lub $m=\\frac{12+\\sqrt{109}}{5}$\nKrok 6. Sprawdzamy warunek $\\Delta >0$. Ponieważ $\\sqrt{109}\\approx 10{,}44$:\n$\\frac{12-\\sqrt{109}}{5}\\approx 0{,}31$ – nie spełnia warunku,\n$\\frac{12+\\sqrt{109}}{5}\\approx 4{,}49$ – spełnia warunek.\nOdpowiedź: $m=\\frac{12+\\sqrt{109}}{5}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "14",
+  "page": 16,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Podstawą ostrosłupa $ABCDS$ jest kwadrat $ABCD$. Krawędź boczna $SD$ jest wysokością ostrosłupa, a jej długość jest dwa razy większa od długości krawędzi podstawy. Oblicz sinus kąta między ścianami bocznymi $ABS$ i $CBS$ tego ostrosłupa.",
+  "options": null,
+  "answer": "$\\frac{2\\sqrt{6}}{5}$",
+  "solution": "Oznaczmy $|AB|=a$ i $|SD|=2a$.\nKrok 1. Trójkąty $ADS$ i $CDS$ są prostokątne:\n$|AS|=|CS|=\\sqrt{a^{2}+(2a)^{2}}=a\\sqrt{5}$\nPrzekątna podstawy ma długość $|BD|=a\\sqrt{2}$, więc z trójkąta $BDS$:\n$|BS|=\\sqrt{2a^{2}+4a^{2}}=a\\sqrt{6}$\nKrok 2. Trójkąt $ABS$ jest prostokątny z kątem prostym przy $A$, bo\n$|AB|^{2}+|AS|^{2}=a^{2}+5a^{2}=|BS|^{2}$\nTak samo trójkąt $CBS$ ma kąt prosty przy $C$.\nKrok 3. Kąt między ścianami $ABS$ i $CBS$ wyznaczają wysokości obu ścian opuszczone na wspólną krawędź $BS$. Trójkąty $ABS$ i $CBS$ są przystające, więc obie wysokości mają wspólny spodek $E$ i równą długość. Zapisujemy pole trójkąta $ABS$ na dwa sposoby:\n$\\frac{1}{2}\\cdot a\\cdot a\\sqrt{5}=\\frac{1}{2}\\cdot a\\sqrt{6}\\cdot |AE|$\n$|AE|=|CE|=\\frac{a\\sqrt{5}}{\\sqrt{6}}$\nKrok 4. Niech $\\alpha =|\\measuredangle AEC|$. Bok $AC$ jest przekątną kwadratu, więc $|AC|^{2}=2a^{2}$. Z twierdzenia cosinusów w trójkącie $AEC$:\n$2a^{2}=\\frac{5}{6}a^{2}+\\frac{5}{6}a^{2}-2\\cdot \\frac{5}{6}a^{2}\\cos \\alpha$\n$2=\\frac{5}{3}-\\frac{5}{3}\\cos \\alpha$\n$\\cos \\alpha =-\\frac{1}{5}$\nKrok 5. Sinus kąta wypukłego jest dodatni, więc z jedynki trygonometrycznej:\n$\\sin \\alpha =\\sqrt{1-\\frac{1}{25}}=\\frac{\\sqrt{24}}{5}=\\frac{2\\sqrt{6}}{5}$\nOdpowiedź: $\\frac{2\\sqrt{6}}{5}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "15",
+  "page": 18,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Wielomiany",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Suma wszystkich czterech współczynników wielomianu $W(x)=x^{3}+ax^{2}+bx+c$ jest równa $0$. Trzy pierwiastki tego wielomianu tworzą ciąg arytmetyczny o różnicy równej $3$. Oblicz współczynniki $a$, $b$ i $c$. Rozważ wszystkie możliwe przypadki.",
+  "options": null,
+  "answer": "$a=-12$, $b=39$, $c=-28$ lub $a=-3$, $b=-6$, $c=8$ lub $a=6$, $b=3$, $c=-10$",
+  "solution": "Krok 1. Suma współczynników wielomianu to jego wartość dla $x=1$:\n$W(1)=1+a+b+c=0$\nLiczba $1$ jest więc pierwiastkiem wielomianu $W$.\nKrok 2. Pierwiastki tworzą ciąg arytmetyczny o różnicy $3$, a jednym z jego wyrazów jest $1$. Liczba $1$ może być pierwszym, drugim albo trzecim wyrazem:\n$(1,4,7)$, $(-2,1,4)$, $(-5,-2,1)$\nKrok 3. Współczynnik przy $x^{3}$ jest równy $1$, więc $W(x)$ jest iloczynem trzech dwumianów. Wymnażamy nawiasy w każdym przypadku.\nPierwiastki $1$, $4$, $7$:\n$W(x)=(x-1)(x-4)(x-7)$\n$=(x-1)(x^{2}-11x+28)$\n$=x^{3}-12x^{2}+39x-28$\nPierwiastki $-2$, $1$, $4$:\n$W(x)=(x-1)(x+2)(x-4)$\n$=(x-1)(x^{2}-2x-8)$\n$=x^{3}-3x^{2}-6x+8$\nPierwiastki $-5$, $-2$, $1$:\n$W(x)=(x-1)(x+5)(x+2)$\n$=(x-1)(x^{2}+7x+10)$\n$=x^{3}+6x^{2}+3x-10$\nOdpowiedź:\n$a=-12$, $b=39$, $c=-28$ lub\n$a=-3$, $b=-6$, $c=8$ lub\n$a=6$, $b=3$, $c=-10$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015majmaturarozszerzona-16": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Maj 2015 (główny, formuła 2015)",
+  "number": "16",
+  "page": 20,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie stożki, których przekrojem osiowym jest trójkąt o obwodzie $20$. Oblicz wysokość i promień podstawy tego stożka, którego objętość jest największa. Oblicz objętość tego stożka.",
+  "options": null,
+  "answer": "$r=4$, $h=2\\sqrt{5}$, $V=\\frac{32\\sqrt{5}\\pi }{3}$",
+  "solution": "Oznaczmy: $r$ – promień podstawy, $h$ – wysokość, $l$ – tworząca stożka.\nKrok 1. Przekrój osiowy to trójkąt równoramienny o bokach $2r$, $l$, $l$:\n$2r+2l=20$\n$l=10-r$\nZ twierdzenia Pitagorasa:\n$h^{2}=l^{2}-r^{2}=(10-r)^{2}-r^{2}$\n$h=\\sqrt{100-20r}$\nKrok 2. Wyznaczamy dziedzinę. Promień jest dodatni, a pod pierwiastkiem musi być liczba dodatnia:\n$100-20r>0$, czyli $r<5$\nZatem $r\\in (0,5)$.\nKrok 3. Zapisujemy objętość jako funkcję zmiennej $r$:\n$V(r)=\\frac{1}{3}\\pi r^{2}\\sqrt{100-20r}$\n$V(r)=\\frac{1}{3}\\pi \\sqrt{100r^{4}-20r^{5}}$\nPierwiastek jest funkcją rosnącą, więc $V$ przyjmuje największą wartość dla tego samego $r$, co funkcja\n$f(r)=100r^{4}-20r^{5}$\nKrok 4. Obliczamy pochodną:\n$f'(r)=400r^{3}-100r^{4}$\n$f'(r)=100r^{3}(4-r)$\nW przedziale $(0,5)$ pochodna zeruje się tylko dla $r=4$. Badamy jej znak:\n$f'(r)>0$ dla $r\\in (0,4)$, więc $f$ rośnie w $(0,4\\rangle$,\n$f'(r)<0$ dla $r\\in (4,5)$, więc $f$ maleje w $\\langle 4,5)$.\nDla $r=4$ funkcja $f$, a więc i objętość $V$, przyjmuje wartość największą.\nKrok 5. Obliczamy wysokość i objętość:\n$h=\\sqrt{100-80}=\\sqrt{20}=2\\sqrt{5}$\n$V=\\frac{1}{3}\\pi \\cdot 16\\cdot 2\\sqrt{5}=\\frac{32\\sqrt{5}\\pi }{3}$\nOdpowiedź: promień podstawy $4$, wysokość $2\\sqrt{5}$, objętość $\\frac{32\\sqrt{5}\\pi }{3}$.",
+  "has_figure": false,
+  "_note": "CKE, Maj 2015 (główny, formuła 2015) (MMA-R1_1P-152); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}

@@ -131,6 +131,10 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_89.json` – 33 nowe zadania: sierpień 2019, poziom podstawowy (termin poprawkowy, `MMA-P1_1P-194`). Zadanie 16 jest powtórką zadania 22 ze starej matury z maja 2019 (`arkusze_powtorki.json`), tylko odpowiedzi są w innej kolejności.
 
+`fixes_90.json` – 16 nowych zadań: maj 2015, poziom rozszerzony (termin główny, formuła 2015, `MMA-R1_1P-152`), z rysunkami `r-2015majmaturarozszerzona-f*.png`. Wyniki zgodne z zasadami oceniania CKE i sprawdzone osobnym rachunkiem. Zadanie z kratkami na cyfry jest zapisane jako otwarte, a w `answer` są same cyfry.
+
+`fixes_91.json` – 16 nowych zadań: czerwiec 2015, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-153`), tak samo jak wyżej. Klucz CKE ma do zadań zamkniętych same litery, więc te rozwiązania są własne.
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.

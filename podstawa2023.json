@@ -125,14 +125,18 @@
     ],
     "Wzoru na odległość punktu od prostej nie ma wprost w podstawie, ale jest w karcie wzorów.": [
       "r-2024majmaturastararozszerzona-1",
-      "r-2024czerwiecmaturarozszerzona-11"
+      "r-2024czerwiecmaturarozszerzona-11",
+      "r-2015majmaturarozszerzona-5",
+      "r-2015czerwiecmaturarozszerzona-7"
     ],
     "Podstawa nie wymienia zależności sin(90° − α) = cos α, ale można ją odczytać z definicji w trójkącie prostokątnym (VII.1).": [
       "p-2022majmaturapodstawowa-16",
       "p-2022czerwiecmaturapodstawowa-16",
       "p-2019czerwiecmaturapodstawowa-13"
     ],
-    "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, podstawiając punkty z odpowiedzi do wzorów funkcji.": ["p-2018sierpienpoprawkowapodstawowa-8"],
+    "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, podstawiając punkty z odpowiedzi do wzorów funkcji.": [
+      "p-2018sierpienpoprawkowapodstawowa-8"
+    ],
     "Wykres funkcji y = f(−x) jest teraz tylko w zakresie rozszerzonym (V.1). Zadanie da się rozwiązać bez tego, porównując miejsca zerowe obu parabol.": [
       "p-2022czerwiecmaturapodstawowa-8"
     ],

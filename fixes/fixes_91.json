@@ -1,0 +1,363 @@
+{
+ "r-2015czerwiecmaturarozszerzona-1": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "1",
+  "page": 2,
+  "points": 1,
+  "section": "Ciągi",
+  "topic": "Ciągi (ogólne, rekurencyjne)",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Ciąg $(a_{n})$ jest określony wzorem $a_{n+1}=a_{n}+n-6$ dla każdej liczby naturalnej $n\\ge 1$. Trzeci wyraz tego ciągu jest równy $a_{3}=-1$. Wyraz $a_{2}$ jest równy",
+  "options": {
+   "A": "$-3$",
+   "B": "$-2$",
+   "C": "$2$",
+   "D": "$3$"
+  },
+  "answer": "D",
+  "solution": "Podstawiamy $n=2$ do wzoru rekurencyjnego:\n$a_{3}=a_{2}+2-6$\n$-1=a_{2}-4$\n$a_{2}=3$\nOdpowiedź D.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-2": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "2",
+  "page": 2,
+  "points": 1,
+  "section": "Funkcje",
+  "topic": "Funkcje wykładnicza, logarytmiczna, wymierna",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Liczba punktów wspólnych wykresów funkcji $y=-x+1$ i $y=\\log _{2}x$ jest równa",
+  "options": {
+   "A": "$0$",
+   "B": "$1$",
+   "C": "$2$",
+   "D": "$3$"
+  },
+  "answer": "B",
+  "solution": "Funkcja $y=\\log _{2}x$ jest określona dla $x>0$ i w całej dziedzinie rośnie. Funkcja $y=-x+1$ maleje. Wykresy funkcji rosnącej i malejącej mogą mieć najwyżej jeden punkt wspólny.\nTaki punkt istnieje, bo dla $x=1$ obie funkcje mają tę samą wartość:\n$-1+1=0$ oraz $\\log _{2}1=0$\nJedynym punktem wspólnym jest $(1,0)$.\nOdpowiedź B.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-3": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "3",
+  "page": 2,
+  "points": 1,
+  "section": "Rachunek różniczkowy",
+  "topic": "Pochodna i monotoniczność",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Która z poniższych funkcji, określonych w zbiorze liczb rzeczywistych, nie ma minimum lokalnego ani maksimum lokalnego?",
+  "options": {
+   "A": "$f(x)=4x^{2}+5x$",
+   "B": "$f(x)=3x^{3}+2x^{2}$",
+   "C": "$f(x)=\\frac{1}{3}x^{3}+2x$",
+   "D": "$f(x)=(4x+1)^{2}$"
+  },
+  "answer": "C",
+  "solution": "Funkcje z odpowiedzi A i D są kwadratowe, więc mają minimum w wierzchołku paraboli.\nFunkcja z odpowiedzi B ma pochodną\n$f'(x)=9x^{2}+4x=x(9x+4)$\nPochodna zmienia znak w punktach $x=0$ i $x=-\\frac{4}{9}$, więc funkcja ma tam ekstrema.\nFunkcja z odpowiedzi C ma pochodną\n$f'(x)=x^{2}+2$\nJest ona dodatnia dla każdego $x$, więc funkcja stale rośnie i nie ma ekstremów.\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-4": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "4",
+  "page": 2,
+  "points": 1,
+  "section": "Trygonometria",
+  "topic": "Wartości funkcji i tożsamości",
+  "difficulty": "łatwe",
+  "type": "abcd",
+  "question": "Dla dowolnego kąta $\\alpha$ wartość wyrażenia $\\sin \\alpha +\\sin (180^{\\circ}-\\alpha )$ jest równa wartości wyrażenia",
+  "options": {
+   "A": "$\\sin 2\\alpha$",
+   "B": "$-\\sin \\alpha$",
+   "C": "$2\\sin \\alpha$",
+   "D": "$0$"
+  },
+  "answer": "C",
+  "solution": "Korzystamy ze wzoru redukcyjnego:\n$\\sin (180^{\\circ}-\\alpha )=\\sin \\alpha$\nPodstawiamy:\n$\\sin \\alpha +\\sin \\alpha =2\\sin \\alpha$\nOdpowiedź C.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-5": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "5",
+  "page": 2,
+  "points": 1,
+  "section": "Równania i nierówności",
+  "topic": "Nierówności",
+  "difficulty": "średnie",
+  "type": "abcd",
+  "question": "Zbiór $K$ to zbiór wszystkich liczb rzeczywistych $x$, dla których wartość liczbowa wyrażenia $\\sqrt{x(x^{2}-9)}$ jest liczbą rzeczywistą. Zatem",
+  "options": {
+   "A": "$K=\\langle -3,0\\rangle \\cup \\langle 3,+\\infty )$",
+   "B": "$K=(-\\infty ,-3\\rangle \\cup \\langle 0,3\\rangle$",
+   "C": "$K=(-3,0)\\cup (3,+\\infty )$",
+   "D": "$K=(-\\infty ,-3)\\cup (0,3)$"
+  },
+  "answer": "A",
+  "solution": "Liczba pod pierwiastkiem kwadratowym musi być nieujemna:\n$x(x^{2}-9)\\ge 0$\n$x(x-3)(x+3)\\ge 0$\nPierwiastki $-3$, $0$, $3$ są jednokrotne, więc w każdym z nich wielomian zmienia znak. Dla $x>3$ wszystkie czynniki są dodatnie. Od prawej strony znaki to kolejno: plus, minus, plus, minus.\nWielomian jest nieujemny dla\n$x\\in \\langle -3,0\\rangle \\cup \\langle 3,+\\infty )$\nKońce przedziałów należą do zbioru, bo $\\sqrt{0}=0$.\nOdpowiedź A.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-6": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "6",
+  "page": 4,
+  "points": 2,
+  "section": "Równania i nierówności",
+  "topic": "Wartość bezwzględna",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Wyznacz największą liczbę całkowitą spełniającą nierówność $|x|<|x-1025|$. Wpisz kolejno cyfrę setek, cyfrę dziesiątek i cyfrę jedności otrzymanego wyniku.",
+  "options": null,
+  "answer": "$512$",
+  "solution": "Sposób I (odległość na osi)\nLiczba $|x|$ to odległość $x$ od $0$, a $|x-1025|$ to odległość $x$ od $1025$. Szukamy liczb leżących bliżej $0$ niż $1025$, czyli na lewo od środka tego odcinka:\n$x<\\frac{1025}{2}$\n$x<512{,}5$\nNajwiększa taka liczba całkowita to $512$.\nSposób II (podnoszenie do kwadratu)\nObie strony nierówności są nieujemne, więc możemy je podnieść do kwadratu:\n$x^{2}<x^{2}-2050x+1025^{2}$\n$2050x<1025^{2}$\n$x<512{,}5$\nOdpowiedź: $512$; cyfry do wpisania: $5$, $1$, $2$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-7": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "7",
+  "page": 5,
+  "points": 2,
+  "section": "Geometria analityczna",
+  "topic": "Okręgi",
+  "difficulty": "łatwe",
+  "type": "open",
+  "question": "Prosta o równaniu $y=\\frac{3}{4}x-\\frac{61}{14}$ jest styczna do okręgu o środku $S=(1,-4)$. Wyznacz promień tego okręgu.",
+  "options": null,
+  "answer": "$\\frac{11}{35}$",
+  "solution": "Promień okręgu jest równy odległości środka $S$ od stycznej.\nZapisujemy równanie prostej w postaci ogólnej, mnożąc obie strony przez $28$:\n$28y=21x-122$\n$21x-28y-122=0$\nObliczamy odległość punktu $S=(1,-4)$ od tej prostej:\n$r=\\frac{|21\\cdot 1-28\\cdot (-4)-122|}{\\sqrt{21^{2}+28^{2}}}$\n$r=\\frac{|21+112-122|}{\\sqrt{1225}}=\\frac{11}{35}$\nOdpowiedź: $r=\\frac{11}{35}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-8": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "8",
+  "page": 6,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Algebra i liczby",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Niech $a=\\log _{12}2$. Wykaż, że $\\log _{6}64=\\frac{6a}{1-a}$.",
+  "options": null,
+  "answer": "",
+  "solution": "Przekształcamy lewą stronę. Zamieniamy podstawę logarytmu na $12$:\n$\\log _{6}64=\\frac{\\log _{12}64}{\\log _{12}6}$\nLicznik zapisujemy za pomocą $a$:\n$\\log _{12}64=\\log _{12}2^{6}=6\\log _{12}2=6a$\nW mianowniku korzystamy z równości $6=\\frac{12}{2}$:\n$\\log _{12}6=\\log _{12}12-\\log _{12}2=1-a$\nMianownik jest różny od zera, bo $a=\\log _{12}2\\ne 1$. Zatem\n$\\log _{6}64=\\frac{6a}{1-a}$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-9": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "9",
+  "page": 8,
+  "points": 3,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "W trójkącie $ABC$ kąt wewnętrzny przy wierzchołku $A$ ma miarę $50^{\\circ}$, a kąt wewnętrzny przy wierzchołku $C$ ma miarę $60^{\\circ}$. Okrąg $o_{1}$ przechodzi przez punkt $A$ i przecina boki $AB$ i $AC$ trójkąta odpowiednio w punktach $D$ i $E$. Okrąg $o_{2}$ przechodzi przez punkt $B$, przecina okrąg $o_{1}$ w punkcie $D$ oraz w punkcie $F$ leżącym wewnątrz trójkąta $ABC$. Ponadto okrąg $o_{2}$ przecina bok $BC$ trójkąta w punkcie $G$.\n[[FIG:r-2015czerwiecmaturarozszerzona-f9]]\nUdowodnij, że na czworokącie $CEFG$ można opisać okrąg.",
+  "options": null,
+  "answer": "",
+  "solution": "Łączymy punkt $F$ z punktami $D$, $E$ i $G$. W czworokącie wpisanym w okrąg suma przeciwległych kątów jest równa $180^{\\circ}$.\nKrok 1. Obliczamy trzeci kąt trójkąta $ABC$:\n$|\\measuredangle ABC|=180^{\\circ}-50^{\\circ}-60^{\\circ}=70^{\\circ}$\nKrok 2. Czworokąt $ADFE$ jest wpisany w okrąg $o_{1}$, więc\n$|\\measuredangle DFE|=180^{\\circ}-50^{\\circ}=130^{\\circ}$\nKrok 3. Czworokąt $BDFG$ jest wpisany w okrąg $o_{2}$, więc\n$|\\measuredangle DFG|=180^{\\circ}-70^{\\circ}=110^{\\circ}$\nKrok 4. Punkt $F$ leży wewnątrz trójkąta $ABC$, a trzy kąty wokół niego dają kąt pełny:\n$|\\measuredangle EFG|=360^{\\circ}-130^{\\circ}-110^{\\circ}$\n$|\\measuredangle EFG|=120^{\\circ}$\nKrok 5. Dodajemy przeciwległe kąty czworokąta $CEFG$:\n$|\\measuredangle EFG|+|\\measuredangle ECG|$\n$=120^{\\circ}+60^{\\circ}=180^{\\circ}$\nSuma drugiej pary przeciwległych kątów też jest równa $180^{\\circ}$, bo wszystkie kąty czworokąta dają razem $360^{\\circ}$. Na czworokącie $CEFG$ można więc opisać okrąg. To należało wykazać.",
+  "has_figure": true,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-10": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "10",
+  "page": 10,
+  "points": 4,
+  "section": "Trygonometria",
+  "topic": "Równania trygonometryczne",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "Rozwiąż równanie $\\left(4\\sin ^{2}x-1\\right)\\cdot \\sin x=\\cos ^{2}x-3\\sin ^{2}x$ dla $x\\in (-\\pi ,0)$.",
+  "options": null,
+  "answer": "$x=-\\frac{5\\pi }{6}$, $x=-\\frac{\\pi }{2}$, $x=-\\frac{\\pi }{6}$",
+  "solution": "Krok 1. Zamieniamy cosinus na sinus, korzystając z $\\cos ^{2}x=1-\\sin ^{2}x$:\n$\\cos ^{2}x-3\\sin ^{2}x=1-4\\sin ^{2}x$\nRównanie przyjmuje postać\n$(4\\sin ^{2}x-1)\\sin x=1-4\\sin ^{2}x$\nKrok 2. Przenosimy wszystko na lewą stronę i wyłączamy wspólny czynnik:\n$(4\\sin ^{2}x-1)\\sin x+(4\\sin ^{2}x-1)=0$\n$(4\\sin ^{2}x-1)(\\sin x+1)=0$\n$(2\\sin x-1)(2\\sin x+1)(\\sin x+1)=0$\nZatem\n$\\sin x=\\frac{1}{2}$ lub $\\sin x=-\\frac{1}{2}$ lub $\\sin x=-1$\nKrok 3. W przedziale $(-\\pi ,0)$ sinus przyjmuje tylko wartości ujemne, więc:\n$\\sin x=\\frac{1}{2}$ – brak rozwiązań,\n$\\sin x=-\\frac{1}{2}$ dla $x=-\\frac{\\pi }{6}$ lub $x=-\\frac{5\\pi }{6}$,\n$\\sin x=-1$ dla $x=-\\frac{\\pi }{2}$.\nOdpowiedź: $x=-\\frac{5\\pi }{6}$ lub $x=-\\frac{\\pi }{2}$ lub $x=-\\frac{\\pi }{6}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-11": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "11",
+  "page": 11,
+  "points": 4,
+  "section": "Planimetria",
+  "topic": "Trójkąty",
+  "difficulty": "średnie",
+  "type": "open",
+  "question": "W trójkąt prostokątny o przyprostokątnych długości $15$ i $20$ wpisano okrąg. Oblicz długość odcinka łączącego wierzchołek kąta prostego tego trójkąta z punktem wspólnym okręgu i przeciwprostokątnej.",
+  "options": null,
+  "answer": "$\\sqrt{145}$",
+  "solution": "Oznaczmy: $C$ – wierzchołek kąta prostego, $|AC|=15$, $|BC|=20$, $D$ – punkt wspólny okręgu i przeciwprostokątnej $AB$.\nKrok 1. Długość przeciwprostokątnej:\n$|AB|=\\sqrt{15^{2}+20^{2}}=\\sqrt{625}=25$\nKrok 2. Promień okręgu wpisanego w trójkąt prostokątny:\n$r=\\frac{15+20-25}{2}=5$\nKrok 3. Punkty styczności na przyprostokątnych leżą w odległości $r=5$ od wierzchołka $C$. Odcinki stycznych poprowadzone z punktu $A$ są równe, więc\n$|AD|=15-5=10$\nKrok 4. Z trójkąta $ABC$:\n$\\cos \\measuredangle CAB=\\frac{15}{25}=\\frac{3}{5}$\nZ twierdzenia cosinusów w trójkącie $ACD$:\n$|CD|^{2}=15^{2}+10^{2}-2\\cdot 15\\cdot 10\\cdot \\frac{3}{5}$\n$|CD|^{2}=225+100-180=145$\n$|CD|=\\sqrt{145}$\nOdpowiedź: $\\sqrt{145}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-12": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "12",
+  "page": 12,
+  "points": 4,
+  "section": "Dowody",
+  "topic": "Geometria",
+  "difficulty": "średnie",
+  "type": "proof",
+  "question": "Dany jest trójkąt $ABC$, w którym $|BC|=a$. Z wierzchołka $B$ poprowadzono środkową $BD$ do boku $AC$. Punkt $S$ jest środkiem odcinka $BD$. Przez punkty $A$ i $S$ poprowadzono prostą, która przecięła bok $BC$ w punkcie $P$. Wykaż, że długość odcinka $CP$ jest równa $\\frac{2}{3}a$.",
+  "options": null,
+  "answer": "",
+  "solution": "Przez punkt $D$ prowadzimy prostą równoległą do prostej $AP$. Przecina ona bok $BC$ w punkcie $M$. Pokażemy, że punkty $P$ i $M$ dzielą bok $BC$ na trzy równe części.\nKrok 1. Trójkąt $APC$. Punkt $D$ jest środkiem boku $AC$, a prosta $DM$ jest równoległa do boku $AP$. Z twierdzenia Talesa punkt $M$ jest środkiem odcinka $PC$:\n$|PM|=|MC|$\nKrok 2. Trójkąt $BDM$. Punkt $S$ jest środkiem boku $BD$, a prosta $SP$ (czyli prosta $AP$) jest równoległa do boku $DM$. Z twierdzenia Talesa punkt $P$ jest środkiem odcinka $BM$:\n$|BP|=|PM|$\nKrok 3. Łączymy obie równości:\n$|BP|=|PM|=|MC|$\nTe trzy odcinki tworzą razem bok $BC$ o długości $a$, więc każdy z nich ma długość $\\frac{1}{3}a$. Zatem\n$|CP|=|PM|+|MC|=\\frac{2}{3}a$\nTo należało wykazać.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-13": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "13",
+  "page": 14,
+  "points": 5,
+  "section": "Kombinatoryka",
+  "topic": "Zliczanie (reguła mnożenia, wybory)",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Oblicz, ile jest wszystkich liczb naturalnych pięciocyfrowych parzystych, w których zapisie występują co najwyżej dwie dwójki.",
+  "options": null,
+  "answer": "$44361$",
+  "solution": "Łatwiej policzyć liczby, które nie spełniają warunku, czyli mają co najmniej trzy dwójki, i odjąć je od wszystkich.\nKrok 1. Wszystkie liczby pięciocyfrowe parzyste. Pierwsza cyfra: $9$ możliwości, trzy środkowe: po $10$, ostatnia: $5$ (cyfry $0$, $2$, $4$, $6$, $8$):\n$9\\cdot 10^{3}\\cdot 5=45000$\nKrok 2. Ile możliwości ma cyfra różna od $2$?\n– na pierwszym miejscu: $8$ (bez $0$ i $2$),\n– na miejscu środkowym: $9$,\n– na ostatnim miejscu: $4$ (cyfry $0$, $4$, $6$, $8$).\nKrok 3. Pięć dwójek: $1$ liczba.\nKrok 4. Dokładnie cztery dwójki. Jedna cyfra jest różna od $2$: pierwsza, jedna z trzech środkowych albo ostatnia:\n$8+3\\cdot 9+4=39$\nKrok 5. Dokładnie trzy dwójki. Dwie cyfry są różne od $2$:\n– pierwsza i jedna środkowa: $3\\cdot 8\\cdot 9=216$,\n– pierwsza i ostatnia: $8\\cdot 4=32$,\n– dwie środkowe: $3\\cdot 9\\cdot 9=243$,\n– jedna środkowa i ostatnia: $3\\cdot 9\\cdot 4=108$.\nRazem: $216+32+243+108=599$\nKrok 6. Odejmujemy liczby z co najmniej trzema dwójkami:\n$45000-(1+39+599)$\n$=45000-639=44361$\nOdpowiedź: $44361$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-14": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "14",
+  "page": 16,
+  "points": 5,
+  "section": "Stereometria",
+  "topic": "Ostrosłupy",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Podstawą ostrosłupa $ABCDS$ jest trapez $ABCD$. Przekątna $AC$ tego trapezu ma długość $8\\sqrt{3}$, jest prostopadła do ramienia $BC$ i tworzy z dłuższą podstawą $AB$ tego trapezu kąt o mierze $30^{\\circ}$. Każda krawędź boczna tego ostrosłupa ma tę samą długość $4\\sqrt{5}$. Oblicz odległość spodka wysokości tego ostrosłupa od jego krawędzi bocznej $SD$.",
+  "options": null,
+  "answer": "$\\frac{8\\sqrt{5}}{5}$",
+  "solution": "Krok 1. Położenie spodka wysokości. Wszystkie krawędzie boczne są równe, więc spodek wysokości $O$ leży w równej odległości od wierzchołków podstawy. Jest zatem środkiem okręgu opisanego na trapezie $ABCD$.\nTrójkąt $ABC$ ma kąt prosty przy wierzchołku $C$, więc środkiem okręgu opisanego na nim (a więc i na trapezie) jest środek odcinka $AB$.\nKrok 2. Promień okręgu. W trójkącie prostokątnym $ABC$ kąt przy $A$ ma $30^{\\circ}$:\n$\\cos 30^{\\circ}=\\frac{|AC|}{|AB|}$\n$|AB|=\\frac{8\\sqrt{3}}{\\frac{\\sqrt{3}}{2}}=16$\nStąd $|OD|=|OA|=8$.\nKrok 3. Wysokość ostrosłupa. Trójkąt $SOD$ jest prostokątny:\n$|SO|^{2}=|SD|^{2}-|OD|^{2}$\n$|SO|^{2}=\\left(4\\sqrt{5}\\right)^{2}-8^{2}=80-64=16$\n$|SO|=4$\nKrok 4. Szukana odległość $d$ to wysokość trójkąta prostokątnego $SOD$ opuszczona na przeciwprostokątną $SD$. Zapisujemy pole trójkąta na dwa sposoby:\n$\\frac{1}{2}\\cdot |SO|\\cdot |OD|=\\frac{1}{2}\\cdot |SD|\\cdot d$\n$4\\cdot 8=4\\sqrt{5}\\cdot d$\n$d=\\frac{8}{\\sqrt{5}}=\\frac{8\\sqrt{5}}{5}$\nOdpowiedź: $\\frac{8\\sqrt{5}}{5}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-15": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "15",
+  "page": 18,
+  "points": 6,
+  "section": "Równania i nierówności",
+  "topic": "Równania",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Funkcja $f$ jest określona wzorem $f(x)=\\frac{m^{2}+m-6}{m-5}x^{2}-(m-2)x+m-5$ dla każdej liczby rzeczywistej $x$. Wyznacz całkowite wartości parametru $m$, dla których funkcja $f$ przyjmuje wartość największą i ma dwa różne miejsca zerowe o jednakowych znakach.",
+  "options": null,
+  "answer": "$m=-4$",
+  "solution": "Krok 1. Założenia. Mianownik jest różny od zera, więc $m\\ne 5$. Funkcja z dwoma różnymi miejscami zerowymi, która ma wartość największą, musi być kwadratowa. Jej wykresem jest parabola z ramionami skierowanymi w dół. Mamy więc trzy warunki:\n1) współczynnik przy $x^{2}$ jest ujemny,\n2) $\\Delta >0$,\n3) $x_{1}x_{2}>0$.\nKrok 2. Warunek 1:\n$\\frac{m^{2}+m-6}{m-5}<0$\n$(m+3)(m-2)(m-5)<0$\n$m\\in (-\\infty ,-3)\\cup (2,5)$\nKrok 3. Warunek 2:\n$\\Delta =(m-2)^{2}-4\\cdot \\frac{m^{2}+m-6}{m-5}\\cdot (m-5)$\n$\\Delta =(m-2)^{2}-4(m+3)(m-2)$\n$\\Delta =(m-2)(m-2-4m-12)$\n$\\Delta =(m-2)(-3m-14)$\nNierówność $(m-2)(-3m-14)>0$ jest spełniona dla\n$m\\in \\left(-\\frac{14}{3},2\\right)$\nKrok 4. Warunek 3. Ze wzoru Viète’a:\n$x_{1}x_{2}=\\frac{m-5}{\\frac{m^{2}+m-6}{m-5}}=\\frac{(m-5)^{2}}{m^{2}+m-6}$\nLicznik jest dodatni dla $m\\ne 5$, więc wystarczy\n$(m+3)(m-2)>0$\n$m\\in (-\\infty ,-3)\\cup (2,+\\infty )$\nKrok 5. Część wspólna trzech warunków:\n$m\\in \\left(-\\frac{14}{3},-3\\right)$\nPonieważ $-\\frac{14}{3}\\approx -4{,}67$, jedyną liczbą całkowitą w tym przedziale jest $-4$.\nOdpowiedź: $m=-4$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ },
+ "r-2015czerwiecmaturarozszerzona-16": {
+  "_new": true,
+  "level": "rozszerzony",
+  "formulas": [
+   "2015"
+  ],
+  "sheet": "Czerwiec 2015 (dodatkowy, formuła 2015)",
+  "number": "16",
+  "page": 20,
+  "points": 7,
+  "section": "Optymalizacja",
+  "topic": "Zadania optymalizacyjne",
+  "difficulty": "trudne",
+  "type": "open",
+  "question": "Rozpatrujemy wszystkie stożki, w których suma długości tworzącej i promienia podstawy jest równa $2$. Wyznacz wysokość tego spośród rozpatrywanych stożków, którego objętość jest największa. Oblicz tę objętość.",
+  "options": null,
+  "answer": "$h=\\frac{2\\sqrt{5}}{5}$, $V=\\frac{32\\sqrt{5}\\pi }{375}$",
+  "solution": "Oznaczmy: $r$ – promień podstawy, $h$ – wysokość, $l$ – tworząca stożka.\nKrok 1. Z treści zadania $l=2-r$. Z twierdzenia Pitagorasa:\n$h^{2}=(2-r)^{2}-r^{2}=4-4r$\n$h=2\\sqrt{1-r}$\nKrok 2. Dziedzina: $r>0$ i $1-r>0$, więc $r\\in (0,1)$.\nKrok 3. Zapisujemy objętość jako funkcję zmiennej $r$:\n$V(r)=\\frac{1}{3}\\pi r^{2}\\cdot 2\\sqrt{1-r}$\n$V(r)=\\frac{2}{3}\\pi \\sqrt{r^{4}-r^{5}}$\nPierwiastek jest funkcją rosnącą, więc $V$ przyjmuje największą wartość dla tego samego $r$, co funkcja\n$f(r)=r^{4}-r^{5}$\nKrok 4. Obliczamy pochodną:\n$f'(r)=4r^{3}-5r^{4}=r^{3}(4-5r)$\nW przedziale $(0,1)$ pochodna zeruje się tylko dla $r=\\frac{4}{5}$. Badamy jej znak:\n$f'(r)>0$ dla $r\\in \\left(0,\\frac{4}{5}\\right)$, więc $f$ rośnie w $\\left(0,\\frac{4}{5}\\right\\rangle$,\n$f'(r)<0$ dla $r\\in \\left(\\frac{4}{5},1\\right)$, więc $f$ maleje w $\\left\\langle \\frac{4}{5},1\\right)$.\nDla $r=\\frac{4}{5}$ objętość jest największa.\nKrok 5. Obliczamy wysokość i objętość:\n$h=2\\sqrt{1-\\frac{4}{5}}=\\frac{2}{\\sqrt{5}}=\\frac{2\\sqrt{5}}{5}$\n$V=\\frac{1}{3}\\pi \\cdot \\frac{16}{25}\\cdot \\frac{2\\sqrt{5}}{5}=\\frac{32\\sqrt{5}\\pi }{375}$\nOdpowiedź: wysokość $\\frac{2\\sqrt{5}}{5}$, objętość $\\frac{32\\sqrt{5}\\pi }{375}$.",
+  "has_figure": false,
+  "_note": "CKE, Czerwiec 2015 (dodatkowy, formuła 2015) (MMA-R1_1P-153); wynik zgodny z zasadami oceniania CKE, sprawdzony osobnym rachunkiem"
+ }
+}
