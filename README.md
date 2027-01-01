@@ -28,7 +28,7 @@ python build_site.py
 
 ```
 node testy/uruchom.mjs            # wszystko, ok. minuty – uruchom przed każdym wypchnięciem
-node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, odswiezenie, zglaszanie, synchronizacja, prywatne, trudnosc, historia
+node testy/uruchom.mjs wydruk     # tylko wybrana grupa: dane, lista, wydruk, wyniki, odswiezenie, zglaszanie, synchronizacja, prywatne, trudnosc, historia
 ```
 
 Otwierają gotowy `index.html` w niewidocznym Chrome (komputer i telefon), klikają i na końcu wypisują, co działa, a co nie. Wymagania: Node 22+, Chrome (inna ścieżka: zmienna `CHROME`), internet (MathJax), a dla synchronizacji raz `npm install` w `ai-worker/` (bez tego grupa jest pomijana).
@@ -58,7 +58,10 @@ Otwierają gotowy `index.html` w niewidocznym Chrome (komputer i telefon), klika
 - **Synchronizacja między urządzeniami** – przycisk „Synchronizacja” u góry strony, obok „Karty wzorów”: jedno urządzenie dostaje kod, na drugim się go wpisuje (albo skanuje kod QR lub otwiera link `…/#sync=<kod>`). Postępy się sumują, potem zmiany przechodzą same. Szczegóły niżej.
 - **Lista do powtórki** – każde zadanie sprawdzone w trybie nauki lub w arkuszu zapisuje ostatni wynik (`cke_results_v1`). Błędne trafiają do statusu „do powtórki” i pod przycisk „Powtórz błędne zadania (N)”; znikają po poprawnym rozwiązaniu albo po „Usuń z powtórki”.
 - **Postęp w działach** – panel pod paskiem postępu pokazuje dla każdego działu zrobione/wszystkie i skuteczność (ostatnia próba). Dział z co najmniej 3 sprawdzonymi zadaniami i skutecznością poniżej 60% jest oznaczony jako słaby.
-- **Sprawdzanie wyników otwartych** (`checkAnswer`):
+- **Podgląd wpisywanego wyniku** – pod polem „Odczytano: …” ze złożonym wzorem (`texAnswer`, `showPreview` w `src/app.js`), w nauce, arkuszu i lukach. Nie korzysta z poprawnej odpowiedzi, więc niczego nie zdradza. Nowy zapis w `tidyUser` / `normAns` dodaj też w `texToks`.
+- **Sprawdzanie wyników otwartych** (`answerVerdict`: `"ok"`, `"near"` albo `""`):
+  - „Prawie”: poprawnie zaokrąglony ułamek dziesiętny (co najmniej 2 miejsca po przecinku i 2 cyfry znaczące) zamiast wyniku dokładnego, np. `0,33` zamiast 1/3 (`nearNum`). W nauce zalicza zadanie, w arkuszu punktów nie dodaje – jest dopisek, a punkty ustawia AI albo uczeń. Gdy w bazie jest ułamek dziesiętny, liczy się tylko on;
+  - przecinek bez spacji: `-3,3` przy dwóch wynikach to −3 i 3 (`readings`); liczby mieszane, `x1=…, x2=…`, `x=1 v x=2`, `<0;2>`, „4 pierwiastki z 3” (`tidyUser`);
   - kilka rozwiązań w dowolnej kolejności („x=2 lub x=-3” = „-3; 2”);
   - przedziały i ich sumy;
   - ułamki, przecinek dziesiętny, pierwiastki;

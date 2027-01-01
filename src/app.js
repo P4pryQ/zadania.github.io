@@ -162,6 +162,9 @@ function blankScore(t,vals){const b=blankParts(t);
   if(b.letters&&!b.any)return b.parts.map((c,k)=>String(vals[k]||"").trim().toUpperCase()===c);
   if(b.any){const want=new Set(b.parts),seen=new Set();return b.parts.map((_,k)=>{const v=String(vals[k]||"").toUpperCase().replace(/[^A-H]/g,"");const g=v.length===1&&want.has(v)&&!seen.has(v);seen.add(v);return g})}
   return b.parts.map((c,k)=>checkAnswer(String(vals[k]||""),c))}
+/* odpowiedź (jedno pole albo luki) bez błędu, ale z przybliżeniem zamiast dokładnego wyniku */
+function isNear(t,a){if(t.type!=="open"||!a)return false;const b=blankParts(t);if(!b||!Array.isArray(a))return!Array.isArray(a)&&answerVerdict(a,t.answer)==="near";
+  if(b.letters)return false;const v=b.parts.map((c,k)=>answerVerdict(String(a[k]||""),c));return v.every(Boolean)&&v.includes("near")}
 const blankHint=(bl,av)=>bl.below?'<div class="blrow"><span>Twoja odpowiedź:</span>'+bl.parts.map((_,k)=>blankHTML(bl,k,av&&av[k])).join("<span>oraz</span>")+"</div>"
   :'<p class="xmeta">'+(bl.letters?"Wybierz odpowiedzi z list w treści zadania":"Wpisz odpowiedzi w wykropkowanych miejscach w treści")+(bl.any?", w dowolnej kolejności":"")+".</p>";
 /* kilka części odpowiedzi: „A oraz 2” w jednej linii albo każda część w osobnej */
@@ -327,8 +330,10 @@ function bindWays(){
 function solutionHTML(t){if(t.solution===undefined)return'<div class="muted" data-sol="'+esc(t.id)+'">'+solWaitHTML()+"</div>";
   return t.solution?waysHTML(t.solution):'<span class="muted">Brak rozwiązania krok po kroku w bazie'+(t.type==="proof"?".":" – podana jest tylko odpowiedź.")+"</span>"}
 /* normalizacja zapisu wyniku (LaTeX z bazy i tekst wpisany przez użytkownika) */
-function normAns(s){
-  s=String(s).toLowerCase().replace(/\$/g,"").replace(/\\left|\\right|\\,|\\!|\\;|\\ |\\quad|\\text|\\mathrm/g,"").replace(/\\langle|⟨|〈/g,"[").replace(/\\rangle|⟩|〉/g,"]").replace(/\\dfrac|\\tfrac/g,"\\frac");
+function normAns(s,dot){
+  s=String(s).toLowerCase().replace(/\{,\}/g,".");if(dot)s=s.replace(/(\d),(?=\d)/g,"$1.");   // dot: każdy przecinek między cyframi jest dziesiętny, także obok nawiasów
+  s=s.replace(/(^|[^\d.,^_}])(\d+)\s*\\[dt]?frac\{(\d+)\}\{(\d+)\}/g,"$1($2+$3/$4)").replace(/(^|[^\d.,^_/])(\d+)\s+(\d+)\/(\d+)(?!\d)/g,(m,p,a,b,c)=>+b<+c?p+"("+a+"+"+b+"/"+c+")":m);   // liczba mieszana
+  s=s.replace(/\$/g,"").replace(/\\left|\\right|\\,|\\!|\\;|\\ |\\quad|\\text|\\mathrm/g,"").replace(/\\langle|⟨|〈/g,"[").replace(/\\rangle|⟩|〉/g,"]").replace(/\\dfrac|\\tfrac/g,"\\frac");
   for(let i=0;i<6;i++){s=s.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g,"(($1)/($2))").replace(/\\sqrt\[(\d+)\]\{([^{}]*)\}/g,"root$1($2)").replace(/\\sqrt\{([^{}]*)\}/g,"sqrt($1)")}
   s=s.replace(/\\operatorname\{(\w+)\}/g,"$1").replace(/\\(sin|cos|log|ln|tg|ctg)\b/g,"$1").replace(/\\cdot|\\times|·|⋅|×|∙/g,"*").replace(/\\pi|π/g,"pi").replace(/√/g,"sqrt").replace(/\\le(q)?\b|≤/g,"<=").replace(/\\ge(q)?\b|≥/g,">=")
    .replace(/\\infty|∞/g,"inf").replace(/\\in\b|∈/g,"in").replace(/\\cup|∪/g,"u").replace(/\\pm|±/g,"+-").replace(/\\circ|°|\^\{\\circ\}/g,"").replace(/\\%|%/g,"")
@@ -339,13 +344,13 @@ function normAns(s){
   if(!/[()\[\]]/.test(s)) s=s.replace(/(\d),(\d)/g,"$1.$2");
   s=s.replace(/(\d|\))(zł|cm\^?2?|dm\^?2?|mm|m\^?2?|kg|mg|g|jednostek|stopni)+$/,"$1");
   s=s.replace(/[a-ząęółśżźćń]{3,}/g,w=>MATH_WORDS.has(w)?w:"");
-  s=s.replace(/^[a-z](_\w+)?(\([a-z]\))?(=|in)(?=.)/,"").replace(/^(\|[a-z]{1,3}\||[a-z]{2,3})(_\w+)?=(?=.)/,"");
+  s=s.replace(/^[a-z](_\w+|\d+)?(\([a-z]\))?(=|in)(?=.)/,"").replace(/^(\|[a-z]{1,3}\||[a-z]{2,3})(_\w+)?=(?=.)/,"");
   return s}
 function numVal(s){
   if(!/^[0-9a-z+\-*\/().^]+$/.test(s)) return null;
-  let e=s.replace(/root(\d+)\(/g,"Math.pow(1,0)*(0+").replace(/(\d|\))(?=sqrt|pi|\()/g,"$1*").replace(/sqrt/g,"Math.sqrt").replace(/pi/g,"Math.PI").replace(/\^/g,"**");
-  if(/[a-z]/.test(e.replace(/Math\.(sqrt|PI|pow)/g,""))) return null;
-  try{const v=Function('"use strict";return ('+e+")")();return typeof v==="number"&&isFinite(v)?v:null}catch(x){return null}}
+  let e=s.replace(/(\d|\))(?=sqrt|root|pi|\()/g,"$1*").replace(/root(\d+)\*?\(/g,"Rt($1)(").replace(/sqrt/g,"Math.sqrt").replace(/pi/g,"Math.PI").replace(/\^/g,"**");
+  if(/[a-z]/.test(e.replace(/Math\.(sqrt|PI)|Rt/g,""))) return null;
+  try{const v=Function("Rt",'"use strict";return ('+e+")")(n=>x=>x<0&&n%2?-Math.pow(-x,1/n):Math.pow(x,1/n));return typeof v==="number"&&isFinite(v)?v:null}catch(x){return null}}
 const MATH_WORDS=new Set(["sqrt","root","sin","cos","tg","ctg","tan","log","ln","inf","pi"]);
 /* wyrażenie z literami (np. 3/4x-3/4, -2(x-1)^2+8) -> funkcja JS; null, gdy nie da się bezpiecznie zinterpretować */
 function compileExpr(s){
@@ -387,13 +392,17 @@ function sameExpr(a,b){
 /* przedziały i ich sumy w dowolnej kolejności: (-inf,-5)u(-1,3) */
 function parseIntervals(s){const parts=s.split("u"),out=[];
   for(const p of parts){const m=p.match(/^([(\[])(.+)([)\]])$/);if(!m)return null;
-    let ends=m[2].includes(";")?m[2].split(";").map(x=>x.replace(/,/g,".")):m[2].split(",");if(ends.length!==2)return null;
+    const ends=m[2].includes(";")?m[2].split(";").map(x=>x.replace(/,/g,".")):m[2].split(",");if(ends.length!==2)return null;
     const v=ends.map(e=>e==="inf"||e==="+inf"?Infinity:e==="-inf"?-Infinity:numVal(e));if(v.some(x=>x===null))return null;
-    out.push([m[1],v[0],v[1],m[3]])}
+    out.push([m[1],v[0],v[1],m[3],ends[0],ends[1]])}
   return out.sort((a,b)=>a[1]-b[1]||a[2]-b[2])}
-function sameIntervals(a,b){const A=parseIntervals(a),B=parseIntervals(b);if(!A||!B||A.length!==B.length)return false;
-  const eq=(x,y)=>x===y||Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x));
-  return A.every((x,i)=>{const y=B[i];return eq(x[1],y[1])&&eq(x[2],y[2])&&(x[0]===y[0]||!isFinite(x[1]))&&(x[3]===y[3]||!isFinite(x[2]))})}
+/* (2,25,0): który przecinek rozdziela? – wszystkie odczyty z jednym średnikiem */
+function pairReadings(s){const m=s.match(/^([(\[])([^()\[\];]*,[^()\[\];]*,[^()\[\];]*)([)\]])$/);if(!m)return[s];
+  const p=m[2].split(",");return p.slice(1).map((_,i)=>m[1]+p.slice(0,i+1).join(",")+";"+p.slice(i+1).join(",")+m[3])}
+function sameIntervals(a,b,near){const B=parseIntervals(b);return!!B&&pairReadings(a).some(r=>sameIntv(parseIntervals(r),B,near))}
+function sameIntv(A,B,near){if(!A||A.length!==B.length)return false;
+  const eq=(x,y,s,c)=>x===y||Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x))||!!near&&nearNum(s,c);
+  return A.every((x,i)=>{const y=B[i];return eq(x[1],y[1],x[4],y[4])&&eq(x[2],y[2],x[5],y[5])&&(x[0]===y[0]||!isFinite(x[1]))&&(x[3]===y[3]||!isFinite(x[2]))})}
 /* rozbicie wyniku na części: „x=1 lub x=2”, „x=4, y=8”, „1. 1; 2. 0”, „{0, π/6, π}” */
 function answerItems(raw){
   let s=String(raw).replace(/\$/g," ").replace(/\\left|\\right/g,"").replace(/\\lor|\\vee|∨/g,";").replace(/\s+(lub|oraz|albo|i)\s+/gi,";").replace(/\\[{}]/g,m=>m[1]).trim();
@@ -407,25 +416,124 @@ function answerItems(raw){
   out.push(cur);
   return out.map(x=>x.trim()).filter(Boolean).map(x=>{
     const en=x.match(/^(\d+\.|[a-d]\))\s+/);if(en)x=x.slice(en[0].length);
-    const lb=x.match(/^\\?(\|?[a-z]{1,3}\|?(?:_\{?\w+\}?)?(?:\([a-z]\))?)\s*=(?!=)/i);
+    const lb=x.match(/^\\?(\|?[a-z]{1,3}\|?(?:_\{?\w+\}?|\d+)?(?:\([a-z]\))?)\s*=(?!=)/i);
     return{pos:!!en,lab:lb?lb[1].replace(/[{}|_]/g,"").toLowerCase():null,val:x}})}
-function sameOne(u,c){if(sameAnswer(u,c))return true;const a=normAns(u),b=normAns(c);return!!a&&(sameIntervals(a,b)||sameExpr(a,b))}
-/* główne porównanie wyniku wpisanego przez ucznia z wynikiem z bazy */
-function checkAnswer(user,correct){
-  if(!String(user).trim())return false;
-  if(sameOne(user,correct))return true;
-  const U=answerItems(user),C=answerItems(correct);if(U.length!==C.length||C.length<2)return false;
-  const labOk=(u,c)=>!u.lab||!c.lab||u.lab===c.lab;
-  if(U.every((u,i)=>labOk(u,C[i])&&sameOne(u.val,C[i].val)))return true;
+function sameOne(u,c){if(sameAnswer(u,c))return true;const b=normAns(c);return[normAns(u),normAns(u,true)].some(a=>!!a&&(sameIntervals(a,b)||sameExpr(a,b)))}
+/* przybliżenie: uczeń podał ułamek dziesiętny, a wynik dokładny jest inny (ułamek zwykły, pierwiastek, π). Musi być dobrze zaokrąglony,
+   z co najmniej 2 miejscami po przecinku i 2 cyframi znaczącymi. Gdy w bazie jest ułamek dziesiętny, liczy się tylko on (polecenie mogło kazać zaokrąglić). */
+function nearNum(u,c){const m=String(u).match(/^[+-]?(\d+)\.(\d{2,})$/);if(!m||/^[+-]?\d+(\.\d+)?$/.test(c)||(m[1]+m[2]).replace(/^0+/,"").length<2)return false;
+  const x=numVal(String(u).replace(/^\+/,"")),y=numVal(c);return x!==null&&y!==null&&Math.abs(x-y)<=.5*Math.pow(10,-m[2].length)+1e-9}
+function nearOne(u,c){const b=normAns(c);return[normAns(u),normAns(u,true)].some(a=>nearNum(a,b)||sameIntervals(a,b,true))}
+/* zapisy ucznia sprowadzane do jednego: <0;2> -> [0;2], „4 pierwiastki z 3” -> 4√3, „x=1 v x=2” -> „;”, „x≈0,33” -> „x=0,33” */
+function tidyUser(s){return String(s).replace(/\\approx/g,"≈").replace(/pierwiast(?:ek|ki|ków)\s*(?:kwadratow\S*\s*)?(?:z(?=[\s\d(])\s*)?/gi,"√").replace(/\s+v\s+/g,";")
+  .replace(/(^|[∪;,=∈]|\du|[\])>]\s*u|\bin)\s*<(?!=)\s*/gi,"$1[").replace(/\s*>(?=\s*($|[∪;,u]|lub\b|oraz\b))/gi,"]")
+  .replace(/^(\s*\|?[a-z]{1,3}\|?(?:_?\w+)?\s*)≈/i,"$1=").replace(/≈.*$/,"")}
+/* „-3,3” przy dwóch wynikach to -3 i 3, a „1,5,2” – 1,5 i 2 albo 1 i 5,2: wszystkie podziały na n części w miejscach przecinków bez spacji */
+function readings(s,n){const U=answerItems(s);if(U.length>=n)return[U];
+  const at=[];let d=0;for(let i=0;i<s.length;i++){if("([{".includes(s[i]))d++;else if(")]}".includes(s[i]))d--;else if(s[i]===","&&d<=0&&/\S/.test(s[i+1]||" "))at.push(i)}
+  const out=[U];if(at.length>10)return out;
+  for(let m=1;m<1<<at.length;m++){const x=s.split("");at.forEach((p,k)=>{if(m>>k&1)x[p]=";"});const r=answerItems(x.join(""));if(r.length===n)out.push(r)}
+  return out}
+function matchItems(U,C,same){
+  if(U.length!==C.length||C.length<2)return false;
+  const labs=new Set(C.map(c=>c.lab)),labOk=(u,c)=>!u.lab||!c.lab||u.lab===c.lab||labs.size===1&&u.lab.replace(/\d+$/,"")===c.lab;   // x1=…, x2=… przy „x=… lub x=…”
+  if(U.every((u,i)=>labOk(u,C[i])&&same(u.val,C[i].val)))return true;
   /* dowolna kolejność – tylko gdy nie zmienia sensu (te same zmienne albo uczeń podał etykiety) */
   if(C.some(c=>c.pos))return false;
-  const labs=new Set(C.map(c=>c.lab));if(labs.size>1&&U.some(u=>!u.lab))return false;
+  if(labs.size>1&&U.some(u=>!u.lab))return false;
   const used=new Array(C.length).fill(false);
-  const go=i=>{if(i===U.length)return true;for(let j=0;j<C.length;j++){if(used[j]||!labOk(U[i],C[j])||!sameOne(U[i].val,C[j].val))continue;used[j]=true;if(go(i+1))return true;used[j]=false}return false};
+  const go=i=>{if(i===U.length)return true;for(let j=0;j<C.length;j++){if(used[j]||!labOk(U[i],C[j])||!same(U[i].val,C[j].val))continue;used[j]=true;if(go(i+1))return true;used[j]=false}return false};
   return go(0)}
+/* główne porównanie wyniku wpisanego przez ucznia z wynikiem z bazy: "ok" | "near" (dobre przybliżenie zamiast wyniku dokładnego) | "" */
+function answerVerdict(user,correct){
+  user=tidyUser(user);if(!user.trim())return"";correct=String(correct).replace(/\s*\\approx[^$]*/g,"");
+  if(sameOne(user,correct))return"ok";
+  const C=answerItems(correct),R=C.length>1?readings(user,C.length):[];
+  if(R.some(U=>matchItems(U,C,sameOne)))return"ok";
+  const near=(u,c)=>sameOne(u,c)||nearOne(u,c);
+  return nearOne(user,correct)||R.some(U=>matchItems(U,C,near))?"near":""}
+const checkAnswer=(user,correct)=>answerVerdict(user,correct)==="ok";
+/* PODGLĄD WPISYWANEGO WYNIKU („Odczytano: …”): zapis ucznia -> LaTeX, z tą samą kolejnością działań co w sprawdzaniu (1/2√3 = ½·√3).
+   Nie zna poprawnej odpowiedzi, więc niczego nie zdradza (np. tego, że wyniki są dwa). null = nie da się odczytać. */
+const TEX_FN={sin:"\\sin",cos:"\\cos",tg:"\\operatorname{tg}",tan:"\\operatorname{tg}",ctg:"\\operatorname{ctg}",log:"\\log",ln:"\\ln"},TEX_SYM={"π":"\\pi","∞":"\\infty","α":"\\alpha","β":"\\beta","γ":"\\gamma","°":"^{\\circ}","%":"\\%"},
+  TEX_REL={"=":"=","<":"<",">":">","≤":"\\le ","≥":"\\ge ","∈":"\\in ","≠":"\\neq "},TEX_UNIT=/^(zł|cm|dm|mm|km|kg|mg|dag|ha)$/;
+function texToks(s){
+  s=s.replace(/<=/g,"≤").replace(/>=/g,"≥").replace(/!=/g,"≠").replace(/[−–—]/g,"-").replace(/[·⋅×∙]/g,"*").replace(/\+-/g,"±").replace(/²/g,"^2").replace(/³/g,"^3");
+  const t=[],re=/(\s*)(\d+(?:[  ]\d{3})+(?![\d/])(?:[.,]\d+)?|\d+(?:[.,]\d+)?|[a-ząćęłńóśźż]+|[π∞αβγ°%√+\-*\/^()|=<>≤≥≠∈±])/giy;let m,at=0;
+  while((m=re.exec(s))){at=re.lastIndex;const w=m[2];
+    if(/^\d/.test(w))t.push({k:"n",v:w.replace(/\s/g,""),sp:!!m[1]});
+    else if(/^[a-ząćęłńóśźż]/i.test(w)&&!/^[αβγ]$/.test(w)){const l=w.toLowerCase();
+      if(l==="sqrt")t.push({k:"√"});else if(l==="pi")t.push({k:"s",v:"π"});else if(l==="inf")t.push({k:"s",v:"∞"});else if(TEX_FN[l])t.push({k:"f",v:l});
+      else if(TEX_UNIT.test(l)||w.length>2&&!/^[A-Z]{3}$/.test(w)){if(/sqrt|pi|sin|cos|tg|log/.test(l)&&!/[ąćęłńóśźż]/.test(l)){const q=l.match(/sqrt|pi|sin|cos|ctg|tg|log|[a-z]/g);q.forEach(x=>t.push(x==="sqrt"?{k:"√"}:x==="pi"?{k:"s",v:"π"}:TEX_FN[x]?{k:"f",v:x}:{k:"l",v:x}))}else t.push({k:"w",v:w})}
+      else for(const c of w)t.push({k:"l",v:c})}
+    else if(TEX_SYM[w])t.push({k:"s",v:w});else t.push({k:w})}
+  return/^\s*$/.test(s.slice(at))?t:null}
+function texExpr(s){let lab="";const lb=s.match(/^\s*([a-z]{1,2})(?:_?(\d+)|_([a-z]{1,3}))\s*=(?=.)/i);if(lb){lab=lb[1]+"_{"+(lb[2]||lb[3])+"}=";s=s.slice(lb[0].length)}   // x1=…, a_1=…, P_b=…
+  const t=texToks(s);if(!t||!t.length)return null;let i=0,bar=0;
+  const bad=()=>{throw 0},is=(...k)=>i<t.length&&k.includes(t[i].k),num=v=>v.replace(/[.,]/,"{,}").replace(/^\d{5,}/,d=>d.replace(/\B(?=(\d{3})+$)/g,"\\,")),
+    starts=()=>is("n","l","s","w","f","√","(")||is("|")&&!bar;
+  const bare=a=>a.length===1&&a[0].p?a[0].p:a.map(x=>x.t).join("");
+  function atom(){const x=t[i++];if(!x)bad();
+    if(x.k==="n"){const a=t[i],b=t[i+1],c=t[i+2];   // liczba mieszana: 8 1/3
+      if(a&&a.k==="n"&&a.sp&&b&&b.k==="/"&&c&&c.k==="n"&&+a.v<+c.v&&/^\d+$/.test(x.v+a.v+c.v)){i+=3;return{t:x.v+"\\frac{"+a.v+"}{"+c.v+"}"}}
+      if(a&&a.k==="n")bad();return{t:num(x.v)}}
+    if(x.k==="l")return{t:x.v};
+    if(x.k==="w")return{t:"\\text{ "+x.v+"}"};
+    if(x.k==="s"){if(x.v==="°"||x.v==="%")bad();return{t:TEX_SYM[x.v]+" "}}
+    if(x.k==="("){const b=bar;bar=0;const e=sum();bar=b;if(!is(")"))bad();i++;return{t:"\\left("+e+"\\right)",p:e}}
+    if(x.k==="|"){bar++;const e=sum();bar--;if(!is("|"))bad();i++;return{t:"\\left|"+e+"\\right|"}}
+    if(x.k==="√"){const a=atom();return{t:"\\sqrt{"+(a.p||a.t)+"}"}}
+    if(x.k==="f"){let pw="";if(is("^")){i++;const a=atom();pw="^{"+(a.p||a.t)+"}"}const a=power();return{t:TEX_FN[x.v]+pw+" "+a.t}}
+    bad()}
+  function power(){let a=atom();
+    while(is("^")||t[i]&&t[i].k==="s"&&/[°%]/.test(t[i].v)){
+      if(!is("^")){a={t:a.t+TEX_SYM[t[i++].v]};continue}
+      i++;const neg=is("-");if(neg)i++;const e=atom();a={t:(/^\\(sqrt|frac)/.test(a.t)?"\\left("+a.t+"\\right)":a.t)+"^{"+(neg?"-":"")+(e.p||e.t)+"}"}}
+    return a}
+  function prod(){let out="",run=[power()];
+    for(;;){
+      if(is("/")){i++;const neg=is("-");if(neg)i++;const d=power();run=[{t:"\\frac{"+bare(run)+"}{"+(neg?"-":"")+(d.p||d.t)+"}"}]}
+      else if(is("*")){i++;out+=run.map(x=>x.t).join("")+"\\cdot ";const neg=is("-");if(neg)i++;const d=power();run=[neg?{t:"(-"+d.t+")"}:d]}
+      else if(starts()){const d=power(),l=run[run.length-1];if(/^\d/.test(d.t)&&/[\d}]$/.test(l.t))bad();run.push(d)}
+      else return out+run.map(x=>x.t).join("")}}
+  function sum(){let o="";if(is("-","+","±"))o+=t[i++].k.replace("±","\\pm ");o+=prod();
+    while(is("+","-","±")){o+=t[i++].k.replace("±","\\pm ");o+=prod()}return o}
+  try{let o=lab+sum();
+    while(i<t.length){if(!TEX_REL[t[i].k])bad();o+=TEX_REL[t[i++].k]+sum()}
+    return o}catch(e){return null}}
+/* jeden wynik: wyrażenie albo punkt / przedział / suma przedziałów, także z nazwą (S=(1;2)) */
+const texSplit=(s,sep)=>{const o=[""];let d=0;for(const c of s){if("([".includes(c))d++;else if(")]".includes(c))d--;if(!d&&sep.includes(c))o.push("");else o[o.length-1]+=c}return o};
+function texPairs(s){const out=[];let d=0,a=0;
+  for(let i=0;i<s.length;i++){if("([".includes(s[i])){if(!d++)a=i}else if(")]".includes(s[i])){if(--d)continue;
+      const q=s.slice(a+1,i),semi=texSplit(q,";"),e=semi.length>1?semi:texSplit(q,",");if(e.length!==2&&!(semi.length===3))return null;
+      const x=e.map(texExpr);if(x.includes(null))return null;out.push("\\left"+s[a]+x.join(";\\,")+"\\right"+s[i])}
+    else if(!d&&!/[\s∪u]/i.test(s[i]))return null}
+  return d||!out.length||texSplit(s,"∪uU").length!==out.length?null:out.join("\\cup ")}
+function texItem(s){s=s.trim().replace(/\.$/,"");
+  const m=s.match(/^(?:([a-z]{1,2})(?:_?(\d+))?\s*([=∈])|([a-z](?=\()))?\s*([(\[].*[)\]])$/i),p=m&&texPairs(m[5]);
+  return p?(m[1]?m[1]+(m[2]?"_{"+m[2]+"}":"")+(m[3]==="="?"=":"\\in "):m[4]||"")+p:texExpr(s)}
+function texAnswer(raw){const l=answerItems(texSplit(tidyUser(raw).replace(/,(?=\s*[^\s\d])/g,"\u0001"),"\u0001").join(";").replace(/\u0001/g,",")).map(x=>texItem(x.val));return l.length&&l.every(x=>x!==null)?l:null}
+function previewHTML(raw){if(!String(raw).trim())return"";const l=texAnswer(raw),n=c=>raw.split(c).length-1;
+  if(!l)return'<span class="pvx">'+(n("(")+n("[")!==n(")")+n("]")&&!/[<>]/.test(raw)?"Sprawdź nawiasy – któregoś brakuje.":/\d,\d+,\d/.test(raw)?"Nie wiem, który przecinek rozdziela liczby. Oddziel je średnikiem.":"Nie umiem jeszcze odczytać tego zapisu.")+"</span>";
+  return"Odczytano: "+l.map(x=>"$"+x.replace(/</g,"\\lt ").replace(/>/g,"\\gt ")+"$").join(" <i>oraz</i> ")+(/^\s*[-−–]?\d+,\d+\s*$/.test(raw)?"<small>To jedna liczba. Kilka wyników oddziel średnikiem.</small>":"")}
+let pvSeq=0,pvT=0;
+const pvBox=()=>'<div class="pv" id="pv" hidden></div>';
+/* wzór składany jest obok i podmieniany dopiero gotowy – bez migania surowego LaTeX-a */
+function showPreview(f,now){const box=$("pv");if(!box||!f)return;clearTimeout(pvT);const n=++pvSeq;
+  if(f.disabled||!f.value.trim()){box.hidden=true;clearMath(box);box.textContent="";return}
+  pvT=setTimeout(()=>{if(!box.isConnected||n!==pvSeq)return;const k=f.classList.contains("blk")?+f.dataset.b+1:0,h=(k?"<b>Miejsce "+k+".</b> ":"")+previewHTML(f.value);
+    if(h.includes("$")&&!(window.MathJax&&MathJax.typesetPromise))return;
+    const s=document.createElement("div");s.className="pvn";s.innerHTML=h;box.append(s);box.hidden=false;
+    mjQueue=mjQueue.then(()=>{if(s.isConnected&&n===pvSeq&&h.includes("$"))return MathJax.typesetPromise([s])}).catch(()=>{}).then(()=>{
+      if(n!==pvSeq){clearMath(s);s.remove();return}
+      [...box.children].forEach(x=>{if(x!==s){clearMath(x);x.remove()}});s.className=""})},now?0:180)}
+const PV_IN="input#sIn,input#xIn,input.blk";
+function bindPreview(){["input","focusin"].forEach(ev=>$("studyBody").addEventListener(ev,e=>{if(e.target.matches(PV_IN)&&(ev==="input"||e.target.classList.contains("blk")))showPreview(e.target)}))}
+const NEAR_TXT="Na maturze podaj wynik dokładny, chyba że polecenie każe zaokrąglić.";
 function sameAnswer(user,correct){
-  const a=normAns(user),b=normAns(correct); if(!a) return false; if(a===b) return true;
-  const x=numVal(a),y=numVal(b); return x!==null&&y!==null&&Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x),Math.abs(y))}
+  const b=normAns(correct);return[normAns(user),normAns(user,true)].some(a=>sameNorm(a,b))}
+function sameNorm(a,b){if(!a)return false;if(a===b)return true;
+  const x=numVal(a),y=numVal(b);return x!==null&&y!==null&&Math.abs(x-y)<=1e-9*Math.max(1,Math.abs(x),Math.abs(y))}
 
 /* =====================================================================
    4. POSTĘP („Zrobione”): localStorage (bez kont; synchronizacja między urządzeniami – sekcja 7e)
@@ -689,16 +797,16 @@ function renderStudy(){
    +'<div class="d" style="margin-top:6px">'+(pfParts(t)?questionHTML(t,"data-pf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd"){h+=["A","B","C","D"].map(k=>'<button class="optb" data-opt="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("")}
   else if(t.type==="pf"){const n=t.answer.split(",").length;if(!pfParts(t))for(let k=0;k<n;k++)h+='<div class="pfr"><span>Stwierdzenie '+(k+1)+':</span><div class="seg" data-pf="'+k+'"><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div></div>';h+='<div class="btns"><button class="pri" id="sCheck">Sprawdź</button></div>'}
-  else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
-  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="'+aiHint("wskaże błąd albo poprowadzi dalej")+'" autocapitalize="off" spellcheck="false"></textarea>')+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
+  else if(t.type==="open"&&bl){h+=blankHint(bl)+(bl.letters?"":pvBox()+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>")+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
+  else if(t.type==="open"){h+='<input type="text" class="sinp" id="sIn" placeholder="Wpisz wynik, np. 3/4 lub √3 lub (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'+pvBox()+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="'+aiHint("wskaże błąd albo poprowadzi dalej")+'" autocapitalize="off" spellcheck="false"></textarea>')+aiPrivHTML()+'<div class="btns"><button class="pri" id="sCheck">Sprawdź</button><button id="sSkip">Nie wiem</button></div>'}
   else if(t.type==="proof"){h+=aiField('<textarea class="sinp swk" id="sWork" rows="4" placeholder="Wpisz swój dowód (lub to, do czego udało się dojść) – AI go oceni; możesz też porównać sam z rozwiązaniem" autocapitalize="off" spellcheck="false"></textarea>')+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-ins="'+i+'">'+esc(b[0])+"</button>").join("")+'</div>'+aiPrivHTML()+'<div class="btns"><button class="pri" id="sAi">Oceń z AI</button></div><details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   h+='<div id="sFb"></div>'+studyRep(t)+"</div>";setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;if(t.type==="open"||t.type==="proof")aiCheck();const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
-function finishItem(ok,fbHTML){
+function finishItem(ok,fbHTML,near){
   const t=S.list[S.i];S.answered=true;if(!S.rs){S.res.push({t,ok});recordResult(t.id,ok)}   // S.rs – odtwarzanie po odświeżeniu
-  document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);
+  document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);pvSeq++;if($("pv"))$("pv").hidden=true;
   const sim=similarTo(t,SIM_STUDY,new Set(S.list.map(x=>x.id)));S.sim=sim.map(x=>x.t);
-  $("sFb").innerHTML='<div class="fb '+(ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
+  $("sFb").innerHTML='<div class="fb '+(near?"near":ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
    +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button>"+(sim.length?'<button id="sSim"'+(ok?"":' class="simw"')+">Poćwicz podobne ("+sim.length+")</button>":"")+"</div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
 function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();S.fin={k:"abcd",v:k};
   document.querySelectorAll(".optb").forEach(b=>{b.disabled=true;if(b.dataset.opt===good)b.classList.add("good");else if(b.dataset.opt===k)b.classList.add("bad")});
@@ -707,22 +815,23 @@ function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim())
   if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}S.fin={k:"pf"};
   const ok=got.every((v,i)=>v===want[i]);document.querySelectorAll("#sCheck").forEach(b=>b.disabled=true);document.querySelectorAll("tr[data-pf]").forEach((r,k)=>{r.classList.add(got[k]===want[k]?"good":"bad");r.querySelectorAll("button").forEach(x=>x.disabled=true)});
   finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t))}
-function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,ok=!skip&&c===good.length;
-  ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
-  let fb=(ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
+function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,near=!skip&&isNear(t,vals),ok=!skip&&(near||c===good.length);
+  ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":near?"near":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
+  let fb=(near?"<b>Prawie!</b> Dobre wartości, ale podane w przybliżeniu. "+NEAR_TXT+" ":ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
-  finishItem(ok,fb)}
+  finishItem(ok,fb,near)}
 function selfCheck(ok){S.fin={k:"self",ok};document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.")}
 function overrideUI(){const b=$("sOverride");document.querySelector("#sFb .fb").className="fb good";if(b)b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku."}
-function checkOpen(skip){S.fin={k:"open",skip};if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const ok=!skip&&checkAnswer(v,t.answer);
+function checkOpen(skip){S.fin={k:"open",skip};if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const vd=skip?"":answerVerdict(v,t.answer),near=vd==="near",ok=!!vd;
   $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip").forEach(b=>b.disabled=true);   // przyciski matematyczne dalej działają w polu rozwiązania
-  let fb=ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
+  let fb=near?"<b>Prawie!</b> Dobra wartość, ale to przybliżenie. Dokładny wynik: ":ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
   const al=answerLines(t.answer).split("\n");
   fb+=al.length>1?rich(al.join("\n")):'<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
   if(!ok&&!skip)fb+='<div class="ovr">Twój wynik: <b>'+esc(v||"(pusto)")+'</b>. Jeśli to ta sama wartość, tylko zapisana inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
+  if(near)fb+='<div class="nrt">'+NEAR_TXT+"</div>";
   if(!ok)fb+=aiBarHTML(!!(String($("sWork").value).trim()||String(v).trim()));
-  finishItem(ok,fb)}
-function insertMath(i,id){const inp=id&&id.nodeType?id:$(id||"sIn"),b=MATH_BUTTONS[i],s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+b[1]+inp.value.slice(e);const p=s+b[1].length-b[2];inp.focus();inp.setSelectionRange(p,p)}
+  finishItem(ok,fb,near)}
+function insertMath(i,id){const inp=id&&id.nodeType?id:$(id||"sIn"),b=MATH_BUTTONS[i],s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+b[1]+inp.value.slice(e);const p=s+b[1].length-b[2];inp.focus();inp.setSelectionRange(p,p);if(inp.matches(PV_IN))showPreview(inp)}
 function renderSummary(){
   const good=S.res.filter(r=>r.ok).length,bad=S.res.filter(r=>!r.ok);
   let h='<div class="shd"><b>Podsumowanie</b><button id="sExit">Zamknij</button></div><div class="sum">Dobrze zrobione: '+good+" / "+S.res.length+"</div>";
@@ -736,6 +845,7 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
   addEventListener("resize",()=>{if(HV&&!X)document.querySelectorAll("#studyBody .hch").forEach(el=>{const lv=el.dataset.lv;if(el.clientWidth===el._w)return;drawTrend(el,loadHist().filter(x=>sheetOf(x).level===lv).sort(histCmp),lv)})});
   $("goRev").onclick=()=>{const l=reviewTasks();if(l.length)startStudy(shuffled(l))};
   $("goRes").onclick=()=>{X=loadExam();if(X)openExam();else updExamBtn()};
+  bindPreview();
   $("studyBody").addEventListener("input",e=>{if(!X||X.done)return;
     if(e.target.id==="xIn"){X.ans[X.ids[X.i]]=e.target.value;saveExamSoon();markNav()}
     else if(e.target.id==="xWork"){(X.work||(X.work={}))[X.ids[X.i]]=e.target.value;saveExamSoon()}
@@ -884,14 +994,14 @@ function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xI
    +'<div class="d">'+(pf?questionHTML(t,"data-xpf"):rich(t.question,bl&&!bl.below?k=>blankHTML(bl,k,av[k]):null)+(t.type==="abcd"?"":optionsHTML(t)))+"</div>";
   if(t.type==="abcd")h+=["A","B","C","D"].map(k=>'<button class="optb'+(a===k?" sel":"")+'" data-xo="'+k+'"><b>'+k+".</b><span>"+(t.options?esc(t.options[k]):"(zobacz rysunek w treści)")+"</span></button>").join("");
   else if(t.type==="pf"&&!pf)h+=t.answer.split(",").map((_,k)=>'<div class="pfr" data-xpf="'+k+'"><span>Stwierdzenie '+(k+1)+':</span><button data-v="P" aria-pressed="false">P</button><button data-v="F" aria-pressed="false">F</button></div>').join("");
-  else if(t.type==="open"&&bl)h+=blankHint(bl,av)+(bl.letters?"":'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
-  else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'"><div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"
+  else if(t.type==="open"&&bl)h+=blankHint(bl,av)+(bl.letters?"":pvBox()+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>");
+  else if(t.type==="open")h+='<input type="text" class="sinp" id="xIn" placeholder="Wpisz wynik, np. 3/4 lub x=2 lub x=-1 albo (-2,5)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="'+esc(a||"")+'">'+pvBox()+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"
     +aiField('<textarea class="sinp swk" id="xWork" rows="4" placeholder="'+aiHint("")+'" autocapitalize="off" spellcheck="false">'+esc((X.work&&X.work[t.id])||"")+"</textarea>")+aiPrivHTML(true);
   else if(t.type==="proof")h+=aiField('<textarea class="sinp" id="xIn" rows="6" placeholder="Wpisz dowód (lub to, do czego udało się dojść). Po zakończeniu arkusza oceni go AI – punkty możesz też ustawić sam.">'+esc(a||"")+'</textarea>')+'<div class="mb">'+MATH_BUTTONS.map((b,i)=>'<button data-xins="'+i+'">'+esc(b[0])+"</button>").join("")+"</div>"+aiPrivHTML(true);
   h+='<div class="btns"><button id="xPrev"'+(X.i?"":" disabled")+'>← Poprzednie</button><button class="pri" id="xNext">'+(X.i+1<X.ids.length?"Następne →":'Zakończ<span class="xl"> i sprawdź</span>')+"</button></div></div>";
   setHTML($("studyBody"),h);
   if(t.type==="pf"&&Array.isArray(a))document.querySelectorAll("[data-xpf]").forEach((r,k)=>r.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===a[k])));
-  typeset($("studyBody"));$("study").scrollTop=0;
+  typeset($("studyBody"));$("study").scrollTop=0;showPreview(document.querySelector("input#xIn"),true);
   const cur=document.querySelector('.xnav [aria-current="true"]');if(cur){const nv=cur.parentNode;nv.scrollLeft=cur.offsetLeft-nv.clientWidth/2+cur.offsetWidth/2}}
 function confirmEnd(b){const n=X.ids.filter(id=>!xAnswered(id)&&byId[id].type!=="proof").length;
   if(!b.dataset.arm){const old=b.innerHTML;b.dataset.arm=1;b.textContent=n?"Na pewno? Bez odpowiedzi: "+n:"Na pewno zakończyć?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.innerHTML=old;b.classList.remove("dng")}},4000);return}
@@ -934,7 +1044,9 @@ function scoreHTML(){const sh=sheetOf(X),[p,m]=examTotals();
   return'<div class="sum">Wynik: <span id="xTot">'+p+" / "+m+" pkt ("+pc+'%)</span> <span id="xPass">'+passHTML(sh.level,pc)+'</span></div><p class="xmeta" id="xAdj">'+adjText(sh,p,m)+"</p>"}
 function showScore(){const s=$("xScore");if(!s||!X||!X.done)return;s.innerHTML=scoreHTML();$("xAiSt").innerHTML=aiExamStatus();$("xRev").disabled=aiWaits(X)}
 const cardClass=id=>aiWaits(X,id)?"wait":(X.pts[id]||0)>=byId[id].points?"ok":"bad";
-function cardMark(id){const pt=X.pts[id]||0;return aiWaits(X,id)?"AI ocenia…":pt>=byId[id].points?"dobrze":pt>0?"częściowo":X.auto[id]===null&&!(X.ai&&X.ai[id])?"do samooceny":"źle"}
+/* arkusz: przybliżenie nie dostaje punktów samo – decyduje AI albo uczeń */
+const examNear=id=>!(X.ai&&X.ai[id])&&X.auto[id]===false&&(X.pts[id]||0)<byId[id].points&&isNear(byId[id],X.ans[id]);
+function cardMark(id){const pt=X.pts[id]||0;return aiWaits(X,id)?"AI ocenia…":examNear(id)?"przybliżenie":pt>=byId[id].points?"dobrze":pt>0?"częściowo":X.auto[id]===null&&!(X.ai&&X.ai[id])?"do samooceny":"źle"}
 function showCard(id){const c=document.querySelector('.xr[data-xr="'+CSS.escape(id)+'"]');if(!c)return;
   c.classList.remove("ok","bad","wait");c.classList.add(cardClass(id));c.querySelector(".src").textContent=cardMark(id);
   const s=c.querySelector("select[data-xp]");s.value=String(X.pts[id]||0);s.disabled=aiWaits(X,id)}
@@ -957,6 +1069,7 @@ function renderExamResult(){const sh=sheetOf(X),used=(X.end||Date.now())-X.start
      +(X.work&&X.work[id]&&String(X.work[id]).trim()?'<div class="xa"><b>Twoje rozwiązanie:</b><div class="awk">'+esc(X.work[id])+"</div></div>":"")
      +'<div class="aiw" data-ai="'+esc(id)+'">'+(X.ai&&X.ai[id]?aiHTML(X.ai[id],t.points):"")+"</div>"
      +(t.type==="proof"?"":'<div class="xa"><b>Poprawna:</b> '+answerHTML(t)+"</div>")
+     +(examNear(id)?'<div class="xa nrt"><b>Prawie!</b> Dobra wartość, ale to przybliżenie. '+NEAR_TXT+" Liczbę punktów możesz zmienić u góry tej karty.</div>":"")
      +(t.type==="open"&&!(blankParts(t)||{}).letters&&au===false&&a&&String(a).trim()&&pt<t.points?'<div class="ovr"><button data-xsame="'+esc(id)+'">To samo, tylko inny zapis – zaliczam</button></div>':"")
      +'<details><summary>Treść i rozwiązanie</summary><div class="d">'+questionHTML(t,"data-none")+'</div><div class="ans">'+solutionHTML(t)+"</div></details></div>"});
   setHTML($("studyBody"),h);$("study").scrollTop=0;typesetResult()}
@@ -2168,7 +2281,7 @@ function saveView(){let v={};
 function restoreStudy(v){const ok=id=>!!byId[id],cur=v.ids[v.i],list=v.ids.filter(ok).map(id=>byId[id]);if(!list.length)return;
   startStudy(list);S.i=v.ids.slice(0,v.i).filter(ok).length;S.res=v.res.filter(r=>ok(r[0])).map(r=>({t:byId[r[0]],ok:r[1]}));renderStudy();
   if(!ok(cur))return;   // podsumowanie albo zadanie usunięte z bazy
-  if($("sIn"))$("sIn").value=v.in;if($("sWork"))$("sWork").value=v.work;
+  if($("sIn")){$("sIn").value=v.in;showPreview($("sIn"),true)}if($("sWork"))$("sWork").value=v.work;
   document.querySelectorAll("#studyBody .blk").forEach((b,k)=>{b.value=v.blk[k]||""});
   document.querySelectorAll("#studyBody [data-pf]").forEach((g,k)=>g.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v.pf[k])));
   const f=v.fin,last=S.res[S.res.length-1];if(!f)return;
@@ -2178,7 +2291,7 @@ function restoreStudy(v){const ok=id=>!!byId[id],cur=v.ids[v.i],list=v.ids.filte
   finally{S.rs=false}
   if(!S.answered){S.res.pop();return}
   if(f.ov)overrideUI();if(v.ai)aiStudyShow(v.ai);
-  if(last&&last.ok)document.querySelector("#sFb .fb").className="fb good"}
+  if(last&&last.ok){const fb=document.querySelector("#sFb .fb.bad");if(fb)fb.className="fb good"}}
 function restoreView(){const v=sess.get(VIEW_KEY),nav=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];sess.set(VIEW_KEY,{});
   if(!v.m||location.hash&&!(nav&&nav.type==="reload"))return;   // link do zadania otwarty w tej samej karcie
   try{
