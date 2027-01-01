@@ -26,16 +26,22 @@ export default async function ({ w, p }) {
   w.ok("podgląd znaczy to samo co wpisany wynik", !roz.length, roz);
   const pisz = (sel, v) => p.ev(`(()=>{const f=document.querySelector(${JSON.stringify(sel)});f.focus();f.value=${JSON.stringify(v)};f.dispatchEvent(new Event("input",{bubbles:true}))})()`);
   const pv = () => p.ev(`(()=>{const b=$("pv");return{widac:!b.hidden,txt:b.textContent,wzory:b.querySelectorAll("mjx-container").length,ile:b.children.length,szer:b.getBoundingClientRect().right<=innerWidth}})()`);
-  await p.ev(`startStudy([byId[${JSON.stringify(id)}]])`); w.ok("puste pole: bez podglądu", !(await pv()).widac);
+  await p.ev(`startStudy([byId[${JSON.stringify(id)}]])`); const gora = () => p.ev(`Math.round(document.querySelector("#studyBody .mb").getBoundingClientRect().top+$("study").scrollTop)`), g0 = await gora(), v0 = await pv();
+  w.ok("puste pole: bez podglądu, na telefonie miejsce na niego", p.dotyk ? v0.widac && v0.txt.includes("Tu zobaczysz") : !v0.widac, v0);
   for (const v of ["1", "1/", "1/2", "1/2√3; x=-3"]) await pisz("#sIn", v);
   await p.az(`$("pv").querySelectorAll("mjx-container").length===2&&$("pv").children.length===1`); const v1 = await pv();
   w.ok("szybkie pisanie: podgląd ostatniego zapisu, wzory złożone", v1.widac && v1.wzory === 2 && v1.ile === 1 && !v1.txt.includes("$") && v1.szer, v1);
+  if (p.dotyk) {
+    const g = [g0, await gora()]; for (const [v, t] of [["-3,3", "jedna liczba"], ["-0,5,1", "Nie wiem"], ["√(2", "nawiasy"], ["x=-1234/5678√3; x=1234/5678√3; x=98765/4321", "oraz"]]) { await pisz("#sIn", v); await p.az(`$("pv").textContent.includes(${JSON.stringify(t)})&&$("pv").children.length===1`); g.push(await gora()); }
+    w.ok("telefon: podgląd nie przesuwa przycisków, długi wzór się mieści", Math.max(...g) - Math.min(...g) <= 1 && (await pv()).szer && await p.ev("$('study').scrollWidth<=innerWidth"), g);
+  }
   await pisz("#sIn", "√(2"); await p.az(`$("pv").textContent.includes("nawiasy")`); w.ok("brak nawiasu: podpowiedź", (await pv()).txt.includes("Sprawdź nawiasy"));
   await pisz("#sIn", "-3,3"); await p.az(`$("pv").textContent.includes("jedna liczba")`); w.ok("sam przecinek: uwaga o średniku", (await pv()).txt.includes("średnikiem"), await pv());
   await pisz("#sIn", ""); await p.klik('[data-ins="4"]'); await p.az(`$("pv").querySelector("mjx-container")`); w.ok("przycisk matematyczny odświeża podgląd", (await pv()).wzory === 1, await pv());
   await pisz("#sIn", "34,71"); await p.klik("#sCheck"); await new Promise(r => setTimeout(r, 400)); w.ok("po sprawdzeniu podgląd znika", !(await pv()).widac); await p.ev("closeStudy()");
   await p.ev(`startStudy([TASKS.find(t=>{const b=blankParts(t);return b&&!b.letters})])`); await pisz('.blk[data-b="1"]', "3/4"); await p.az(`$("pv").querySelector("mjx-container")`);
-  w.ok("luki: podgląd mówi, którego miejsca dotyczy", (await pv()).txt.includes("Miejsce 2"), await pv()); await p.ev("closeStudy()");
+  w.ok("luki: podgląd mówi, którego miejsca dotyczy", (await pv()).txt.includes("Miejsce 2"), await pv());
+  if (p.dotyk) w.ok("telefon: podgląd jest tuż pod linią z luką", await p.ev(`document.querySelector('.blk[data-b="1"]').closest(".ln").nextElementSibling===$("pv")`)); await p.ev("closeStudy()");
 
   /* arkusz: dopisek zamiast punktów, punkty można ustawić */
   await p.ev(`(()=>{const t=byId[${JSON.stringify(id)}];startExam(SHEET_LIST.find(s=>s.sheet===t.sheet&&s.level===t.level).k);X.ans[t.id]="34,71";X.i=X.ids.indexOf(t.id);renderExam()})()`);
