@@ -29,6 +29,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Matura mat.">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>/* motyw i wielkość tekstu z ustawień przed pierwszym rysowaniem (reszta: sekcja 9b4 w src/app.js) */
+try{var u=JSON.parse(localStorage.getItem("cke_ustawienia_v1"))||{},r=document.documentElement;if(u.theme==="light"||u.theme==="dark")r.setAttribute("data-theme",u.theme);if(u.font===112||u.font===125)r.style.fontSize=u.font+"%";if(u.app===false)r.classList.add("noapp")}catch(e){}</script>
 <style>
 {{STYLES}}</style>
 </head>
@@ -37,6 +39,7 @@
 <h1>Zadania maturalne z matematyki</h1>
 <p class="sub"><span class="big">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne</span><span class="sml">Arkusze CKE</span> 2015–2026 · <span id="tot"></span></p>
 <div class="cd" id="cd" hidden role="timer" aria-live="off"><b id="cdN"></b><span><span id="cdT"></span><small id="cdD"></small></span></div>
+<div class="gl" id="gl" hidden><div><b id="glT"></b><span id="glS"></span></div><div class="pbar"><i id="glB"></i></div></div>
 <section class="start" aria-label="Zacznij">
 <button type="button" class="stb pri" id="goStudy" aria-haspopup="dialog"><b>Ucz się</b><span>losowe zadania z wybranego działu</span></button>
 <button type="button" class="stb" id="goExam" aria-haspopup="dialog"><b>Rozwiąż arkusz</b><span>prawdziwy CKE albo losowy, na czas</span></button>
@@ -46,7 +49,7 @@
 </section>
 <details class="about" id="about"><summary>O stronie</summary>
 <p class="avail"><b>Arkusze CKE z lat 2015–2026 w jednym miejscu.</b> Na stronie są zadania z arkuszy maturalnych CKE z matematyki: głównych, dodatkowych, poprawkowych, próbnych i przykładowych, z formuły 2023 i 2015, na poziomie podstawowym i rozszerzonym. Ostatnio dodane: arkusze rozszerzone z lat 2015–2019. Naciśnij „Rozwiąż arkusz”, aby zrobić na czas cały arkusz CKE albo losowy arkusz z zadań z różnych matur.</p>
-<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); „Resetuj zrobione” czyści je wszystkie. Chcesz mieć ten sam postęp na telefonie i komputerze? Użyj przycisku „Synchronizacja”. <button type="button" class="lnk" data-priv>Prywatność – co i dokąd jest wysyłane</button></p>
+<p class="note">Treść, wzory (LaTeX), odpowiedzi i rozwiązania wyciągnięto automatycznie z arkuszy CKE i zasad oceniania. Dział, temat i trudność przypisał skrypt. Zadania, które powtarzają się w arkuszach obu formuł, występują tylko raz (plakietka „formuła 2015 · 2023”) i są widoczne w filtrze każdej z nich. Zauważyłeś błąd? Użyj „Zgłoś błąd” przy zadaniu. Zaznaczenia „Zrobione” zapisują się automatycznie w tej przeglądarce (bez konta); wyczyścisz je w „Ustawieniach”. Chcesz mieć ten sam postęp na telefonie i komputerze? Naciśnij „Ustawienia” → „Synchronizacja”. <button type="button" class="lnk" data-priv>Prywatność – co i dokąd jest wysyłane</button></p>
 </details>
 
 <section class="appb" id="appBox" aria-labelledby="appH"><div class="appt"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><b id="appH">Aplikacja na telefon</b><span>Działa bez internetu i zapisuje postęp w telefonie.</span></div></div>
@@ -64,7 +67,7 @@
 </div>
 <div class="sel"><label>Arkusz<select id="fA"></select></label><label>Dział<select id="fD"></select></label><label>Temat<select id="fM"></select></label></div>
 </div>
-<div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span><button type="button" class="rd" id="rstDone" title="Usuwa oznaczenie „Zrobione” ze wszystkich zadań (zapis w tej przeglądarce)">Resetuj zrobione</button></span></div>
+<div class="stat"><span class="cnt" id="cnt"></span><span class="prw"><span class="pr" id="prog" aria-live="polite"></span></span></div>
 <div class="pbar"><i id="pb"></i></div>
 <details class="secp" id="secp"><summary id="secS">Postęp w działach</summary><p class="secn">Zrobione zadania i skuteczność w trybie nauki i w arkuszach na czas (ostatnia próba każdego zadania), w zakresie wybranej formuły i poziomu. Kliknij dział, aby pokazać jego zadania.</p><div id="secT"></div></details>
 </section>
@@ -74,7 +77,7 @@
 <div class="more"><button id="more" hidden>Pokaż więcej</button></div>
 </main>
 <footer class="ftr">Kontakt: <button type="button" class="lnk" id="mailBtn">pokaż adres e-mail</button><noscript>(adres widoczny po włączeniu JavaScriptu)</noscript> · <button type="button" class="lnk" data-priv>Prywatność</button></footer>
-<button type="button" class="syb" id="syGo">Synchronizacja</button>
+<button type="button" class="syb" id="goSet" aria-haspopup="dialog"><span aria-hidden="true">⚙</span>Ustawienia</button>
 <a class="wzory" href="wybrane_wzory_matematyczne.pdf" target="_blank" rel="noopener" title="Wybrane wzory matematyczne (CKE) – otwiera PDF w nowej karcie">📐 Karta wzorów</a>
 <button class="totop" id="toTop" hidden aria-label="Wróć na górę do filtrów">↑ Filtry</button>
 
@@ -100,6 +103,7 @@
 <label class="goc"><input type="checkbox" id="goC"> bez zadań spoza podstawy programowej 2023</label></div>
 <div id="goX"><div class="gof"><b id="goRT">Rodzaj arkusza</b><div class="seg" id="goR" role="group" aria-labelledby="goRT"></div></div>
 <div id="goSW"><label for="goSh">Arkusz</label><select id="goSh"></select></div></div>
+<label class="goc" id="goZW"><input type="checkbox" id="goZ"> <span>bez zegara – rozwiązuję bez limitu czasu</span></label>
 <label class="goc" id="goGW"><input type="checkbox" id="goG"> miejsce na obliczenia (kratka pod zadaniami)</label>
 <label class="goc" id="goKW"><input type="checkbox" id="goK2"> karta odpowiedzi na końcu arkusza</label>
 <div id="goMW"><label for="goM">Nazwa wydruku (nieobowiązkowa)</label><input type="text" id="goM" maxlength="60" autocomplete="off" enterkeyhint="done"></div>
@@ -114,6 +118,12 @@
 <div class="mbg" id="syBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="syT">
 <h3 id="syT">Synchronizacja między urządzeniami</h3><div class="st" id="sySt" role="status"></div><div id="syBody"></div>
 <div class="btns syend"><button id="syClose">Zamknij</button></div></div></div>
+
+<div class="mbg" id="seBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="seT">
+<h3 id="seT">Ustawienia</h3>
+<section class="sesy" id="seSy" aria-labelledby="seSyT"><div><b id="seSyT">⇄ Synchronizacja</b><span id="seSyS"></span></div><button type="button" class="pri" id="syGo" aria-haspopup="dialog"></button></section>
+<p class="appn">Poniższe ustawienia zapisują się od razu, tylko na tym urządzeniu.</p><div id="seBody"></div><input type="file" id="bkF" accept=".json,application/json" hidden>
+<div class="btns mend"><span class="st" id="seSt" role="status"></span><button class="pri" id="seClose">Gotowe</button><button id="seDef">Przywróć domyślne</button></div></div></div>
 
 <div class="mbg" id="aiBg" hidden><div class="modal priv" role="dialog" aria-modal="true" aria-labelledby="aiT">
 <h3 id="aiT">Zanim oceni Cię AI</h3>
@@ -133,12 +143,12 @@
 <h4>Administrator danych</h4>
 <p>Administratorem danych osobowych jest <b>Patryk J</b>, autor strony. Kontakt: adres e-mail w stopce strony.</p>
 <h4>Na Twoim urządzeniu</h4>
-<p>Zrobione zadania, wyniki, arkusze z odpowiedziami, filtry i informacja o akceptacji zasad oceny AI są w pamięci przeglądarki. Usuniesz je, czyszcząc dane tej strony w przeglądarce.</p>
+<p>Zrobione zadania, wyniki, arkusze z odpowiedziami, filtry, dzienny cel, ustawienia i informacja o akceptacji zasad oceny AI są w pamięci przeglądarki. Usuniesz je w „Ustawieniach” („Czyszczenie danych”) albo czyszcząc dane tej strony w przeglądarce. Kopia zapasowa to plik, który zostaje u Ciebie – nigdzie go nie wysyłamy.</p>
 <h4>Ocena AI</h4>
 <p>Do oceny wysyłane są: treść zadania z rozwiązaniem, Twój wynik i wpisane przez Ciebie obliczenia lub dowód. Trafiają na serwer strony w <b>Cloudflare</b>, gdzie ocenia je model AI (usługa Workers AI). Nie wysyłamy identyfikatora ani danych o Tobie.</p>
 <ul><li>Nic nie jest wysyłane, dopóki nie zaakceptujesz zasad oceny AI. To Twoja zgoda (art. 6 ust. 1 lit. a RODO); możesz ją wycofać w każdej chwili przyciskiem poniżej.</li>
 <li>W trybie nauki treść jest wysyłana po naciśnięciu „Oceń z AI”.</li>
-<li>W arkuszu na czas, jeśli zasady są już zaakceptowane, <b>automatycznie po jego zakończeniu</b> – gdy przy niezaliczonym zadaniu otwartym jest wpisany wynik lub obliczenia albo przy dowodzie jest wpisana treść.</li>
+<li>W arkuszu na czas, jeśli zasady są już zaakceptowane, <b>automatycznie po jego zakończeniu</b> – gdy przy niezaliczonym zadaniu otwartym jest wpisany wynik lub obliczenia albo przy dowodzie jest wpisana treść. Możesz to wyłączyć w „Ustawieniach”.</li>
 <li>Gotowa ocena jest w pamięci serwera ok. 15 minut. Wpisanej treści nie zapisujemy. Według <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" target="_blank" rel="noopener">zasad Cloudflare</a> usługa nie przechowuje jej po udzieleniu odpowiedzi i nie uczy na niej modeli.</li>
 <li>Cloudflare przetwarza dane w imieniu autora strony, także poza Europejskim Obszarem Gospodarczym, na podstawie <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" target="_blank" rel="noopener">umowy powierzenia</a>. Jak przy każdym połączeniu, widzi adres IP.</li></ul>
 <p class="aioff"><span id="aiOffT"></span> <button type="button" id="aiOff" hidden>Wycofaj zgodę</button></p>
@@ -152,7 +162,7 @@
 </ul>
 <p><b>Nie wpisuj w rozwiązaniach imienia, nazwiska, szkoły ani innych danych osobowych.</b></p>
 <h4>Synchronizacja (tylko gdy ją włączysz)</h4>
-<p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami oraz lista wydruków z ich nazwami, pod losowym kodem. Usuniesz je w oknie „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
+<p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami oraz lista wydruków z ich nazwami, pod losowym kodem. Usuniesz je w „Ustawieniach” → „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
 <h4>Zgłoszenie błędu</h4>
 <p>Opis, kategoria, data i dane zadania trafiają przez usługę Web3Forms na e-mail autora strony.</p>
 <h4>Samo otwarcie strony</h4>

@@ -18,7 +18,12 @@ const AI_URL = location.hostname==="localhost"&&/[?&]ai=local\b/.test(location.s
 const AI_DEV_KEY = "cke_ai_device_v1";         // dawny identyfikator urządzenia (limity ocen AI) – tylko do usunięcia
 const AI_OK_KEY = "cke_ai_zasady_v1";          // localStorage: zaakceptowane zasady oceny AI (AI_OK_VER); po istotnej zmianie zasad zwiększ AI_OK_VER
 const AI_OK_VER = 1;
-const EXAM_MIN = 180;                          // czas arkusza na czas w minutach (jak na egzaminie: 3 h)
+const SET_KEY = "cke_ustawienia_v1";           // localStorage: ustawienia (sekcja 9b4)
+const SET_DEF = {doneS:false,doneX:false,empty:true,undone:false,near:true,sol:true,pv:true,min:180,clock:true,ai:true,goal:0,cd:"pp",app:true,theme:"auto",font:100};   // min – czas arkusza w minutach (na egzaminie 3 h)
+const SET_OPT = {min:[180,210,240],goal:[0,5,10,20,30],cd:["pp","pr","off"],theme:["auto","light","dark"],font:[100,112,125]};
+/* nieznane lub uszkodzone wartości -> domyślne */
+function readSet(txt){let p={};try{p=JSON.parse(txt)||{}}catch(e){}return Object.fromEntries(Object.keys(SET_DEF).map(k=>[k,(SET_OPT[k]?SET_OPT[k].includes(p[k]):typeof p[k]==="boolean")?p[k]:SET_DEF[k]]))}
+const SET = readSet((()=>{try{return localStorage.getItem(SET_KEY)}catch(e){return null}})());
 const REPORT_CATEGORIES = ["Błędny wzór / potęga / ułamek","Błędna odpowiedź lub rozwiązanie","Śmieci z PDF-a / formatowanie","Zły dział lub brak rysunku","Inne"];
 const TYPE_LABEL = {abcd:"zamknięte",pf:"zamknięte",open:"otwarte",proof:"dowód"};
 const SORTS = [["new","Arkusze: od najnowszych"],["old","Arkusze: od najstarszych"],["easy","Trudność: od łatwych"],["hard","Trudność: od trudnych"],["ptsd","Punkty: od największej liczby"],["ptsa","Punkty: od najmniejszej liczby"],["dz","Dział (A–Z)"],["rnd","Losowo"]];
@@ -202,7 +207,7 @@ const FIT_ONE=.8,FIT_MIN=.5;
 const eqRatio=e=>e.clientWidth?(e.clientWidth-1)/e.scrollWidth:1;
 /* Mierzenie wzoru zmusza telefon do przeliczenia układu, więc mierzymy tylko te, które mogą się nie zmieścić.
    Szerokość z atrybutu SVG (w ex) razy 11 px (we wzorze w osobnej linii 14 px) to szacunek z zapasem; w tabelach i odpowiedziach miejsca jest mniej. */
-const mayOverflow=(m,k)=>parseFloat((m.querySelector("svg")||m).getAttribute("width"))*k<=(m.closest("td,.opts")?innerWidth*.2:innerWidth-150)?false:true;
+const mayOverflow=(m,k)=>parseFloat((m.querySelector("svg")||m).getAttribute("width"))*k*SET.font/100<=(m.closest("td,.opts")?innerWidth*.2:innerWidth-150)?false:true;
 const eqMay=e=>{const l=e.querySelectorAll('mjx-container[jax="SVG"]');return l.length!==1||e.childNodes.length!==1||!!e.dataset.fit||mayOverflow(l[0],14)};
 function wideEqs(els){return els.filter(e=>e.isConnected).flatMap(e=>[...(e.matches(".eq")?[e]:[]),...e.querySelectorAll(".eq")]).filter(eqMay).map(e=>[e,eqRatio(e)]).filter(x=>x[0].scrollWidth>x[0].clientWidth+1&&x[0].clientWidth)}
 function shrinkEqs(l){l.forEach(([e,r])=>{const k=Math.max(FIT_MIN,r*(+e.dataset.fit||1));e.dataset.fit=k.toFixed(3);e.style.fontSize=(125*k).toFixed(1)+"%"})}
@@ -231,8 +236,9 @@ async function fitMath(els){
   for(let i=0;i<3;i++)shrinkEqs(wideEqs(w.map(x=>x[0])).filter(x=>!(+x[0].dataset.fit<=FIT_MIN)))}
 /* rozwinięte „Wynik”/„Rozwiązanie” i obrót telefonu: szerokość znana dopiero teraz */
 document.addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&window.MathJax&&MathJax.typesetPromise)mjQueue=mjQueue.then(()=>fitMath([d])).catch(()=>{})},true);
-{let w=innerWidth,t=null;addEventListener("resize",()=>{if(innerWidth===w)return;clearTimeout(t);t=setTimeout(()=>{w=innerWidth;if(!window.MathJax||!MathJax.typesetPromise)return;
-  document.querySelectorAll(".eq[data-fit],mjx-container[data-fit]").forEach(e=>{e.style.fontSize="";delete e.dataset.fit});mjQueue=mjQueue.then(()=>fitMath([document.body])).catch(()=>{})},200)})}
+{let w=innerWidth,t=null;addEventListener("resize",()=>{if(innerWidth===w)return;clearTimeout(t);t=setTimeout(()=>{w=innerWidth;refitMath()},200)})}
+function refitMath(){if(!window.MathJax||!MathJax.typesetPromise)return;
+  document.querySelectorAll(".eq[data-fit],mjx-container[data-fit]").forEach(e=>{e.style.fontSize="";delete e.dataset.fit});mjQueue=mjQueue.then(()=>fitMath([document.body])).catch(()=>{})}
 function clearMath(el){try{if(window.MathJax&&MathJax.typesetClear)MathJax.typesetClear([el])}catch(e){}}
 function setHTML(el,h){clearMath(el);el.innerHTML=h}
 let mjIO=null,mjBatch=[],mjTimer=null;
@@ -518,7 +524,7 @@ function previewHTML(raw){if(!String(raw).trim())return"";const l=texAnswer(raw)
   return"Odczytano: "+l.map(x=>"$"+x.replace(/</g,"\\lt ").replace(/>/g,"\\gt ")+"$").join(" <i>oraz</i> ")+(/^\s*[-−–]?\d+,\d+\s*$/.test(raw)?"<small>To jedna liczba. Kilka wyników oddziel średnikiem.</small>":"")}
 let pvSeq=0,pvT=0;
 /* telefon: miejsce na podgląd jest od razu (przyciski pod nim nie uciekają spod palca), a przy lukach podgląd staje pod linią z wypełnianą luką */
-const PV_0='<div class="pvx">Tu zobaczysz, jak strona odczytała wynik.</div>',pvBox=blk=>'<div class="pv" id="pv"'+(TOUCH&&!blk?">"+PV_0:" hidden>")+"</div>";
+const PV_0='<div class="pvx">Tu zobaczysz, jak strona odczytała wynik.</div>',pvBox=blk=>!SET.pv?"":'<div class="pv" id="pv"'+(TOUCH&&!blk?">"+PV_0:" hidden>")+"</div>";
 /* wzór składany jest obok i podmieniany dopiero gotowy – bez migania surowego LaTeX-a */
 function showPreview(f,now){const box=$("pv");if(!box||!f)return;clearTimeout(pvT);const n=++pvSeq,blk=f.classList.contains("blk");
   if(TOUCH&&blk){const l=f.closest(".ln");if(l&&l.nextElementSibling!==box){l.after(box);box.hidden=true;clearMath(box);box.textContent=""}}
@@ -532,7 +538,7 @@ function showPreview(f,now){const box=$("pv");if(!box||!f)return;clearTimeout(pv
       [...box.children].forEach(x=>{if(x!==s){clearMath(x);x.remove()}});s.className="";box.dataset.h=h;box.scrollLeft=box.scrollWidth})},now?0:TOUCH?300:180)}
 const PV_IN="input#sIn,input#xIn,input.blk";
 function bindPreview(){["input","focusin"].forEach(ev=>$("studyBody").addEventListener(ev,e=>{if(e.target.matches(PV_IN)&&(ev==="input"||e.target.classList.contains("blk")))showPreview(e.target)}))}
-const NEAR_TXT="Na maturze podaj wynik dokładny, chyba że polecenie każe zaokrąglić.";
+const NEAR_NO=" Zadanie nie jest zaliczone (tak masz w ustawieniach).",NEAR_TXT="Na maturze podaj wynik dokładny, chyba że polecenie każe zaokrąglić.";
 function sameAnswer(user,correct){
   const b=normAns(correct);return[normAns(user),normAns(user,true)].some(a=>sameNorm(a,b))}
 function sameNorm(a,b){if(!a)return false;if(a===b)return true;
@@ -570,7 +576,7 @@ function doneCount(){let n=0;TASKS.forEach(t=>{if(done.has(t.id))n++});return n}
 function updateProgress(){const n=doneCount(),rv=reviewTasks().length;
   $("goRev").textContent="Powtórz błędne zadania ("+rv+")";$("goRev").hidden=!rv;renderSections();
   $("prog").textContent="Zrobione: "+n+" / "+TASKS.length+(storageOk?"":" · uwaga: przeglądarka blokuje zapis, postęp zniknie po zamknięciu strony");
-  $("pb").style.width=(100*n/TASKS.length)+"%";$("rstDone").disabled=!n}
+  $("pb").style.width=(100*n/TASKS.length)+"%"}
 /* odświeża karty, liczniki i filtr „Status” po zmianie zbioru zrobionych z zewnątrz (reset, inna karta, konto) */
 function refreshDoneUI(){
   if(F.status!==ALL){applyFilters();return}
@@ -591,17 +597,15 @@ function loadResults(){try{const r=JSON.parse(store.get(RES_KEY)||"{}");results=
 function saveResults(){store.set(RES_KEY,JSON.stringify(results));saveRemote()}
 /* again=true: poprawka oceny tej samej próby (np. „inny zapis – zaliczam”), bez zwiększania liczby prób */
 function putResult(id,ok,again){const r=results[id]||{n:0};r.ok=ok?1:0;if(!again)r.n=(r.n||0)+1;r.t=Date.now();delete r.skip;delete r.u;results[id]=r}
-function recordResult(id,ok,again){if(byId[id]&&aiExtra(byId[id]))return;   // zadania AI (niezatwierdzone) nie wchodzą do wyników ani powtórki
-  putResult(id,ok,again);saveResults();syncMark("r:"+id)}
+function recordResult(id,ok,again,exam){if(byId[id]&&aiExtra(byId[id]))return;   // zadania AI (niezatwierdzone) nie wchodzą do wyników ani powtórki
+  putResult(id,ok,again);saveResults();syncMark("r:"+id);if(ok&&SET[exam?"doneX":"doneS"])markDone([id])}
+/* oznacza kilka zadań jako zrobione (jeden zapis); lista pod otwartą nauką odświeża się dopiero po jej zamknięciu */
+let doneDirty=false;
+function markDone(ids){const l=ids.filter(id=>byId[id]&&!aiExtra(byId[id])&&!isDone(id));if(!l.length)return 0;
+  l.forEach(id=>done.add(id));saveDone();saveRemote();syncMark(...l.map(id=>"d:"+id));if($("study").hidden)refreshDoneUI();else doneDirty=true;return l.length}
 const inReview=id=>!!results[id]&&results[id].ok===0&&!results[id].skip;
 const reviewTasks=()=>TASKS.filter(t=>inReview(t.id));
-let resetArmed=null;
 function bindDone(){
-  const b=$("rstDone"),label=b.textContent;
-  const disarm=()=>{clearTimeout(resetArmed);resetArmed=null;b.textContent=label;b.classList.remove("dng")};
-  b.onclick=()=>{
-    if(!resetArmed){b.textContent="Na pewno? Kliknij ponownie ("+doneCount()+")";b.classList.add("dng");resetArmed=setTimeout(disarm,4000);return}
-    disarm();const ids=[...done];done.clear();saveDone();syncMark(...ids.map(id=>"d:"+id));saveRemote();refreshDoneUI()};
   /* zmiana w innej karcie przeglądarki */
   window.addEventListener("storage",e=>{if(e.key===DONE_KEY){done=new Set(parseIds(e.newValue||"[]"));refreshDoneUI()}
     if(e.key===RES_KEY){loadResults();updateProgress()}})}
@@ -722,7 +726,7 @@ function showMore(){
 function bindList(){
   $("more").onclick=showMore;
   $("list").addEventListener("toggle",e=>{const d=e.target;if(d.tagName==="DETAILS"&&d.open&&!d.dataset.t){d.dataset.t=1;typeset(d)}},true);
-  $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);const on=e.target.checked;
+  $("list").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;const c=e.target.closest(".card");setDone(c.dataset.id,e.target.checked);const on=e.target.checked;if(on)dayAdd([c.dataset.id],2);else dayDel(c.dataset.id);
     document.querySelectorAll('#list .card[data-id="'+CSS.escape(c.dataset.id)+'"]').forEach(x=>{x.classList.toggle("dn",on);x.querySelector(".chk input").checked=on});updateProgress()});
   $("list").addEventListener("click",e=>{const sb=e.target.closest("[data-sim]");if(sb){toggleSimilar(sb);return}const sn=e.target.closest("[data-simn]");if(sn){stepSimilar(sn);return}const sm=e.target.closest("[data-simm]");if(sm){moreSimilar(sm);return}const sx=e.target.closest("[data-simx]");if(sx){closeSimilar(sx.closest(".sim"));return}
     const pt=e.target.closest("[data-part]");if(pt){showPart(pt);return}
@@ -790,7 +794,7 @@ function bindReport(){
 let S=null;
 function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function startStudy(list){loadSolutions();stopExam();HV=false;S={list,i:0,res:[],answered:false};$("study").hidden=false;document.body.style.overflow="hidden";renderStudy()}
-function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;updateProgress();if(F.status==="do powtórki")applyFilters()}
+function closeStudy(){stopExam();HV=false;$("study").hidden=true;document.body.style.overflow="";S=null;$("study").scrollTop=0;if(doneDirty){doneDirty=false;refreshDoneUI()}else updateProgress();if(F.status==="do powtórki")applyFilters()}
 function head(){const n=S.list.length;return'<div class="shd"><b>Tryb nauki · zadanie '+(S.i+1)+" / "+n+'</b><button id="sExit">Zakończ</button></div><div class="sbar"><i style="width:'+(100*S.i/n)+'%"></i></div>'}
 const studyRep=t=>t.pryw?"":'<div class="foot"><button class="lnk" data-report="'+esc(t.id)+'">Zgłoś błąd w zadaniu</button></div>';
 function renderStudy(){
@@ -806,10 +810,10 @@ function renderStudy(){
   else{h+='<details id="sSol"><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+'</div></details><div class="btns"><button class="pri" data-self="1">Zrobiłem(am) zadanie</button><button data-self="0">Nie zrobiłem(am)</button></div>'}
   h+='<div id="sFb"></div>'+studyRep(t)+"</div>";setHTML($("studyBody"),h);typeset($("studyBody"));$("study").scrollTop=0;if(t.type==="open"||t.type==="proof")aiCheck();const inp=$("sIn")||document.querySelector("#studyBody .blk");if(inp&&!TOUCH)inp.focus({preventScroll:true})}
 function finishItem(ok,fbHTML,near){
-  const t=S.list[S.i];S.answered=true;if(!S.rs){S.res.push({t,ok});recordResult(t.id,ok)}   // S.rs – odtwarzanie po odświeżeniu
+  const t=S.list[S.i];S.answered=true;if(!S.rs){S.res.push({t,ok});recordResult(t.id,ok);if(!(S.fin&&S.fin.skip))dayAdd([t.id])}   // S.rs – odtwarzanie po odświeżeniu
   document.querySelectorAll("#studyBody .card>.btns").forEach(b=>b.hidden=true);pvSeq++;if($("pv"))$("pv").hidden=true;
   const sim=similarTo(t,SIM_STUDY,new Set(S.list.map(x=>x.id)));S.sim=sim.map(x=>x.t);
-  $("sFb").innerHTML='<div class="fb '+(near?"near":ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details open><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
+  $("sFb").innerHTML='<div class="fb '+(near?"near":ok?"good":"bad")+'">'+fbHTML+'</div>'+(t.type==="proof"?"":'<details'+(SET.sol?" open":"")+'><summary>Rozwiązanie</summary><div class="ans">'+solutionHTML(t)+"</div></details>")
    +'<div class="btns"><button class="pri" id="sNext">'+(S.i+1>=S.list.length?"Zobacz podsumowanie":"Dalej")+"</button>"+(sim.length?'<button id="sSim"'+(ok?"":' class="simw"')+">Poćwicz podobne ("+sim.length+")</button>":"")+"</div>";typeset($("sFb"));$("sNext").focus({preventScroll:true})}
 function checkAbcd(k){const t=S.list[S.i],good=t.answer.trim();S.fin={k:"abcd",v:k};
   document.querySelectorAll(".optb").forEach(b=>{b.disabled=true;if(b.dataset.opt===good)b.classList.add("good");else if(b.dataset.opt===k)b.classList.add("bad")});
@@ -818,27 +822,27 @@ function checkPf(){const t=S.list[S.i],want=t.answer.split(",").map(x=>x.trim())
   if(got.some(x=>!x)){alert("Zaznacz P lub F przy każdym stwierdzeniu.");return}S.fin={k:"pf"};
   const ok=got.every((v,i)=>v===want[i]);document.querySelectorAll("#sCheck").forEach(b=>b.disabled=true);document.querySelectorAll("tr[data-pf]").forEach((r,k)=>{r.classList.add(got[k]===want[k]?"good":"bad");r.querySelectorAll("button").forEach(x=>x.disabled=true)});
   finishItem(ok,(ok?"Dobrze! ":"Niepoprawnie. ")+"Poprawne odpowiedzi: "+pfAnswerHTML(t))}
-function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,near=!skip&&isNear(t,vals),ok=!skip&&(near||c===good.length);
+function checkBlanks(skip){const t=S.list[S.i],bl=blankParts(t),ins=[...document.querySelectorAll("#studyBody .blk")],vals=ins.map(i=>i.value),good=blankScore(t,vals),c=good.filter(Boolean).length,near=!skip&&isNear(t,vals),ok=!skip&&(near?SET.near:c===good.length);
   ins.forEach((i,k)=>{i.disabled=true;if(!skip)i.classList.add(good[k]?"good":near?"near":"bad")});document.querySelectorAll("#sCheck,#sSkip,[data-ins]").forEach(b=>b.disabled=true);
-  let fb=(near?"<b>Prawie!</b> Dobre wartości, ale podane w przybliżeniu. "+NEAR_TXT+" ":ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
+  let fb=(near?"<b>Prawie!</b> Dobre wartości, ale podane w przybliżeniu. "+NEAR_TXT+(ok?"":NEAR_NO)+" ":ok?"Dobrze! ":skip?"":"Poprawnie: "+c+" z "+good.length+". ")+"Poprawne odpowiedzi: "+(bl.any?"(w dowolnej kolejności)":"")+partsHTML(bl,bl.parts.map(x=>partHTML(bl,x)));
   if(!ok&&!skip&&!bl.letters)fb+='<div class="ovr">Jeśli to te same wartości, tylko zapisane inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
   finishItem(ok,fb,near)}
 function selfCheck(ok){S.fin={k:"self",ok};document.querySelectorAll("[data-self]").forEach(x=>x.disabled=true);finishItem(ok,ok?"Zaliczone.":"Do powtórki – rozwiązanie zobaczysz w podsumowaniu.")}
 function overrideUI(){const b=$("sOverride");document.querySelector("#sFb .fb").className="fb good";if(b)b.closest(".ovr").innerHTML="Zaliczone – inny zapis tego samego wyniku."}
-function checkOpen(skip){S.fin={k:"open",skip};if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const vd=skip?"":answerVerdict(v,t.answer),near=vd==="near",ok=!!vd;
+function checkOpen(skip){S.fin={k:"open",skip};if(blankParts(S.list[S.i])){checkBlanks(skip);return}const t=S.list[S.i],v=$("sIn").value;const vd=skip?"":answerVerdict(v,t.answer),near=vd==="near",ok=near?SET.near:!!vd;
   $("sIn").disabled=true;document.querySelectorAll("#sCheck,#sSkip").forEach(b=>b.disabled=true);   // przyciski matematyczne dalej działają w polu rozwiązania
   let fb=near?"<b>Prawie!</b> Dobra wartość, ale to przybliżenie. Dokładny wynik: ":ok?"Dobrze! Wynik: ":(skip?"Poprawny wynik: ":"Niepoprawnie (lub inny zapis). Poprawny wynik: ");
   const al=answerLines(t.answer).split("\n");
   fb+=al.length>1?rich(al.join("\n")):'<span class="ln">'+esc(t.answer.indexOf("$")>=0?t.answer:"$"+t.answer+"$")+"</span>";
   if(!ok&&!skip)fb+='<div class="ovr">Twój wynik: <b>'+esc(v||"(pusto)")+'</b>. Jeśli to ta sama wartość, tylko zapisana inaczej:<button id="sOverride">To samo, tylko inny zapis – zaliczam</button></div>';
-  if(near)fb+='<div class="nrt">'+NEAR_TXT+"</div>";
+  if(near)fb+='<div class="nrt">'+NEAR_TXT+(ok?"":NEAR_NO)+"</div>";
   if(!ok)fb+=aiBarHTML(!!(String($("sWork").value).trim()||String(v).trim()));
   finishItem(ok,fb,near)}
 function insertMath(i,id){const inp=id&&id.nodeType?id:$(id||"sIn"),b=MATH_BUTTONS[i],s=inp.selectionStart,e=inp.selectionEnd;inp.value=inp.value.slice(0,s)+b[1]+inp.value.slice(e);const p=s+b[1].length-b[2];inp.focus();inp.setSelectionRange(p,p);if(inp.matches(PV_IN))showPreview(inp)}
 function renderSummary(){
-  const good=S.res.filter(r=>r.ok).length,bad=S.res.filter(r=>!r.ok);
-  let h='<div class="shd"><b>Podsumowanie</b><button id="sExit">Zamknij</button></div><div class="sum">Dobrze zrobione: '+good+" / "+S.res.length+"</div>";
-  h+='<div class="btns" style="margin:0 0 14px"><button class="pri" id="sAgain"'+(bad.length?"":" disabled")+'>Powtórz błędne ('+bad.length+')</button><button id="sMark"'+(good?"":" disabled")+'>Oznacz poprawne jako zrobione</button></div>';
+  const good=S.res.filter(r=>r.ok).length,left=S.res.filter(r=>r.ok&&!aiExtra(r.t)&&!isDone(r.t.id)).length,bad=S.res.filter(r=>!r.ok);
+  let h='<div class="shd"><b>Podsumowanie</b><button id="sExit">Zamknij</button></div><div class="sum">Dobrze zrobione: '+good+" / "+S.res.length+"</div>"+(SET.goal?'<p class="xmeta">'+goalText()+"</p>":"");
+  h+='<div class="btns" style="margin:0 0 14px"><button class="pri" id="sAgain"'+(bad.length?"":" disabled")+'>Powtórz błędne ('+bad.length+')</button><button id="sMark"'+(left?"":" disabled")+'>'+(good&&!left?"Poprawne są już zrobione":"Oznacz poprawne jako zrobione")+"</button></div>";
   if(!bad.length)h+='<p>Wszystkie zadania zaliczone. Świetnie!</p>';
   else{h+="<h3>Do powtórki</h3>";bad.forEach(r=>{const t=r.t;
     h+='<div class="card"><div class="ch"><div><span class="nr">Zadanie '+esc(t.number)+'</span><span class="src">'+esc(t.sheet)+"</span></div></div><div class=\"d\">"+rich(t.question)+optionsHTML(t)+"</div>"
@@ -869,11 +873,11 @@ function bindStudy(){initHist();addEventListener("online",aiRetryNet);document.a
     if(b.id==="sNext"){S.i++;renderStudy();return}
     if(b.id==="sSim"){S.list=[...S.list.slice(0,S.i+1),...S.sim,...S.list.slice(S.i+1)];S.i++;renderStudy();return}
     if(b.id==="sAgain"){startStudy(shuffled(S.res.filter(r=>!r.ok).map(r=>r.t)));return}
-    if(b.id==="sMark"){S.res.filter(r=>r.ok).forEach(r=>setDone(r.t.id,true));b.textContent="Zapisano jako zrobione";b.disabled=true;updateProgress()}});
+    if(b.id==="sMark"){markDone(S.res.filter(r=>r.ok).map(r=>r.t.id));b.textContent="Zapisano jako zrobione";b.disabled=true;updateProgress()}});
   /* zmiana karty w czasie arkusza: zapamiętujemy chwilę wyjścia (X.away), po powrocie pytamy, czy czas miał lecieć */
   document.addEventListener("visibilitychange",()=>{if(!X||X.done||$("study").hidden)return;
     clearInterval(xTimer);xTimer=null;
-    if(document.hidden){if(!X.paused&&!X.away)X.away=Date.now();if(X.away||saveT)saveExam();return}
+    if(document.hidden){if(!X.nt&&!X.paused&&!X.away)X.away=Date.now();if(X.away||saveT)saveExam();return}
     if(X.away){if(Date.now()-X.away<AWAY_MIN){delete X.away;saveExam()}else renderExam()}
     tickExam();runTimer()});
   addEventListener("pagehide",()=>{if(X&&saveT)saveExam()});   // zamknięcie strony – dopisz odłożony zapis
@@ -958,7 +962,7 @@ function saveExam(){clearTimeout(saveT);saveT=0;if(!X){store.del(EXAM_KEY);retur
 function loadExam(){try{const x=JSON.parse(store.get(EXAM_KEY)||"null");if(x&&Array.isArray(x.ids)){x.ids=x.ids.filter(id=>byId[id]);if(!sheetOf(x))return null;x.ids=x.ids.filter(id=>sheetOf(x).items.has(id));x.i=Math.min(x.i||0,x.ids.length-1);return x.ids.length?x:null}}catch(e){}return null}
 function stopExam(){if(saveT&&X)saveExam();clearInterval(xTimer);xTimer=null;X=null}
 const AWAY_MIN = 3000;                         // ms: krótsze wyjście z karty nie wywołuje pytania
-const examLeft=(x=X)=>x.start+x.dur-(x.paused||x.away||Date.now());   // przy pauzie i do odpowiedzi po powrocie na kartę czas stoi
+const examLeft=(x=X)=>x.nt?Infinity:x.start+x.dur-(x.paused||x.away||Date.now());   // przy pauzie i do odpowiedzi po powrocie na kartę czas stoi
 function unpauseExam(){if(!X.paused)return;const d=Math.max(0,Date.now()-X.paused);X.start+=d;X.pz=(X.pz||0)+d;delete X.paused}
 function togglePause(){if(X.paused)unpauseExam();else X.paused=Date.now();saveExam();renderExam();runTimer()}
 function awayAnswer(restore){const d=Math.max(0,Date.now()-X.away);delete X.away;if(restore){X.start+=d;X.pz=(X.pz||0)+d}saveExam();
@@ -967,25 +971,28 @@ function fmtTime(ms){const s=Math.max(0,Math.floor(ms/1000));return Math.floor(s
 const xItem=id=>sheetOf(X).items.get(id);
 /* przycisk wznowienia arkusza (albo jego wyniku) pod „Ucz się” i „Rozwiąż arkusz” */
 function updExamBtn(){const x=loadExam(),r=$("goRes");r.hidden=!x;
-  if(x)r.textContent=x.done?"Wynik arkusza: "+sheetOf(x).sheet:"Wznów: "+sheetOf(x).sheet+" (zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":"")+")"}
+  if(x)r.textContent=x.done?"Wynik arkusza: "+sheetOf(x).sheet:"Wznów: "+sheetOf(x).sheet+" ("+(x.nt?"bez limitu czasu":SET.clock?"zostało "+fmtTime(examLeft(x))+(x.paused?", pauza":""):x.paused?"pauza":"w trakcie")+")"}
 /* nowy arkusz; gdy inny jest rozpoczęty, najpierw pytanie. Zwraca false po rezygnacji */
-function askExam(k,rand){const old=loadExam();
+function askExam(k,rand,nt){const old=loadExam();
   if(old&&!old.done&&!confirm("Masz rozpoczęty arkusz „"+sheetOf(old).sheet+"”. Zacząć nowy? Poprzednie odpowiedzi przepadną."))return false;
-  if(rand)startExam(randKey(k),randomSheet(k));else startExam(k);return true}
-function startExam(k,list){const ids=list||[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
-  X={k,ids,ans:{},start:Date.now(),dur:EXAM_MIN*60000,i:0,done:false,pts:{},auto:{}};saveExam();openExam()}
+  if(rand)startExam(randKey(k),randomSheet(k),nt);else startExam(k,null,nt);return true}
+function startExam(k,list,nt){const ids=list||[...SHEETS[k].items.entries()].sort((a,b)=>a[1].numKey-b[1].numKey).map(e=>e[0]);
+  X={k,ids,ans:{},start:Date.now(),dur:nt?0:SET.min*60000,i:0,done:false,pts:{},auto:{},...(nt?{nt:true}:{})};   // nt – bez limitu czasu: bez zegara, pauzy i pytania po powrocie na kartę
+  saveExam();openExam()}
 function openExam(){loadSolutions();S=null;HV=false;$("study").hidden=false;document.body.style.overflow="hidden";clearInterval(xTimer);
   if(!X.done&&examLeft()<=0){finishExam(true);return}
   if(X.done){renderExamResult();return}
   renderExam();runTimer()}
 /* licznik co sekundę tylko, gdy czas płynie i karta jest widoczna (pauza, pytanie po powrocie, ukryta karta – bez timera) */
-function runTimer(){clearInterval(xTimer);xTimer=null;if(X&&!X.done&&!X.paused&&!X.away&&!document.hidden)xTimer=setInterval(tickExam,1000)}
-function tickExam(){if(!X||X.done){clearInterval(xTimer);xTimer=null;return}const l=examLeft(),el=$("xT");
-  if(el){const v=fmtTime(l);if(el.textContent!==v)el.textContent=v;el.classList.toggle("low",l<15*60000&&!X.paused&&!X.away)}if(l<=0)finishExam(true)}
+function runTimer(){clearInterval(xTimer);xTimer=null;if(X&&!X.done&&!X.nt&&!X.paused&&!X.away&&!document.hidden)xTimer=setInterval(tickExam,1000)}
+const CLOCK_LAST=15*60000;                      // ms: przy ukrytym zegarze pokazuje się on na ostatnie 15 minut
+const clockOff=()=>!SET.clock&&examLeft()>=CLOCK_LAST;
+function tickExam(){if(!X||X.done||X.nt){clearInterval(xTimer);xTimer=null;return}const l=examLeft(),el=$("xT");
+  if(el){const v=fmtTime(l);if(el.textContent!==v)el.textContent=v;el.classList.toggle("low",l<CLOCK_LAST&&!X.paused&&!X.away);el.hidden=clockOff()}if(l<=0)finishExam(true)}
 const xAnswered=id=>{const a=X.ans[id];return Array.isArray(a)?a.length>0&&a.every(Boolean):!!(a&&String(a).trim())};
 function markNav(){const b=document.querySelector('.xnav [data-xj="'+X.i+'"]');if(b)b.classList.toggle("an",xAnswered(X.ids[X.i]))}
 function renderExam(){const sh=sheetOf(X),t=byId[X.ids[X.i]],a=X.ans[t.id],it=xItem(t.id),pf=pfParts(t),bl=blankParts(t),av=Array.isArray(a)?a:!a?[]:bl&&bl.letters?String(a).split(/[\s,;]+/):[a];
-  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b><span class="xt" id="xT" title="pozostały czas">'+fmtTime(examLeft())+'</span>'+(X.away?"":'<button id="xPause" aria-label="'+(X.paused?"Wznów czas":"Pauza")+'" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":'⏸<span class="xl"> Pauza</span>')+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ<span class="xl"> i sprawdź</span></button>')+"</div>";
+  let h='<div class="shd xhd"><b>'+esc(sh.sheet)+" · "+esc(sh.level)+'</b>'+(X.nt?"":'<span class="xt" id="xT" title="pozostały czas"'+(clockOff()?" hidden":"")+'>'+fmtTime(examLeft())+'</span>')+(X.away||X.nt?"":'<button id="xPause" aria-label="'+(X.paused?"Wznów czas":"Pauza")+'" aria-pressed="'+!!X.paused+'" title="'+(X.paused?"Wznów odliczanie czasu":"Zatrzymaj odliczanie czasu – zadania zostaną ukryte")+'">'+(X.paused?"▶ Wznów czas":'⏸<span class="xl"> Pauza</span>')+"</button>")+'<span class="esp"></span><button id="xExit" title="Odpowiedzi i czas są zapisane – możesz wrócić przyciskiem „Wznów”">Przerwij</button>'+(X.away?"":'<button class="pri" id="xEnd">Zakończ<span class="xl"> i sprawdź</span></button>')+"</div>";
   if(X.away){const d=Date.now()-X.away,run=X.start+X.dur-Date.now();
     h+='<div class="card xpz"><p><b>Karta z arkuszem była nieaktywna przez '+fmtTime(d)+'.</b></p><p class="xmeta">Czy w tym czasie zegar miał odliczać czas? Do wyboru licznik stoi, a zadania są ukryte.</p>'
      +'<div class="btns"><button class="pri" id="xAwayBack">Przywróć czas sprzed wyjścia<small>zostanie '+fmtTime(examLeft())+'</small></button><button id="xAwayRun">Czas leciał<small>'+(run>0?"zostanie "+fmtTime(run):"czas minął – arkusz się zakończy")+"</small></button></div></div>";
@@ -1027,18 +1034,18 @@ function examClick(e){const b=e.target.closest("button");if(!b)return;
   if(b.id==="xNext"){if(X.i+1<X.ids.length){X.i++;saveExam();renderExam()}else confirmEnd(b);return}
   if(b.id==="xEnd"){confirmEnd(b);return}
   if(b.id==="xExit"){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn()}}
-function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if(!X.hid)X.hid=Date.now();X.done=true;X.end=Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};const rec=[];   // wyniki zapisywane raz na koniec, a nie po każdym zadaniu
+function finishExam(timeUp){clearInterval(xTimer);unpauseExam();delete X.away;if(!X.hid)X.hid=Date.now();X.done=true;X.end=X.nt?Date.now():Math.min(Date.now(),X.start+X.dur);X.timeUp=!!timeUp;X.pts={};X.auto={};const rec=[];   // wyniki zapisywane raz na koniec, a nie po każdym zadaniu
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],bl=blankParts(t);let ok=null,part=0;
     if(t.type==="open"&&bl&&Array.isArray(a)){const g=blankScore(t,a);part=g.filter(Boolean).length/g.length;ok=part===1}   // luki: punkty za każdą dobrą
     else if(t.type==="abcd")ok=a===t.answer.trim();
     else if(t.type==="pf"){const w=t.answer.split(",").map(v=>v.trim());ok=Array.isArray(a)&&w.every((v,k)=>a[k]===v)}
     else if(t.type==="open")ok=!!(a&&checkAnswer(a,t.answer));
     X.auto[id]=ok;X.pts[id]=ok?t.points:Math.floor(t.points*part+1e-9);
-    if(ok!==null&&(ok||xAnswered(id)||t.type!=="proof")){putResult(id,ok);rec.push("r:"+id)}});
-  saveResults();syncMark(...rec);
+    if(ok!==null&&(ok||xAnswered(id)||SET.empty&&t.type!=="proof")){putResult(id,ok);rec.push("r:"+id)}});
+  saveResults();syncMark(...rec);if(SET.doneX)markDone(X.ids.filter(id=>X.auto[id]));dayAdd(X.ids.filter(xAnswered));
   saveExam();$("study").hidden=false;document.body.style.overflow="hidden";renderExamResult();if(aiExamItems().length)aiCheck();aiExam()}
 function examTotals(){let p=0,m=0;X.ids.forEach(id=>{p+=X.pts[id]||0;m+=byId[id].points});return[p,m]}
-function setExamPts(id,v){const t=byId[id];X.pts[id]=v;saveExam();recordResult(id,v>=t.points,X.auto[id]!==null);showScore();showCard(id)}
+function setExamPts(id,v){const t=byId[id];X.pts[id]=v;saveExam();recordResult(id,v>=t.points,X.auto[id]!==null,true);showScore();showCard(id)}
 /* Wynik u góry. Dopóki AI ocenia zadania, zamiast sumy (byłaby zaniżona i zaraz by się zmieniła) jest kółko i punkty już pewne. */
 function scoreHTML(){const sh=sheetOf(X),[p,m]=examTotals();
   if(aiWaits(X)){let a=0,b=0;X.ids.forEach(id=>{if(!aiWaits(X,id)){a+=X.pts[id]||0;b+=byId[id].points}});const n=aiRun.ids.length;
@@ -1063,7 +1070,7 @@ function yourAnswerHTML(t,a){
 function renderExamResult(){const sh=sheetOf(X),used=(X.end||Date.now())-X.start;
   let h='<div class="shd"><b>Wynik arkusza · '+esc(sh.sheet)+" · "+esc(sh.level)+'</b><button id="xClose">'+(X.hist?"← Historia":"Zamknij")+"</button></div>"
    +'<div id="xScore" role="status">'+scoreHTML()+'</div><div id="xAiSt" aria-live="polite">'+aiExamStatus()+"</div>"
-   +'<p class="xmeta">Data: '+esc(fmtDate(X.end||X.hid||Date.now()))+'. Czas: '+fmtTime(used)+(X.pz?" (bez pauz; zatrzymany łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
+   +'<p class="xmeta">Data: '+esc(fmtDate(X.end||X.hid||Date.now()))+'. Czas: '+(X.nt?"bez limitu":fmtTime(used))+(X.pz?" (bez pauz; zatrzymany łącznie "+fmtTime(X.pz)+")":"")+(X.timeUp?" – czas minął, arkusz zakończono automatycznie":"")+". Zamknięte i P/F są ocenione automatycznie. Przy zadaniach otwartych i dowodach sprawdź rozwiązanie i w razie potrzeby zmień liczbę punktów (np. za częściowe rozwiązanie).</p>"
    +'<div class="btns" style="margin:0 0 14px"><button class="pri" id="xRev"'+(aiWaits(X)?" disabled":"")+">Powtórz błędne w trybie nauki</button></div>";
   X.ids.forEach(id=>{const t=byId[id],a=X.ans[id],pt=X.pts[id]||0,au=X.auto[id];
     const sel='<select data-xp="'+esc(id)+'" aria-label="Punkty za zadanie"'+(aiWaits(X,id)?" disabled":"")+">"+Array.from({length:t.points+1},(_,k)=>'<option value="'+k+'"'+(k===pt?" selected":"")+">"+k+"</option>").join("")+"</select> / "+t.points+" pkt";
@@ -1152,7 +1159,7 @@ function renderHistory(){stopExam();S=null;HV=true;$("study").hidden=false;docum
       h+='<div class="card htr"><div class="hth"><b>Trend · poziom '+lv+'</b><span class="xmeta">'+n+" "+(n===1?"arkusz":pl3(n,"arkusze","arkuszy"))+" · "+(lv==="podstawowy"?"próg zdania "+PASS_PCT+"%":"bez progu zdania")+'</span></div><div class="hch" data-lv="'+lv+'"></div></div>'});
     h+=histDiffHTML(gr);
     h+=a.map(x=>{const sh=sheetOf(x),r=examPct(x),man=isMan(x);
-      return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(histDate(x))+(man?" · dodany ręcznie":" · czas "+fmtTime((x.end||x.hid)-x.start)+(x.timeUp?" (czas minął)":""))+'</span></div>'
+      return'<div class="card hrow"><div class="hrm"><b>'+esc(sh.sheet)+'</b><span class="xmeta">poziom '+esc(sh.level)+" · "+esc(histDate(x))+(man?" · dodany ręcznie":(x.nt?" · bez limitu czasu":" · czas "+fmtTime((x.end||x.hid)-x.start))+(x.timeUp?" (czas minął)":""))+'</span></div>'
         +'<div class="hrr">'+(aiWaits(x)?aiSpin("AI ocenia zadania…"):'<span class="hpct">'+r.pct+'%</span><span class="xmeta">'+r.p+" / "+r.m+" pkt</span>"+passHTML(sh.level,r.pct))+"</div>"
         +'<div class="btns">'+(man?'<button data-hed="'+x.hid+'">Popraw</button>':'<button class="pri" data-hopen="'+x.hid+'">Zobacz zadania</button>')+'<button data-hdel="'+x.hid+'">Usuń</button></div></div>'}).join("")}
   setHTML($("studyBody"),h);$("study").scrollTop=0;
@@ -1294,12 +1301,12 @@ function aiExamStatus(){if(!X||!X.done||aiWaits(X))return"";const n=aiExamItems(
   if(aiEmpty())return bar(aiEmptyMsg()+" Punkty za zadania otwarte możesz ustawić ręcznie.");
   return X.aiErr?bar(X.aiErr,"Spróbuj ponownie"):bar("","Oceń z AI")}
 async function aiExam(manual){if(aiBusy||!X||!X.done)return;const ids=aiExamItems();if(!ids.length)return;
-  if(!manual&&(X.aiTried||!aiAgreed()))return;   // bez akceptacji zasad zostaje przycisk „Oceń z AI”
+  if(!manual&&(X.aiTried||!SET.ai||!aiAgreed()))return;   // bez akceptacji zasad zostaje przycisk „Oceń z AI”
   const x=X;if(aiEmpty()){aiLimUI();return}
   if(!aiAgreed()&&!await aiConsent())return;if(aiBusy||X!==x)return;x.aiTried=true;
   aiBusy=true;aiRun={hid:x.hid,ids};showScore();ids.forEach(showCard);let oc=[],err=null;
   try{const d=await aiFetch(()=>ids.map(id=>byId[id].type==="proof"?aiItem(byId[id],"",x.ans[id]):aiItem(byId[id],x.ans[id],x.work&&x.work[id])));
-    oc=d.oceny.filter(o=>byId[o.id]&&ids.includes(o.id));oc.forEach(o=>recordResult(o.id,o.punkty>=byId[o.id].points,true))}
+    oc=d.oceny.filter(o=>byId[o.id]&&ids.includes(o.id));oc.forEach(o=>recordResult(o.id,o.punkty>=byId[o.id].points,true,true))}
   catch(e){err=e}
   finally{aiBusy=false;aiRun=null}
   const put=y=>{y.aiTried=true;y.ai=y.ai||{};oc.forEach(o=>{y.ai[o.id]=o;y.pts[o.id]=o.punkty});delete y.aiErr;delete y.aiNet;if(err){y.aiErr=err.message;y.aiNet=!!err.net}};
@@ -1353,7 +1360,7 @@ function syncAll(){const q={},now=Date.now();done.forEach(id=>{q["d:"+id]=now});
   rawHist().forEach(e=>{q["h:"+e.hid]=e.mt||e.end||e.hid});return q}
 function syncItem(k,t){const id=k.slice(2);
   if(k[0]==="d")return{k,t,v:done.has(id)?1:0};
-  if(k[0]==="r")return results[id]?{k,t,v:results[id]}:null;
+  if(k[0]==="r")return{k,t,v:results[id]||{n:0,ok:1,t:0}};   // n i t równe 0 = wynik wyczyszczony
   if(k[0]==="p"){const p=loadPrints().find(x=>x.id===id);return{k,t,v:p?{...p,id:undefined}:null}}
   return{k,t,v:rawHist().find(e=>String(e.hid)===id)||null}}
 
@@ -1364,7 +1371,7 @@ function syncMap(o,f){const r={};if(o&&typeof o==="object")Object.keys(o).forEac
 function syncCleanRes(v){const r={n:syncNum(v.n),ok:v.ok?1:0,t:syncNum(v.t)};if(v.skip)r.skip=1;if(v.u)r.u=syncNum(v.u);return r}
 function syncCleanExam(v){const x={k:syncStr(v.k),ids:(Array.isArray(v.ids)?v.ids:[]).filter(syncId),hid:syncNum(v.hid),start:syncNum(v.start),end:syncNum(v.end),dur:syncNum(v.dur),done:true,timeUp:!!v.timeUp,
     ans:syncMap(v.ans,a=>Array.isArray(a)?a.slice(0,30).map(syncStr):syncStr(a)),pts:syncMap(v.pts,syncNum),auto:syncMap(v.auto,a=>a===null?null:!!a)};
-  if(v.pz)x.pz=syncNum(v.pz);if(v.mt)x.mt=syncNum(v.mt);if(v.aiTried)x.aiTried=true;if(v.aiErr){x.aiErr=syncStr(v.aiErr);x.aiNet=!!v.aiNet}
+  if(v.nt)x.nt=true;if(v.pz)x.pz=syncNum(v.pz);if(v.mt)x.mt=syncNum(v.mt);if(v.aiTried)x.aiTried=true;if(v.aiErr){x.aiErr=syncStr(v.aiErr);x.aiNet=!!v.aiNet}
   if(v.work)x.work=syncMap(v.work,syncStr);
   if(v.ai)x.ai=syncMap(v.ai,o=>o&&typeof o==="object"?{id:syncStr(o.id),punkty:syncNum(o.punkty),status:syncStr(o.status),blad:syncStr(o.blad),wyjasnienie:syncStr(o.wyjasnienie),dalej:syncStr(o.dalej)}:undefined);
   return x}
@@ -1377,12 +1384,12 @@ function syncCleanPrint(id,v){if(!v||typeof v!=="object"||!Array.isArray(v.ids))
 function syncPrints(q){loadPrints().forEach(p=>{q["p:"+p.id]=p.mt||p.t||1})}
 
 /* zmiany z serwera -> pamięć urządzenia; klucze zmienione tu w międzyczasie (nadal w kolejce) zostają – pójdą w następnej wysyłce */
-function syncApply(items){const q=syncQueue();items=(Array.isArray(items)?items:[]).filter(it=>it&&typeof it.k==="string"&&!(it.k in q));if(!items.length)return true;
+function syncApply(items,force){const q=force?{}:syncQueue();items=(Array.isArray(items)?items:[]).filter(it=>it&&typeof it.k==="string"&&!(it.k in q));if(!items.length)return true;
   loadDone();loadResults();histMem=null;                      // inna karta mogła coś zapisać
   let nd=0,h=rawHist().slice(),nh=0,pr=loadPrints(),np=0;const res=[];
   items.forEach(it=>{const id=it.k.slice(2),v=it.v;
     if(it.k[0]==="d"&&syncId(id)){if(v)done.add(id);else done.delete(id);nd++}
-    else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){results[id]=syncCleanRes(v);res.push(id)}
+    else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){if(syncNum(v.n)||syncNum(v.t))results[id]=syncCleanRes(v);else delete results[id];res.push(id)}
     else if(it.k[0]==="p"){const p=syncCleanPrint(id,v);if(!p&&v)return;np++;pr=pr.filter(x=>x.id!==id);if(p)pr.push(p)}
     else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
   let ok=true;
@@ -1493,8 +1500,11 @@ function qrSVG(text){const M=qrMatrix(text);if(!M)return"";const n=M.length+8;le
   return'<svg class="syqr" viewBox="0 0 '+n+" "+n+'" role="img" aria-label="Kod QR z linkiem do synchronizacji" shape-rendering="crispEdges"><rect width="'+n+'" height="'+n+'" fill="#fff"/><path fill="#000" d="'+d+'"/></svg>'}
 
 /* przycisk i okno */
-function syncButton(){const b=$("syGo"),on=!!syncState();b.textContent="⇄ Synchronizacja"+(on?(syncErr?" !":" ✓"):"");b.classList.toggle("on",on&&!syncErr);
-  b.title=on?(syncErr||"Postęp jest synchronizowany między urządzeniami"):"Przenieś postęp na telefon lub komputer i trzymaj go wszędzie takiego samego"}
+/* synchronizacja jest pierwsza w „Ustawieniach”; przycisk u góry strony pokazuje tylko, że coś się nie udało */
+function syncButton(){const on=!!syncState(),err=on&&syncErr;
+  $("syGo").textContent=on?"Otwórz":"Włącz";$("seSy").className="sesy"+(err?" er":on?" on":"");
+  $("seSyS").textContent=err?syncErr:on?"Włączona – postęp jest taki sam na Twoich urządzeniach.":"Ten sam postęp na telefonie i komputerze, bez zakładania konta.";
+  $("goSet").innerHTML='<span aria-hidden="true">⚙</span>Ustawienia'+(err?" !":"");$("goSet").title=err?"Synchronizacja: "+syncErr:"Synchronizacja, zrobione zadania, arkusz na czas, wygląd"}
 function syncStatus(){const s=syncState();if(syncErr)return[syncErr,"er"];if(syncBusy)return["Synchronizuję…",""];if(!s)return[syncMsg,""];
   const n=Object.keys(syncQueue()).length;return[(syncMsg?syncMsg+" ":"")+(n?"Zmiany czekające na wysłanie: "+n+".":s.at?"Zsynchronizowano: "+fmtDate(s.at)+".":""),n?"":"ok"]}
 let syncView="";
@@ -1527,7 +1537,7 @@ function openSync(code){syncView="";syncMsg="";$("syBg").hidden=false;syncUI();
     else{$("syIn").value=syncFmt(code);syncMsg="Kod z linku jest wpisany. Naciśnij „Połącz”, jeśli to Twój kod – postępy z obu urządzeń się złączą."}
     syncUI();return}
   if(syncState())syncRun()}
-function closeSync(){$("syBg").hidden=true;syncMsg="";if(!syncState())syncErr="";syncButton()}
+function closeSync(){$("syBg").hidden=true;syncMsg="";if(!syncState())syncErr="";syncButton();if(!$("seBg").hidden)$("syGo").focus({preventScroll:true})}
 async function syncClick(b){const a=b.dataset.sy,s=syncState();syncMsg="";
   if(a==="new")return syncStart(syncNewCode(),"nowy");
   if(a==="join"){const c=syncCode($("syIn").value);if(!c){syncErr="Kod ma 16 znaków, np. K7QM-2XRP-9DTA-WH4C.";syncUI();$("syIn").focus();return}return syncStart(c,"dolacz")}
@@ -1895,15 +1905,15 @@ function bindPrivacy(){const bg=$("prBg");
         Wybory w oknie nie zmieniają filtrów listy i są pamiętane w START_KEY do zamknięcia strony.
    ===================================================================== */
 const GO_N=[5,10,20,30],DIFFS=Object.keys(DIFF_RANK);   // go.diff: zaznaczone trudności, puste = wszystkie
-let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:[],kind:ALL,n:10,undone:false,rand:false,core:true,sheet:{},what:"cke",grid:true,card:false};
+let goMode="",goFrom=null,go={level:"podstawowy",section:"",topic:"",diff:[],kind:ALL,n:10,undone:false,rand:false,core:true,nt:false,sheet:{},what:"cke",grid:true,card:false};
 function loadGo(){const p=sess.get(START_KEY);
   if(p.level==="rozszerzony")go.level=p.level;if(SECTIONS.includes(p.section))go.section=p.section;if(go.section&&topicsOf(go.section).includes(p.topic))go.topic=p.topic;go.diff=DIFFS.filter(d=>[].concat(p.diff).includes(d));if(["zamknięte","otwarte","dowód"].includes(p.kind))go.kind=p.kind;if(GO_N.includes(p.n))go.n=p.n;
-  if(p.core===false)go.core=false;go.rand=p.rand===true;if(PRN_WHAT.includes(p.what))go.what=p.what;if(p.grid===false)go.grid=false;go.card=p.card===true;
+  if(p.core===false)go.core=false;go.rand=p.rand===true;go.nt=p.nt===true;if(PRN_WHAT.includes(p.what))go.what=p.what;if(p.grid===false)go.grid=false;go.card=p.card===true;
   if(p.sheet&&typeof p.sheet==="object")for(const lv of ["podstawowy","rozszerzony"]){const sh=SHEETS[p.sheet[lv]];if(sh&&sh.level===lv)go.sheet[lv]=sh.k}}
 const goPool=()=>TASKS.filter(t=>t.level===go.level&&(!go.section||t.section===go.section)&&(!go.topic||t.topic===go.topic)&&(!go.diff.length||go.diff.includes(t.difficulty))&&(go.kind===ALL||t.kind===go.kind)&&(!go.undone||!isDone(t.id))&&(!go.core||!t.core||t.core.s!=="poza"));
 function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.what==="set",pick=pr&&go.what==="pick",rnd=pr?go.what==="rand":go.rand,set=k=>v=>{go[k]=v;goRender()};
   $("goT").textContent=study?"Ucz się":"Rozwiąż arkusz";$("goS").hidden=!study;$("goX").hidden=study||pick;
-  $("goPW").hidden=$("goGW").hidden=$("goMW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
+  $("goZW").hidden=goMode!=="exam";$("goPW").hidden=$("goGW").hidden=$("goMW").hidden=!pr;$("goL").parentNode.hidden=pick;$("goR").parentNode.hidden=pr;renderPrints();
   if(pr){seg("goP",PRN_WHAT,go.what,set("what"),v=>PRN_NAME[v]+(v==="pick"&&pickList().length?" ("+pickList().length+")":""));$("goG").checked=go.grid;$("goK2").checked=go.card;$("goAlt").onclick=()=>{picks.clear();store.del(PICK_KEY);markPicks();updPrintBtn();goRender()}}
   else $("goAlt").onclick=()=>{renderHistory();closeGo()};
   seg("goL",["podstawowy","rozszerzony"],go.level,set("level"));
@@ -1922,6 +1932,7 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
     $("goI").textContent=n?"Zaznaczone na liście: "+n+" "+plural(n)+". Wydrukują się w kolejności zaznaczania.":"Nie masz jeszcze wybranych zadań. Zamknij to okno i pod zadaniami na liście naciskaj „Do wydruku”.";
     $("goGo").disabled=!n;$("goAlt").textContent="Wyczyść wybór";$("goAlt").hidden=!n;
   }else{
+    const goTime=go.nt?"bez limitu czasu":SET.min+" minut";$("goZ").checked=go.nt;
     const sel=$("goSh"),l=SHEET_LIST.filter(s=>s.level===go.level),f23=isF23;
     seg("goR",[false,true],go.rand,set("rand"),v=>v?"losowy":"prawdziwy CKE");$("goSW").hidden=rnd;
     if(!SHEETS[go.sheet[go.level]])go.sheet[go.level]=(l.find(f23)||l[0]).k;
@@ -1929,24 +1940,138 @@ function goRender(){const pr=goMode==="print",study=goMode==="study"||pr&&go.wha
       const g=document.createElement("optgroup");g.label=name;a.forEach(s=>{const o=document.createElement("option");o.value=s.k;o.textContent=s.sheet;g.appendChild(o)});sel.appendChild(g)});
     sel.value=go.sheet[go.level];
     const sh=SHEETS[sel.value],pts=sheetPts(sh),nh=loadHist().length;
-    $("goI").textContent=rnd?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 25 zamkniętych (25 pkt) i 10 otwartych (25 pkt), przemieszane":"Ok. 13 zadań, same otwarte")+" · 50 pkt · "+EXAM_MIN+" minut. Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt"+(pr?".":" · "+EXAM_MIN+" minut. Możesz zatrzymać czas i wrócić później.");
+    $("goI").textContent=rnd?"Zadania z różnych matur, ułożone jak w prawdziwym arkuszu formuły 2023: te same typy zadań, działy i punkty. "+(go.level==="podstawowy"?"Ok. 25 zamkniętych (25 pkt) i 10 otwartych (25 pkt), przemieszane":"Ok. 13 zadań, same otwarte")+" · 50 pkt"+(pr?"":" · "+goTime)+". Za każdym razem inny zestaw.":sh.items.size+" "+plural(sh.items.size)+" · "+pts+" pkt"+(pr?".":" · "+goTime+". "+(go.nt?"Możesz przerwać i wrócić później.":"Możesz zatrzymać czas i wrócić później."));
     $("goGo").textContent=go.rand?"Wylosuj i rozpocznij":"Rozpocznij arkusz";$("goGo").disabled=false;$("goAlt").textContent="Historia arkuszy"+(nh?" ("+nh+")":"");$("goAlt").hidden=pr}
   /* karta tylko do arkusza, w którym są zadania zamknięte (losowy rozszerzony ich nie ma) */
   $("goKW").hidden=!pr||study||pick||(rnd?go.level!=="podstawowy":![...SHEETS[go.sheet[go.level]].items.keys()].some(id=>isClosed(byId[id])));
   if(pr){$("goT").textContent="Drukuj zadania";$("goM").placeholder=go.what==="rand"?RAND_NAME:go.what==="set"?setName():prnName(keepOwn(newPrint()));$("goGo").textContent=rnd?"Wylosuj i drukuj":"Drukuj"}}
-function openGo(mode,b){prnEd="";goMode=mode;goFrom=b;go.undone=false;
+function openGo(mode,b){prnEd="";goMode=mode;goFrom=b;go.undone=mode==="study"&&SET.undone;
   if(mode!=="study"&&F.sheet){if(mode==="print")go.what="cke";go.level=SHEETS[F.sheet].level;go.sheet[go.level]=F.sheet;go.rand=false}   // arkusz wybrany w filtrze listy
   goRender();$("goBg").hidden=false;$("goBg").firstElementChild.scrollTop=0;$("goGo").focus({preventScroll:true})}
-function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,sheet:go.sheet,what:go.what,grid:go.grid,card:go.card});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
+function closeGo(){$("goBg").hidden=true;sess.set(START_KEY,{level:go.level,section:go.section,topic:go.topic,diff:go.diff,kind:go.kind,n:go.n,core:go.core,rand:go.rand,nt:go.nt,sheet:go.sheet,what:go.what,grid:go.grid,card:go.card});if(goFrom&&$("study").hidden)goFrom.focus({preventScroll:true});goFrom=null}
 function initStart(){loadGo();const bg=$("goBg");
   $("goStudy").onclick=e=>openGo("study",e.currentTarget);$("goExam").onclick=e=>openGo("exam",e.currentTarget);
   // przyciski w .seg są rysowane od nowa po wyborze – zwróć na nie fokus (klawiatura, czytnik ekranu)
   ["goL","goD","goK","goN","goR","goP"].forEach(id=>$(id).addEventListener("click",e=>{const p=id==="goD"?[...$(id).children].find(b=>b.textContent===e.target.textContent):$(id).querySelector('[aria-pressed="true"]');if(p)p.focus({preventScroll:true})}));
   $("goSec").onchange=e=>{go.section=e.target.value;go.topic="";goRender()};$("goTop").onchange=e=>{go.topic=e.target.value;goRender()};$("goSh").onchange=e=>{go.sheet[go.level]=e.target.value;goRender()};
-  $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};
-  $("goGo").onclick=()=>{if(goMode==="print"){const p=keepOwn({...newPrint(),own:cleanName($("goM").value)});if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand))return;closeGo()};
+  $("goU").onchange=e=>{go.undone=e.target.checked;goRender()};$("goC").onchange=e=>{go.core=e.target.checked;goRender()};$("goZ").onchange=e=>{go.nt=e.target.checked;goRender()};
+  $("goGo").onclick=()=>{if(goMode==="print"){const p=keepOwn({...newPrint(),own:cleanName($("goM").value)});if(p.ids.length)doPrint(p);return}if(goMode==="study"){const p=goPool();if(!p.length)return;startStudy(shuffled(p).slice(0,go.n))}else if(!askExam(go.rand?go.level:go.sheet[go.level],go.rand,go.nt))return;closeGo()};
   $("goCancel").onclick=closeGo;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeGo()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden)closeGo()})}
+
+/* =====================================================================
+   9b4. USTAWIENIA (okno #seBg, przycisk „Ustawienia” u góry strony)
+      - zapis w SET_KEY tylko na tym urządzeniu (bez synchronizacji), każda zmiana działa od razu,
+      - nowe ustawienie: wartość domyślna w SET_DEF + wiersz w SET_ROWS; lista dozwolonych wartości w SET_OPT (bez niej: tak / nie),
+      - motyw i wielkość tekstu ustawia też krótki skrypt w <head> (src/template.html), żeby strona nie mignęła starym wyglądem.
+   ===================================================================== */
+const SET_ROWS=[["Zrobione i powtórka"],
+  ["doneS","Dobrze rozwiązane w „Ucz się” oznaczaj jako zrobione"],
+  ["doneX","Dobrze rozwiązane w arkuszu oznaczaj jako zrobione","Tylko zadania z kompletem punktów."],
+  ["empty","Puste zadania z arkusza dodawaj do powtórki","Wyłącz, jeśli kończysz arkusze przed czasem."],
+  ["Ucz się"],
+  ["goal","Dzienny cel (liczba zadań)","Pasek u góry strony. Liczą się zadania rozwiązane i oznaczone jako zrobione."],
+  ["undone","Domyślnie losuj tylko niezrobione zadania","W oknie „Ucz się” nadal można to zmienić."],
+  ["near","Zaliczaj dobre przybliżenia („Prawie”)","Np. 0,33 zamiast 1/3. Po wyłączeniu takie zadanie trafia do powtórki."],
+  ["sol","Pokazuj rozwiązanie od razu po sprawdzeniu"],
+  ["pv","Pokazuj podgląd wpisywanego wyniku","„Odczytano: …” pod polem odpowiedzi."],
+  ["Arkusz na czas"],
+  ["min","Czas na arkusz","Dłuższy czas przyda się przy dostosowanych warunkach egzaminu. Działa od następnego arkusza."],
+  ["clock","Pokazuj zegar","Wyłączony pojawi się na ostatnie 15 minut, czas nadal płynie. Arkusz bez limitu wybierzesz przy jego starcie."],
+  ["ai","Po zakończeniu arkusza od razu oceniaj z AI","Tylko gdy zasady oceny AI są zaakceptowane. Po wyłączeniu zostaje przycisk „Oceń z AI”."],
+  ["Wygląd"],
+  ["cd","Licznik dni do matury"],
+  ["app","Pokazuj ramkę „Aplikacja na telefon”"],
+  ["theme","Motyw"],["font","Wielkość tekstu"]];
+const SET_LAB={goal:{0:"brak",5:"5",10:"10",20:"20",30:"30"},cd:{pp:"podstawowa",pr:"rozszerzona",off:"ukryty"},min:{180:"3 h",210:"3,5 h",240:"4 h"},theme:{auto:"jak w systemie",light:"jasny",dark:"ciemny"},font:{100:"zwykła",112:"większa",125:"największa"}};
+let setFrom=null,setMsg="";
+function saveSet(k,v){SET[k]=v;if(!store.set(SET_KEY,JSON.stringify(SET)))setMsg="Przeglądarka nie pozwala zapisać ustawień – znikną po zamknięciu strony.";if(k==="goal")dayAdd([]);applyLook(k)}
+/* k – zmienione ustawienie (bez k: wszystko); licznik i cel rysowane tylko, gdy ich dotyczy */
+function applyLook(k){const r=document.documentElement,f=SET.font===100?"":SET.font+"%";
+  if(SET.theme==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",SET.theme);
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m,i)=>{m.content=(SET.theme==="auto"?i:SET.theme==="dark")?"#171716":"#f6f5f1"});
+  r.classList.toggle("noapp",!SET.app);if(!k||k==="cd")updCountdown();if(!k)updGoal();
+  if(r.style.fontSize!==f){r.style.fontSize=f;refitMath()}}
+/* dobrze rozwiązane dotąd, a nieoznaczone jako zrobione (ostatnia próba) */
+const goodUndone=()=>TASKS.filter(t=>results[t.id]&&results[t.id].ok===1&&!isDone(t.id)).map(t=>t.id);
+/* sekcje są zwijane, żeby okno nie było za długie na telefonie; otwarte zapamiętuje setOpen */
+const setOpen=new Set(["Zrobione i powtórka"]);
+const setSec=(name,body)=>'<details class="sed" data-sec="'+name+'"'+(setOpen.has(name)?" open":"")+"><summary>"+name+"</summary>"+body+"</details>";
+function setRow([k,t,d]){d=d?"<small>"+d+"</small>":"";const n=k==="doneX"?goodUndone().length:0;
+  return(SET_OPT[k]?'<div class="ser sec"><span id="seT-'+k+'">'+t+d+'</span><div class="seg" id="se-'+k+'" role="group" aria-labelledby="seT-'+k+'"></div></div>'
+    :'<label class="ser"><span>'+t+d+'</span><input type="checkbox" role="switch" data-set="'+k+'"'+(SET[k]?" checked":"")+"></label>")
+    +(n?'<div class="ser"><span>Masz '+n+" "+plural(n)+' rozwiązane dobrze, ale nieoznaczone.</span><button type="button" id="seOld">Oznacz teraz</button></div>':"")}
+function renderSet(){const secs=[];SET_ROWS.forEach(r=>{if(r.length===1)secs.push([r[0],""]);else secs[secs.length-1][1]+=setRow(r)});
+  secs.push(["Kopia zapasowa",'<p class="appn">Plik z całym postępem i ustawieniami, bez kodu synchronizacji. Wczytanie dodaje postęp do obecnego i zmienia ustawienia.</p><div class="btns bkb"><button type="button" class="pri" id="bkOut">Zapisz do pliku</button><button type="button" id="bkIn">Wczytaj z pliku</button></div>']);
+  secs.push(["Czyszczenie danych",'<p class="appn">Tego nie da się cofnąć – najpierw możesz zapisać kopię.'+(syncState()?" Synchronizacja jest włączona, więc dane (oprócz dziennego celu) znikną też na innych urządzeniach.":"")+"</p>"
+    +CLEAR.map(([k,t,cnt])=>{const n=cnt();return'<div class="ser"><span>'+t+"<small>"+(n?"Zapisane: "+n:"Nic do wyczyszczenia")+'</small></span><button type="button" data-clr="'+k+'"'+(n?"":" disabled")+">Wyczyść</button></div>"}).join("")]);
+  $("seBody").innerHTML=secs.map(x=>setSec(...x)).join("");
+  Object.keys(SET_OPT).forEach(k=>seg("se-"+k,SET_OPT[k],SET[k],v=>{setMsg="";saveSet(k,v);renderSet();$("se-"+k).querySelector('[aria-pressed="true"]').focus({preventScroll:true})},v=>SET_LAB[k][v]));
+  $("seSt").textContent=setMsg;$("seDef").disabled=Object.keys(SET_DEF).every(k=>SET[k]===SET_DEF[k])}
+/* czyszczenie: klucz, opis, ile jest, co zrobić. Każde trafia też do synchronizacji (oprócz dziennego celu, który jest tylko na urządzeniu) */
+const CLEAR=[["done","Oznaczenia „Zrobione”",()=>done.size,()=>{const ids=[...done];done.clear();saveDone();syncMark(...ids.map(id=>"d:"+id));saveRemote()}],
+  ["rev","Lista „do powtórki”",()=>reviewTasks().length,()=>{const ids=Object.keys(results).filter(inReview);ids.forEach(id=>{results[id].skip=1;results[id].u=Date.now()});saveResults();syncMark(...ids.map(id=>"r:"+id))}],
+  ["res","Wyniki zadań i skuteczność (także „do powtórki”)",()=>Object.keys(results).length,()=>{const ids=Object.keys(results);results={};saveResults();syncMark(...ids.map(id=>"r:"+id))}],
+  ["hist","Historia arkuszy",()=>rawHist().length,()=>{const k=rawHist().map(e=>"h:"+e.hid),x=loadExam();histWrite([]);syncMark(...k);if(x&&x.done)store.del(EXAM_KEY);updExamBtn()}],
+  ["days","Dzienny cel: zadania i dni z rzędu",()=>Object.values(dayLoad().h).filter(x=>x[0]).length,()=>{store.del(DAY_KEY);updGoal()}]];
+function clearClick(b){if(!b.dataset.arm){b.dataset.arm=1;b.textContent="Na pewno?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent="Wyczyść";b.classList.remove("dng")}},4000);return}
+  const c=CLEAR.find(x=>x[0]===b.dataset.clr);c[3]();applyFilters();setMsg="Wyczyszczono: "+c[1]+".";renderSet();$("seClose").focus({preventScroll:true})}
+
+/* DZIENNY CEL: {d: dzisiejsza data, ids: {id: 1 rozwiązane | 2 tylko oznaczone „Zrobione”}, h: {data: [liczba zadań, cel tego dnia]}}.
+   Zadania są liczone także bez ustawionego celu. Tylko na tym urządzeniu (bez synchronizacji). */
+const DAY_KEY="cke_dni_v1",DAY_RE=/^\d{4}-\d\d-\d\d$/;
+function dayClean(o){const r={d:"",ids:{},h:{}};if(!o||typeof o!=="object")return r;if(DAY_RE.test(o.d))r.d=o.d;
+  r.ids=syncMap(o.ids,v=>v===2?2:1);
+  Object.keys(o.h&&typeof o.h==="object"?o.h:{}).filter(k=>DAY_RE.test(k)&&Array.isArray(o.h[k])).sort().slice(-400).forEach(k=>{r.h[k]=[syncNum(o.h[k][0]),syncNum(o.h[k][1])]});return r}
+function dayLoad(){const o=dayClean(readObj(DAY_KEY)),t=dayISO(Date.now());if(o.d!==t){o.d=t;o.ids={}}return o}
+function daySave(o){o.h[o.d]=[Object.keys(o.ids).length,SET.goal];store.set(DAY_KEY,JSON.stringify(o));updGoal()}
+function dayAdd(ids,how=1){const o=dayLoad();ids.forEach(id=>{if(how===1||!o.ids[id])o.ids[id]=how});daySave(o)}
+function dayDel(id){const o=dayLoad();if(o.ids[id]===2){delete o.ids[id];daySave(o)}}
+/* dni z rzędu z wykonanym celem; dzisiejszy, jeszcze niewykonany, niczego nie przerywa */
+function dayStreak(o){const met=k=>{const x=o.h[k];return!!x&&x[1]>0&&x[0]>=x[1]},[y,m,d]=o.d.split("-").map(Number);let n=met(o.d)?1:0;
+  for(let i=1;met(dayISO(new Date(y,m-1,d-i,12)));i++)n++;return n}
+function goalText(o=dayLoad()){const n=Object.keys(o.ids).length;return n>=SET.goal?"Cel na dziś zrobiony: "+n+" "+plural(n):"Dzisiaj: "+n+" z "+SET.goal+" zadań"}
+function updGoal(){const el=$("gl");el.hidden=!SET.goal;if(!SET.goal)return;const o=dayLoad(),n=Object.keys(o.ids).length,s=dayStreak(o),put=(id,t)=>{const e=$(id);if(e.textContent!==t)e.textContent=t};
+  el.classList.toggle("ok",n>=SET.goal);put("glT",goalText(o));put("glS",s?s+" "+(s===1?"dzień":"dni")+" z rzędu":"");$("glB").style.width=Math.min(100,100*n/SET.goal)+"%"}
+
+/* KOPIA ZAPASOWA: plik JSON. Wczytanie dodaje postęp (nic nie kasuje): z dwóch wersji tego samego wyniku, arkusza lub wydruku zostaje nowsza.
+   Plik mógł przygotować ktoś obcy, więc wszystko przechodzi przez syncClean* (syncApply). Bez kodu synchronizacji, zgody na AI i zadań prywatnych. */
+const BK_TYPE="matura-kopia";
+function backupMake(){const x=loadExam();let ex=null;if(x&&!x.done){ex=x;if(!x.nt&&!x.paused)x.paused=x.away||Date.now();delete x.away}   // rozpoczęty arkusz: czas stoi od chwili zapisu
+  return{typ:BK_TYPE,wersja:1,data:Date.now(),zrobione:[...done],wyniki:results,historia:rawHist(),arkusz:ex,wydruki:loadPrints(),dni:dayLoad(),ustawienia:SET}}
+async function backupSave(){const name="matura-kopia-"+dayISO(Date.now())+".json",txt=JSON.stringify(backupMake()),f=new File([txt],name,{type:"application/json"});
+  if(isIOS&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return"Kopia jest gotowa."}catch(e){if(e&&e.name==="AbortError")return""}}   // iPhone: „Zachowaj w Plikach”
+  const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000);return"Zapisano plik "+name+"."}
+function backupLoad(txt){let b;try{b=JSON.parse(txt)}catch(e){}if(!b||b.typ!==BK_TYPE)return"To nie jest plik z kopią postępu. Nic nie zmieniono.";
+  const arr=x=>Array.isArray(x)?x.filter(e=>e&&typeof e==="object"):[],it=[],when=r=>Math.max(syncNum(r.t),syncNum(r.u));
+  const nd=new Set((Array.isArray(b.zrobione)?b.zrobione:[]).filter(id=>syncId(id)&&!done.has(id)));nd.forEach(id=>it.push({k:"d:"+id,v:1}));
+  const nr=Object.entries(b.wyniki&&typeof b.wyniki==="object"?b.wyniki:{}).filter(([id,r])=>syncId(id)&&r&&typeof r==="object"&&syncNum(r.t)&&(!results[id]||when(r)>when(results[id])));nr.forEach(([id,r])=>it.push({k:"r:"+id,v:r}));
+  const loc=new Map(rawHist().map(e=>[e.hid,e])),nh=arr(b.historia).filter(e=>/^\d{10,16}$/.test(String(e.hid))&&typeof e.hid==="number"&&typeof e.k==="string"&&(!loc.has(e.hid)||syncNum(e.mt)>(loc.get(e.hid).mt||0)));nh.forEach(e=>it.push({k:"h:"+e.hid,v:e}));
+  const pl=new Map(loadPrints().map(p=>[p.id,p])),np=arr(b.wydruki).filter(p=>syncCleanPrint(p.id,p)&&(!pl.has(p.id)||syncNum(p.mt)>(pl.get(p.id).mt||0)));np.forEach(p=>it.push({k:"p:"+p.id,v:p}));
+  let ok=syncApply(it,true);syncMark(...it.map(x=>x.k));
+  const o=dayLoad(),c=dayClean(b.dni);if(c.d===o.d)o.ids={...c.ids,...o.ids};Object.keys(c.h).forEach(k=>{if(!o.h[k]||c.h[k][0]>o.h[k][0])o.h[k]=c.h[k]});
+  if(b.ustawienia&&typeof b.ustawienia==="object")Object.assign(SET,readSet(JSON.stringify(b.ustawienia)));
+  daySave(o);saveSet("min",SET.min);applyLook();
+  const a=b.arkusz;let ex=false;if(a&&typeof a==="object"&&!a.done&&!loadExam()){const x=syncCleanExam(a);["end","hid","timeUp"].forEach(k=>delete x[k]);x.done=false;x.i=Math.max(0,Math.floor(syncNum(a.i)));
+    if(!x.nt)x.paused=Math.max(x.start,syncNum(a.paused));if(x.nt||x.dur>0&&x.start>0){ok=store.set(EXAM_KEY,JSON.stringify(x))&&ok;ex=!!loadExam();if(!ex)store.del(EXAM_KEY)}}
+  updExamBtn();applyFilters();
+  if(!ok)return"Nie udało się zapisać wszystkiego – w przeglądarce brakuje miejsca albo blokuje ona zapis.";
+  const l=[[nd.size,"zrobione"],[nr.length,"wyniki zadań"],[nh.length,"arkusze"],[np.length,"wydruki"]].filter(x=>x[0]).map(x=>x[1]+": "+x[0]);if(ex)l.push("rozpoczęty arkusz");
+  return"Wczytano kopię"+(syncNum(b.data)?" z "+fmtDate(b.data):"")+". "+(l.length?"Dodano – "+l.join(", ")+".":"Cały postęp z pliku już tu był.")}
+function closeSet(){$("seBg").hidden=true;setMsg="";if(setFrom)setFrom.focus({preventScroll:true});setFrom=null}
+function initSet(){const bg=$("seBg");applyLook();
+  $("goSet").onclick=e=>{setFrom=e.currentTarget;renderSet();bg.hidden=false;bg.firstElementChild.scrollTop=0;$("seClose").focus({preventScroll:true})};
+  $("seBody").addEventListener("change",e=>{const k=e.target.dataset.set;if(!k)return;setMsg="";saveSet(k,e.target.checked);$("seSt").textContent=setMsg;$("seDef").disabled=Object.keys(SET_DEF).every(x=>SET[x]===SET_DEF[x])});
+  $("seBody").addEventListener("toggle",e=>{const d=e.target;if(d.dataset.sec)setOpen[d.open?"add":"delete"](d.dataset.sec)},true);
+  $("bkF").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;setMsg=f.size>3e7?"Ten plik jest za duży na kopię postępu.":backupLoad(await f.text());renderSet()};
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)updGoal()});
+  $("seBody").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.clr){clearClick(b);return}if(b.id==="bkIn"){$("bkF").click();return}if(b.id==="bkOut"){setMsg=await backupSave();$("seSt").textContent=setMsg;return}
+    if(b.id!=="seOld")return;const n=markDone(goodUndone());setMsg="Oznaczono jako zrobione: "+n+".";renderSet();$("seClose").focus({preventScroll:true})});
+  $("seDef").onclick=()=>{Object.keys(SET_DEF).forEach(k=>{SET[k]=SET_DEF[k]});setMsg="Przywrócono ustawienia domyślne.";saveSet("goal",SET_DEF.goal);applyLook();renderSet();$("seClose").focus({preventScroll:true})};
+  $("seClose").onclick=closeSet;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeSet()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden&&$("syBg").hidden)closeSet()});
+  window.addEventListener("storage",e=>{if(e.key===SET_KEY){Object.assign(SET,readSet(e.newValue));applyLook();if(!bg.hidden)renderSet()}if(e.key===DAY_KEY)updGoal()})}
 
 /* =====================================================================
    9b3. DRUKOWANIE (tryb „print” okna #goBg)
@@ -2107,7 +2232,7 @@ function initApp(){
   $("appIos").onclick=()=>{
     open("Aplikacja na iPhone'a / iPada",(isIOS?"":other("iPhonie lub iPadzie"))
       +'<ol class="apps"><li>Otwórz tę stronę w <b>Safari</b>.</li><li>Naciśnij <b>Udostępnij</b> <span class="shr" aria-hidden="true">⬆︎</span> (kwadrat ze strzałką – na dole ekranu, na iPadzie u góry).</li><li>Przewiń w dół i wybierz <b>„Do ekranu początkowego”</b>.</li><li>Naciśnij <b>„Dodaj”</b> – ikona <b>„Matura mat.”</b> pojawi się na ekranie początkowym.</li></ol>'
-      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej same. Aby je przenieść, włącz w Safari „Synchronizację” (przycisk u góry strony) i wpisz kod w aplikacji.</p>',false)};
+      +note+'<p class="appn"><b>Uwaga:</b> na iPhonie aplikacja ma własną pamięć – zaznaczenia zrobione wcześniej w Safari nie przenoszą się do niej same. Aby je przenieść, włącz w Safari „Synchronizację” („Ustawienia” u góry strony) i wpisz kod w aplikacji.</p>',false)};
   $("appClose").onclick=close;bg.onclick=e=>{if(e.target===bg)close()}}
 
 /* =====================================================================
@@ -2123,7 +2248,7 @@ function bindFilterToggle(){const b=$("fTog"),bar=document.querySelector(".bar")
   b.onclick=()=>{const o=bar.classList.toggle("open");b.setAttribute("aria-expanded",o)};
   new MutationObserver(updFilterToggle).observe($("fMore"),{subtree:true,attributes:true,attributeFilter:["aria-pressed"],childList:true});
   $("fMore").addEventListener("change",updFilterToggle);updFilterToggle()}
-const OVERLAYS=["study","goBg","rpBg","appBg","syBg","prBg","aiBg","izBg"];
+const OVERLAYS=["study","goBg","rpBg","appBg","syBg","seBg","prBg","aiBg","izBg"];
 const anyOpen=()=>OVERLAYS.some(id=>!$(id).hidden);
 function closeTop(){
   if(!$("izBg").hidden){closeImg();return true}
@@ -2132,6 +2257,7 @@ function closeTop(){
   if(!$("rpBg").hidden){closeReport();return true}
   if(!$("appBg").hidden){$("appClose").click();return true}
   if(!$("syBg").hidden){closeSync();return true}
+  if(!$("seBg").hidden){closeSet();return true}
   if(!$("study").hidden){
     if(X&&!X.done){stopExam();$("study").hidden=true;document.body.style.overflow="";updExamBtn();return true}  // jak „Przerwij”
     if(S&&S.i<S.list.length&&S.res.length&&!confirm("Zakończyć naukę? Sprawdzone zadania są już zapisane."))return false;
@@ -2152,22 +2278,23 @@ function initBack(){if(!window.history||!history.pushState)return;
        - bez zegara: przelicza się przy starcie i po powrocie do aplikacji (oszczędza baterię),
        - w dniu matury: „Dziś matura – powodzenia!”, po maturze licznik znika.
    ===================================================================== */
-const MATURA_DATE=[2027,5,5];   // rok, miesiąc (1–12), dzień – matura z matematyki, poziom podstawowy
+const MATURA_DATE=[2027,5,5],MATURA_ROZ=[2027,5,11];   // rok, miesiąc (1–12), dzień – matura z matematyki: poziom podstawowy i rozszerzony (wybór w „Ustawieniach”)
 function pl3(n,few,many){const a=n%10,b=n%100;return a>=2&&a<=4&&(b<12||b>14)?few:many}
 function updCountdown(){const el=$("cd");if(!el)return;
-  const [y,m,d]=MATURA_DATE,now=new Date(),day=new Date(y,m-1,d),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  if(SET.cd==="off"){el.hidden=true;return}const roz=SET.cd==="pr",what=roz?" rozszerzonej":" z matematyki";
+  const [y,m,d]=roz?MATURA_ROZ:MATURA_DATE,now=new Date(),day=new Date(y,m-1,d),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   const n=Math.round((day-today)/864e5);
   if(n<0){el.hidden=true;return}
   el.hidden=false;el.classList.toggle("today",n===0);el.classList.toggle("soon",n>0&&n<=30);
   // części w <span> chowane na wąskich ekranach (CSS .cdx, .cdw, .cdk), żeby licznik mieścił się w 2 liniach
   const wd=day.toLocaleDateString("pl-PL",{weekday:"long"}),dm=day.toLocaleDateString("pl-PL",{day:"numeric",month:"long",year:"numeric"});
   const date='<span class="cdw">'+wd+", </span>"+dm;
-  if(n===0){$("cdN").textContent="🍀";$("cdT").innerHTML='Dziś matura<span class="cdx"> z matematyki</span> – powodzenia!';$("cdD").innerHTML=date;return}
+  if(n===0){$("cdN").textContent="🍀";$("cdT").innerHTML='Dziś matura<span class="cdx">'+(roz?" rozszerzona":what)+'</span> – powodzenia!';$("cdD").innerHTML=date;return}
   const w=Math.floor(n/7);
   $("cdN").textContent=n;
-  $("cdT").innerHTML=(n===1?"dzień":"dni")+' do matury<span class="cdx"> z matematyki</span>'+(n===1?" – jutro!":"");
+  $("cdT").innerHTML=(n===1?"dzień":"dni")+' do matury<span class="cdx">'+what+'</span>'+(n===1?" – jutro!":"");
   $("cdD").innerHTML=date+(w>=1&&n>7?'<span class="cdk"> · ok. '+w+" "+(w===1?"tydzień":pl3(w,"tygodnie","tygodni"))+"</span>":"");
-  $("cd").setAttribute("aria-label",n+" "+(n===1?"dzień":"dni")+" do matury z matematyki, "+wd+", "+dm)}
+  $("cd").setAttribute("aria-label",n+" "+(n===1?"dzień":"dni")+" do matury"+what+", "+wd+", "+dm)}
 function initCountdown(){updCountdown();document.addEventListener("visibilitychange",()=>{if(!document.hidden)updCountdown()})}
 
 /* =====================================================================
@@ -2329,5 +2456,5 @@ function initPryw(){const f=()=>{if(location.hash==="#prywatne")openPryw()};f();
    10. START
    ===================================================================== */
 $("tot").textContent=TASKS.length+" zadań";
-bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initView();initPryw();initSync();initRemote();
+bindMail();bindPrivacy();bindAi();initStart();initPrint();loadDone();loadResults();initSet();loadFilters();bindList();bindDone();bindReport();bindStudy();bindToTop();bindFracZoom();bindImgZoom();bindWays();initCountdown();bindFilterToggle();initApp();initBack();initEditor();if(!applyHash())applyFilters();initView();initPryw();initSync();initRemote();
 
