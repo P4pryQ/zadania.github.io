@@ -523,9 +523,11 @@ async function initRemote(){try{
 const ALL="wszystkie";
 const FORMULAS=["2023","2015"];
 /* t.core (podstawa2023.json): zadanie (z obu formuł) poza podstawą programową 2023 („poza”) albo na jej granicy („granica”) */
-const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"poza podstawą 2023",granica:"na granicy podstawy 2023"};
+const CORE_F=[ALL,"ukryj poza","tylko poza","na granicy"],CORE_L={poza:"Poza podstawą",granica:"Na granicy podstawy"};
 const coreOk=t=>{const s=t.core?t.core.s:"";return F.core===CORE_F[1]?s!=="poza":F.core===CORE_F[2]?s==="poza":F.core===CORE_F[3]?s==="granica":true};
-const coreBadge=t=>t.core?'<span class="bd cor '+t.core.s+'">'+CORE_L[t.core.s]+"</span>":"",coreNote=t=>t.core?'<p class="corn"><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
+/* powód jest schowany, bo często podpowiada rozwiązanie: pokazuje go dopiero kliknięcie plakietki */
+const coreBadge=t=>t.core?'<button type="button" class="bd cor '+t.core.s+'" data-core aria-expanded="false" title="Pokaż powód (może zawierać podpowiedź)">'+CORE_L[t.core.s]+"</button>":"",coreNote=t=>t.core?'<p class="corn" hidden><b>'+(t.core.s==="poza"?"Poza podstawą programową 2023.":"Na granicy podstawy programowej 2023.")+"</b> "+esc(t.core.w)+"</p>":"";
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-core]");if(!b)return;const n=b.closest(".bds").nextElementSibling,o=n.hidden;n.hidden=!o;b.setAttribute("aria-expanded",o);b.title=o?"Ukryj powód":"Pokaż powód (może zawierać podpowiedź)"});
 const DEFAULT_FILTERS={formula:ALL,core:ALL,level:ALL,kind:ALL,diff:ALL,status:ALL,sheet:"",section:"",topic:"",query:"",queryRaw:"",sort:"new",only:"",pr:null};
 let F={...DEFAULT_FILTERS},filtered=[],shown=0,rndKeys=null;
 function seg(id,vals,cur,set,label){const el=$(id);el.innerHTML="";vals.forEach(v=>{const b=document.createElement("button");b.textContent=label?label(v):v;b.setAttribute("aria-pressed",Array.isArray(cur)?cur.includes(v):v===cur);b.onclick=()=>set(v);el.appendChild(b)})}

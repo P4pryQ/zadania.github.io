@@ -10,6 +10,21 @@ export default async function ({ w, p }) {
   await p.ev(`document.querySelector(".card .chk input").click()`); w.ok("„Zrobione” dotyczy pokazanej części", await p.ev(`isDone(${JSON.stringify(b)})&&!isDone(${JSON.stringify(a)})`));
   await p.klik(".card .zcz button:nth-of-type(1)"); w.ok("powrót do pierwszej części", await p.ev(`document.querySelector(".card").dataset.id`) === a);
 
+  /* plakietka podstawy programowej: powód dopiero po kliknięciu, na liście i w trybie nauki */
+  for (const s of ["poza", "granica"]) {
+    await p.ev(`F={...DEFAULT_FILTERS,only:TASKS.find(t=>t.core&&t.core.s==="${s}").id};applyFilters()`);
+    const st = () => p.ev(`(()=>{const b=document.querySelector("#list [data-core]"),n=document.querySelector("#list .corn");return{plakietka:b.getClientRects().length>0,tekst:b.textContent,powod:n.getClientRects().length>0,aria:b.getAttribute("aria-expanded")}})()`);
+    const c0 = await st(); await p.klik("#list [data-core]"); const c1 = await st(); await p.klik("#list [data-core]"); const c2 = await st();
+    w.ok(`plakietka „${c0.tekst}” pokazuje i chowa powód`, c0.plakietka && !c0.powod && c1.powod && c1.aria === "true" && !c2.powod && c2.aria === "false", { c0, c1, c2 });
+  }
+  if (p.dotyk) {
+    const q = await p.ev(`(()=>{const b=document.querySelector("#list [data-core]");b.scrollIntoView({block:"center",behavior:"instant"});const r=b.getBoundingClientRect(),z=document.querySelector("#list .bd:not(.cor)").getBoundingClientRect();return{x:r.left+r.width/2,y:r.top-9,h:r.height,hz:z.height}})()`);
+    await p.punkt(q.x, q.y); w.ok("plakietka jest tak niska jak inne, a dotknięcie 9 px nad nią też działa", Math.abs(q.h - q.hz) < 2 && await p.ev(`!document.querySelector("#list .corn").hidden`), q);
+  }
+  await p.ev(`S={list:[TASKS.find(t=>t.core)],i:0,ok:0,bad:0,res:[]};$("study").hidden=false;renderStudy()`);
+  const n0 = await p.ev(`document.querySelector("#studyBody .corn").hidden`); await p.klik("#studyBody [data-core]");
+  w.ok("w trybie nauki powód też jest schowany do kliknięcia", n0 && await p.ev(`document.querySelector("#studyBody .corn").getClientRects().length>0`)); await p.ev("closeStudy()");
+
   /* rysunek: otwiera się cały, na telefonie na szerokość ekranu; dopiero potem przybliżanie */
   await p.ev(`F={...DEFAULT_FILTERS,only:TASKS.find(t=>/\\[\\[FIG/.test(t.question)&&t.type!=="pf").id};applyFilters()`); await p.az(`document.querySelector("#list img.fi")?.naturalWidth>0`);
   await p.klik("#list img.fi"); await czekajNaOkno(p);

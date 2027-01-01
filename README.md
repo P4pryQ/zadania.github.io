@@ -5,7 +5,7 @@
 | `tasks.json` | surowe dane zadań z generatora – nie edytuj ręcznie |
 | `images.json` | rysunki do zadań (`id` → data URI), odwołania `[[FIG:id]]` w treści |
 | `fixes/` | ręczne poprawki, jeden plik na zadanie (opis w `fixes/README.md`) |
-| `podstawa2023.json` | zadania (z obu formuł) wykraczające poza podstawę programową 2023 („poza”) lub na jej granicy („granica”), z powodem; strona pokazuje plakietkę i filtr |
+| `podstawa2023.json` | zadania (z obu formuł) wykraczające poza podstawę programową 2023 („poza”) lub na jej granicy („granica”), z powodem; strona pokazuje plakietkę (kliknięcie odsłania powód, bo bywa podpowiedzią) i filtr |
 | `umiejetnosci.json` | umiejętności zadań do przycisku „Podobne zadania” (nowemu zadaniu dopisz tu id przy 1–3 umiejętnościach; `clean_tasks.py` wypisze brakujące); `te_same` = niemal identyczne zadania, niepodpowiadane nawzajem |
 | `zadania_ai.json` | zadania ułożone przez AI, pokazywane tylko w „Podobnych zadaniach” (patrz niżej) |
 | `src/template.html` | szkielet strony z miejscami `{{STYLES}}`, `{{TASKS_JSON}}`, `{{IMAGES_JSON}}`, `{{APP_JS}}` |
