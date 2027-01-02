@@ -149,6 +149,8 @@ Partie formuły 2015: `fixes_12.json` – podstawowy, sierpień 2026 (poprawkowy
 
 `fixes_98.json` – 14 nowych zadań: czerwiec 2019, poziom rozszerzony (termin dodatkowy, formuła 2015, `MMA-R1_1P-193`). Zadanie 6 jest w `arkusze_powtorki.json` (lipiec 2020, zadanie 13).
 
+`fixes_99.json` – rysunki ucięte przy wycinaniu z arkuszy 2023–2026 (poziom podstawowy) wycięte od nowa z PDF-ów CKE: 55 rysunków z pełnymi opisami osi, literami wariantów i legendą, 9 kolejnych oczyszczonych z resztek tekstu. Nowe pliki w `fixes/img/` mają te same id co w `images.json`, więc je zastępują. W treści usunięto opisy zastępcze pod wykresami i powtórzone litery. Przy okazji z arkusza poprawiono układy A i C (maj 2023, zad. 10), brakujący warunek (czerwiec 2026, zad. 27) i rozsypane wzory w rozwiązaniach (maj 2023, zad. 26; marzec 2026, zad. 21 i 26; czerwiec 2026, zad. 31).
+
 `fixes_69.json` – kontrola końcowa rozszerzonych: nagłówki sposobów z obrazków przepisane na tekst (3 zadania), treść zadania 11 z arkusza przykładowego 2023 z oryginału; w `fixes/img/` 20 starszych rysunków wyciętych od nowa (resztki tekstu, ucięte brzegi).
 `fixes_32.json` – poprawione wyniki (answer) 19 zadań rozszerzonych formuły 2023, uszkodzone przez OCR, wykryte przy scalaniu formuł.
 `fixes_33.json` – 30 zadań prawda/fałsz zapisanych wcześniej jako otwarte: typ `pf`, uporządkowana treść.
