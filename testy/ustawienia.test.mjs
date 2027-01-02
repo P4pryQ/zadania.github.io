@@ -57,6 +57,14 @@ export default async function ({ w, p, strona }) {
   await ust("clock", false); const ze = await p.ev(`(()=>{startExam(SHEET_LIST[0].k);const v=()=>$("xT").getClientRects().length>0,a=v(),pz=!!$("xPause");closeStudy();updExamBtn();const t=$("goRes").textContent;X=loadExam();openExam();X.start=Date.now()-X.dur+14*6e4;tickExam();const b=v();X.start=Date.now()-X.dur-1;tickExam();const r={a,pz,t,b,koniec:X.done&&X.timeUp};closeStudy();store.del(EXAM_KEY);X=null;return r})()`);
   w.ok("ukryty zegar: pojawia się na ostatnie 15 minut, czas dalej kończy arkusz", !ze.a && ze.pz && !/\d:\d\d/.test(ze.t) && ze.b && ze.koniec, ze); await ust("clock", true);
 
+  /* telefon: ramka aplikacji i lista sortowania */
+  const ra = await p.ev(`(()=>{const r=[];if(innerWidth>640)return r;const A=$("appAnd"),I=$("appIos"),k=[A.className,I.className],ss=$("sortS"),cs=getComputedStyle(ss),cv=document.createElement("canvas").getContext("2d");
+    for(const f of[100,125]){saveSet("font",f);for(const t of["","and","ios"]){A.classList.toggle("oth",t==="ios");I.classList.toggle("oth",t==="and");const h=$("appH"),rg=document.createRange();rg.selectNodeContents(h);const a=rg.getBoundingClientRect(),x=$("appBox").getBoundingClientRect();
+      [A,I].filter(b=>b.getClientRects().length).forEach(b=>{const q=b.getBoundingClientRect();if(q.left<a.right&&q.top<a.bottom&&q.bottom>a.top||q.right>x.right||b.scrollWidth>b.clientWidth)r.push(["ramka",f,t,a.right,q.left])})}
+      cv.font=cs.fontWeight+" "+cs.fontSize+" "+cs.fontFamily;const m=ss.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-20;if(f===100||innerWidth>350)[...ss.options].forEach(o=>{const s=cv.measureText(o.textContent).width;if(s>m)r.push(["sortowanie",f,o.textContent,Math.round(s),Math.round(m)])})}
+    A.className=k[0];I.className=k[1];saveSet("font",100);return r})()`);
+  w.ok("telefon: przycisk aplikacji nie zasłania napisu, nazwy sortowania się mieszczą", !ra.length, ra);
+
   /* licznik i ramka */
   await ust("cd", "pr"); w.ok("licznik: matura rozszerzona", await p.ev(`$("cd").hidden||$("cd").textContent.includes("rozszerzonej")&&$("cd").textContent.includes("11 maja")`), await p.ev(`$("cd").textContent`));
   await ust("cd", "off"); await ust("app", false); w.ok("licznik i ramka aplikacji ukryte", await p.ev(`$("cd").hidden&&!$("appBox").getClientRects().length`)); await ust("cd", "pp"); await ust("app", true);

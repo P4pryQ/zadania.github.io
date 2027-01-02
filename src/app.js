@@ -26,7 +26,7 @@ function readSet(txt){let p={};try{p=JSON.parse(txt)||{}}catch(e){}return Object
 const SET = readSet((()=>{try{return localStorage.getItem(SET_KEY)}catch(e){return null}})());
 const REPORT_CATEGORIES = ["Błędny wzór / potęga / ułamek","Błędna odpowiedź lub rozwiązanie","Śmieci z PDF-a / formatowanie","Zły dział lub brak rysunku","Inne"];
 const TYPE_LABEL = {abcd:"zamknięte",pf:"zamknięte",open:"otwarte",proof:"dowód"};
-const SORTS = [["new","Arkusze: od najnowszych"],["old","Arkusze: od najstarszych"],["easy","Trudność: od łatwych"],["hard","Trudność: od trudnych"],["ptsd","Punkty: od największej liczby"],["ptsa","Punkty: od najmniejszej liczby"],["dz","Dział (A–Z)"],["rnd","Losowo"]];
+const SORTS = [["new","Najnowsze arkusze"],["old","Najstarsze arkusze"],["easy","Najłatwiejsze"],["hard","Najtrudniejsze"],["ptsd","Najwięcej punktów"],["ptsa","Najmniej punktów"],["dz","Dział (A–Z)"],["rnd","Losowo"]];
 const MATH_BUTTONS = [["a/b","()/()",5],["x²","^2",0],["xⁿ","^()",1],["√","√()",1],["π","π",0],["sin","sin()",1],["cos","cos()",1],["tg","tg()",1],["log","log()",1],["≤","≤",0],["≥","≥",0],["∞","∞",0],["∈","∈",0],["∪","∪",0],["±","±",0],["( )","()",1],["|x|","||",1]];
 const JUNK_LINES = [/^brudnopis$/i,/nie podlega ocenie/i,/^matematyka$/i,/^poziom (podstawowy|rozszerzony)$/i,/^formuła 2023$/i,/^egzamin maturalny/i,/^strona \d+ z \d+/i,/^mmap-/i,/więcej arkuszy/i,/rozporządzenie ministra/i];
 

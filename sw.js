@@ -5,7 +5,7 @@
      a przy instalacji pobierana jest tylko strona i pliki, których jeszcze nie ma w telefonie –
      rysunki (nazwa = skrót treści), karta wzorów i MathJax są kopiowane ze starej wersji, bez pobierania,
    - postęp ucznia (localStorage) nie jest tu ruszany – zostaje przy aktualizacjach. */
-const VERSION = "4d84f6295b19";
+const VERSION = "ba5c983da3ec";
 const CACHE = "matura-" + VERSION;
 const PRECACHE = [
 "./",

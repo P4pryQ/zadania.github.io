@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { posprzataj, przegladarka, serwerStrony, wyniki } from "./narzedzia.mjs";
 
-const NARAZ = 3, LIMIT = 90000, kat = dirname(fileURLToPath(import.meta.url)), filtr = process.argv.slice(2);   // najwyżej trzy grupy naraz, żeby nie obciążać komputera
+const NARAZ = 3, LIMIT = 180000, kat = dirname(fileURLToPath(import.meta.url)), filtr = process.argv.slice(2);   // najwyżej trzy grupy naraz, żeby nie obciążać komputera
 if (typeof WebSocket === "undefined") { console.error("Potrzebny Node 22 lub nowszy."); process.exit(1); }
 process.on("SIGINT", async () => { await posprzataj(); process.exit(1); });
 const start = Date.now(), srv = await serwerStrony(), zadania = []; let bledy = 0, ile = 0;
