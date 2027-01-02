@@ -65,7 +65,21 @@ export default async function ({ w, p, strona }) {
   await p.ev("store.del(DAY_KEY);1"); await ust("goal", 5); w.ok("cel: pasek od zera", await p.ev(`!$("gl").hidden&&$("glT").textContent==="Dzisiaj: 0 z 5 zadań"`), await p.ev(`$("glT").textContent`));
   const ce = await p.ev(`(()=>{const ids=TASKS.slice(0,5).map(t=>t.id);dayAdd(ids.slice(0,4));dayAdd(ids.slice(0,4));dayAdd([ids[4]],2);const a=$("glT").textContent,z=$("glS").textContent;dayDel(ids[4]);dayDel(ids[0]);const b=$("glT").textContent;
     const o=dayLoad(),d=n=>{const x=new Date();x.setDate(x.getDate()-n);return dayISO(x)};o.h[d(1)]=[6,5];o.h[d(2)]=[5,5];o.h[d(3)]=[4,5];o.h[d(4)]=[9,5];daySave(o);return{a,z,b,c:$("glS").textContent}})()`);
-  w.ok("cel: bez powtórzeń, cofnięcie „Zrobione”, dni z rzędu", ce.a.startsWith("Cel na dziś zrobiony: 5") && ce.z === "1 dzień z rzędu" && ce.b === "Dzisiaj: 4 z 5 zadań" && ce.c === "2 dni z rzędu", ce);
+  w.ok("cel: bez powtórzeń, cofnięcie „Zrobione”, dni z rzędu", ce.a.startsWith("Cel na dziś zrobiony: 5") && ce.z === "1 dzień z rzędu" && ce.b === "Dzisiaj: 4 z 5 zadań" && ce.c === "2 dni z rzędu · rekord", ce);
+  const re = await p.ev(`(()=>{const d=n=>{const x=new Date();x.setDate(x.getDate()-n);return dayISO(x)},t=(...dni)=>{const o=dayLoad();o.ids={};o.h={};dni.forEach(n=>{o.h[d(n)]=[5,5]});store.set(DAY_KEY,JSON.stringify(o));updGoal();return $("glS").textContent};
+    return[t(),t(1),t(1,2,10,11,12,13),t(10,11,12),t(1,2,3,10,11)]})()`);
+  w.ok("cel: rekord dni z rzędu", JSON.stringify(re) === JSON.stringify(["", "1 dzień z rzędu", "2 dni z rzędu · rekord: 4", "Rekord: 3 dni z rzędu", "3 dni z rzędu · rekord"]), re);
+  const pl = await p.ev(`(()=>{const d=n=>{const x=new Date();x.setDate(x.getDate()-n);return dayISO(x)},r=[];for(const[od,ile]of[[0,1],[0,3],[1,3],[0,5],[0,7],[0,14],[0,30],[0,60],[0,99],[0,100],[0,250],[5,8]]){const o=dayLoad();o.ids={};o.h={};for(let i=0;i<ile;i++)o.h[d(od+i)]=[5,5];store.set(DAY_KEY,JSON.stringify(o));updGoal();
+    r.push([$("glC").className,$("glN").textContent,+$("gl").classList.contains("g100"),(badgeList().match(/✓/g)||[]).length,document.documentElement.scrollWidth<=innerWidth+1].join("|"))}return r})()`);
+  ["||0|0", "bdg b3|Plakietka „Dobry początek” zdobyta!|0|1", "bdg b3||0|1", "bdg b3||0|1", "bdg b7|Plakietka „Cały tydzień” zdobyta!|0|2", "bdg b14|Plakietka „Dwa tygodnie” zdobyta!|0|3",
+    "bdg b30|Plakietka „Cały miesiąc” zdobyta!|0|4", "bdg b60|Plakietka „Żelazna regularność” zdobyta!|0|5", "bdg b60||0|5", "bdg b100|Plakietka „Setka” zdobyta!|1|6", "bdg b100||1|6", "||0|2"].forEach((x, i) => w.ok("plakietki: " + x, pl[i] === x + "|true", pl[i]));
+  const wy1 = await p.ev(`(()=>{const d=n=>{const x=new Date();x.setDate(x.getDate()-n);return dayISO(x)},r=[];if(innerWidth>640)return r;for(const f of[100,125]){saveSet("font",f);let h0=0;for(const[od,ile,best]of[[0,0,0],[1,1,0],[0,4,0],[0,8,12],[0,20,30],[0,110,130],[0,110,0],[4,120,0]]){const o=dayLoad();o.ids={};o.h={};for(let i=0;i<best;i++)o.h[d(od+ile+2+i)]=[5,5];for(let i=0;i<ile;i++)o.h[d(od+i)]=[5,5];if(!od&&ile)for(let i=0;i<12;i++)o.ids["t"+i]=1;store.set(DAY_KEY,JSON.stringify(o));updGoal();
+    const h=$("gl").getBoundingClientRect().height,s=$("glS").getBoundingClientRect(),c=$("glC").textContent?$("glC"):$("glR"),q=c.getBoundingClientRect();h0=h0||h;if(Math.abs(h-h0)>1||c.textContent&&(q.left<s.left-1||q.right>s.right+1||q.top>s.top+3))r.push([f,ile,best,h,h0,s.left,q.left,q.right,s.right])}}saveSet("font",100);return r})()`);
+  w.ok("telefon: pasek celu ma stałą wysokość, a seria mieści się w wierszu", !wy1.length, wy1);
+  const pk = await p.ev(`(()=>{const r=[];if(innerWidth>640)return r;for(const f of[100,125]){saveSet("font",f);renderSet();$("seBg").hidden=false;document.querySelectorAll("#seBody details").forEach(d=>{d.open=true});
+    const b=[...document.querySelectorAll(".bdl .bdg")],kol=new Set(b.map(x=>Math.round(x.getBoundingClientRect().left))).size;if(b.length!==6||kol>3||f===100&&kol!==3||b.some(x=>x.scrollWidth>x.clientWidth))r.push([f,kol,b.map(x=>x.scrollWidth-x.clientWidth)])}
+    saveSet("font",100);$("seBg").hidden=true;return r})()`);
+  w.ok("telefon: plakietki w równych rzędach po 3, napisy się mieszczą", !pk.length, pk);
   await p.ev("store.del(DAY_KEY);1"); await odp(0, ab[0][1]); w.ok("cel: odpowiedź w „Ucz się” się liczy", await p.ev(`Object.keys(dayLoad().ids).length===1`)); await p.ev("closeStudy()");
 
   /* kopia zapasowa */
@@ -82,7 +96,7 @@ export default async function ({ w, p, strona }) {
   await p.klik("#goSet"); await p.ev(`document.querySelectorAll("#seBody details").forEach(d=>{d.open=true});1`);
   await p.ev(`document.querySelector('[data-clr="done"]').scrollIntoView({block:"center"});1`); await p.klik('[data-clr="done"]'); const c1 = await p.ev("done.size"); await p.klik('[data-clr="done"]'); w.ok("czyszczenie: dopiero drugie naciśnięcie kasuje", c1 > 0 && await p.ev("done.size") === 0, c1);
   const cz = await p.ev(`(()=>{const id=TASKS[0].id;results={[id]:{ok:0,n:1,t:5}};store.set(SYNC_KEY,JSON.stringify({code:syncNewCode(),p:1}));clearTimeout(syncT);const f=k=>CLEAR.find(c=>c[0]===k)[3]();f("rev");const a=!inReview(id)&&!!results[id];f("res");const b=!Object.keys(results).length,w=syncItem("r:"+id,1).v,q=("r:"+id) in syncQueue();f("hist");f("days");clearTimeout(syncT);
-    results[id]={ok:0,n:1,t:5};syncApply([{k:"r:"+id,v:w}],true);const z=!results[id];store.del(SYNC_KEY);store.del(SYNC_Q_KEY);return{a,b,q,z,h:rawHist().length,d:store.get(DAY_KEY)}})()`);
-  w.ok("czyszczenie: powtórka, wyniki (także na drugim urządzeniu), historia, cel", cz.a && cz.b && cz.q && cz.z && cz.h === 0 && !cz.d, cz);
+    results[id]={ok:0,n:1,t:5};syncApply([{k:"r:"+id,v:w}],true);const z=!results[id];store.del(SYNC_KEY);store.del(SYNC_Q_KEY);return{a,b,q,z,h:rawHist().length,d:!Object.keys(dayLoad().h).length&&!dayCnt(dayLoad().ids)}})()`);
+  w.ok("czyszczenie: powtórka, wyniki (także na drugim urządzeniu), historia, cel", cz.a && cz.b && cz.q && cz.z && cz.h === 0 && cz.d, cz);
   w.ok("nowe elementy mieszczą się na ekranie", await p.ev(`(()=>{const m=$("seBg").firstElementChild;const a=m.scrollWidth<=m.clientWidth;closeSet();saveSet("goal",10);const g=document.documentElement.scrollWidth<=innerWidth+1;openGo("exam",$("goExam"));const d=$("goBg").firstElementChild;const e=d.scrollWidth<=d.clientWidth;closeGo();return a&&g&&e})()`));
 }

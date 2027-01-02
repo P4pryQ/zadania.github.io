@@ -1328,10 +1328,10 @@ function aiRetryNet(){if(X&&X.done&&X.aiErr&&X.aiNet&&!aiBusy&&!document.hidden&
 
 /* =====================================================================
    7e. SYNCHRONIZACJA MIĘDZY URZĄDZENIAMI (bez kont – kod łączący; serwer: ai-worker/src/sync.js)
-      - przesyłane: zrobione zadania, wyniki (z „do powtórki”), historia arkuszy z odpowiedziami, lista wydruków;
+      - przesyłane: zrobione zadania, wyniki (z „do powtórki”), historia arkuszy z odpowiedziami, lista wydruków, ustawienia, dni dziennego celu;
         NIE: rozpoczęty arkusz, filtry, identyfikator urządzenia dla ocen AI, dane edytora,
-      - każda zmiana trafia do kolejki SYNC_Q_KEY {klucz: chwila zmiany}; klucze: d:<id>, r:<id>, h:<hid>, p:<id wydruku>,
-      - wysyłane są tylko zmiany z kolejki, odbierane tylko nowsze niż SYNC.rev; konflikty rozstrzyga serwer (nowsza zmiana),
+      - każda zmiana trafia do kolejki SYNC_Q_KEY {klucz: chwila zmiany}; klucze: d:<id>, r:<id>, h:<hid>, p:<id wydruku>, s:<ustawienie>, g:<data>,
+      - wysyłane są tylko zmiany z kolejki, odbierane tylko nowsze niż SYNC.rev; konflikty rozstrzyga serwer (nowsza zmiana; dni celu są sumowane),
       - przy łączeniu wszystko, co jest w urządzeniu, trafia do kolejki – postępy się sumują,
       - wysyłka: start strony, kilka sekund po zmianie, wyjście z karty i powrót, odzyskanie internetu (bez odpytywania w tle),
       - dane z serwera są przepisywane pole po polu (syncClean*) – kod mógł dać ktoś obcy.
@@ -1352,7 +1352,8 @@ function syncNewCode(){return[...crypto.getRandomValues(new Uint8Array(16))].map
 const syncLink=c=>location.href.split(/[?#]/)[0]+"#sync="+syncFmt(c);
 
 /* zapisz zmianę do kolejki (nic nie robi, gdy synchronizacja jest wyłączona) */
-function syncMark(...keys){const s=syncState();if(s&&!s.p)keys=keys.filter(k=>k[0]!=="p");   // serwer jeszcze nie zna wydruków – dołączy je syncPrints
+const SYNC_LVL={p:1,s:2,g:2};                  // od której wersji serwera (pole p odpowiedzi) wolno wysyłać te klucze
+function syncMark(...keys){const s=syncState();if(s)keys=keys.filter(k=>(SYNC_LVL[k[0]]||0)<=(s.p||0));   // czego serwer jeszcze nie zna, dołączy później syncMore
   if(!keys.length||!s)return;const q=syncQueue();keys.forEach(k=>{q[k]=Math.max(Date.now(),(q[k]||0)+1)});syncPutQueue(q);syncSoon(4000);syncButton()}
 function syncSoon(ms){clearTimeout(syncT);syncT=setTimeout(()=>syncRun(),ms)}
 function syncAll(){const q={},now=Date.now();done.forEach(id=>{q["d:"+id]=now});
@@ -1362,6 +1363,8 @@ function syncItem(k,t){const id=k.slice(2);
   if(k[0]==="d")return{k,t,v:done.has(id)?1:0};
   if(k[0]==="r")return{k,t,v:results[id]||{n:0,ok:1,t:0}};   // n i t równe 0 = wynik wyczyszczony
   if(k[0]==="p"){const p=loadPrints().find(x=>x.id===id);return{k,t,v:p?{...p,id:undefined}:null}}
+  if(k[0]==="s")return Object.hasOwn(SET_DEF,id)?{k,t,v:SET[id]}:null;
+  if(k[0]==="g")return{k,t,v:dayItem(id)};
   return{k,t,v:rawHist().find(e=>String(e.hid)===id)||null}}
 
 const syncId=id=>typeof id==="string"&&/^[\w.-]{1,120}$/.test(id)&&!(id in Object.prototype);
@@ -1379,23 +1382,31 @@ function syncCleanExam(v){const x={k:syncStr(v.k),ids:(Array.isArray(v.ids)?v.id
 function syncCleanPrint(id,v){if(!v||typeof v!=="object"||!Array.isArray(v.ids))return null;const ids=v.ids.filter(syncId),k=syncStr(v.k),nr=Math.floor(syncNum(v.nr));
   if(!ids.length||nr<1||prnHash(ids)!==id)return null;
   return{nr,name:syncStr(v.name).slice(0,120)||"Zestaw zadań",own:cleanName(syncStr(v.own)),k:Object.hasOwn(SHEETS,k)||isRand({k})?k:"",level:["podstawowy","rozszerzony"].includes(v.level)?v.level:"",grid:!!v.grid,card:!!v.card,t:syncNum(v.t),mt:syncNum(v.mt),ids,id}}
-/* pierwszy kontakt z serwerem, który zna wydruki: wszystkie stąd do kolejki (przed syncApply – wtedy o konflikcie decyduje serwer),
-   a gdy starsza wersja strony mogła już pominąć cudze wydruki (rev>0) – pobranie całości jeszcze raz */
-function syncPrints(q){loadPrints().forEach(p=>{q["p:"+p.id]=p.mt||p.t||1})}
+/* pierwszy kontakt z serwerem, który zna więcej (p: was -> lvl): wydruki, ustawienia i dni stąd do kolejki (przed syncApply – wtedy o konflikcie
+   decyduje serwer), a gdy starsza wersja strony mogła już pominąć cudze (rev>0) – pobranie całości jeszcze raz.
+   Ustawienia domyślne, których nikt nie zmieniał, nie są wysyłane, żeby nowe urządzenie nie nadpisało wybranych na innym. */
+function syncMore(q,was,lvl){if(was<1)loadPrints().forEach(p=>{q["p:"+p.id]=p.mt||p.t||1});if(was>1||lvl<2)return;
+  const tm=readObj(SET_T_KEY)||{},o=dayLoad();Object.keys(SET_DEF).forEach(k=>{if(syncNum(tm[k])||SET[k]!==SET_DEF[k])q["s:"+k]=syncNum(tm[k])||1});
+  new Set([...Object.keys(o.h),...Object.keys(o.c)]).forEach(d=>{q["g:"+d]=d===o.d?Date.now():Date.parse(d)||1})}
 
 /* zmiany z serwera -> pamięć urządzenia; klucze zmienione tu w międzyczasie (nadal w kolejce) zostają – pójdą w następnej wysyłce */
 function syncApply(items,force){const q=force?{}:syncQueue();items=(Array.isArray(items)?items:[]).filter(it=>it&&typeof it.k==="string"&&!(it.k in q));if(!items.length)return true;
   loadDone();loadResults();histMem=null;                      // inna karta mogła coś zapisać
-  let nd=0,h=rawHist().slice(),nh=0,pr=loadPrints(),np=0;const res=[];
+  let nd=0,h=rawHist().slice(),nh=0,pr=loadPrints(),np=0;const res=[],st={},days=[];
   items.forEach(it=>{const id=it.k.slice(2),v=it.v;
     if(it.k[0]==="d"&&syncId(id)){if(v)done.add(id);else done.delete(id);nd++}
     else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){if(syncNum(v.n)||syncNum(v.t))results[id]=syncCleanRes(v);else delete results[id];res.push(id)}
+    else if(it.k[0]==="s"){if(Object.hasOwn(SET_DEF,id)&&readSet(JSON.stringify({[id]:v}))[id]===v)st[id]=v}
+    else if(it.k[0]==="g")days.push([id,v]);
     else if(it.k[0]==="p"){const p=syncCleanPrint(id,v);if(!p&&v)return;np++;pr=pr.filter(x=>x.id!==id);if(p)pr.push(p)}
     else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
   let ok=true;
   if(nd)ok=saveDone()&&ok;if(res.length)ok=store.set(RES_KEY,JSON.stringify(results))&&ok;
   if(nh){h.sort((a,b)=>a.hid-b.hid);histMem=h;ok=store.set(HIST_KEY,JSON.stringify(h))&&ok;updExamBtn();if(HV&&!X&&!$("study").hidden&&!$("hmF"))renderHistory()}   // otwarty formularz wyniku zostaje
   if(np){ok=putPrints(pr)&&ok;prnShown();if(!$("goBg").hidden&&goMode==="print")renderPrints()}
+  if(Object.keys(st).some(k=>SET[k]!==st[k])){ok=saveSets(st,true)&&ok;applyLook()}   // przed dniami: dzisiejszy dzień bierze cel z ustawień
+  if(days.length){const o=dayLoad();days.forEach(x=>dayMerge(o,...x));ok=dayPut(o)&&ok}
+  if((Object.keys(st).length||days.length)&&!$("seBg").hidden&&!$("seBody").querySelector("[data-arm]"))renderSet();
   if(nd||res.length)syncRefresh(new Set(res));
   return ok}
 /* ten sam arkusz otwarty na ekranie wyniku albo zapamiętany pod „Wynik arkusza” */
@@ -1430,10 +1441,10 @@ async function syncRun(){
     const d=await syncPost("/sync",{code:s.code,start:s.start||"",rev:s.rev||0,now:Date.now(),items});
     s=syncState();if(!s||s.code!==s0.code)break;               // w trakcie odłączono urządzenie
     const nq=syncQueue();Object.keys(sent).forEach(k=>{if(nq[k]===sent[k])delete nq[k]});drop.forEach(k=>delete nq[k]);
-    const full=d.p&&!s.p;if(full)syncPrints(nq);
+    const was=s.p||0,full=syncNum(d.p)>was;if(full)syncMore(nq,was,d.p);
     syncPutQueue(nq);
     if(!syncApply(d.items))throw new Error("Brak miejsca w pamięci przeglądarki – nie zapisano danych z innych urządzeń.");
-    if(full)s.p=1;const again=full&&s.rev>0;s.rev=again?0:d.rev;s.at=Date.now();delete s.start;store.set(SYNC_KEY,JSON.stringify(s));
+    if(full)s.p=d.p;const again=full&&s.rev>0;s.rev=again?0:d.rev;s.at=Date.now();delete s.start;store.set(SYNC_KEY,JSON.stringify(s));
     if(!d.more&&!again&&!Object.keys(nq).length)break}
     syncLast=Date.now();syncFails=0}
   catch(e){err=e;syncErr=e.message;
@@ -1503,7 +1514,7 @@ function qrSVG(text){const M=qrMatrix(text);if(!M)return"";const n=M.length+8;le
 /* synchronizacja jest pierwsza w „Ustawieniach”; przycisk u góry strony pokazuje tylko, że coś się nie udało */
 function syncButton(){const on=!!syncState(),err=on&&syncErr;
   $("syGo").textContent=on?"Otwórz":"Włącz";$("seSy").className="sesy"+(err?" er":on?" on":"");
-  $("seSyS").textContent=err?syncErr:on?"Włączona – postęp jest taki sam na Twoich urządzeniach.":"Ten sam postęp na telefonie i komputerze, bez zakładania konta.";
+  $("seSyS").textContent=err?syncErr:on?"Włączona – postęp, dni z rzędu i ustawienia są takie same na Twoich urządzeniach.":"Ten sam postęp, dni z rzędu i ustawienia na telefonie i komputerze, bez zakładania konta.";
   $("goSet").innerHTML='<span aria-hidden="true">⚙</span>Ustawienia'+(err?" !":"");$("goSet").title=err?"Synchronizacja: "+syncErr:"Synchronizacja, zrobione zadania, arkusz na czas, wygląd"}
 function syncStatus(){const s=syncState();if(syncErr)return[syncErr,"er"];if(syncBusy)return["Synchronizuję…",""];if(!s)return[syncMsg,""];
   const n=Object.keys(syncQueue()).length;return[(syncMsg?syncMsg+" ":"")+(n?"Zmiany czekające na wysłanie: "+n+".":s.at?"Zsynchronizowano: "+fmtDate(s.at)+".":""),n?"":"ok"]}
@@ -1961,7 +1972,7 @@ function initStart(){loadGo();const bg=$("goBg");
 
 /* =====================================================================
    9b4. USTAWIENIA (okno #seBg, przycisk „Ustawienia” u góry strony)
-      - zapis w SET_KEY tylko na tym urządzeniu (bez synchronizacji), każda zmiana działa od razu,
+      - zapis w SET_KEY, każda zmiana działa od razu; przechodzi też przez synchronizację (klucz s:<nazwa>, wygrywa późniejsza zmiana),
       - nowe ustawienie: wartość domyślna w SET_DEF + wiersz w SET_ROWS; lista dozwolonych wartości w SET_OPT (bez niej: tak / nie),
       - motyw i wielkość tekstu ustawia też krótki skrypt w <head> (src/template.html), żeby strona nie mignęła starym wyglądem.
    ===================================================================== */
@@ -1985,7 +1996,12 @@ const SET_ROWS=[["Zrobione i powtórka"],
   ["theme","Motyw"],["font","Wielkość tekstu"]];
 const SET_LAB={goal:{0:"brak",5:"5",10:"10",20:"20",30:"30"},cd:{pp:"podstawowa",pr:"rozszerzona",off:"ukryty"},min:{180:"3 h",210:"3,5 h",240:"4 h"},theme:{auto:"jak w systemie",light:"jasny",dark:"ciemny"},font:{100:"zwykła",112:"większa",125:"największa"}};
 let setFrom=null,setMsg="";
-function saveSet(k,v){SET[k]=v;if(!store.set(SET_KEY,JSON.stringify(SET)))setMsg="Przeglądarka nie pozwala zapisać ustawień – znikną po zamknięciu strony.";if(k==="goal")dayAdd([]);applyLook(k)}
+const SET_T_KEY="cke_ustawienia_t_v1";         // localStorage: {ustawienie: chwila zmiany} – dla synchronizacji
+function saveSet(k,v){saveSets({[k]:v});applyLook(k)}
+/* kilka ustawień naraz; remote – przyszły z synchronizacji, więc nie wracają do kolejki */
+function saveSets(o,remote){const ch=Object.keys(o).filter(k=>SET[k]!==o[k]),tm=readObj(SET_T_KEY)||{};ch.forEach(k=>{SET[k]=o[k];tm[k]=Date.now()});
+  const ok=store.set(SET_KEY,JSON.stringify(SET));if(!ok)setMsg="Przeglądarka nie pozwala zapisać ustawień – znikną po zamknięciu strony.";
+  if(ch.length){store.set(SET_T_KEY,JSON.stringify(tm));if(!remote)syncMark(...ch.map(k=>"s:"+k));if(ch.includes("goal"))dayAdd([])}return ok}
 /* k – zmienione ustawienie (bez k: wszystko); licznik i cel rysowane tylko, gdy ich dotyczy */
 function applyLook(k){const r=document.documentElement,f=SET.font===100?"":SET.font+"%";
   if(SET.theme==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",SET.theme);
@@ -2000,39 +2016,70 @@ const setSec=(name,body)=>'<details class="sed" data-sec="'+name+'"'+(setOpen.ha
 function setRow([k,t,d]){d=d?"<small>"+d+"</small>":"";const n=k==="doneX"?goodUndone().length:0;
   return(SET_OPT[k]?'<div class="ser sec"><span id="seT-'+k+'">'+t+d+'</span><div class="seg" id="se-'+k+'" role="group" aria-labelledby="seT-'+k+'"></div></div>'
     :'<label class="ser"><span>'+t+d+'</span><input type="checkbox" role="switch" data-set="'+k+'"'+(SET[k]?" checked":"")+"></label>")
-    +(n?'<div class="ser"><span>Masz '+n+" "+plural(n)+' rozwiązane dobrze, ale nieoznaczone.</span><button type="button" id="seOld">Oznacz teraz</button></div>':"")}
+    +(n?'<div class="ser"><span>Masz '+n+" "+plural(n)+' rozwiązane dobrze, ale nieoznaczone.</span><button type="button" id="seOld">Oznacz teraz</button></div>':"")+(k==="goal"?badgeList():"")}
 function renderSet(){const secs=[];SET_ROWS.forEach(r=>{if(r.length===1)secs.push([r[0],""]);else secs[secs.length-1][1]+=setRow(r)});
   secs.push(["Kopia zapasowa",'<p class="appn">Plik z całym postępem i ustawieniami, bez kodu synchronizacji. Wczytanie dodaje postęp do obecnego i zmienia ustawienia.</p><div class="btns bkb"><button type="button" class="pri" id="bkOut">Zapisz do pliku</button><button type="button" id="bkIn">Wczytaj z pliku</button></div>']);
-  secs.push(["Czyszczenie danych",'<p class="appn">Tego nie da się cofnąć – najpierw możesz zapisać kopię.'+(syncState()?" Synchronizacja jest włączona, więc dane (oprócz dziennego celu) znikną też na innych urządzeniach.":"")+"</p>"
+  secs.push(["Czyszczenie danych",'<p class="appn">Tego nie da się cofnąć – najpierw możesz zapisać kopię.'+(syncState()?" Synchronizacja jest włączona, więc dane znikną też na innych urządzeniach.":"")+"</p>"
     +CLEAR.map(([k,t,cnt])=>{const n=cnt();return'<div class="ser"><span>'+t+"<small>"+(n?"Zapisane: "+n:"Nic do wyczyszczenia")+'</small></span><button type="button" data-clr="'+k+'"'+(n?"":" disabled")+">Wyczyść</button></div>"}).join("")]);
   $("seBody").innerHTML=secs.map(x=>setSec(...x)).join("");
   Object.keys(SET_OPT).forEach(k=>seg("se-"+k,SET_OPT[k],SET[k],v=>{setMsg="";saveSet(k,v);renderSet();$("se-"+k).querySelector('[aria-pressed="true"]').focus({preventScroll:true})},v=>SET_LAB[k][v]));
   $("seSt").textContent=setMsg;$("seDef").disabled=Object.keys(SET_DEF).every(k=>SET[k]===SET_DEF[k])}
-/* czyszczenie: klucz, opis, ile jest, co zrobić. Każde trafia też do synchronizacji (oprócz dziennego celu, który jest tylko na urządzeniu) */
+/* czyszczenie: klucz, opis, ile jest, co zrobić. Każde trafia też do synchronizacji */
 const CLEAR=[["done","Oznaczenia „Zrobione”",()=>done.size,()=>{const ids=[...done];done.clear();saveDone();syncMark(...ids.map(id=>"d:"+id));saveRemote()}],
   ["rev","Lista „do powtórki”",()=>reviewTasks().length,()=>{const ids=Object.keys(results).filter(inReview);ids.forEach(id=>{results[id].skip=1;results[id].u=Date.now()});saveResults();syncMark(...ids.map(id=>"r:"+id))}],
   ["res","Wyniki zadań i skuteczność (także „do powtórki”)",()=>Object.keys(results).length,()=>{const ids=Object.keys(results);results={};saveResults();syncMark(...ids.map(id=>"r:"+id))}],
   ["hist","Historia arkuszy",()=>rawHist().length,()=>{const k=rawHist().map(e=>"h:"+e.hid),x=loadExam();histWrite([]);syncMark(...k);if(x&&x.done)store.del(EXAM_KEY);updExamBtn()}],
-  ["days","Dzienny cel: zadania i dni z rzędu",()=>Object.values(dayLoad().h).filter(x=>x[0]).length,()=>{store.del(DAY_KEY);updGoal()}]];
+  ["days","Dzienny cel: zadania i dni z rzędu",()=>Object.values(dayLoad().h).filter(x=>x[0]).length,dayClear]];
 function clearClick(b){if(!b.dataset.arm){b.dataset.arm=1;b.textContent="Na pewno?";b.classList.add("dng");setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent="Wyczyść";b.classList.remove("dng")}},4000);return}
   const c=CLEAR.find(x=>x[0]===b.dataset.clr);c[3]();applyFilters();setMsg="Wyczyszczono: "+c[1]+".";renderSet();$("seClose").focus({preventScroll:true})}
 
 /* DZIENNY CEL: {d: dzisiejsza data, ids: {id: 1 rozwiązane | 2 tylko oznaczone „Zrobione”}, h: {data: [liczba zadań, cel tego dnia]}}.
-   Zadania są liczone także bez ustawionego celu. Tylko na tym urządzeniu (bez synchronizacji). */
-const DAY_KEY="cke_dni_v1",DAY_RE=/^\d{4}-\d\d-\d\d$/;
-function dayClean(o){const r={d:"",ids:{},h:{}};if(!o||typeof o!=="object")return r;if(DAY_RE.test(o.d))r.d=o.d;
-  r.ids=syncMap(o.ids,v=>v===2?2:1);
-  Object.keys(o.h&&typeof o.h==="object"?o.h:{}).filter(k=>DAY_RE.test(k)&&Array.isArray(o.h[k])).sort().slice(-400).forEach(k=>{r.h[k]=[syncNum(o.h[k][0]),syncNum(o.h[k][1])]});return r}
-function dayLoad(){const o=dayClean(readObj(DAY_KEY)),t=dayISO(Date.now());if(o.d!==t){o.d=t;o.ids={}}return o}
-function daySave(o){o.h[o.d]=[Object.keys(o.ids).length,SET.goal];store.set(DAY_KEY,JSON.stringify(o));updGoal()}
-function dayAdd(ids,how=1){const o=dayLoad();ids.forEach(id=>{if(how===1||!o.ids[id])o.ids[id]=how});daySave(o)}
-function dayDel(id){const o=dayLoad();if(o.ids[id]===2){delete o.ids[id];daySave(o)}}
+   Zadania są liczone także bez ustawionego celu. Dla synchronizacji (klucz g:<data>; łączenie opisuje mergeDay w ai-worker/src/sync.js):
+   - p: {data: ids} – zadania z ostatnich DAY_P dni, żeby dni z dwóch urządzeń dało się zsumować także po północy,
+   - c: {data: ile razy dzień wyczyszczono}; cofnięte „Zrobione” zostaje w ids jako 3, 5… (ponowne oznaczenie: 4, 6…). */
+const DAY_KEY="cke_dni_v1",DAY_RE=/^\d{4}-\d\d-\d\d$/,DAY_P=14;
+const dayIds=o=>syncMap(o,v=>Number.isInteger(v)&&v>0&&v<1e6?v:1),dayCnt=ids=>Object.values(ids).filter(v=>v===1||v%2===0).length;
+const dayKeys=(o,n)=>Object.keys(o&&typeof o==="object"?o:{}).filter(k=>DAY_RE.test(k)).sort().slice(-n);
+function dayClean(o){const r={d:"",ids:{},h:{},p:{},c:{}};if(!o||typeof o!=="object")return r;if(DAY_RE.test(o.d))r.d=o.d;
+  r.ids=dayIds(o.ids);dayKeys(o.h,400).forEach(k=>{if(Array.isArray(o.h[k]))r.h[k]=[syncNum(o.h[k][0]),syncNum(o.h[k][1])]});
+  dayKeys(o.p,DAY_P).forEach(k=>{r.p[k]=dayIds(o.p[k])});dayKeys(o.c,400).forEach(k=>{r.c[k]=Math.floor(syncNum(o.c[k]))});return r}
+function dayLoad(){const o=dayClean(readObj(DAY_KEY)),t=dayISO(Date.now());
+  if(o.d!==t){if(o.d&&Object.keys(o.ids).length)o.p[o.d]=o.ids;o.d=t;o.ids=o.p[t]||{};delete o.p[t]}return o}
+function dayPut(o){const ok=store.set(DAY_KEY,JSON.stringify(o));updGoal();return ok}
+function daySave(o){const a=JSON.stringify(o.h[o.d]),b=[dayCnt(o.ids),SET.goal];o.h[o.d]=b;dayPut(o);if(a!==JSON.stringify(b))syncMark("g:"+o.d)}
+function dayAdd(ids,how=1){const o=dayLoad();let ch=false;ids.forEach(id=>{const v=o.ids[id]||0,n=how===1||v===1?1:v%2?v+1:v||2;if(n!==v){o.ids[id]=n;ch=true}});daySave(o);if(ch)syncMark("g:"+o.d)}
+function dayDel(id){const o=dayLoad(),v=o.ids[id];if(v&&v%2===0){o.ids[id]=v+1;daySave(o)}}
+/* wyczyszczenie: dni zostają puste z większym c, żeby stare zadania nie wróciły z innego urządzenia */
+function dayClear(){const o=dayLoad(),k=Object.keys(o.h);k.forEach(d=>{o.c[d]=(o.c[d]||0)+1});o.h={};o.ids={};o.p={};dayPut(o);syncMark(...k.map(d=>"g:"+d))}
+/* dzień do wysłania; n tylko wtedy, gdy nie wynika z listy zadań */
+function dayItem(d){const o=dayLoad(),h=o.h[d]||[0,0],ids=d===o.d?o.ids:o.p[d]||{};return{n:d!==o.d&&h[0]>dayCnt(ids)?h[0]:0,g:h[1],c:o.c[d]||0,ids}}
+/* dołącza do o dzień z innego urządzenia albo z kopii */
+function dayMerge(o,d,v){if(!DAY_RE.test(d)||!v||typeof v!=="object")return;const c=Math.floor(syncNum(v.c)),lc=o.c[d]||0,now=d===o.d;if(c<lc)return;
+  if(c>lc){o.c[d]=c;delete o.h[d];delete o.p[d];if(now)o.ids={}}
+  const own=now?o.ids:o.p[d],ids={...own},h=o.h[d]||[0,0],add=dayIds(v.ids);Object.keys(add).forEach(id=>{const a=ids[id]||0,b=add[id];ids[id]=a===1||b===1?1:Math.max(a,b)});
+  const n=dayCnt(ids),g=syncNum(v.g)||h[1];if(now)o.ids=ids;else if(Object.keys(ids).length)o.p[d]=ids;
+  if(now)o.h[d]=[n,SET.goal||g];else if(n||syncNum(v.n)||h[0]||g)o.h[d]=[Math.max(n,syncNum(v.n),own?0:h[0]),g]}
 /* dni z rzędu z wykonanym celem; dzisiejszy, jeszcze niewykonany, niczego nie przerywa */
 function dayStreak(o){const met=k=>{const x=o.h[k];return!!x&&x[1]>0&&x[0]>=x[1]},[y,m,d]=o.d.split("-").map(Number);let n=met(o.d)?1:0;
   for(let i=1;met(dayISO(new Date(y,m-1,d-i,12)));i++)n++;return n}
-function goalText(o=dayLoad()){const n=Object.keys(o.ids).length;return n>=SET.goal?"Cel na dziś zrobiony: "+n+" "+plural(n):"Dzisiaj: "+n+" z "+SET.goal+" zadań"}
-function updGoal(){const el=$("gl");el.hidden=!SET.goal;if(!SET.goal)return;const o=dayLoad(),n=Object.keys(o.ids).length,s=dayStreak(o),put=(id,t)=>{const e=$(id);if(e.textContent!==t)e.textContent=t};
-  el.classList.toggle("ok",n>=SET.goal);put("glT",goalText(o));put("glS",s?s+" "+(s===1?"dzień":"dni")+" z rzędu":"");$("glB").style.width=Math.min(100,100*n/SET.goal)+"%"}
+/* najdłuższa seria w zapisanej historii (ostatnie 400 dni z zadaniami) */
+function dayBest(o){let best=0,n=0,next="";Object.keys(o.h).sort().forEach(k=>{const x=o.h[k];if(!(x[1]>0&&x[0]>=x[1]))return;
+  n=k===next?n+1:1;best=Math.max(best,n);const[y,m,d]=k.split("-").map(Number);next=dayISO(new Date(y,m-1,d+1,12))});return best}
+/* plakietki za serię: [dni, nazwa]; kolory w .bdg (src/styles.css). Zdobyte wynikają z rekordu, więc nic więcej nie jest zapisywane */
+const BADGES=[[3,"Dobry początek"],[7,"Cały tydzień"],[14,"Dwa tygodnie"],[30,"Cały miesiąc"],[60,"Żelazna regularność"],[100,"Setka"]];
+const dniZ=n=>n+" "+(n===1?"dzień":"dni"),badgeFor=s=>BADGES.filter(b=>s>=b[0]).pop();
+/* [seria (to ona dostaje kolor plakietki), dopisek o rekordzie] */
+function streakText(s,r){
+  return s?[dniZ(s)+" z rzędu",r>s?" · rekord: "+r:s>1?" · rekord":""]:["",r?"Rekord: "+dniZ(r)+" z rzędu":""]}
+/* gratulacje tylko w dniu zdobycia */
+function badgeNote(o,s){const x=o.h[o.d],b=badgeFor(s);return b&&b[0]===s&&x&&x[1]>0&&x[0]>=x[1]?"Plakietka „"+b[1]+"” zdobyta!":""}
+function badgeList(){const r=dayBest(dayLoad()),n=BADGES.filter(b=>r>=b[0]).length;if(!SET.goal&&!n)return"";
+  return'<div class="bdl"><small>Plakietki: '+n+" z "+BADGES.length+(r?"<span> · rekord: "+dniZ(r)+" z rzędu</span>":"")+"</small>"+BADGES.map(([d,t])=>'<span class="bdg'+(r>=d?" b"+d+'">✓ ':'">')+dniZ(d)+"<i> · </i><span>"+t+"</span></span>").join("")+"</div>"}
+function goalText(o=dayLoad()){const n=dayCnt(o.ids);return n>=SET.goal?"Cel na dziś zrobiony: "+n+" "+plural(n):"Dzisiaj: "+n+" z "+SET.goal+" zadań"}
+function updGoal(){const el=$("gl");el.hidden=!SET.goal;if(!SET.goal)return;const o=dayLoad(),n=dayCnt(o.ids),s=dayStreak(o),put=(id,t)=>{const e=$(id);if(e.textContent!==t)e.textContent=t};
+  el.classList.toggle("ok",n>=SET.goal);const gt=goalText(o);if($("glT").textContent!==gt)$("glT").innerHTML=gt.replace(/ na dziś| zada\S*$/g,"<span>$&</span>");   /* <span> – słowa ukrywane na telefonie */
+  const[st,re]=streakText(s,dayBest(o)),b=badgeFor(s),c=$("glC"),bn=badgeNote(o,s);put("glC",st);put("glR",re);put("glN",bn);el.classList.toggle("new",!!bn);   /* .new – na telefonie „Nowa plakietka” w tym samym wierszu */
+  c.className=b?"bdg b"+b[0]:"";c.title=b?"Plakietka: "+b[1]:"";el.classList.toggle("g100",!!b&&b[0]===100);$("glB").style.width=Math.min(100,100*n/SET.goal)+"%"}
 
 /* KOPIA ZAPASOWA: plik JSON. Wczytanie dodaje postęp (nic nie kasuje): z dwóch wersji tego samego wyniku, arkusza lub wydruku zostaje nowsza.
    Plik mógł przygotować ktoś obcy, więc wszystko przechodzi przez syncClean* (syncApply). Bez kodu synchronizacji, zgody na AI i zadań prywatnych. */
@@ -2049,9 +2096,10 @@ function backupLoad(txt){let b;try{b=JSON.parse(txt)}catch(e){}if(!b||b.typ!==BK
   const loc=new Map(rawHist().map(e=>[e.hid,e])),nh=arr(b.historia).filter(e=>/^\d{10,16}$/.test(String(e.hid))&&typeof e.hid==="number"&&typeof e.k==="string"&&(!loc.has(e.hid)||syncNum(e.mt)>(loc.get(e.hid).mt||0)));nh.forEach(e=>it.push({k:"h:"+e.hid,v:e}));
   const pl=new Map(loadPrints().map(p=>[p.id,p])),np=arr(b.wydruki).filter(p=>syncCleanPrint(p.id,p)&&(!pl.has(p.id)||syncNum(p.mt)>(pl.get(p.id).mt||0)));np.forEach(p=>it.push({k:"p:"+p.id,v:p}));
   let ok=syncApply(it,true);syncMark(...it.map(x=>x.k));
-  const o=dayLoad(),c=dayClean(b.dni);if(c.d===o.d)o.ids={...c.ids,...o.ids};Object.keys(c.h).forEach(k=>{if(!o.h[k]||c.h[k][0]>o.h[k][0])o.h[k]=c.h[k]});
-  if(b.ustawienia&&typeof b.ustawienia==="object")Object.assign(SET,readSet(JSON.stringify(b.ustawienia)));
-  daySave(o);saveSet("min",SET.min);applyLook();
+  const o=dayLoad(),c=dayClean(b.dni),dk=[];if(c.d)c.p[c.d]=c.ids;
+  Object.keys(c.h).forEach(k=>{const h=o.h[k]||[0,0],x=c.h[k],was=JSON.stringify([o.h[k],o.ids,o.p[k]]);dayMerge(o,k,{n:Math.max(x[0],h[0]),g:x[0]>h[0]?x[1]:h[1]||x[1],c:o.c[k],ids:c.p[k]});if(was!==JSON.stringify([o.h[k],o.ids,o.p[k]]))dk.push("g:"+k)});
+  ok=dayPut(o)&&ok;syncMark(...dk);if(b.ustawienia&&typeof b.ustawienia==="object")saveSets(readSet(JSON.stringify(b.ustawienia)));
+  daySave(dayLoad());applyLook();
   const a=b.arkusz;let ex=false;if(a&&typeof a==="object"&&!a.done&&!loadExam()){const x=syncCleanExam(a);["end","hid","timeUp"].forEach(k=>delete x[k]);x.done=false;x.i=Math.max(0,Math.floor(syncNum(a.i)));
     if(!x.nt)x.paused=Math.max(x.start,syncNum(a.paused));if(x.nt||x.dur>0&&x.start>0){ok=store.set(EXAM_KEY,JSON.stringify(x))&&ok;ex=!!loadExam();if(!ex)store.del(EXAM_KEY)}}
   updExamBtn();applyFilters();
@@ -2068,7 +2116,7 @@ function initSet(){const bg=$("seBg");applyLook();
   $("seBody").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
     if(b.dataset.clr){clearClick(b);return}if(b.id==="bkIn"){$("bkF").click();return}if(b.id==="bkOut"){setMsg=await backupSave();$("seSt").textContent=setMsg;return}
     if(b.id!=="seOld")return;const n=markDone(goodUndone());setMsg="Oznaczono jako zrobione: "+n+".";renderSet();$("seClose").focus({preventScroll:true})});
-  $("seDef").onclick=()=>{Object.keys(SET_DEF).forEach(k=>{SET[k]=SET_DEF[k]});setMsg="Przywrócono ustawienia domyślne.";saveSet("goal",SET_DEF.goal);applyLook();renderSet();$("seClose").focus({preventScroll:true})};
+  $("seDef").onclick=()=>{setMsg="Przywrócono ustawienia domyślne.";saveSets(SET_DEF);applyLook();renderSet();$("seClose").focus({preventScroll:true})};
   $("seClose").onclick=closeSet;bg.addEventListener("mousedown",e=>{if(e.target===bg)closeSet()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!bg.hidden&&$("syBg").hidden)closeSet()});
   window.addEventListener("storage",e=>{if(e.key===SET_KEY){Object.assign(SET,readSet(e.newValue));applyLook();if(!bg.hidden)renderSet()}if(e.key===DAY_KEY)updGoal()})}

@@ -3,14 +3,16 @@
                       -> {rev, more, items:[{k, v}]}  (zmiany z innych urządzeń od wersji rev)
    - POST /sync/usun  {code} -> usuwa wszystkie dane tego kodu
    Klucze: "d:<id>" zrobione (v: 0|1), "r:<id>" ostatni wynik zadania, "h:<chwila>" arkusz z historii (null = usunięty),
-   "p:<skrót listy zadań>" wydruk (null = usunięty); odpowiedź ma p:1, bo strona wysyła wydruki tylko serwerowi, który je zna.
+   "p:<skrót listy zadań>" wydruk (null = usunięty), "s:<nazwa>" ustawienie, "g:<data>" dzień dziennego celu (mergeDay).
+   Odpowiedź ma p:2 (1 = serwer zna wydruki, 2 = także ustawienia i dni) – strona wysyła tylko to, co serwer zna.
    Każdy kod ma własny Durable Object z SQLite. Konflikt: wygrywa nowsza zmiana (t) – osobno dla każdego klucza;
-   przegrana wersja wraca do urządzenia zastąpiona aktualną. Dane nieużywane przez rok są kasowane (alarm). */
+   przegrana wersja wraca do urządzenia zastąpiona aktualną. Wyjątek: dni celu są łączone, więc zadania z dwóch urządzeń się sumują. Dane nieużywane przez rok są kasowane (alarm). */
 
 const CODE_RE = /^[0-9A-HJKMNP-TV-Z]{16}$/;            // Crockford base32: 80 losowych bitów
-const KEY_RE = /^(d:|r:)[\w.-]{1,120}$|^h:\d{10,16}$|^p:[0-9a-z]{4,16}$/;
+const KEY_RE = /^(d:|r:)[\w.-]{1,120}$|^h:\d{10,16}$|^p:[0-9a-z]{4,16}$|^s:[A-Za-z]{1,20}$|^g:\d{4}-\d\d-\d\d$/;
 const MAX_BODY = 1.5e6, MAX_ITEMS = 500, MAX_ITEM = 5e5, MAX_DB = 20e6;   // znaki / sztuki / znaki / bajty na kod
 const PAGE_ITEMS = 500, PAGE_SIZE = 8e5;
+const MAX_DAY_IDS = 3000;
 const DAY = 864e5, KEEP = 365 * DAY, PER_MIN = 120;
 
 export async function handleSync(req, env, path, ip, json, callLimiter, limiter) {
@@ -42,6 +44,12 @@ function cleanValue(k, v) {
     if (v.u) o.u = int(v.u, 1e14);
     return JSON.stringify(o);
   }
+  if (k[0] === "s") return typeof v === "boolean" || Number.isFinite(v) || typeof v === "string" && v.length <= 40 ? JSON.stringify(v) : undefined;
+  if (k[0] === "g") {
+    if (!v || typeof v !== "object" || Array.isArray(v)) return undefined;
+    const ids = Object.entries(v.ids && typeof v.ids === "object" ? v.ids : {}).filter(([id, x]) => /^[\w.-]{1,120}$/.test(id) && int(x, 1e6) > 0).slice(0, MAX_DAY_IDS);
+    return dayJSON({ n: int(v.n, 1e5), g: int(v.g, 1e4), c: int(v.c, 1e6), ids: ids.map(([id, x]) => [id, int(x, 1e6)]) });
+  }
   if (v === null) return "null";
   if (k[0] === "p") {
     if (typeof v !== "object" || !Array.isArray(v.ids)) return undefined;
@@ -53,6 +61,19 @@ function cleanValue(k, v) {
   if (typeof v !== "object" || Array.isArray(v) || "h:" + v.hid !== k || typeof v.k !== "string" || !Array.isArray(v.ids)) return undefined;
   const s = JSON.stringify(v);
   return s.length <= MAX_ITEM ? s : undefined;
+}
+
+/* DZIEŃ CELU {n, g, c, ids}: n – liczba zadań, gdy nie ma ich listy (starsze dni), g – cel, c – ile razy dzień wyczyszczono,
+   ids {zadanie: stan}: 1 rozwiązane, 2, 4, 6… oznaczone „Zrobione”, 3, 5… oznaczenie cofnięte. Ten sam zapis co w src/app.js (sekcja „Dzienny cel”).
+   Łączenie nie zależy od kolejności: wyższe c zastępuje dzień, przy równym sumują się zadania (1 wygrywa, inaczej większy stan). */
+const dayJSON = o => JSON.stringify({ n: o.n, g: o.g, c: o.c, ids: Object.fromEntries(o.ids.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)) });
+function mergeDay(oldS, newS, newer) {
+  const a = JSON.parse(oldS), b = JSON.parse(newS);
+  if (a.c !== b.c) return a.c > b.c ? oldS : newS;
+  const ids = new Map(Object.entries(a.ids));
+  for (const [id, x] of Object.entries(b.ids)) { const y = ids.get(id); if (y !== undefined || ids.size < MAX_DAY_IDS) ids.set(id, x === 1 || y === 1 ? 1 : Math.max(x, y || 0)); }
+  const g = !a.g || !b.g ? a.g || b.g : newer > 0 ? b.g : newer < 0 ? a.g : Math.min(a.g, b.g);
+  return dayJSON({ n: Math.max(a.n, b.n), g, c: a.c, ids: [...ids] });
 }
 
 export class Sync {
@@ -96,6 +117,14 @@ export class Sync {
       if (v === undefined) continue;
       const t = Math.max(1, Math.min(now, Math.floor(Number.isFinite(it.t) ? it.t + diff : 1)));
       const old = this.sql.exec("SELECT t, v FROM items WHERE k = ?", it.k).toArray()[0];
+      if (old && it.k[0] === "g") {                   // dzień celu: suma z obu urządzeń wraca też do wysyłającego
+        const sum = mergeDay(old.v, v, t - old.t);
+        if (sum !== v) lost.push({ k: it.k, v: JSON.parse(sum) });
+        own.add(it.k);
+        if (sum !== old.v) this.sql.exec("UPDATE items SET t = ?, rev = ?, v = ? WHERE k = ?", Math.max(t, old.t), ++rev, sum, it.k);
+        else if (t > old.t) this.sql.exec("UPDATE items SET t = ? WHERE k = ?", t, it.k);
+        continue;
+      }
       if (old && old.v === v) { if (t > old.t) this.sql.exec("UPDATE items SET t = ? WHERE k = ?", t, it.k); own.add(it.k); continue; }
       if (old && old.t >= t) { lost.push({ k: it.k, v: JSON.parse(old.v) }); own.add(it.k); continue; }
       this.sql.exec("INSERT INTO items (k, t, rev, v) VALUES (?, ?, ?, ?) ON CONFLICT (k) DO UPDATE SET t = excluded.t, rev = excluded.rev, v = excluded.v", it.k, t, ++rev, v);
@@ -113,7 +142,7 @@ export class Sync {
       if (own.has(r.k)) continue;                     // urządzenie samo to właśnie wysłało (albo dostaje w „lost”)
       size += r.v.length; out.push({ k: r.k, v: JSON.parse(r.v) });
     }
-    return { rev: more ? last : rev, more, items: out, p: 1 };
+    return { rev: more ? last : rev, more, items: out, p: 2 };
   }
 
   async wipe() { await this.ctx.storage.deleteAlarm(); await this.ctx.storage.deleteAll(); }

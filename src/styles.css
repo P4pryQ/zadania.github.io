@@ -370,6 +370,23 @@ body:has(.mbg:not([hidden])){overflow:hidden}}   /* strona pod oknem nie przewij
 .noapp .appb{display:none}
 .gl{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 16px;margin:0 0 12px}.gl>div:first-child{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-size:.92rem}.gl span{color:var(--mut)}.gl .pbar{margin:7px 0 0}.gl.ok{border-color:var(--ok);background:var(--okbg)}.gl.ok .pbar i{background:var(--ok)}
 @media (max-width:640px){.gl{padding:8px 14px;margin-bottom:10px}}@media print{.gl{display:none}}
+/* plakietki za dni z rzędu: stałe kolory, czytelne w jasnym i ciemnym motywie */
+.gln{font-size:.84rem;margin-top:5px;color:var(--tx)}.gln:empty{display:none}
+.bdl{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 11px}.bdl small{flex:1 0 100%;color:var(--mut);font-size:.78rem}
+.bdg{display:inline-block;border:1px solid transparent;border-radius:999px;padding:0 9px;font-size:.84rem;line-height:1.5;white-space:nowrap}.bdl .bdg{border:1px dashed var(--bd2);color:var(--mut);font-size:.8rem}
+.gl .bdg{font-weight:700}.gl .b3{padding:0;border:0;color:var(--tx);font-size:inherit}.bdl .b3{border:1px solid var(--tx);color:var(--tx);font-weight:700}
+.gl .b7,.bdl .b7{background:#8a5a2b;color:#fff;border:1px solid #8a5a2b}.gl .b14,.bdl .b14{background:#d5d9de;color:#2b2f36;border:1px solid #a9afb8}.gl .b30,.bdl .b30{background:#f2c744;color:#3a2c00;border:1px solid #c99a12}
+.gl .b60,.bdl .b60{background:#2c5bd9;color:#fff;border:1px solid #2c5bd9}.gl .b100,.bdl .b100{background:#7038b8;color:#fff;border:1px solid #7038b8}.gl.g100{border-color:#9a63e0;box-shadow:0 0 0 1px #9a63e0}
+.gl #glT span{color:inherit}.bdl i{font-style:normal}.bdl small span{white-space:nowrap}
+/* telefon: pasek ma zawsze jeden wiersz – krótszy tekst celu, a dopisek o rekordzie znika, gdy się nie mieści (zawija się poza ukryty obszar) */
+@media (max-width:640px){.gl #glT span{display:none}.gl>div:first-child{flex-wrap:nowrap;align-items:center}#glT{flex:none}
+  #glS{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;justify-content:flex-end;height:1.6em;line-height:1.6em;overflow:hidden}#glS>span{white-space:pre;height:1.6em;line-height:1.6em}#glS>.bdg{font-size:.95em;height:1.68em;line-height:1.55em}#glS>.b3{font-size:inherit;height:1.6em;line-height:1.6em}
+  /* dzień zdobycia: napis zamiast liczby zadań, bez dodatkowego wiersza; pełne zdanie zostaje dla czytników ekranu */
+  .gln{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.gl.new #glT{font-size:0}.gl.new #glT::after{content:"Nowa plakietka!";font-size:.86rem}.gl.new #glR{display:none}
+  .bdl{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(4.3rem,30%),1fr))}.bdl small{grid-column:1/-1}.bdl i{display:none}
+  .bdl .bdg{border-radius:10px;padding:5px 2px;text-align:center;white-space:normal;line-height:1.25;font-weight:700}.bdl .bdg>span{display:block;font-size:.72rem;font-weight:400}}
+@media (max-width:640px){#glC:empty+span{white-space:normal;height:auto;text-align:right}}
+@media (max-width:350px){.gl>div:first-child{column-gap:4px}#glS{font-size:.84em}#glS>.bdg{font-size:1em;padding:0 6px}#glS>.b3{padding:0}}
 .ser>[data-clr]{min-width:104px}
 @media (max-width:640px){.gl{padding:6px 14px 8px}.gl>div:first-child{font-size:.86rem;line-height:1.35}.gl .pbar{margin-top:5px}
   .mend #seClose{flex:1 1 0}.mend #seDef{flex:0 0 auto;padding-left:12px;padding-right:12px;font-size:.88rem;white-space:nowrap}

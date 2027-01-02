@@ -39,7 +39,7 @@ try{var u=JSON.parse(localStorage.getItem("cke_ustawienia_v1"))||{},r=document.d
 <h1>Zadania maturalne z matematyki</h1>
 <p class="sub"><span class="big">Formuła 2023 i formuła 2015 · arkusze główne, dodatkowe, poprawkowe i próbne</span><span class="sml">Arkusze CKE</span> 2015–2026 · <span id="tot"></span></p>
 <div class="cd" id="cd" hidden role="timer" aria-live="off"><b id="cdN"></b><span><span id="cdT"></span><small id="cdD"></small></span></div>
-<div class="gl" id="gl" hidden><div><b id="glT"></b><span id="glS"></span></div><div class="pbar"><i id="glB"></i></div></div>
+<div class="gl" id="gl" hidden><div><b id="glT"></b><span id="glS"><span id="glC"></span><span id="glR"></span></span></div><div class="pbar"><i id="glB"></i></div><div class="gln" id="glN" role="status"></div></div>
 <section class="start" aria-label="Zacznij">
 <button type="button" class="stb pri" id="goStudy" aria-haspopup="dialog"><b>Ucz się</b><span>losowe zadania z wybranego działu</span></button>
 <button type="button" class="stb" id="goExam" aria-haspopup="dialog"><b>Rozwiąż arkusz</b><span>prawdziwy CKE albo losowy, na czas</span></button>
@@ -122,7 +122,7 @@ try{var u=JSON.parse(localStorage.getItem("cke_ustawienia_v1"))||{},r=document.d
 <div class="mbg" id="seBg" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="seT">
 <h3 id="seT">Ustawienia</h3>
 <section class="sesy" id="seSy" aria-labelledby="seSyT"><div><b id="seSyT">⇄ Synchronizacja</b><span id="seSyS"></span></div><button type="button" class="pri" id="syGo" aria-haspopup="dialog"></button></section>
-<p class="appn">Poniższe ustawienia zapisują się od razu, tylko na tym urządzeniu.</p><div id="seBody"></div><input type="file" id="bkF" accept=".json,application/json" hidden>
+<p class="appn">Zmiany zapisują się od razu, a z synchronizacją – na wszystkich urządzeniach.</p><div id="seBody"></div><input type="file" id="bkF" accept=".json,application/json" hidden>
 <div class="btns mend"><span class="st" id="seSt" role="status"></span><button class="pri" id="seClose">Gotowe</button><button id="seDef">Przywróć domyślne</button></div></div></div>
 
 <div class="mbg" id="aiBg" hidden><div class="modal priv" role="dialog" aria-modal="true" aria-labelledby="aiT">
@@ -162,7 +162,7 @@ try{var u=JSON.parse(localStorage.getItem("cke_ustawienia_v1"))||{},r=document.d
 </ul>
 <p><b>Nie wpisuj w rozwiązaniach imienia, nazwiska, szkoły ani innych danych osobowych.</b></p>
 <h4>Synchronizacja (tylko gdy ją włączysz)</h4>
-<p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami oraz lista wydruków z ich nazwami, pod losowym kodem. Usuniesz je w „Ustawieniach” → „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
+<p>Na serwerze Cloudflare zapisują się zrobione zadania, wyniki i ukończone arkusze z odpowiedziami, lista wydruków z ich nazwami, ustawienia strony oraz dzienny cel z zadaniami zrobionymi w poszczególne dni, pod losowym kodem. Usuniesz je w „Ustawieniach” → „Synchronizacja” („Usuń dane z serwera”); nieużywane przez rok kasują się same. Adres IP służy do dziennego limitu połączeń.</p>
 <h4>Zgłoszenie błędu</h4>
 <p>Opis, kategoria, data i dane zadania trafiają przez usługę Web3Forms na e-mail autora strony.</p>
 <h4>Samo otwarcie strony</h4>
