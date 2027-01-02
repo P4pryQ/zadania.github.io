@@ -1363,7 +1363,7 @@ function syncItem(k,t){const id=k.slice(2);
   if(k[0]==="d")return{k,t,v:done.has(id)?1:0};
   if(k[0]==="r")return{k,t,v:results[id]||{n:0,ok:1,t:0}};   // n i t równe 0 = wynik wyczyszczony
   if(k[0]==="p"){const p=loadPrints().find(x=>x.id===id);return{k,t,v:p?{...p,id:undefined}:null}}
-  if(k[0]==="s")return Object.hasOwn(SET_DEF,id)?{k,t,v:SET[id]}:null;
+  if(k[0]==="s")return Object.hasOwn(SET_DEF,id)&&!SET_LOCAL.includes(id)?{k,t,v:SET[id]}:null;
   if(k[0]==="g")return{k,t,v:dayItem(id)};
   return{k,t,v:rawHist().find(e=>String(e.hid)===id)||null}}
 
@@ -1386,7 +1386,7 @@ function syncCleanPrint(id,v){if(!v||typeof v!=="object"||!Array.isArray(v.ids))
    decyduje serwer), a gdy starsza wersja strony mogła już pominąć cudze (rev>0) – pobranie całości jeszcze raz.
    Ustawienia domyślne, których nikt nie zmieniał, nie są wysyłane, żeby nowe urządzenie nie nadpisało wybranych na innym. */
 function syncMore(q,was,lvl){if(was<1)loadPrints().forEach(p=>{q["p:"+p.id]=p.mt||p.t||1});if(was>1||lvl<2)return;
-  const tm=readObj(SET_T_KEY)||{},o=dayLoad();Object.keys(SET_DEF).forEach(k=>{if(syncNum(tm[k])||SET[k]!==SET_DEF[k])q["s:"+k]=syncNum(tm[k])||1});
+  const tm=readObj(SET_T_KEY)||{},o=dayLoad();Object.keys(SET_DEF).forEach(k=>{if(!SET_LOCAL.includes(k)&&(syncNum(tm[k])||SET[k]!==SET_DEF[k]))q["s:"+k]=syncNum(tm[k])||1});
   new Set([...Object.keys(o.h),...Object.keys(o.c)]).forEach(d=>{q["g:"+d]=d===o.d?Date.now():Date.parse(d)||1})}
 
 /* zmiany z serwera -> pamięć urządzenia; klucze zmienione tu w międzyczasie (nadal w kolejce) zostają – pójdą w następnej wysyłce */
@@ -1396,7 +1396,7 @@ function syncApply(items,force){const q=force?{}:syncQueue();items=(Array.isArra
   items.forEach(it=>{const id=it.k.slice(2),v=it.v;
     if(it.k[0]==="d"&&syncId(id)){if(v)done.add(id);else done.delete(id);nd++}
     else if(it.k[0]==="r"&&syncId(id)&&v&&typeof v==="object"){if(syncNum(v.n)||syncNum(v.t))results[id]=syncCleanRes(v);else delete results[id];res.push(id)}
-    else if(it.k[0]==="s"){if(Object.hasOwn(SET_DEF,id)&&readSet(JSON.stringify({[id]:v}))[id]===v)st[id]=v}
+    else if(it.k[0]==="s"){if(Object.hasOwn(SET_DEF,id)&&!SET_LOCAL.includes(id)&&readSet(JSON.stringify({[id]:v}))[id]===v)st[id]=v}
     else if(it.k[0]==="g")days.push([id,v]);
     else if(it.k[0]==="p"){const p=syncCleanPrint(id,v);if(!p&&v)return;np++;pr=pr.filter(x=>x.id!==id);if(p)pr.push(p)}
     else if(it.k[0]==="h"){nh++;h=h.filter(e=>String(e.hid)!==id);if(v&&typeof v==="object"&&String(v.hid)===id)h.push(syncCleanExam(v));syncExam(id,h[h.length-1])}});
@@ -1972,7 +1972,7 @@ function initStart(){loadGo();const bg=$("goBg");
 
 /* =====================================================================
    9b4. USTAWIENIA (okno #seBg, przycisk „Ustawienia” u góry strony)
-      - zapis w SET_KEY, każda zmiana działa od razu; przechodzi też przez synchronizację (klucz s:<nazwa>, wygrywa późniejsza zmiana),
+      - zapis w SET_KEY, każda zmiana działa od razu; przechodzi też przez synchronizację (klucz s:<nazwa>, wygrywa późniejsza zmiana), oprócz SET_LOCAL,
       - nowe ustawienie: wartość domyślna w SET_DEF + wiersz w SET_ROWS; lista dozwolonych wartości w SET_OPT (bez niej: tak / nie),
       - motyw i wielkość tekstu ustawia też krótki skrypt w <head> (src/template.html), żeby strona nie mignęła starym wyglądem.
    ===================================================================== */
@@ -1993,15 +1993,16 @@ const SET_ROWS=[["Zrobione i powtórka"],
   ["Wygląd"],
   ["cd","Licznik dni do matury"],
   ["app","Pokazuj ramkę „Aplikacja na telefon”"],
-  ["theme","Motyw"],["font","Wielkość tekstu"]];
+  ["theme","Motyw","Tylko na tym urządzeniu."],["font","Wielkość tekstu","Tylko na tym urządzeniu."]];
 const SET_LAB={goal:{0:"brak",5:"5",10:"10",20:"20",30:"30"},cd:{pp:"podstawowa",pr:"rozszerzona",off:"ukryty"},min:{180:"3 h",210:"3,5 h",240:"4 h"},theme:{auto:"jak w systemie",light:"jasny",dark:"ciemny"},font:{100:"zwykła",112:"większa",125:"największa"}};
 let setFrom=null,setMsg="";
+const SET_LOCAL=["theme","font"];               // tylko na tym urządzeniu: nie są wysyłane ani przyjmowane z synchronizacji
 const SET_T_KEY="cke_ustawienia_t_v1";         // localStorage: {ustawienie: chwila zmiany} – dla synchronizacji
 function saveSet(k,v){saveSets({[k]:v});applyLook(k)}
 /* kilka ustawień naraz; remote – przyszły z synchronizacji, więc nie wracają do kolejki */
 function saveSets(o,remote){const ch=Object.keys(o).filter(k=>SET[k]!==o[k]),tm=readObj(SET_T_KEY)||{};ch.forEach(k=>{SET[k]=o[k];tm[k]=Date.now()});
   const ok=store.set(SET_KEY,JSON.stringify(SET));if(!ok)setMsg="Przeglądarka nie pozwala zapisać ustawień – znikną po zamknięciu strony.";
-  if(ch.length){store.set(SET_T_KEY,JSON.stringify(tm));if(!remote)syncMark(...ch.map(k=>"s:"+k));if(ch.includes("goal"))dayAdd([])}return ok}
+  if(ch.length){store.set(SET_T_KEY,JSON.stringify(tm));if(!remote)syncMark(...ch.filter(k=>!SET_LOCAL.includes(k)).map(k=>"s:"+k));if(ch.includes("goal"))dayAdd([])}return ok}
 /* k – zmienione ustawienie (bez k: wszystko); licznik i cel rysowane tylko, gdy ich dotyczy */
 function applyLook(k){const r=document.documentElement,f=SET.font===100?"":SET.font+"%";
   if(SET.theme==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",SET.theme);

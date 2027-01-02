@@ -157,7 +157,7 @@ Zgłoszenia są zapisane w localStorage tej przeglądarki. „Eksportuj zgłosze
 
 Bez kont: 16-znakowy losowy kod łączy urządzenia. Klient to sekcja 7e w `src/app.js`, serwer `ai-worker/src/sync.js` (ten sam Worker co ocena AI, osobny Durable Object `Sync` dla każdego kodu).
 
-- Przesyłane: zrobione zadania, wyniki i „do powtórki”, historia arkuszy z odpowiedziami i rozwiązaniami, lista wydruków (klucz `p:` + skrót listy zadań, więc ten sam numer z dwóch urządzeń nie jest konfliktem), ustawienia (`s:<nazwa>`), dni dziennego celu (`g:<data>`), a z nich seria, rekord i plakietki. Nie: rozpoczęty arkusz, filtry, akceptacja zasad oceny AI, dane edytora.
+- Przesyłane: zrobione zadania, wyniki i „do powtórki”, historia arkuszy z odpowiedziami i rozwiązaniami, lista wydruków (klucz `p:` + skrót listy zadań, więc ten sam numer z dwóch urządzeń nie jest konfliktem), ustawienia (`s:<nazwa>`; oprócz motywu i wielkości tekstu – `SET_LOCAL`), dni dziennego celu (`g:<data>`), a z nich seria, rekord i plakietki. Nie: rozpoczęty arkusz, filtry, akceptacja zasad oceny AI, dane edytora.
 - Konflikt: dla każdego zadania, arkusza i ustawienia osobno wygrywa późniejsza zmiana. Dni celu są łączone (`mergeDay` na serwerze, `dayMerge` na stronie): to samo zadanie zrobione na dwóch urządzeniach liczy się raz. Ustawienie, którego nikt nie zmieniał, nie nadpisuje wybranego na innym urządzeniu. Przy łączeniu nic nie ginie – zadanie zrobione na jednym z urządzeń jest zrobione na obu.
 - Zmiany czekają w kolejce (`cke_sync_q_v1`), więc działa też bez internetu. Wysyłka: start, 4 s po zmianie, wyjście i powrót do karty, odzyskanie sieci.
 - Limity: `LIMIT_SYNC_IP` i `LIMIT_SYNC_NEW` w `wrangler.toml`, 20 MB na kod. Dane nieużywane przez rok kasują się same.

@@ -36,22 +36,23 @@ export default async function ({ w, port, nowa }) {
   w.ok("niepoprawne dane z serwera są odrzucane", await B.ev(`(()=>{const n=loadPrints().length,ids=TASKS.slice(200,203).map(t=>t.id),h=prnHash(ids);syncApply([{k:"p:"+h,v:{ids:["<img>"],nr:1}},{k:"p:zzzzzz",v:{ids,nr:1,t:9e12}},{k:"p:"+h,v:5},{k:"p:"+h,v:{ids,nr:-1}}]);return loadPrints().length===n&&!loadPrints().some(p=>p.id===h)})()`));
 
   /* ustawienia i dni celu: najpierw serwer, który ich nie zna, potem nowy */
-  const d = n => `dayISO(new Date(Date.now()-${n}*864e5))`, cel = x => x.ev(`({t:$("glT").textContent,s:$("glS").textContent,ust:[SET.goal,SET.theme,SET.near,SET.font].join(),n:dayCnt(dayLoad().ids)})`), q = x => x.ev("Object.keys(syncQueue()).length");
+  const d = n => `dayISO(new Date(Date.now()-${n}*864e5))`, cel = x => x.ev(`({t:$("glT").textContent,s:$("glS").textContent,ust:[SET.goal,SET.cd,SET.near,SET.min].join(),n:dayCnt(dayLoad().ids)})`), q = x => x.ev("Object.keys(syncQueue()).length");
   const dni = (x, h) => x.ev(`(()=>{const o=dayLoad();for(const[k,v]of ${h})o.h[k]=v;store.set(DAY_KEY,JSON.stringify(o));updGoal()})()`);
   for (const x of [A, B]) await x.ev(`store.del(DAY_KEY);store.del(SET_KEY);store.del(SET_T_KEY);Object.assign(SET,SET_DEF);1`);
   await dni(A, `[[${d(1)},[5,5]],[${d(2)},[7,5]]]`); await dni(B, `[[${d(1)},[2,0]],[${d(3)},[6,5]]]`);
-  await A.ev(`saveSet("goal",5);saveSet("theme","dark");dayAdd(["a1","a2","wsp"])`); await B.ev(`saveSet("near",false);dayAdd(["b1","wsp"]);dayAdd(["b2"],2)`); await sync(A, B, A);
-  let a = await cel(A), b = await cel(B); w.ok("serwer bez ustawień i dni: nic nie ginie i nic nie przechodzi", a.ust === "5,dark,true,100" && b.ust === "0,auto,false,100" && a.n === 3 && b.n === 3 && !await q(A), [a, b]);
+  await A.ev(`saveSet("goal",5);saveSet("cd","pr");saveSet("theme","dark");saveSet("font",125);dayAdd(["a1","a2","wsp"])`); await B.ev(`saveSet("near",false);dayAdd(["b1","wsp"]);dayAdd(["b2"],2)`); await sync(A, B, A);
+  let a = await cel(A), b = await cel(B); w.ok("serwer bez ustawień i dni: nic nie ginie i nic nie przechodzi", a.ust === "5,pr,true,180" && b.ust === "0,pp,false,180" && a.n === 3 && b.n === 3 && !await q(A), [a, b]);
   zatrzymaj(srv2); await czekaj(500); await serwer("nowy"); await sync(A, B, A, B); a = await cel(A); b = await cel(B);
-  w.ok("po wdrożeniu: ustawienia złączone, zadania z dwóch urządzeń zsumowane bez powtórzeń, wspólna seria", JSON.stringify(a) === JSON.stringify(b) && a.ust === "5,dark,false,100" && a.n === 5 && a.s === "4 dni z rzędu · rekord", [a, b]);
-  w.ok("ciemny motyw działa od razu na drugim urządzeniu", await B.ev(`document.documentElement.dataset.theme==="dark"`));
+  w.ok("po wdrożeniu: ustawienia złączone, zadania z dwóch urządzeń zsumowane bez powtórzeń, wspólna seria", JSON.stringify(a) === JSON.stringify(b) && a.ust === "5,pr,false,180" && a.n === 5 && a.s === "4 dni z rzędu · rekord", [a, b]);
+  const wyg = x => x.ev(`SET.theme+SET.font+(document.documentElement.dataset.theme||"")`);
+  await B.ev(`syncApply([{k:"s:theme",v:"light"},{k:"s:font",v:112}],true)`); w.ok("motyw i wielkość tekstu zostają osobne na każdym urządzeniu", await wyg(A) === "dark125dark" && await wyg(B) === "auto100" && await A.ev(`syncItem("s:theme",1)===null`), [await wyg(A), await wyg(B)]);
   await B.ev(`dayDel("b2")`); await sync(B, A); w.ok("cofnięte „Zrobione” zmniejsza licznik na obu", (await cel(A)).n === 4, await cel(A));
   await A.ev(`dayAdd(["b2"],2)`); await sync(A, B); w.ok("ponowne „Zrobione” też przechodzi", (await cel(B)).n === 5, await cel(B));
   await A.ev(`dayAdd(["x1"])`); await B.ev(`dayAdd(["y1"])`); await A.ev(`saveSet("goal",10)`); await czekaj(30); await B.ev(`dayAdd(["y2"])`); await sync(A, B, A, B); a = await cel(A); b = await cel(B);
   w.ok("zmiany bez połączenia na obu naraz: suma i nowy cel", a.n === 8 && b.n === 8 && b.t === "Dzisiaj: 8 z 10 zadań" && a.t === b.t && await A.ev(`dayLoad().h[${d(0)}].join()`) === "8,10" && await B.ev(`dayLoad().h[${d(0)}].join()`) === "8,10", [a, b]);
-  await A.ev(`saveSet("font",112)`); await czekaj(30); await B.ev(`saveSet("font",125)`); await sync(B, A, B); w.ok("konflikt ustawień: wygrywa późniejsza zmiana", await A.ev("SET.font") === 125 && await B.ev("SET.font") === 125);
+  await A.ev(`saveSet("min",210)`); await czekaj(30); await B.ev(`saveSet("min",240)`); await sync(B, A, B); w.ok("konflikt ustawień: wygrywa późniejsza zmiana", await A.ev("SET.min") === 240 && await B.ev("SET.min") === 240);
   const C = await nowa("telefon", adres); await C.ev(`syncStart("${await A.ev("syncState().code")}","dolacz")`); await sync(C, A); const c = await cel(C);
-  w.ok("nowe urządzenie dostaje ustawienia i serię, a jego domyślne niczego nie zmieniają", c.ust === "10,dark,false,125" && c.n === 8 && c.s === (await cel(A)).s && (await cel(A)).ust === c.ust, c);
+  w.ok("nowe urządzenie dostaje ustawienia i serię, a jego domyślne niczego nie zmieniają", c.ust === "10,pr,false,240" && c.n === 8 && c.s === (await cel(A)).s && (await cel(A)).ust === c.ust, c);
   const wcz = `(()=>{const o=dayLoad();o.p[${d(1)}]={w1:1};o.h[${d(1)}]=[5,5];return JSON.stringify(dayClean({...o,d:${d(1)},ids:{w2:1}}))})()`;
   w.ok("po północy zadania z wczoraj zostają do zsumowania", await A.ev(`(()=>{const s=store.get(DAY_KEY);store.set(DAY_KEY,${wcz});const o=dayLoad();store.set(DAY_KEY,s);return!Object.keys(o.ids).length&&o.p[${d(1)}].w2===1})()`));
   await A.ev(`dayClear()`); await sync(A, B, C, A); const cz = await Promise.all([A, B, C].map(x => x.ev(`Object.values(dayLoad().h).filter(x=>x[0]).length+"/"+dayCnt(dayLoad().ids)`))); w.ok("wyczyszczenie przechodzi i dni nie wracają", cz.every(x => x === "0/0"), cz);
